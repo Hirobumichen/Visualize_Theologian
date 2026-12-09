@@ -5,9 +5,9 @@
 - 首页：第一次打开时显示入口页（从一个人、一个问题、时代和地方开始，或跟着导览走）；顶部加“导览”按钮。新增 `site/data/tours.json`（3 条导览）。
 - 思想传播接上立场：`idea_strand` 新增 `source_position_id`、`target_position_id`、`position_link_basis`；思想传播条目显示“A 的立场 → B 的立场”。
 - 思想传播接上阅读史：新增 `strand_reading.csv`（接受者读过源头人物的哪部书，248 条）；书目面板新增“与这本书相关的思想传播”。`legacy_idea_link.csv` 新增 `moved_to` 列。
-- 英文：主题说明与范围注已有英文（机器初译，标 MT）；主题面板、立场、思想传播、证据标注、首页、导览界面接上英文。导览正文暂为中文。
+- 英文：主题说明与范围注、399 条思想传播说明、667 条立场（标签、陈述、背景）、500 条人物交往说明已有英文（机器初译，逐条标 MT，待审）；主题面板、立场、思想传播、证据标注、首页、导览界面接上英文。导览正文、人物生平、事件叙述暂为中文。译文与中文原文的对应存在 `data/en/translation.csv`（带中文摘要哈希，`i18n.py --check` 查过期）。
 
-Landing page with four ways in and three guided tours; lines of transmission now link to the positions on both ends and to matching reading records (`strand_reading.csv`); `legacy_idea_link` gains `moved_to`. English for topic descriptions (machine-translated, marked MT) and for the new interface parts; tour text is still Chinese.
+Landing page with four ways in and three guided tours; lines of transmission now link to the positions on both ends and to matching reading records (`strand_reading.csv`); `legacy_idea_link` gains `moved_to`. English for topic descriptions, all 399 lines of transmission, all 667 positions and all 500 personal connections (machine-translated, each marked MT until reviewed), and for the new interface parts; tour text, biographies and event accounts are still Chinese.
 
 ## 1.0 · 2026-12-09
 
