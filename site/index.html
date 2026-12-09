@@ -490,7 +490,7 @@ function drawLine(){
     if(t.more){const cy=y+RH*.35,cx=dir>0?x:x-CW;html+=`<button class="mmmore" data-mmall="${esc(t.key)}" style="left:${cx}px;top:${cy-14}px;width:${CW}px">还有 ${t.more} 个，全部展开</button>`;maxY=Math.max(maxY,cy+16)}};
   ['L','R'].forEach(side=>{const dir=side=='L'?-1:1;const hs=hubs[side].filter(h=>h.t.list.length);const tot=hs.reduce((s,h)=>s+Math.max(RH,hgt(h.t))+24,0);let y=-tot/2;
     hs.forEach(h=>{const hh2=Math.max(RH,hgt(h.t));const cy=y+hh2/2;const hx=dir>0?CWc/2+G1:-CWc/2-G1-HUBW;
-      html+=`<div class="mmhub" style="left:${hx}px;top:${cy-15}px;width:${HUBW}px">${nm1[h.k]} ${h.k=='foe'?h.t.list.length:(h.k=='src'?seenL.size-1:seenR.size-1)}</div>`;
+      html+=`<div class="mmhub" style="left:${hx}px;top:${cy-15}px;width:${HUBW}px">${nm1[h.k]} ${h.t.list.length+(h.t.more||0)}</div>`;
       const sx=dir>0?CWc/2:-CWc/2,ex=dir>0?hx:hx+HUBW,mx=(sx+ex)/2;paths+=`<path d="M${sx},0 C${mx},0 ${mx},${cy} ${ex},${cy}" fill="none" stroke="var(--mut)" stroke-width="2.4" opacity=".55"/>`;
       place(h.t,dir,dir>0?hx+HUBW+G2:hx-G2,y,dir>0?hx+HUBW:hx,cy,h.k=='foe'?'var(--hot)':'var(--mut)');
       minX=Math.min(minX,hx);maxX=Math.max(maxX,hx+HUBW);minY=Math.min(minY,y);maxY=Math.max(maxY,y+hh2);y+=hh2+24})});
@@ -501,7 +501,7 @@ function drawLine(){
   minY=Math.min(minY,-140);maxY=Math.max(maxY,140);minX=Math.min(minX,-CWc/2);maxX=Math.max(maxX,CWc/2);
   const PAD=60,ox=-minX+PAD,oy=-minY+PAD,W=maxX-minX+PAD*2,H=maxY-minY+PAD*2,z=MM.z;
   B.innerHTML=`<div class="mmsz" style="width:${W*z}px;height:${H*z}px"><div class="mmw" style="width:${W}px;height:${H}px;transform:scale(${z})"><svg width="${W}" height="${H}" style="position:absolute;left:0;top:0;pointer-events:none" aria-hidden="true"><g transform="translate(${ox},${oy})">${paths}</g></svg><div style="position:absolute;left:${ox}px;top:${oy}px">${html}</div></div></div>`;$("mmtools").hidden=false;
-  $('stat').textContent=`${label(c,true)}：来源 ${seenL.size-1} · 影响 ${seenR.size-1} · 对立 ${foes.length}`;
+  $('stat').textContent=`${label(c,true)}：来源 ${left.list.length+left.more} · 影响 ${right.list.length+right.more} · 对立 ${foes.length}`;
   const cx=ox*z,cy=oy*z;const smooth=MM.smooth;MM.smooth=false;B.scrollTo({left:Math.max(0,cx-B.clientWidth/2),top:Math.max(0,cy-B.clientHeight/2),behavior:smooth?'smooth':'auto'});
 }
 $('board').addEventListener('click',e=>{if(mode!='line'||net=='bk')return;
