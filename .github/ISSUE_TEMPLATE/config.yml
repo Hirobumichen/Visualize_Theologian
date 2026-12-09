@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 讨论收录原则、译名等大问题 / Discuss scope, naming and other general questions
+    url: https://github.com/Hirobumichen/Visualize_Theologian/discussions
+    about: 不针对某一条记录的意见请到讨论区 / For comments not about a single record

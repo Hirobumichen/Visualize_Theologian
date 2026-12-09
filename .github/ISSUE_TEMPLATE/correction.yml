@@ -1,0 +1,61 @@
+name: 纠错 / Correction
+description: 指出某条记录的错误或补充依据 / Report an error in a record
+title: "[纠错] "
+labels: ["纠错"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢指正。请尽量写明依据，没有出处的意见很难核实。
+        Thank you. Please give a source; corrections without one are hard to verify.
+  - type: input
+    id: entry
+    attributes:
+      label: 条目 / Record
+      description: 编号和名称，如 P_origen 奥利金、A001、W_hort。网页详情页底部有编号。 / ID and name, shown at the bottom of each detail panel.
+      placeholder: P_origen 奥利金
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: 错在哪一部分 / Which part
+      options:
+        - 基本信息（生卒、年份、地点、身份） / Basic facts
+        - 生平或经过 / Biography or account
+        - 思想阶段或行迹 / Stages or itinerary
+        - 人物关系或事件关系 / Links
+        - 阅读记录 / Reading record
+        - 出处或研究文献 / Source or scholarship
+        - 译名 / Name form
+        - 画像 / Portrait
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 现在写的是什么 / What it says now
+      description: 可直接粘贴网页上的原文。 / Paste the text from the page.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: 应该是什么 / What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据 / Source
+      description: 原典书名与卷章，或研究文献的作者、书名、页码；有链接更好。 / Primary text with book and chapter, or scholarly work with page; a link helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: 许可 / License
+      options:
+        - label: 我同意所提内容按 CC BY 4.0 并入本数据库 / I agree my contribution may be included under CC BY 4.0
+          required: true

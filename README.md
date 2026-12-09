@@ -99,7 +99,8 @@ The data was drafted by an AI system (Anthropic's Claude) under the editor's dir
 
 > Hirobumichen. 《教会史网络（约 200–1530）》/ *Church History Network, c. 200–1530*. Version 0.9, 2026. https://github.com/Hirobumichen/Visualize_Theologian
 
-## 纠错 / Corrections
+## 纠错与建议 / Corrections and suggestions
 
-欢迎在 Issues 中指出错误，请附出处（原典卷章或研究文献页码）。
-Please report errors in Issues, with a source (primary text reference or page in a scholarly work).
+欢迎指出错误或建议补充：网页每条记录底部有“对这一条报错或补充”，也可以直接在 [Issues](https://github.com/Hirobumichen/Visualize_Theologian/issues) 里选模板提交。请附出处（原典卷章或研究文献页码）。做法见 [CONTRIBUTING.md](CONTRIBUTING.md)，已知问题见 [docs/known-issues.md](docs/known-issues.md)，更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+Corrections and suggestions are welcome: use the report link at the bottom of each record on the page, or open an [Issue](https://github.com/Hirobumichen/Visualize_Theologian/issues) with a template. Please include a source. See [CONTRIBUTING.md](CONTRIBUTING.md), [known issues](docs/known-issues.md) and the [changelog](CHANGELOG.md).

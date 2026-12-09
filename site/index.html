@@ -199,6 +199,7 @@ aside .jump .jn{font:700 13px/1.3 "Noto Serif SC",serif;margin-right:6px;color:v
 .tbl,.board,.mtx,.roll,.geo{min-height:0}
 @media(min-width:901px){main{grid-template-rows:minmax(0,1fr)}main>.stage,main>aside{min-height:0}}
 .tbl td{max-width:26em}.tbl td:first-child{min-width:7em}
+.report{margin:22px 0 8px;padding-top:10px;border-top:1px solid var(--rule,#ccc);font-size:13px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}.report a{font-weight:600}
 </style>
 </head>
 <body>
@@ -259,6 +260,8 @@ aside .jump .jn{font:700 13px/1.3 "Noto Serif SC",serif;margin-right:6px;color:v
 <h3>数据下载</h3>
 <p>全部数据都可以下载为 CSV 表（UTF-8 编码），用编号互相关联。</p>
 <table><tr><td><a href="../data/csv/person.csv" download>person.csv</a></td><td>人物（生卒、身份、活动地、传统、地区、维基数据编号）</td></tr><tr><td><a href="../data/csv/event.csv" download>event.csv</a></td><td>事件（年份、地点、类别、可信度、原典、研究）</td></tr><tr><td><a href="../data/csv/idea_link.csv" download>idea_link.csv</a></td><td>人物之间的思想关联</td></tr><tr><td><a href="../data/csv/event_link.csv" download>event_link.csv</a></td><td>事件之间的关联</td></tr><tr><td><a href="../data/csv/person_event.csv" download>person_event.csv</a></td><td>人物参与事件</td></tr><tr><td><a href="../data/csv/stage.csv" download>stage.csv</a></td><td>人物行迹分段（地点、年份、出处）</td></tr><tr><td><a href="../data/csv/work.csv" download>work.csv</a></td><td>著作</td></tr><tr><td><a href="../data/csv/reading.csv" download>reading.csv</a></td><td>阅读记录（谁、何年、读了哪部书、出处）</td></tr><tr><td><a href="../data/csv/person_lit.csv" download>person_lit.csv</a></td><td>人物的学术研究书目</td></tr><tr><td><a href="../data/csv/place.csv" download>place.csv</a></td><td>地点与经纬度</td></tr><tr><td><a href="../data/portraits.csv" download>portrait.csv</a></td><td>画像的 Commons 文件名、许可与说明</td></tr><tr><td><a href="../data/csv/document.csv" download>document.csv</a></td><td>地方教会档案（巡视录、法令、告解手册等）</td></tr><tr><td><a href="../data/csv/reader.csv" download>reader.csv</a></td><td>群体与机构读者（图书馆、教区神父群体、印坊）</td></tr><tr><td><a href="../data/csv/circulation.csv" download>circulation.csv</a></td><td>书籍流通量（手稿数、古版书版数、俗语译本）</td></tr><tr><td><a href="../data/csv/era.csv" download>era.csv</a></td><td>五个时代的划分</td></tr></table>
+<h3>纠错与建议</h3>
+<p>发现错误或想补充条目，请点详情页底部的“对这一条报错或补充”，或到 <a href="https://github.com/Hirobumichen/Visualize_Theologian/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交。请尽量附上依据：原典的书名与卷章，或研究文献的页码。采纳的意见会写进裁定文件，在下一版更新中致谢。</p>
 <h3>许可</h3>
 <p>数据和文字采用 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY 4.0</a>，转载或改编请注明出处；网页与生成脚本采用 MIT 许可。画像不在此列，每幅沿用 Commons 上的原许可，逐幅清单见仓库 docs/portraits.md。</p>
 <h3>引用</h3>
@@ -266,6 +269,7 @@ aside .jump .jn{font:700 13px/1.3 "Noto Serif SC",serif;margin-right:6px;color:v
 </div></dialog>
 <div id="tip" role="tooltip"></div>
 <button id="godetail" hidden>看详情 ↓</button>
+<script>const REPO="https://github.com/Hirobumichen/Visualize_Theologian";</script>
 <script>
 {
 const ERAS=[{k:'A',n:'教父',f:'data/A.json',r:[200,590]},{k:'B',n:'修道',f:'data/B.json',r:[590,1050]},{k:'C',n:'改革与教权',f:'data/C.json',r:[1050,1300]},{k:'D',n:'危机',f:'data/D.json',r:[1300,1450]},{k:'E',n:'改革前夜',f:'data/E.json',r:[1450,1530]}];
@@ -631,6 +635,7 @@ function showPanel(id){
     <h3 id="s-rd">阅读史：读过的书（${rd.length}）</h3><ul>${rd.map(rdItem).join('')||'<li class="note">无记录</li>'}</ul>
     ${mine.length?`<h3>他的书被谁读（${mine.length} 部）</h3><ul>${mine.map(w=>item(w.id,'阅读记录 '+w.deg,'')).join('')}</ul>`:''}
     <h3 id="s-lit">学术研究</h3>${o.lit2&&o.lit2.length?`<ul>${o.lit2.map(x=>`<li><div>${esc(x[0])}${x[2]&&/^https:/.test(x[2])?` <a class="chk" href="${esc(x[2])}" target="_blank" rel="noopener">书目核对</a>`:''}</div><div class="note">${esc(x[1])}</div></li>`).join('')}</ul>`:''}${o.lit?`<p class="note">另见：${esc(o.lit)}</p>`:''}`}
+  if(o&&h){const nmx=o.kind=='bk'?'《'+(o.t||'')+'》':(o.n||o.t||'');const q=encodeURIComponent;const u=REPO+'/issues/new?template=correction.yml&title='+q('[纠错] '+nmx+'（'+id+'）')+'&entry='+q(id+' '+nmx);h+=`<div class="report"><a href="${u}" target="_blank" rel="noopener">对这一条报错或补充</a><span class="note">编号 ${esc(id)} · 需要 GitHub 账号</span></div>`}
   panel.innerHTML=h;panel.scrollTop=0;{const gd=$('godetail');if(gd)gd.hidden=panelSeen!==false||!o}
 }
 panel.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){$('s-'+j.dataset.jump)?.scrollIntoView({behavior:'smooth',block:'start'});return}

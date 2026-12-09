@@ -1,0 +1,45 @@
+name: 新增条目建议 / Suggest a new record
+description: 建议补充人物、事件、关系、阅读记录或书目 / Suggest a person, event, link, reading record or work
+title: "[新增] "
+labels: ["新增建议"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型 / Type
+      options:
+        - 人物 / Person
+        - 事件 / Event
+        - 人物关系或事件关系 / Link
+        - 阅读记录 / Reading record
+        - 书 / Work
+        - 研究文献 / Scholarship
+        - 画像 / Portrait
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: 内容 / Content
+      description: 人物写生卒、身份、活动地；事件写年份、地点、经过；阅读记录写读者、书、年份、方式。 / Give the key facts.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得收 / Why it belongs
+      description: 它和库里已有的哪些人或事有关？ / How does it connect to existing records?
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据 / Source
+      description: 原典或研究文献，含页码或卷章。 / Primary source or scholarship with page or chapter.
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: 许可 / License
+      options:
+        - label: 我同意所提内容按 CC BY 4.0 并入本数据库 / I agree my contribution may be included under CC BY 4.0
+          required: true
