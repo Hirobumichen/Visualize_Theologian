@@ -90,8 +90,16 @@ def main(check_only=False):
             elif not r.get('author'):
                 au_miss.add(a)
 
-    # 正文译文：translation.csv（目前只有事件标题）。zh_hash 对不上 = 中文改过，英文过期。
+    # 正文译文：translation.csv。zh_hash 对不上 = 中文改过，英文过期。
+    # 事件取 event.csv；主题、立场、思想传播取 site/data/TP.json；人物交往说明取 idea_link.csv（键 src|dst|relation，字段 topic）。
     tables = {'event': {r['id']: r for r in rows(os.path.join(CSV, 'event.csv'))}}
+    with open(os.path.join(ROOT, 'site', 'data', 'TP.json'), encoding='utf-8') as f:
+        TPJ = json.load(f)
+    tables['topic'] = {t['topic_id']: t for t in TPJ['topics']}
+    tables['position'] = {t['position_id']: t for t in TPJ['positions']}
+    tables['strand'] = {t['strand_id']: t for t in TPJ['strands']}
+    tables['idea_link'] = {f"{r['src']}|{r['dst']}|{r['relation']}": r for r in rows(os.path.join(CSV, 'idea_link.csv'))}
+    out['tx'] = {}
     stale = []
     for r in rows(os.path.join(EN, 'translation.csv')):
         src = tables.get(r['table'], {}).get(r['row_id'])
@@ -103,6 +111,8 @@ def main(check_only=False):
             continue  # 过期的译文不上页面，页面退回中文
         if r['table'] == 'event' and r['field'] == 'title' and r['en']:
             out['e'][r['row_id']] = [r['en'], 1 if is_mt(r['method'], r['review']) else 0]
+        elif r['table'] != 'event' and r['en']:
+            out['tx'].setdefault(r['table'], {}).setdefault(r['row_id'], {})[r['field']] = [r['en'], 1 if is_mt(r['method'], r['review']) else 0]
 
     # 覆盖率
     def cov(name, have, total):
@@ -112,6 +122,18 @@ def main(check_only=False):
     cov('书名 works', len(out['w']), len(works))
     cov('事件标题 event titles', len(out['e']), len(tables['event']))
     cov('读者 readers', len(out['r']), len(readers))
+    def txcov(name, table, field):
+        src = tables[table]
+        total = sum(1 for v in src.values() if v.get(field))
+        have = sum(1 for k, v in src.items() if v.get(field) and field in out['tx'].get(table, {}).get(k, {}))
+        cov(name, have, total)
+    txcov('主题说明 topic desc', 'topic', 'description')
+    txcov('主题范围 scope notes', 'topic', 'scope_note')
+    txcov('立场标签 pos. labels', 'position', 'short_label')
+    txcov('立场陈述 pos. statements', 'position', 'statement')
+    txcov('立场背景 pos. context', 'position', 'context_note')
+    txcov('思想传播 strand desc', 'strand', 'description')
+    txcov('人物交往 connections', 'idea_link', 'topic')
     places = set()
     for r in rows(os.path.join(CSV, 'place.csv')):
         places.add(r['name'])

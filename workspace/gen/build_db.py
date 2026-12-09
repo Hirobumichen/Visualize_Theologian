@@ -56,10 +56,11 @@ CREATE TABLE topic_domain(domain_id TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT
 CREATE TABLE topic(topic_id TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT, name_original TEXT, domain_id TEXT REFERENCES topic_domain(domain_id), aliases TEXT, description TEXT, scope_note TEXT);
 CREATE TABLE topic_relation(rel_id TEXT PRIMARY KEY, topic_a TEXT REFERENCES topic(topic_id), topic_b TEXT REFERENCES topic(topic_id), rel_type TEXT, evidence_id TEXT, status TEXT);
 CREATE TABLE position(position_id TEXT PRIMARY KEY, person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), short_label TEXT, statement TEXT, date_start INT, date_end INT, date_precision TEXT, context_note TEXT, work_id TEXT REFERENCES work(id), work_title TEXT, package TEXT);
-CREATE TABLE idea_strand(strand_id TEXT PRIMARY KEY, source_person_id TEXT REFERENCES person(id), target_person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), relation_type TEXT, transmission_type TEXT, description TEXT, date_start INT, date_end INT, date_precision TEXT, source_position_id TEXT REFERENCES position(position_id), target_position_id TEXT REFERENCES position(position_id), interpretation_tags TEXT, legacy_link_id TEXT, package TEXT);
+CREATE TABLE idea_strand(strand_id TEXT PRIMARY KEY, source_person_id TEXT REFERENCES person(id), target_person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), relation_type TEXT, transmission_type TEXT, description TEXT, date_start INT, date_end INT, date_precision TEXT, source_position_id TEXT REFERENCES position(position_id), target_position_id TEXT REFERENCES position(position_id), interpretation_tags TEXT, legacy_link_id TEXT, package TEXT, position_link_basis TEXT);
+CREATE TABLE strand_reading(strand_id TEXT REFERENCES idea_strand(strand_id), reader TEXT REFERENCES person(id), work_id TEXT REFERENCES work(id), year INT, mode TEXT, note TEXT, source TEXT, reliability TEXT);
 CREATE TABLE evidence(evidence_id TEXT PRIMARY KEY, source_type TEXT, work_id TEXT REFERENCES work(id), bibliographic_reference TEXT, locator TEXT, quotation TEXT, translation TEXT, url TEXT, verification_status TEXT, verification_note TEXT, checked_date TEXT, package TEXT);
 CREATE TABLE evidence_link(evidence_id TEXT REFERENCES evidence(evidence_id), target_type TEXT, target_id TEXT, purpose TEXT, evidence_nature TEXT, interpretation_status TEXT);
-CREATE TABLE legacy_idea_link(legacy_id TEXT PRIMARY KEY, era TEXT, source TEXT, target TEXT, relation TEXT, topic_text TEXT, note TEXT, reliability TEXT, data_version TEXT, status TEXT, status_note TEXT, strand_ids TEXT, idea_link_keep TEXT, merged_into TEXT, package TEXT);
+CREATE TABLE legacy_idea_link(legacy_id TEXT PRIMARY KEY, era TEXT, source TEXT, target TEXT, relation TEXT, topic_text TEXT, note TEXT, reliability TEXT, data_version TEXT, status TEXT, status_note TEXT, strand_ids TEXT, idea_link_keep TEXT, merged_into TEXT, package TEXT, moved_to TEXT);
 CREATE VIEW v_event_chain AS
   SELECT l.src, a.year AS src_year, a.title AS src_title, l.relation, l.dst, b.year AS dst_year, b.title AS dst_title, l.note, l.certainty
   FROM event_link l JOIN event a ON a.id=l.src JOIN event b ON b.id=l.dst;
@@ -121,7 +122,8 @@ def main():
         ins('topic',TP['topics'],['topic_id','name_zh','name_en','name_original','domain_id','aliases','description','scope_note'])
         ins('topic_relation',TP['topic_relations'],['rel_id','topic_a','topic_b','rel_type','evidence_id','status'])
         ins('position',TP['positions'],['position_id','person_id','topic_id','short_label','statement','date_start','date_end','date_precision','context_note','work_id','work_title','package'])
-        ins('idea_strand',TP['strands'],['strand_id','source_person_id','target_person_id','topic_id','relation_type','transmission_type','description','date_start','date_end','date_precision','source_position_id','target_position_id','interpretation_tags','legacy_link_id','package'])
+        ins('idea_strand',TP['strands'],['strand_id','source_person_id','target_person_id','topic_id','relation_type','transmission_type','description','date_start','date_end','date_precision','source_position_id','target_position_id','interpretation_tags','legacy_link_id','package','position_link_basis'])
+        ins('strand_reading',TP.get('strand_readings',[]),['strand_id','reader','work_id','year','mode','note','source','reliability'])
         ins('evidence',TP['evidence'],['evidence_id','source_type','work_id','bibliographic_reference','locator','quotation','translation','url','verification_status','verification_note','checked_date','package'])
         ins('evidence_link',TP['evidence_links'],['evidence_id','target_type','target_id','purpose','evidence_nature','interpretation_status'])
         for l in TP['legacy']:
@@ -129,9 +131,9 @@ def main():
             if k and l['status']!='经核验排除':
                 a,b=(l['target'],l['source']) if k.get('reverse') else (l['source'],l['target'])
                 db.execute('INSERT INTO idea_link VALUES(?,?,?,?,?,?,?)',(a,b,k['type'],'对立' if k['type'] in ('直接论争','审判','背弃') else '人际',k.get('desc'),l['reliability'],l['era']))
-            db.execute('INSERT INTO legacy_idea_link VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(l['legacy_id'],l['era'],l['source'],l['target'],l['relation'],l['topic_text'],l['note'],l['reliability'],l['data_version'],l['status'],l.get('status_note'),'｜'.join(l['strands']),json.dumps(l['idea_link_keep'],ensure_ascii=False) if l['idea_link_keep'] else None,l.get('merged_into'),l.get('package')))
+            db.execute('INSERT INTO legacy_idea_link VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(l['legacy_id'],l['era'],l['source'],l['target'],l['relation'],l['topic_text'],l['note'],l['reliability'],l['data_version'],l['status'],l.get('status_note'),'｜'.join(l['strands']),json.dumps(l['idea_link_keep'],ensure_ascii=False) if l['idea_link_keep'] else None,l.get('merged_into'),l.get('package'),l.get('moved_to')))
     db.commit()
-    for tb in ['era', 'event', 'person', 'event_link', 'idea_link', 'person_event', 'stage', 'work', 'reading', 'place', 'person_lit', 'portrait', 'reader', 'document', 'circulation', 'topic_domain', 'topic', 'topic_relation', 'position', 'idea_strand', 'evidence', 'evidence_link', 'legacy_idea_link']:
+    for tb in ['era', 'event', 'person', 'event_link', 'idea_link', 'person_event', 'stage', 'work', 'reading', 'place', 'person_lit', 'portrait', 'reader', 'document', 'circulation', 'topic_domain', 'topic', 'topic_relation', 'position', 'idea_strand', 'evidence', 'evidence_link', 'legacy_idea_link', 'strand_reading']:
         cur = db.execute(f'SELECT * FROM {tb}')
         with open(OUT + tb + '.csv', 'w', newline='', encoding='utf-8-sig') as fh:
             w = csv.writer(fh); w.writerow([c[0] for c in cur.description]); w.writerows(cur)

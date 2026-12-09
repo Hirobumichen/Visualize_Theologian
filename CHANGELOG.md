@@ -1,5 +1,14 @@
 # 更新记录 / Changelog
 
+## 1.1 · 2026-12-10
+
+- 首页：第一次打开时显示入口页（从一个人、一个问题、时代和地方开始，或跟着导览走）；顶部加“导览”按钮。新增 `site/data/tours.json`（3 条导览）。
+- 思想传播接上立场：`idea_strand` 新增 `source_position_id`、`target_position_id`、`position_link_basis`；思想传播条目显示“A 的立场 → B 的立场”。
+- 思想传播接上阅读史：新增 `strand_reading.csv`（接受者读过源头人物的哪部书，248 条）；书目面板新增“与这本书相关的思想传播”。`legacy_idea_link.csv` 新增 `moved_to` 列。
+- 英文：主题说明与范围注已有英文（机器初译，标 MT）；主题面板、立场、思想传播、证据标注、首页、导览界面接上英文。导览正文暂为中文。
+
+Landing page with four ways in and three guided tours; lines of transmission now link to the positions on both ends and to matching reading records (`strand_reading.csv`); `legacy_idea_link` gains `moved_to`. English for topic descriptions (machine-translated, marked MT) and for the new interface parts; tour text is still Chinese.
+
 ## 1.0 · 2026-12-09
 
 **思想主题重构 / Topic restructuring**

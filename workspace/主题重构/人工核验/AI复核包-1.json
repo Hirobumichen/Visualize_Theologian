@@ -1,0 +1,802 @@
+[
+ {
+  "n": 1,
+  "evidence_id": "EV01013",
+  "claim": "思想传播：约翰内斯·陶勒 → 阿莱特·巴克｜默观与灵魂上升｜接受未明（direct）",
+  "detail": "根特加利利修院的一部对开本抄本由“院长修女阿莱特”手抄，收陶勒讲道并夹有她自撰的讲章，说明巴克直接阅读并抄录陶勒。有研究主张陶勒讲道塑造了她的内在十字架灵修，但她具体接受了哪些主张，本轮未能确定。",
+  "bib": "Joni De Mol, “How Johannes Tauler’s Sermons Shaped the Thought of Alijt Bake”, paper at the colloquium Johannes Tauler: Mobility of Ideas and Transmission of Texts (University of Antwerp, 2011)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://rmblf.be/2011/10/31/colloque-johannes-tauler-mobility-of-ideas-and-transmission-of-texts/"
+ },
+ {
+  "n": 2,
+  "evidence_id": "EV00740",
+  "claim": "思想传播：奥尔拜的戈特沙尔克 → 兰斯的兴克马尔｜三位一体｜批判（direct）",
+  "detail": "戈特沙尔克为赞美诗中的“三重神性”（trina deitas）辩护；兴克马尔写《论一而非三重神性》加以驳斥，主张三位共有一个神性，不能称神性为三，并把戈特沙尔克与拉特兰努斯一并点名。",
+  "bib": "Hincmar of Reims, De una et non trina deitate, PL 125, 473–618.",
+  "locator": "PL 125, 473–618",
+  "quotation": "utrum melius sit blasphemare cum Gothescalco et Ratramno, dicendo Te trina deitas in hymno cujus auctorem nesciunt",
+  "url": "https://archive.org/details/patrologiaecursu125mign"
+ },
+ {
+  "n": 3,
+  "evidence_id": "EV00907",
+  "claim": "思想传播：瑞典的比吉塔（毕哲） → 让·格尔森｜辨别诸灵｜批判（direct）",
+  "detail": "1415 年康斯坦茨会议重审比吉塔启示的权威，格尔森为此写《论辨别诸灵》，提出审查神视的六问。他承认批准或驳回都有困难，抱怨启示未正式提交会议审查，第十一条显然针对比吉塔，警告女性借频繁告解与告解神父长谈的危害。",
+  "bib": "John Wordsworth, The National Church of Sweden (The Hale Lectures, 1910; London: A. R. Mowbray, 1911)",
+  "locator": "p. 137",
+  "quotation": "The question of the authority to be attached to the latter was raised at the Council of Constance in 1415 by the greatest theologian of the day, John Gerson … in a tract written for the purpose, which he entitled De probatione spirituum … He notices the difficulty involved in either approving or rejecting her revelations … The eleventh consideration of this tract seems to be especially directly against Birgitta.",
+  "url": "https://runeberg.org/chsweden/0159.html"
+ },
+ {
+  "n": 4,
+  "evidence_id": "EV00611",
+  "claim": "思想传播：奥利金（奥利振） → 本都的埃瓦格里乌斯｜默观与灵魂上升｜发展（direct）",
+  "detail": "埃瓦格里乌斯在《概要》（Kephalaia gnostica）等著作中把奥利金关于理性存在堕落与回归、默观上升的宇宙论，改造成修道者由修行到默观的灵修体系。",
+  "bib": "Antoine Guillaumont, Les 'Képhalaia gnostica' d'Évagre le Pontique et l'histoire de l'origénisme chez les Grecs et chez les Syriens, Patristica Sorbonensia 5 (Paris: Éditions du Seuil, 1962)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://sru.k10plus.de/opac-de-627"
+ },
+ {
+  "n": 5,
+  "evidence_id": "EV00866",
+  "claim": "思想传播：皮埃尔·阿伯拉尔 → 赖谢斯贝格的格尔霍赫｜基督的神人二性｜批判（unknown）",
+  "detail": "约 1141 年起，格尔霍赫攻击法国经院学者（阿伯拉尔、吉尔伯特等）论基督人性的学说，强调基督人性受荣耀，因此被指有一性论倾向。他接触的是阿伯拉尔本人著作还是其门人的说法，现有材料说不清，故传播方式记 unknown。",
+  "bib": "Peter Classen, “Gerhoch von Reichersberg”, Neue Deutsche Biographie 6 (1964), pp. 288 f.",
+  "locator": "pp. 288–289",
+  "quotation": "Seine Lehre von den Schismatikersakramenten verteidigte er gegen Bernhard von Clairvaux („de simoniacis“, 1135) … um 1141 nahm er daneben den Kampf gegen die christologischen Lehren der französischen Scholastiker",
+  "url": "https://www.deutsche-biographie.de/sfz53069.html"
+ },
+ {
+  "n": 6,
+  "evidence_id": "EV00751",
+  "claim": "思想传播：塔尔苏斯的西奥多 → 沃尔姆斯的布尔夏德｜补赎与告解｜援引（indirect）",
+  "detail": "布尔夏德《教令集》补赎卷收录标作“出自西奥多补赎书”的条文，作为补赎量刑的权威之一。这些条文来自西奥多门人编集的裁决，经中间汇编传到布尔夏德，他对西奥多本人的态度无从判断。",
+  "bib": "Hartmut Hoffmann and Rudolf Pokorny, Das Dekret des Bischofs Burchard von Worms: Textstufen, frühe Verbreitung, Vorlagen (MGH Hilfsmittel 12). München: Monumenta Germaniae Historica, 1991.",
+  "locator": "",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 7,
+  "evidence_id": "EV00947",
+  "claim": "思想传播：特奥多罗斯·巴尔萨蒙 → 马太奥斯·布拉斯塔雷斯｜教会法的编纂与权威｜援引（direct）",
+  "detail": "布拉斯塔雷斯 1335 年编成按字母排序的教会法与世俗法汇编《字母汇编》，除自注外收入前人注释，尤其是佐纳拉斯与巴尔萨蒙的注释。他以巴尔萨蒙的注释为权威材料，赞同到什么程度不能一概而论。",
+  "bib": "H. D. Hunter, “Blastares, Matthew”, New Catholic Encyclopedia（Encyclopedia.com 在线版）",
+  "locator": "",
+  "quotation": "those of his predecessors, especially Zonaras and the illustrious Theodore balsamon.",
+  "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/blastares-matthew"
+ },
+ {
+  "n": 8,
+  "evidence_id": "EV00640",
+  "claim": "思想传播：多纳图 → 奥古斯丁（奥斯定）｜圣事效力与施行者｜批判（direct）",
+  "detail": "奥古斯丁写过《驳多纳图书信》（已佚，《订正录》1.21 著录），并在《论洗礼》等书中反驳多纳图派以施行者圣洁定圣事效力、主张重洗的立场。",
+  "bib": "Augustine, De baptismo contra Donatistas, trans. J. R. King, NPNF I/4 (1887)",
+  "locator": "2.1.1；第 2 卷提要",
+  "quotation": "the arguments ... which the party of Donatus profess to bring forward against us from the authority of the blessed Cyprian",
+  "url": "https://www.newadvent.org/fathers/14082.htm"
+ },
+ {
+  "n": 9,
+  "evidence_id": "EV00955",
+  "claim": "思想传播：尼基弗罗斯·格里高拉斯 → 菲洛特奥斯·科基诺斯｜神的本质与能量｜批判（direct）",
+  "detail": "菲洛特奥斯应约翰六世之请，写成多卷《驳格里高拉斯》（卷数有 12 和 15 两说），分批发表，反驳这位反帕拉马斯史家的论点；他的圣徒传与礼仪作品也意在阻止格里高拉斯的著作影响礼仪。",
+  "bib": "Medieval Manuscripts in Oxford Libraries（Bodleian 目录），人名条“Philotheos, Kokkinos (–1379)”及作品条",
+  "locator": "",
+  "quotation": "",
+  "url": "https://medieval.bodleian.ox.ac.uk/catalog/work_3657"
+ },
+ {
+  "n": 10,
+  "evidence_id": "EV00841",
+  "claim": "思想传播：波伊提乌（波爱修） → 沙特尔的蒂埃里｜三位一体｜发展（direct）",
+  "detail": "蒂埃里留下三种波伊提乌《论三位一体》注释（Häring 辨认），内容部分重叠、部分各异；研究者认为他借注释阐发自己的见解，而不只是逐句解说。具体如何借数学讲三一，本轮未读到注释原文，description 不作展开。",
+  "bib": "P. Ellard, \"Thierry of Chartres\", New Catholic Encyclopedia (2nd ed., 2003; online at Encyclopedia.com)",
+  "locator": "",
+  "quotation": "Thierry uses these glosses as a platform for expounding on his own ideas.",
+  "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/thierry-chartres"
+ },
+ {
+  "n": 11,
+  "evidence_id": "EV00929",
+  "claim": "思想传播：西奈的格列高利 → 特尔诺沃的特奥多西｜静修与耶稣祷文｜继承（direct）",
+  "detail": "特奥多西在帕罗里亚师从西奈的格列高利，接受其静修祈祷与修道理想，后在特尔诺沃附近创立基利法雷沃修院与学校，被视为把静修主义引入第二保加利亚帝国的人。",
+  "bib": "Codrul Cosminului 第20卷（2014）第1期论文（关于西奈的格列高利帕罗里亚门人）；Wikipedia, “Theodosius of Tarnovo”。",
+  "locator": "",
+  "quotation": "",
+  "url": "https://codrulcosminului.usv.ro/wp-content/uploads/2022/12/Article.1.Vol_.20-1.pdf"
+ },
+ {
+  "n": 12,
+  "evidence_id": "EV00805",
+  "claim": "思想传播：瓦勒度 → 亚历山大三世｜平信徒的地位与宗教生活｜修正（direct）",
+  "detail": "1179年第三次拉特兰会议期间，亚历山大三世接纳瓦勒度并批准其自愿贫穷之誓，但禁止他和同伴未经司铎邀请擅自讲道，即接受其贫穷生活而限制平信徒讲道。",
+  "bib": "Chronicon universale anonymi Laudunensis, ed. G. Waitz, in MGH SS 26 (Hannover, 1882)",
+  "locator": "1179 年条（第三次拉特兰会议）",
+  "quotation": "Waldesium amplexatus est papa, approbans votum quod fecerat voluntarie paupertatis, inhibens eidem, ne vel ipse aut socii sui predicacionis officium presumerent nisi rogantibus sacerdotibus.",
+  "url": "https://archive.org/details/gri_33125006186817"
+ },
+ {
+  "n": 13,
+  "evidence_id": "EV00705",
+  "claim": "思想传播：行奇迹者格列高利（行奇迹者额我略） → 凯撒利亚的巴西尔（巴西略）｜三位一体｜援引（indirect）",
+  "detail": "巴西尔说祖母玛克里娜把行奇迹者格列高利的话传给他，以此证明自己信仰正统（经家族口传间接接受）。面对新撒伯里乌派援引格列高利“父与子在思想上为二、在位格上为一”的说法，他辩称那是与异教徒埃利安论辩时的权宜措辞，并非教义表述，从而把格列高利重新解释为反撒伯里乌派的权威。",
+  "bib": "Basil of Caesarea, Letters, trans. B. Jackson, NPNF 2nd ser. 8; New Advent 修订本。",
+  "locator": "Ep. 210.3、210.5（致新凯撒利亚显要）",
+  "quotation": "Gregory had said in his exposition of the faith that Father and Son are in thought two, but in hypostasis one. ... this is said not in reference to dogmatic opinion, but in controversy with Ælian.",
+  "url": "https://www.newadvent.org/fathers/3202210.htm"
+ },
+ {
+  "n": 14,
+  "evidence_id": "EV00994",
+  "claim": "思想传播：扬·胡斯 → 彼得·赫尔契茨基｜教会的本质｜发展（direct）",
+  "detail": "赫尔契茨基接受胡斯（及威克里夫）对教会财富与世俗权力的批判，并进一步主张真教会应与国家权力、刑罚和战争完全分开，比胡斯走得更远。",
+  "bib": "Matthew Spinka, “Peter Chelčický, the Spiritual Father of the Unitas Fratrum”, Church History (1943)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://cambridge.org/core/journals/church-history/article/peter-chelcicky-the-spiritual-father-of-the-unitas-fratrum/C31A88BC1919EE0C8CD27C5D4942D342"
+ },
+ {
+  "n": 15,
+  "evidence_id": "EV00770",
+  "claim": "思想传播：美多德 → 萨扎瓦的普罗科普｜礼仪与历法｜继承（indirect）",
+  "detail": "普罗科普约 1032 年创建的萨扎瓦修院以斯拉夫语举行礼仪，直到 1096 年修士被逐。这一礼仪最终出自西里尔与美多德在摩拉维亚开创的传统，但它是在波希米亚持续传下来的，还是经克罗地亚或保加利亚重新传入，学界有争议。",
+  "bib": "Éloïse Adde-Vomáčka, “La liturgie slavonne en Bohême avant Charles IV: permanence ou renouveau?”, Revue des Études Slaves 86/3 (2015), 247–266",
+  "locator": "",
+  "quotation": "",
+  "url": "https://research.ceu.edu/en/publications/la-liturgie-slavonne-en-boh%C3%AAme-avant-charles-iv-permanence-ou-ren/"
+ },
+ {
+  "n": 16,
+  "evidence_id": "EV00829",
+  "claim": "思想传播：阿西西的方济各 → 皮埃尔·让·奥利维｜使徒贫穷｜发展（direct）",
+  "detail": "奥利维在《会规注》等著作中以方济各会规所立的贫穷誓愿为依据，主张誓愿不仅放弃所有权，也要求实际使用上的“贫穷使用”，并对其约束方式作了“不确定地”包含的限定。",
+  "bib": "David Flood (ed.), Peter Olivi’s Rule Commentary (Wiesbaden: F. Steiner, 1972)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://openlibrary.org/search?q=Peter+Olivi%27s+rule+commentary"
+ },
+ {
+  "n": 17,
+  "evidence_id": "EV00707",
+  "claim": "思想传播：塞巴斯特的欧斯塔修斯 → 凯撒利亚的巴西尔（巴西略）｜苦修与身体｜继承（direct）",
+  "detail": "巴西尔晚年追述：他在埃及、巴勒斯坦、叙利亚见过的苦修者令他仰慕，回到本乡看到一群人仿效那种生活，便以粗衣、腰带、生皮鞋为谦卑的标志，热心加入并为他们辩护，不理会有人指其教义有问题。这群人即以塞巴斯特的欧斯塔修斯为首的苦修者，巴西尔的苦修理想由此起步。",
+  "bib": "Jean Gribomont, “Eustathe le Philosophe et les voyages du jeune Basile de Césarée”, Revue d’histoire ecclésiastique 54 (1959), 115–124.",
+  "locator": "pp. 115–124",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 18,
+  "evidence_id": "EV00924",
+  "claim": "思想传播：阿西西的克拉拉（亚西西的加辣） → 科尔比的高莱特｜使徒贫穷｜继承（direct）",
+  "detail": "高莱特以恢复克拉拉会规原初的严格为改革目标，在她改革的修院中要求极端贫穷、赤足与长年守斋，把克拉拉坚持的绝对贫穷重新确立为修院生活的核心。",
+  "bib": "Encyclopaedia Britannica, “St. Colette”.",
+  "locator": "",
+  "quotation": "",
+  "url": "https://www.britannica.com/biography/Saint-Colette"
+ },
+ {
+  "n": 19,
+  "evidence_id": "EV01017",
+  "claim": "思想传播：佩尔赫日莫夫的米库拉什 → 彼得·赫尔契茨基｜圣餐中的临在｜批判（direct）",
+  "detail": "赫尔契茨基与塔博尔派主教米库拉什当面讨论过圣餐，并读过米库拉什交给他的拉丁著作；约 1424 年他写《驳塔博尔主教米库拉什》，反驳塔博尔派的圣餐论，与塔博尔派决裂。",
+  "bib": "Enrico C. S. Molnár, “Peter Chelčický and His Life”, introduction to Peter Chelčický, The Net of Faith, part 1 ch. 4 (web edition, nonresistance.org)",
+  "locator": "Part 1, ch. 4（注 90–99）",
+  "quotation": "Probably in 1424 Chelčický wrote his final answer to Bishop Nicholas, the Replika proti Mikuláši Biskupci Táborskému, which put an end to his friendly but strained relations with the Táborites.",
+  "url": "https://nonresistance.org/docs_htm/~Net_of_Faith/NOF_part1_chap4.html"
+ },
+ {
+  "n": 20,
+  "evidence_id": "EV00840",
+  "claim": "思想传播：波伊提乌（波爱修） → 普瓦捷的吉尔贝｜神的单纯与属性｜发展（direct）",
+  "detail": "吉尔贝把源自波伊提乌《论七公理》的“所是者”（id quod est）与“所以是者”（id quo est）之分用到神身上，称神性是神之为神的“形式”。明谷的贝尔纳等对手认为这割裂了神与神性，主张神性就是神。据研究，吉尔贝本人无意破坏神的单纯。",
+  "bib": "Gilbert of Poitiers, The Commentaries on Boethius, ed. Nikolaus M. Häring (Toronto: Pontifical Institute of Mediaeval Studies, 1966)",
+  "locator": "",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 21,
+  "evidence_id": "EV00699",
+  "claim": "思想传播：佩拉纠（白拉奇） → 欧塞尔的热尔曼努斯｜恩典｜批判（indirect）",
+  "detail": "热尔曼努斯受教宗委派于 429 年赴不列颠，驱逐佩拉纠派、使不列颠人回归公教信仰。他针对的是阿格里科拉等不列颠佩拉纠派，而非佩拉纠本人；热尔曼努斯无著作存世，对恩典问题的具体论证只能从后出的康斯坦提乌斯《热尔曼努斯传》得知。",
+  "bib": "Constantius of Lyon, Vita Germani episcopi Autissiodorensis, ed. W. Levison, MGH Scriptores rerum Merovingicarum 7 (Hannover, 1920).",
+  "locator": "第 12–18 章（第一次不列颠之行）",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 22,
+  "evidence_id": "EV00763",
+  "claim": "思想传播：尊者比德（可敬者伯达） → 约克的埃格伯特｜主教制与教省｜接受未明（direct）",
+  "detail": "比德在致埃格伯特书中援引格列高利一世为英格兰设两个都主教区、各辖十二主教的计划，劝埃格伯特在国王支持下增设主教座，使约克依教廷法令获得都主教地位。次年埃格伯特从教廷领受披肩，成为保利努斯之后约克首位大主教；是否因比德之议，史料没有说明。",
+  "bib": "Charles Plummer (ed.), Venerabilis Baedae Opera Historica, vol. 1, Oxford: Clarendon Press, 1896（《英吉利教会史》续编年代记）",
+  "locator": "s.a. 735",
+  "quotation": "Ecgberctus episcopus, accepto ab apostolica sede pallio, primus post Paulinum in archiepiscopatum confirmatus est",
+  "url": "https://archive.org/details/venerabilisbaeda01bede"
+ },
+ {
+  "n": 23,
+  "evidence_id": "EV00963",
+  "claim": "思想传播：韦塞尔·甘斯福特 → 马丁·路德｜赎罪券｜援引（direct）",
+  "detail": "路德 1522 年为甘斯福特书信集作序，说自己在反对赎罪券、教宗法令和经院神学时以为孤军奋战，读到甘斯福特才发现“如果早读过他，敌人会以为路德的一切都取自韦塞尔”。这是事后认同，不是思想来源。",
+  "bib": "Luther, Vorwort zu Wesseli epistolae (1522), in D. Martin Luthers Werke, Weimarer Ausgabe 10.2 (Weimar, 1907)",
+  "locator": "WA 10.2, 316–317",
+  "quotation": "Hic si mihi antea fuisset lectus, poterat hostibus meis uideri Lutherus omnia ex Vvesselo hausisse, adeo spiritus utriusque conspirat in unum.",
+  "url": "https://archive.org/details/werkekritischege0010_pt02luth"
+ },
+ {
+  "n": 24,
+  "evidence_id": "EV00868",
+  "claim": "思想传播：维特里的雅克 → 康坦普雷的托马斯｜平信徒的地位与宗教生活｜继承（direct）",
+  "detail": "康坦普雷的托马续写维特里的《玛丽·德瓦尼传》，继承维特里为列日地区虔修女性（mulieres religiosae）作传、维护其宗教生活方式的做法，并自述少年时听过维特里讲道。",
+  "bib": "Thomas of Cantimpré, Supplementum ad Vitam Mariae Oigniacensis (Acta Sanctorum, Iun. V)；英译收入 Anneke B. Mulder-Bakker (ed.), Mary of Oignies: Mother of Salvation, Turnhout: Brepols, 2006。另见 Studies in Church History 中论该续编所记乌戈利诺疑信一事的文章（cambridge.org 摘要页）",
+  "locator": "",
+  "quotation": "",
+  "url": "https://www.cambridge.org/core/product/BB703168E2C5F03B67A45A6AC1DB09B4"
+ },
+ {
+  "n": 25,
+  "evidence_id": "EV00771",
+  "claim": "思想传播：西里尔（济利禄；君士坦丁） → 奥赫里德的克利门特｜礼仪与历法｜继承（direct）",
+  "detail": "克利门特在摩拉维亚随西里尔学习斯拉夫文字与斯拉夫语礼仪经文，886 年后在保加利亚库特米切维察以斯拉夫语教授门徒、讲道和举行礼仪，延续西里尔开创的斯拉夫语礼仪与书面语传统。",
+  "bib": "Dimitri Obolensky, Six Byzantine Portraits, Oxford: Clarendon Press, 1988（“Clement of Ohrid”章；依据奥赫里德的狄奥菲拉克特《克利门特传》）",
+  "locator": "",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 26,
+  "evidence_id": "EV00898",
+  "claim": "思想传播：斯特日布罗的雅库贝克 → 扬·胡斯｜圣餐领受方式｜继承（direct）",
+  "detail": "雅库贝克 1414 年在布拉格推行平信徒饼酒同领；胡斯在康斯坦茨被捕前对他的看法在一定程度上表示接受。天主教百科则称胡斯本人从未宣讲饼酒同领，接受程度有分歧。",
+  "bib": "\"Jacob of Mies\", Wikipedia (English)（经检索摘要）",
+  "locator": "",
+  "quotation": "Hus, while at Constance before his arrest, accepted Jacob’s views to some degree, and Jacob began to administer the chalice to his parishioners.",
+  "url": "https://en.wikipedia.org/wiki/Jacob_of_Mies"
+ },
+ {
+  "n": 27,
+  "evidence_id": "EV01006",
+  "claim": "思想传播：西奈的格列高利 → 尼尔·索尔斯基｜静修与耶稣祷文｜继承（direct）",
+  "detail": "尼尔·索尔斯基的《规章》（论心智的工作）把西奈的格列高利列为主要依据之一，引述约十六次，用于讲心祷、诸念的抵御与静修的方法，承接阿索斯—西奈一脉的静修传统。",
+  "bib": "Nil Sorsky: The Authentic Writings, trans. and ed. David M. Goldfrank (Kalamazoo: Cistercian Publications, 2008)",
+  "locator": "",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 28,
+  "evidence_id": "EV00747",
+  "claim": "思想传播：科尔比的拉特兰努斯 → 图尔的贝伦加尔｜圣餐中的临在｜继承（indirect）",
+  "detail": "贝伦加尔在致兰弗朗克信中推崇“约翰·司各特”的圣餐论、指斥帕斯卡西乌斯；1050 年韦尔切利会议宣读并谴责的“约翰·司各特论圣餐书”多被认为即拉特兰努斯的著作。贝伦加尔经由这部误题作者的书接受了象征论。",
+  "bib": "Lanfranc of Bec, De corpore et sanguine Domini adversus Berengarium Turonensem, PL 150, 407–442.",
+  "locator": "c. 4（PL 150, 413–414）",
+  "quotation": "intellecto quod Joannem Scotum extolleres, Paschasium damnares ... Joannis Scoti liber De eucharistia lectus est, ac damnatus",
+  "url": "https://archive.org/details/patrologiaecursu150mign"
+ },
+ {
+  "n": 29,
+  "evidence_id": "EV00870",
+  "claim": "思想传播：巴黎的让 → 罗马的埃吉迪奥｜教权与王权｜批判（inferred）",
+  "detail": "按 Ubl 2004 的论证，埃吉迪奥约 1302 年的《论教会权力》是针对巴黎的让《论王权与教权》而写，系统主张世俗权力源于并从属于教会权力；传统看法则认为让在回应教宗派。方向本身有争议。",
+  "bib": "Cary Nederman & Alessandro Mulieri, \"Medieval Political Philosophy\", Stanford Encyclopedia of Philosophy (first published 10 Jan 2025)",
+  "locator": "§10 John of Paris",
+  "quotation": "evidently written in late 1302 or 1303 in direct response to James’s On Christian Rulership (Ubl 2003). As a member of the Dominican Order, John probably studied with Thomas Aquinas; he certainly wrote a defense of Thomistic thought in about 1285",
+  "url": "https://plato.stanford.edu/entries/medieval-political/"
+ },
+ {
+  "n": 30,
+  "evidence_id": "EV00665",
+  "claim": "思想传播：塔尔苏斯的狄奥多罗 → 摩普绥提亚的狄奥多尔｜基督的神人二性｜继承（direct）",
+  "detail": "狄奥多尔继承狄奥多罗严格区分基督神人二性的基督论；二人后来一同被西里尔等人攻击。",
+  "bib": "John Behr, The Case against Diodore and Theodore: Texts and their Contexts, Oxford Early Christian Texts (Oxford: Oxford University Press, 2011)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://sru.k10plus.de/opac-de-627"
+ },
+ {
+  "n": 31,
+  "evidence_id": "EV00284",
+  "claim": "立场：伊什特万一世（匈牙利的斯德望一世）｜王权的神圣性｜单一语言习俗之国脆弱",
+  "detail": "以伊什特万名义写给王子埃梅里克的《训诫书》劝告王子善待外来的“客民”，理由是只有一种语言、一种习俗的王国是虚弱而脆弱的。书中也劝王子护持公教信仰、尊重主教与教会。作者多认为是宫廷教士代笔。",
+  "bib": "Előd Nemerkényi, \"Review of Scholarship on the Admonitions of King Saint Stephen of Hungary,\" Acta Classica Universitatis Scientiarum Debreceniensis 44 (2008)",
+  "locator": "参考文献所列 Kornél Szovák 论文标题",
+  "quotation": "«...unius linguae uniusque moris regnum imbecille et fragile est»",
+  "url": "https://ojs.lib.unideb.hu/classica/article/view/8107"
+ },
+ {
+  "n": 32,
+  "evidence_id": "EV00257",
+  "claim": "立场：新神学家西门｜补赎与告解｜得光照的属灵父亲可赦罪",
+  "detail": "西门教导修道者须顺服由圣灵引导选择的属灵父亲；这位属灵父亲不一定是司铎，但因已得光照，就有权捆绑和释放罪。他另有专门书信为未受圣职的修士听告解、赦罪的权利辩护。",
+  "bib": "Symeon the New Theologian, Epistles, ed. and trans. H. J. M. Turner, The Epistles of St Symeon the New Theologian, Oxford Early Christian Texts (Oxford: OUP, 2009)",
+  "locator": "Ep. 1（论告解）",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 33,
+  "evidence_id": "EV00372",
+  "claim": "立场：阿西西的克拉拉（亚西西的加辣）｜使徒贫穷｜修院不得拥有产业",
+  "detail": "克拉拉在会规第六章以第一人称回顾自己追随方济各、立志守贫的经过，规定继任院长与修女必须永久遵守神圣贫穷：不得拥有或接受产业，也不得经他人代持任何可称为财产之物，只许保留修院必需、用作菜园的一小块地。",
+  "bib": "The Rule of the Holy Virgin Saint Clare (English trans. 1621), reprinted with Constitutions, 1856",
+  "locator": "c. VI（pp. 24–26）",
+  "quotation": "not to have or receive possessions, or have any property by themselves or by others, interposed for them",
+  "url": "https://archive.org/details/TheRuleOfTheHolyVirginSaintClare"
+ },
+ {
+  "n": 34,
+  "evidence_id": "EV00215",
+  "claim": "立场：约克的威尔弗里德｜礼仪与历法｜复活节应从普世教会的算法",
+  "detail": "据比德所记，威尔弗里德在惠特比会议上主张：罗马、意大利、高卢以至全世界教会都按十九年周期在月龄十五至二十一日之间的主日过复活节，爱尔兰—皮克特一隅不应与普世教会相异；他指出科尔曼援引的阿纳托利乌斯其实不支持爱尔兰算法。",
+  "bib": "Beda Venerabilis, Historia ecclesiastica gentis Anglorum, ed. C. Plummer (Oxford, 1896); online text The Latin Library",
+  "locator": "HE III.25",
+  "quotation": "Ille enim in pascha suo regulam utique ueritatis sequens, circulum X et VIIII annorum posuit, quem uos aut ignoratis, aut agnitum et a tota Christi ecclesia custoditum pro nihilo contemnitis.",
+  "url": "https://www.thelatinlibrary.com/bede/bede3.shtml"
+ },
+ {
+  "n": 35,
+  "evidence_id": "EV00387",
+  "claim": "立场：霍斯提恩西斯｜财产与统治权｜基督降临后异教徒失去统治权",
+  "detail": "霍斯提恩西斯在注释同一教令（X 3.34.8）时与其师英诺森四世相对，主张基督降临之后，一切尊荣、统治权与管辖权都依法转归信徒，异教徒不再拥有合法的统治权与财产权；但承认教会统治权的异教徒可以被容忍。此说后来被视为西班牙征服美洲时的法理来源之一。",
+  "bib": "James Muldoon, Popes, Lawyers, and Infidels: The Church and the Non-Christian World, 1250–1550, Philadelphia 1979",
+  "locator": "pp. 15–18（据他处引用）",
+  "quotation": null,
+  "url": "https://archive.org/details/popeslawyersinfi00muld"
+ },
+ {
+  "n": 36,
+  "evidence_id": "EV00453",
+  "claim": "立场：阿陀斯的格奥尔吉｜民族教会与地方教会｜格鲁吉亚教会源于安得烈而自主",
+  "detail": "据其弟子小格奥尔吉所作传记，约 1057 年安条克牧首狄奥多西三世主张格鲁吉亚（伊比利亚）主教应受安条克宗座管辖、其大公牧首不应自行祝立；格奥尔吉答辩说，使徒安得烈曾在伊比利亚传教，格鲁吉亚人由使徒奠基，又从未陷入异端，故不应隶属安条克，只有在证明他们背离正信时才应服从。传记称牧首和在场者为他的论辩折服。",
+  "bib": "Grdzelidze, Tamara (trans.), Georgian Monks on Mount Athos: Two Eleventh-Century Lives of the Hegoumenoi of Iviron (London: Bennett & Bloom, 2009).",
+  "locator": "Life of George the Hagiorite",
+  "quotation": "",
+  "url": ""
+ },
+ {
+  "n": 37,
+  "evidence_id": "EV00569",
+  "claim": "立场：约翰内斯·陶勒｜平信徒的地位与宗教生活｜各行职业都是圣神的恩赐",
+  "detail": "据转引的一篇讲道，陶勒说一人能纺线、另一人能做鞋，这些都是圣神的恩赐；他若不是神父，会把能做鞋视为大恩，并努力做得足为人表率。也就是说，衡量工作的是其中的服从与爱，而不是行为本身的高下。",
+  "bib": "同上 Winkworth 1858，译者导言 “Character of Tauler’s Preaching”",
+  "locator": "p. 127",
+  "quotation": "One can spin, another can make shoes; and all these are gifts of the Holy Ghost.",
+  "url": "https://archive.org/details/reverendtauler00tauluoft"
+ },
+ {
+  "n": 38,
+  "evidence_id": "EV00135",
+  "claim": "立场：阿卜迪绍·巴尔·布里卡｜“生神者”之争｜称童贞女为“基督之母”",
+  "detail": "阿卜迪绍在《珍珠》论各派一章中复述聂斯脱利对西里尔的回答：“天主之母”一词不见于先知与使徒的著作；只说“人之母”会像萨摩撒他的保罗那样把基督看作纯人，只说“天主之母”又会像否认基督取了真肉身的人。所以“我们”称童贞女为“基督之母”，这是先知与使徒所用、能概括神人结合的名称；他并认为西里尔不许区分基督的神性与人性，等于连圣经一起绝罚。",
+  "bib": "George Percy Badger, The Nestorians and Their Rituals, vol. 2 (London: Joseph Masters, 1852), Appendix: English translation of Abdisho's Marganitha (\"The Jewel\", 1298)",
+  "locator": "第三部分，第 398–401 页",
+  "quotation": "But we call the Virgin \"Mother of Christ,\" the name used by Prophets and Apostles, and which denotes the union generally.",
+  "url": "https://archive.org/details/nestorianstheirr02badg"
+ },
+ {
+  "n": 39,
+  "evidence_id": "EV00186",
+  "claim": "立场：许达提乌斯｜史学与历史神学｜记灾异征兆，视为时局之兆",
+  "detail": "许达提乌斯的《编年史》在叙述苏维汇人、哥特人征战与西罗马衰落时，反复记录地震、天象、月食和怪鱼等“征兆”，并转录主教们关于这些异象的书信。现代研究多认为他以末世论眼光看待五世纪的灾难，把征兆读作时局与末日临近的信号；具体程度学界有不同看法。",
+  "bib": "Laura Marzo, \"Prophecies and Omens of the Fall of the Roman Empire in the Chronicle of Hydatius of Lemica,\" in Amsterdam University Press volume (2022), doi:10.1017/9789048544974.006",
+  "locator": "",
+  "quotation": "",
+  "url": "https://doi.org/10.1017/9789048544974.006"
+ },
+ {
+  "n": 40,
+  "evidence_id": "EV00283",
+  "claim": "立场：奎尔富特的布鲁诺｜传教与皈依｜入异教之地，以和约促归信",
+  "detail": "布鲁诺在信中自述，他不带武力持十字架进入佩切涅格人地界，几度险被处死，在其中宣教五个月，使约三十人受洗，又促成他们与罗斯的和约，并为他们祝圣一位主教。佩切涅格人对他说，和约若稳固就都愿成为基督徒。他把向异教徒宣教乃至殉道视为自己的使命。",
+  "bib": "Monumenta Poloniae historica, t. 1, ed. August Bielowski (Lwów, 1864)：Epistola Brunonis ad Henricum regem",
+  "locator": "第 225–226 页",
+  "quotation": "Circiter triginta animas christianitate facta, in digito dei fecimus pacem",
+  "url": "https://archive.org/details/monumentapoloni00bielgoog"
+ },
+ {
+  "n": 41,
+  "evidence_id": "EV00409",
+  "claim": "立场：阿马的马伊尔·马多克｜礼仪与历法｜推行罗马礼俗与圣事",
+  "detail": "据贝尔纳所作传记，马拉奇在所管教会推行教父法规与“神圣罗马教会的习俗”，按普世通行方式唱咏日课，并重新确立告解、坚振与教会婚约的做法，认为爱尔兰人对这些不是无知就是疏忽。马拉奇本人没有著作传世，这一立场只能从他的改革作为及贝尔纳的记述得知；贝尔纳对爱尔兰旧俗的贬斥带有偏见。",
+  "bib": "Lawlor, H. J. (trans.), St. Bernard of Clairvaux’s Life of St. Malachy of Armagh (London: SPCK, 1920).",
+  "locator": "Vita Malachiae §7, pp. 17–18",
+  "quotation": "Malachy instituted anew the most wholesome usage of Confession, the Sacrament of Confirmation, the Marriage contract, of all of which they were either ignorant or negligent.",
+  "url": "https://archive.org/details/stbernardofclair00bernuoft"
+ },
+ {
+  "n": 42,
+  "evidence_id": "EV00564",
+  "claim": "立场：费拉德尔菲亚的特奥利普托斯｜默观与灵魂上升｜内心祈祷与修院纪律并重",
+  "detail": "特奥利普托斯的《修道讲话集》教导修士收心内观、持续以基督之名祈祷，同时强调服从与修院纪律；他被视为 14 世纪静修运动的先驱，帕拉马斯早年曾受其指导。（本轮只确认校勘本存在，未读正文。）",
+  "bib": "Theoleptos of Philadelpheia, The Monastic Discourses: A Critical Edition, Translation and Study, by Robert E. Sinkewicz, Toronto: Pontifical Institute of Mediaeval Studies, 1992（Studies and Texts 111）",
+  "locator": "",
+  "quotation": "",
+  "url": "https://archive.org/details/theoleptosofphil0000theo"
+ },
+ {
+  "n": 43,
+  "evidence_id": "EV00015",
+  "claim": "立场：亚他那修（亚大纳削）｜圣经正典｜列二十七卷为新约正典",
+  "detail": "亚他那修在 367 年复活节牧函中列出旧约与新约各卷，新约正是今日通行的二十七卷，至启示录止；他称这些书是“救恩的泉源”，唯独其中宣讲敬虔之道，不可增减。另列若干供初学者诵读而不入正典的书，并拒绝所谓伪经。",
+  "bib": "Athanasius, Letter 39 (Festal Letter for 367), in NPNF 2nd ser., vol. 4 (1892)（New Advent 网络版，Kevin Knight 校订）",
+  "locator": "Epistula festalis 39.5–6",
+  "quotation": "These are fountains of salvation, that they who thirst may be satisfied with the living words they contain. In these alone is proclaimed the doctrine of godliness. Let no man add to these, neither let him take ought from these.",
+  "url": "https://www.newadvent.org/fathers/2806039.htm"
+ },
+ {
+  "n": 44,
+  "evidence_id": "EV00132",
+  "claim": "立场：伊琳妮·欧洛吉娅·霍姆奈娜｜神的本质与能量｜在静修之争中站在反帕拉马斯一边",
+  "detail": "欧洛吉娅在 1340 年代静修之争中支持阿金迪诺斯，反对帕拉马斯关于神的本质与能量之分的教导，并以修院院长与皇族的身份资助、庇护反帕拉马斯一派。她的立场主要见于同时代论战文献和研究者对其书信的整理，她本人是否写过神学论述，本轮未能确认。",
+  "bib": "Angela Constantinides Hero, A Woman's Quest for Spiritual Guidance: The Correspondence of Princess Irene Eulogia Choumnaina Palaiologina (Brookline, Mass.: Hellenic College Press, 1986)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://openlibrary.org/search?q=Hero+woman%27s+quest+for+spiritual+guidance"
+ },
+ {
+  "n": 45,
+  "evidence_id": "EV00145",
+  "claim": "立场：聂斯托利（聂斯多略）｜“生神者”之争｜称“基督之母”更确切",
+  "detail": "聂斯托利致西里尔第二封信主张：圣经凡讲到主的救赎安排，说的都是基督人性的出生与受苦，而不是神性的，因此称童贞女为“基督之母”比称“生神者”更准确。他列举家谱和“耶稣的母亲”等经文为据。",
+  "bib": "Nestorius, Second Letter to Cyril, English translation on Early Church Texts (from the acts of Ephesus, ACO I.1.1)",
+  "locator": "Ep. 5 ad Cyrillum（英译本段落）",
+  "quotation": "so that the holy virgin is more accurately termed mother of Christ than mother of God.",
+  "url": "https://earlychurchtexts.com/public/nestorius_second_letter_to_cyril.htm"
+ },
+ {
+  "n": 46,
+  "evidence_id": "EV00479",
+  "claim": "立场：格尔特·格罗特｜圣秩与神职独身｜司铎职分要求极高的纯洁",
+  "detail": "格罗特自己终身只领执事品，不肯晋铎；据编者整理的材料，他认为司铎职分崇高，要求最纯洁的良心，曾说即使给他一顶装满金币的帽子，他也不愿做一夜兹沃勒的本堂神父；他还有专门讲道抨击养姘妇的神职人员（focaristae）。",
+  "bib": "Gerardi Magni Epistolae XIV, ed. J. G. R. Acquoy, Amsterdam: Van Kampen, 1857",
+  "locator": "Acquoy 注释，约 pp. 65–66（引 Sermo contra focaristas, ed. Clarisse, Archief voor kerkelijke geschiedenis I–II）",
+  "quotation": "Nollem esse curatus ecclesiae Swollensis una nocte pro pileo meo pleno aureis florenis",
+  "url": "https://archive.org/details/gerardimagniepi00acqugoog"
+ },
+ {
+  "n": 47,
+  "evidence_id": "EV00603",
+  "claim": "立场：理查德·菲茨拉尔夫｜基督与使徒的贫穷｜基督贫穷但不乞讨",
+  "detail": "菲茨拉尔夫在《论救主的贫穷》第八卷中主张基督做过木匠、靠劳动为生，虽然贫穷却不贫乏，也不乞讨；贫穷可以是体面的，赤贫乞讨则是可耻的。他否认任何人能放弃原初的、自然的统治权，以此反对方济会说基督是一无所有的乞丐。",
+  "bib": "Michael W. Dunne, “Richard FitzRalph”, The Stanford Encyclopedia of Philosophy, ed. Edward N. Zalta & Uri Nodelman（2013 年初版，2024 年修订）",
+  "locator": "§6.4; §7; §8",
+  "quotation": "In his dialogue De pauperie Salvatoris (1356), FitzRalph argued that grace alone entitled a person to lordship over temporal things.",
+  "url": "https://plato.stanford.edu/entries/fitzralph/"
+ },
+ {
+  "n": 48,
+  "evidence_id": "EV00501",
+  "claim": "立场：列班·扫马｜和子句与圣灵发出｜质疑子是圣灵的原因",
+  "detail": "枢机问扫马圣灵是从父还是从子发出，并答以“父是子的原因，子是圣灵的原因”。扫马反问：三位在本性、作为、权能上既然同等，一位怎能是另一位的原因？否则圣灵也必须是别的东西的原因；他以灵魂是理性与生命的原因、而理性不是生命的原因，太阳是光与热的原因、而热不是光的原因为喻，表示不接受由子而出的说法。",
+  "bib": "E. A. Wallis Budge (trans.), The Monks of Kûblâi Khân, Emperor of China, London: Religious Tract Society, 1928 (据叙利亚文《雅巴拉哈三世与列班·扫马传》)",
+  "locator": "pp. 175–177",
+  "quotation": "The Father is the cause of the Son, and the Son is the cause of the Spirit. RABBAN SAWMA said, “If they are coequal in Nature ... how is it possible for one of Them to be the cause of the Other?”",
+  "url": "https://archive.org/details/monksofkublaikha0000unse"
+ },
+ {
+  "n": 49,
+  "evidence_id": "EV00549",
+  "claim": "立场：乔瓦尼·多米尼奇｜学校与大学｜儿童先学诗篇与圣道",
+  "detail": "多米尼奇在《家政规则》第四部分说，古人教育儿童先教诗篇和圣道，进一步则读加图的格言、伊索寓言、波爱修、普罗斯珀所辑奥古斯丁要语等无害之书；他主张对孩子有罚有赏，以新鞋、墨盒之类奖励其向善。",
+  "bib": "Giovanni Dominici, Regola del governo di cura familiare, ed. Donato Salvi, Firenze: Garinei, 1860",
+  "locator": "Parte IV, pp. 134–135",
+  "quotation": "La prima cosa insegnavano era il saltero e dottrina sacra",
+  "url": "https://archive.org/details/regoladelgoverno00domiuoft"
+ },
+ {
+  "n": 50,
+  "evidence_id": "EV00328",
+  "claim": "立场：菲奥雷的焦阿基诺｜三位一体｜据会议转述：三位统一为集合",
+  "detail": "据第四次拉特兰公会议的转述，焦阿基诺批评彼得·伦巴第，认为说有一个“既不生也不被生”的至高实在，等于在三位之外加上第四者；他承认父、子、灵是一个本质，但认为这种统一是集合的、类比的，如同众人为一民。原书已佚，会议转述是否忠实有争议。",
+  "bib": "（现代研究对拉特兰转述是否公允的争论）同 jo1，McGinn 1971 正文；另见 Marjorie Reeves, The Influence of Prophecy in the Later Middle Ages (Oxford, 1969)",
+  "locator": "—",
+  "quotation": "",
+  "url": "https://www.cambridge.org/core/journals/church-history/article/abbot-and-the-doctors-scholastic-reactions-to-the-radical-eschatology-of-joachim-of-fiore/FCA7A186D550ED0FEA66987783C4D6FF"
+ },
+ {
+  "n": 51,
+  "evidence_id": "EV00335",
+  "claim": "立场：彼得·伦巴德（伯多禄·隆巴）｜恩典｜爱德即圣灵本身",
+  "detail": "伦巴德主张：信徒借以爱天主与爱近人的爱德不是受造的习性，而就是圣灵本身；圣灵被“派遣”给人，就是这爱德在人心中使人去爱。他自知此说不为多数人接受，仍逐条回应反对意见。后世经院学者普遍不从此说，巴黎神学院把它列为“师傅不被遵从”的第一条。",
+  "bib": "Petrus Lombardus, Sententiarum libri quatuor, in J.-P. Migne (ed.), Patrologia Latina 192, Paris 1855",
+  "locator": "Sent. I d.17 c.1–2",
+  "quotation": "ipse idem Spiritus sanctus est amor sive charitas, qua nos diligimus Deum et proximum",
+  "url": "https://archive.org/details/bim_early-english-books-1641-1700_1855_192"
+ },
+ {
+  "n": 52,
+  "evidence_id": "EV00227",
+  "claim": "立场：科尔比的拉特兰努斯｜马利亚｜基督经自然产道出生而童贞无损",
+  "detail": "拉特兰努斯反对有人以为基督不经产门出生才合乎尊荣：受造的身体部位本身并不可耻，基督既不轻视孕育他的母胎，也不避开出生的通道；马利亚的童贞并不因此受损，始终保持。",
+  "bib": "Ratramnus Corbeiensis, De eo quod Christus ex Virgine natus est, PL 121, cols. 81–102",
+  "locator": "cc. 2–3, PL 121, col. 85",
+  "quotation": "Non ergo nascituro Christo semita vulvae declinanda, velut turpe aliquod, imo suscipienda tanquam nativitatis ministra.",
+  "url": "https://www.documentacatholicaomnia.eu/04z/z_0800-0868__Ratramnus_Corbeiensis__De_Eo_Quod_Christus_Ex_Virgine_Natus_Est_Liber__MLT.pdf.html"
+ },
+ {
+  "n": 53,
+  "evidence_id": "EV00386",
+  "claim": "立场：霍斯提恩西斯｜财产与统治权｜基督降临后异教徒失去统治权",
+  "detail": "霍斯提恩西斯在注释同一教令（X 3.34.8）时与其师英诺森四世相对，主张基督降临之后，一切尊荣、统治权与管辖权都依法转归信徒，异教徒不再拥有合法的统治权与财产权；但承认教会统治权的异教徒可以被容忍。此说后来被视为西班牙征服美洲时的法理来源之一。",
+  "bib": "James Muldoon, \"John Wyclif and the Rights of the Infidels: The Requerimiento Re-Examined\", The Americas 36/3 (1980), pp. 301–316",
+  "locator": "（全文未读）",
+  "quotation": null,
+  "url": "https://www.cambridge.org/core/journals/americas/article/john-wyclif-and-the-rights-of-the-infidels-the-requerimiento-reexamined/0D2712477AA1CD583F34DC6CC9D0235C"
+ },
+ {
+  "n": 54,
+  "evidence_id": "EV00421",
+  "claim": "立场：德米特里奥斯·霍马特诺斯｜婚姻｜依教规拒绝近亲婚姻",
+  "detail": "霍马特诺斯在大主教法庭的判决中依照教规严格审查婚姻的亲等障碍，曾拒绝为塞尔维亚的斯特凡·奈马尼奇与另一位科穆宁家族公主的婚事给予宽免，认为亲属关系过近，按教会法规必须禁止。研究者认为这一裁决同时带有政治考量。",
+  "bib": "Prinzing, Günter (ed.), Demetrii Chomateni Ponemata diaphora, CFHB 38 (Berlin–New York: De Gruyter, 2002).",
+  "locator": "nos. 10, 86, 114",
+  "quotation": "",
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110204506/html"
+ },
+ {
+  "n": 55,
+  "evidence_id": "EV00582",
+  "claim": "立场：马丁·佩雷斯｜补赎与告解｜按罪宗与身份逐一问罪",
+  "detail": "马丁·佩雷斯用卡斯蒂利亚语写成告解手册，供不通拉丁文却要听告解的堂区神父使用：先讲七罪宗与各种罪，再按国王、法官、商人、农夫、教士等身份逐一列出该身份常犯的罪，最后讲圣事与补赎，使告解神父能按悔罪者的身份发问。",
+  "bib": "Martín Pérez, Libro de las confesiones: una radiografía de la sociedad medieval española, ed. Antonio García y García, Bernardo Alonso Rodríguez, Francisco Cantelar Rodríguez. Madrid: Biblioteca de Autores Cristianos, 2002",
+  "locator": null,
+  "quotation": null,
+  "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/martin-perez-libro-de-las-confesiones-una-radiografia-de-la-sociedad-medieval-espanola-edited-by-antonio-garcia-y-garcia-bernardo-alonso-rodriguez-and-francisco-cantelar-rodriguez-pp-xlv757-madrid-biblioteca-de-autores-cristianos-2002-5192-84-7914-609-5/5A7AB2B4F845E774C23CD093CB686974"
+ },
+ {
+  "n": 56,
+  "evidence_id": "EV00134",
+  "claim": "立场：阿卜迪绍·巴尔·布里卡｜圣事的定义与数目｜教会圣事有七：含圣酵与十字圣号",
+  "detail": "阿卜迪绍在《珍珠》中说，依圣经，教会的圣事有七：一、圣职，为其余各圣事的执行者；二、圣洗；三、圣油；四、基督体血的奉献；五、赦罪；六、圣酵；七、赐生命的十字架记号。他以人的出生、饮食、患病等需要比拟各圣事的必要性。婚姻与守贞在同部另章讨论，不在七件之列。",
+  "bib": "George Percy Badger, The Nestorians and Their Rituals, vol. 2 (London: Joseph Masters, 1852), Appendix: English translation of Abdisho's Marganitha (\"The Jewel\", 1298)",
+  "locator": "第四部分第 1 章，第 404 页",
+  "quotation": "The Sacraments of the Church, according to the Divine Scriptures, are seven in number; 1. The Priesthood, which is the ministry of all the other Sacraments. 2. Holy Baptism. 3. The Oil of Unction. 4. The Oblation of the Body and Blood of Christ. 5. Absolution. 6. The Holy Leaven. 7. The sign of the life-giving Cross.",
+  "url": "https://archive.org/details/nestorianstheirr02badg"
+ },
+ {
+  "n": 57,
+  "evidence_id": "EV00313",
+  "claim": "立场：波纳文图拉（文德）｜默观与灵魂上升｜六级上升，终于出神之爱",
+  "detail": "波纳文图拉以方济各所见六翼撒拉弗为喻，把心灵上升于神分为六级：在外物中、在自身心灵中、在心灵之上看见神，对应感觉、想象、理性、理智、悟性与心灵之巅六种能力。最后一步越过理智，进入出神的爱，他说此时“要问恩典，不问学说”。",
+  "bib": "Bonaventura, Itinerarium mentis in Deum；The Latin Library 在线本（据 Quaracchi 本）",
+  "locator": "prol. 2–3；c.1 §6；c.7 §6",
+  "quotation": "Si autem quaeras, quomodo haec fiant, interroga gratiam, non doctrinam; desiderium, non intellectum; gemitum orationis, non studium lectionis",
+  "url": "https://www.thelatinlibrary.com/bonaventura.itinerarium.html"
+ },
+ {
+  "n": 58,
+  "evidence_id": "EV00396",
+  "claim": "立场：席尔瓦坎迪达的洪贝尔｜叙任权｜平信徒授权戒即买卖圣职",
+  "detail": "洪贝尔主张，主教选立应先由教士与民众选举、都主教审断，君主只表示同意；如今世俗权力先行授予权杖与戒指，次序颠倒。权杖象征牧灵之职，戒指象征天上奥秘与教会的婚约，由平信徒授予就等于俗人僭取全部牧灵权柄，这样产生的人不应列为主教。",
+  "bib": "同上，MGH Ldl 1 (1891)。",
+  "locator": "lib. III, c. 6 “De bacillis et anulis per manus saecularium potestatum datis”, p. 205–206",
+  "quotation": "Quid enim ad laicas pertinet personas sacramenta ecclesiastica et pontificalem seu pastoralem gratiam distribuere, camyros scilicet baculos et anulos",
+  "url": "https://archive.org/details/monumentagermani0001unse"
+ },
+ {
+  "n": 59,
+  "evidence_id": "EV00556",
+  "claim": "立场：海因里希·苏索｜苦修与身体｜严酷苦修，晚年节制",
+  "detail": "苏索十八岁起自称“永恒智慧的仆人”，行极严的苦修，后来在成熟之年审慎地加以节制；他的《永恒智慧小书》转向对受苦基督的默想，面向“仍有缺点须去除的单纯之人”。",
+  "bib": "Henry Suso, The Exemplar, with Two German Sermons, trans., ed. and introd. Frank Tobin, New York: Paulist Press, 1989（Classics of Western Spirituality）",
+  "locator": "",
+  "quotation": "",
+  "url": "https://sru.k10plus.de/opac-de-627"
+ },
+ {
+  "n": 60,
+  "evidence_id": "EV00031",
+  "claim": "立场：约翰·卡西安（若望·加西央）｜德性与恶习｜修士须对抗八种主要恶习",
+  "detail": "卡西安把修士的内在争战归纳为八种主要恶习：贪食、淫欲、贪财、愤怒、忧郁、怠惰（accidie，心的沉重倦怠）、虚荣与骄傲，并在《会规》卷五至十二逐一讨论其根源与对治之法。",
+  "bib": "John Cassian, The Institutes, trans. E. C. S. Gibson, in NPNF 2nd ser., vol. 11 (New York: Christian Literature Publishing Co., 1894)（New Advent 网络版，Kevin Knight 校订）",
+  "locator": "De institutis coenobiorum 5.1",
+  "quotation": "the struggle against the eight principal faults, i.e. first, Gluttony or the pleasures of the palate; secondly, Fornication; thirdly, Covetousness … sixthly, Accidie, which is heaviness or weariness of heart",
+  "url": "https://www.newadvent.org/fathers/350705.htm"
+ },
+ {
+  "n": 61,
+  "evidence_id": "EV00131",
+  "claim": "立场：马林韦德的约翰内斯｜辨别诸灵｜告解神父审查并证明神视",
+  "detail": "马林韦德的约翰内斯作为蒙陶的多罗特娅的告解神父，逐日记录她的告解、神视与对领圣体的渴望，并在她死后用拉丁文《生平》《七百合》和德语《生平》系统整理这些经验，力证其出于上帝、合乎正统，为封圣程序准备证词。现代研究把他视为“告解神父作为神圣性的审查与证明者”的典型。",
+  "bib": "Dyan Elliott, Proving Woman: Female Spirituality and Inquisitional Culture in the Later Middle Ages (Princeton: Princeton University Press, 2004)",
+  "locator": "",
+  "quotation": "",
+  "url": "https://openlibrary.org/search?q=Proving+woman+Elliott"
+ },
+ {
+  "n": 62,
+  "evidence_id": "EV00174",
+  "claim": "立场：叙利亚的以法莲（厄弗冷）｜马利亚｜童贞母亲与夏娃对照",
+  "detail": "以法莲的《降生赞美诗》称颂马利亚既是童贞女又是母亲，人不知该怎样称呼她；他把她与夏娃对照：夏娃在童贞中穿上羞耻的叶子，马利亚在童贞中穿上足以覆盖众人的荣耀之衣，她给覆盖万有者穿上身体的小衣。这类诗把马利亚的童贞与生子作为奥秘颂赞，而非加以推论。",
+  "bib": "Ephraim the Syrian, Hymns on the Nativity; The Pearl: Seven Rhythms on the Faith, trans. J. B. Morris and A. E. Johnston, NPNF 2nd ser. vol. 13 (Buffalo, 1898)",
+  "locator": "Hymns on the Nativity 8、12（NPNF 编号）",
+  "quotation": "In her virginity Eve put on the leaves of shame: Your Mother put on in her Virginity the garment of Glory that suffices for all.",
+  "url": "https://www.newadvent.org/fathers/3703.htm"
+ },
+ {
+  "n": 63,
+  "evidence_id": "EV00498",
+  "claim": "立场：赖谢斯贝格的格尔霍赫｜基督的神人二性｜荣耀的人性分享父的荣耀",
+  "detail": "晚年格尔霍赫卷入关于基督人性的争论，反对把复活升天后的基督人性仍视为低于神性的受造者的说法，主张荣耀的“人子”分享父的荣耀与尊荣；他把论述写成《论人子的荣耀与尊荣》等书，并上呈教宗与枢机寻求认可。",
+  "bib": "Gerhohi praepositi Reichersbergensis libelli selecti, ed. Ernst Sackur, in MGH Libelli de lite, vol. 3, Hannover: Hahn, 1897, pp. 131–525",
+  "locator": "VIII. Ex opusculo de gloria et honore filii hominis（目录 pp. 136–399 段内，正文始于约 p. 384）",
+  "quotation": "",
+  "url": "https://archive.org/details/monumenta03geseuoft"
+ },
+ {
+  "n": 64,
+  "evidence_id": "EV00593",
+  "claim": "立场：帕维乌·弗拉基米里｜财产与统治权｜异教徒按万民法正当拥有统治权",
+  "detail": "弗拉基米里主张异教徒按自然的万民法正当地拥有统治权与财产，因此基督徒不能合法地占夺；条顿骑士团以为可以侵入异教徒土地、占其统治权的说法直接违反“不可偷盗”“不可杀人”的诫命，近乎异端。",
+  "bib": "Magdalena Płotka, “Permissive Natural Law and Its Scope in Paul Vladimiri’s Philosophy”, Studia Philosophiae Christianae 56 (2020), Special Issue 1, pp. 9–26（英译；转引 Paweł Włodkowic, Pisma wybrane, ed. Ludwik Ehrlich, Warszawa: PAX, 1966–1969）",
+  "locator": "正文与注 30、32、35、37",
+  "quotation": "Preterea ex quo infideles non sunt ad fidem cogendi sed tolerandi et sanctis exhortacionibus inducendi ... Et quia pagani sua dominia iure naturali gencium possident atque iuste ideo non possunt eorum dominia licite occupari",
+  "url": "https://czasopisma.uksw.edu.pl/index.php/spch/article/download/8388/7320"
+ },
+ {
+  "n": 65,
+  "evidence_id": "EV00456",
+  "claim": "立场：弗赖辛的奥托｜教会财产｜接受君士坦丁授教会王权",
+  "detail": "第四卷序言讨论教会是否可以拥有世俗荣誉与领地。他先列出反对者的理由（祭司与君王两种职分应分开，两剑各归其主，教产来自君王恩赐），再列支持者的理由（神借君士坦丁抬举教会），最后表示服从罗马教会的判断：她所信的应当信，她所拥有的可以合法拥有；但也承认先前贫穷的状态“似乎更好”，现在的状态“更幸运”。",
+  "bib": "Otto of Freising, The Two Cities: A Chronicle of Universal History to the Year 1146 A.D., trans. Charles Christopher Mierow, New York: Columbia University Press, 1928",
+  "locator": "Book IV, Prologue, pp. 271–275",
+  "quotation": "that former state seems to have been better, this present condition more fortunate. However I agree with the holy Roman Church ... what she possesses can legitimately be possessed",
+  "url": "https://archive.org/details/twocitieschronic0000otto"
+ },
+ {
+  "n": 66,
+  "evidence_id": "EV00529",
+  "claim": "立场：锡耶纳的卡特琳娜（加大利纳）｜辨别诸灵｜先惧后喜者来自神",
+  "detail": "卡特琳娜在《对话》中给出辨别神视的标志：魔鬼可化为光明天使，其来访起初使人欢喜，越久越留下厌倦与黑暗；真正来自神的造访起初使人生出圣洁的敬畏，随后带来喜乐、安稳和对德行的渴慕。她还劝人不可把愿望放在神慰与神视上，而应放在德行上。",
+  "bib": "Santa Caterina da Siena, Libro della divina dottrina volgarmente detto Dialogo della divina provvidenza, a cura di Matilde Fiorilli, Bari: Laterza（Scrittori d'Italia；Project Gutenberg #26961 据此本录入）",
+  "locator": "cap. XXVI（桥的三级）；cap. LXXI（辨别造访）",
+  "quotation": "se in verità è visitata da me, Verità etterna, l'anima riceve timore santo nel primo aspetto",
+  "url": "https://www.gutenberg.org/cache/epub/26961/pg26961.txt"
+ },
+ {
+  "n": 67,
+  "evidence_id": "EV00368",
+  "claim": "立场：格拉提安｜婚姻｜订婚始婚结合成婚",
+  "detail": "格拉提安为调和教父文本中“订婚者即为配偶”和“未结合者不是配偶”两类说法，提出婚姻因订婚（合意）而开始、因夫妇结合而完成：订婚男女之间已有“开始的婚姻”，结合后才成为“确定的婚姻”。此说后来与巴黎学派的纯合意论形成对照。",
+  "bib": "Decretum Gratiani, ed. Ae. Friedberg, Corpus iuris canonici I, Leipzig 1879; digital edition, Bayerische Staatsbibliothek / MDZ",
+  "locator": "C.27 q.2 d.p.c.34",
+  "quotation": "sciendum est, quod coniugium desponsatione initiatur, commixtione perficitur. Unde inter sponsum et sponsam coniugium est, sed initiatum; inter copulatos est coniugium ratum.",
+  "url": "https://geschichte.digitale-sammlungen.de/decretum-gratiani/kapitel/dc_chapter_3_3146"
+ },
+ {
+  "n": 68,
+  "evidence_id": "EV00220",
+  "claim": "立场：普吕姆的雷吉诺｜魔法、占星与巫术｜夜骑狄安娜之说是魔鬼的幻象",
+  "detail": "雷吉诺收录并传播了后称“主教教规”（Canon episcopi）的条文：有些妇女相信自己夜间随异教女神狄安娜骑兽远行，这是魔鬼的幻觉；神父应向民众宣讲这些全属虚假，信以为真就是偏离正信、回到异教错误；施行巫术者应逐出堂区。",
+  "bib": "F. G. A. Wasserschleben (ed.), Reginonis abbatis Prumiensis libri duo de synodalibus causis et disciplinis ecclesiasticis (Leipzig: Engelmann, 1840)",
+  "locator": "Lib. II c. 371",
+  "quotation": "credunt se et profitentur nocturnis horis cum Diana paganorum dea et innumera multitudine mulierum equitare super quasdam bestias",
+  "url": "https://archive.org/details/reginonisabbati00wassgoog"
+ },
+ {
+  "n": 69,
+  "evidence_id": "EV00337",
+  "claim": "立场：彼得·伦巴德（伯多禄·隆巴）｜圣事的定义与数目｜新约圣事列为七件",
+  "detail": "伦巴德在卷四开头为“新法的圣事”立专章，把新约圣事列为七件（洗礼、坚振、圣体、补赎、终傅、圣秩、婚姻），并区别于只表记而不赋予恩典的旧约礼仪。七件之数借《四部语录》成为此后经院神学的通行框架。",
+  "bib": "Petrus Lombardus, Sententiarum libri quatuor, in J.-P. Migne (ed.), Patrologia Latina 192, Paris 1855",
+  "locator": "Sent. IV d.2 c.1",
+  "quotation": null,
+  "url": "https://archive.org/details/bim_early-english-books-1641-1700_1855_192"
+ },
+ {
+  "n": 70,
+  "evidence_id": "EV00421",
+  "claim": "立场：德米特里奥斯·霍马特诺斯｜民族教会与地方教会｜萨瓦受尼西亚祝圣不合教规",
+  "detail": "霍马特诺斯在 1220 年致塞尔维亚萨瓦的信中指责萨瓦在尼西亚受祝圣为塞尔维亚大主教不合教规，侵夺奥赫里德大主教区的辖权；他的核心论据是尼西亚的拉斯卡里斯不过是一方之主，其皇权不足以作为提升主教座的依据。他本人在 1216 年由伊庇鲁斯统治者任命、由地方会议祝圣，与尼西亚牧首事实上处于分裂。",
+  "bib": "Prinzing, Günter (ed.), Demetrii Chomateni Ponemata diaphora, CFHB 38 (Berlin–New York: De Gruyter, 2002).",
+  "locator": "nos. 10, 86, 114",
+  "quotation": "",
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110204506/html"
+ },
+ {
+  "n": 71,
+  "evidence_id": "EV00903",
+  "claim": "人物交往：库萨的尼古拉（尼各老） — 塞哥维亚的约翰｜通信",
+  "detail": "两人在巴塞尔会议结识，1437 年后分属教宗与会议两派；1453 年后恢复旧谊，库萨 1454 年 12 月致信塞哥维亚论伊斯兰与《古兰经》",
+  "bib": "Anne Marie Wolf, Juan de Segovia and the Fight for Peace: Christians and Muslims in the Fifteenth Century (Notre Dame, 2014)",
+  "locator": "附录（库萨致塞哥维亚信节录）",
+  "quotation": "",
+  "url": "https://www.redalyc.org/pdf/355/35516013.pdf"
+ },
+ {
+  "n": 72,
+  "evidence_id": "EV00648",
+  "claim": "人物交往：奥古斯丁（奥斯定） — 佩拉纠（白拉奇）｜直接论争",
+  "detail": "413 年奥古斯丁回过佩拉纠一封客气短信（书信 146），此后以多部专书驳斥其主张。",
+  "bib": "Augustine, Letter 146 (to Pelagius, A.D. 413), NPNF I/1 (1886)",
+  "locator": "Ep. 146",
+  "quotation": "",
+  "url": "https://www.newadvent.org/fathers/1102146.htm"
+ },
+ {
+  "n": 73,
+  "evidence_id": "EV00912",
+  "claim": "人物交往：克雷芒六世（克莱孟六世） — 科拉·迪·里恩佐｜提拔",
+  "detail": "1343 年科拉出使阿维尼翁，克雷芒六世给他在教廷的官职；1347 年承认其统治，同年转而谴责，促成其倒台",
+  "bib": "\"Cola di Rienzo\", Wikipedia (English), drawing on Encyclopaedia Britannica 1911 and R. G. Musto, \"Cola di Rienzo\", Oxford Bibliographies (2012)",
+  "locator": "",
+  "quotation": "in a letter, the poet Petrarch urged him to continue his great and noble work … he won the favour and esteem of the Pope, who gave him an official position at his court",
+  "url": "https://en.wikipedia.org/wiki/Cola_di_Rienzo"
+ },
+ {
+  "n": 74,
+  "evidence_id": "EV00910",
+  "claim": "人物交往：让·格尔森 — 贞德｜None",
+  "detail": null,
+  "bib": "[作者未核], \"Jean Gerson’s Authentic Tract on Joan of Arc: Super facto puellae et credulitate sibi praestanda (14 May 1429)\", Mediaeval Studies, doi:10.1484/J.MS.2.306518",
+  "locator": "",
+  "quotation": "",
+  "url": "https://en.wikipedia.org/wiki/Jean_Gerson"
+ },
+ {
+  "n": 75,
+  "evidence_id": "EV00681",
+  "claim": "人物交往：波伊提乌（波爱修） — 卡西奥多鲁斯｜同僚",
+  "detail": "二人同在狄奥多里克朝任高官，卡西奥多鲁斯曾以国王名义起草致波伊提乌的信（《杂集》1.10、1.45）。",
+  "bib": "Cassiodorus, Variae 1.10, 1.45 (text at The Latin Library)",
+  "locator": "1.10；1.45",
+  "quotation": "",
+  "url": "https://www.thelatinlibrary.com/cassiodorus/varia1.shtml"
+ },
+ {
+  "n": 76,
+  "evidence_id": "EV00911",
+  "claim": "人物交往：锡耶纳的贝尔纳迪诺（伯尔纳定） — 卡佩斯特拉诺的乔瓦尼｜师承",
+  "detail": "卡佩斯特拉诺是贝尔纳迪诺的门徒，在其受审时担任辩护",
+  "bib": "P. Robinson, \"St. Bernardine of Siena\", The Catholic Encyclopedia, vol. 2 (New York: Robert Appleton, 1907)",
+  "locator": "",
+  "quotation": "About 1406 S. Vincent Ferrer, while preaching at Alexandria in Piedmont, foretold that his mantle should descend upon one who was then listening to him … St. John Capistran having charge of the saint’s defence.",
+  "url": "https://www.newadvent.org/cathen/02505b.htm"
+ },
+ {
+  "n": 77,
+  "evidence_id": "EV00691",
+  "claim": "人物交往：辛吉杜努姆的乌尔萨基乌斯 — 亚他那修（亚大纳削）｜直接论争",
+  "detail": "乌尔萨基乌斯在推罗会议后多次参与对亚他那修的指控，后一度向他认错（亚他那修《驳阿里乌派辩护书》）。",
+  "bib": "Athanasius, Apologia contra Arianos, NPNF II/4 (1892)",
+  "locator": "第 1 部分开篇",
+  "quotation": "",
+  "url": "https://www.newadvent.org/fathers/28081.htm"
+ },
+ {
+  "n": 78,
+  "evidence_id": "EV00912",
+  "claim": "人物交往：彼特拉克 — 科拉·迪·里恩佐｜通信",
+  "detail": "1347 年彼特拉克写信盛赞科拉恢复罗马共和，1352 年科拉在阿维尼翁受审时又上书求情",
+  "bib": "\"Cola di Rienzo\", Wikipedia (English), drawing on Encyclopaedia Britannica 1911 and R. G. Musto, \"Cola di Rienzo\", Oxford Bibliographies (2012)",
+  "locator": "",
+  "quotation": "in a letter, the poet Petrarch urged him to continue his great and noble work … he won the favour and esteem of the Pope, who gave him an official position at his court",
+  "url": "https://en.wikipedia.org/wiki/Cola_di_Rienzo"
+ },
+ {
+  "n": 79,
+  "evidence_id": "EV00691",
+  "claim": "人物交往：穆尔萨的瓦伦斯 — 亚他那修（亚大纳削）｜直接论争",
+  "detail": "瓦伦斯与乌尔萨基乌斯一起在会议中指控亚他那修，后一度认错（亚他那修《驳阿里乌派辩护书》）。",
+  "bib": "Athanasius, Apologia contra Arianos, NPNF II/4 (1892)",
+  "locator": "第 1 部分开篇",
+  "quotation": "",
+  "url": "https://www.newadvent.org/fathers/28081.htm"
+ },
+ {
+  "n": 80,
+  "evidence_id": "EV00889",
+  "claim": "人物交往：帕多瓦的马西利奥 — 奥卡姆的威廉｜None",
+  "detail": null,
+  "bib": "Cary Nederman & Alessandro Mulieri, \"Medieval Political Philosophy\", Stanford Encyclopedia of Philosophy (2025)",
+  "locator": "奥卡姆一节",
+  "quotation": "Like his contemporary Marsilius of Padua, Ockham places a premium on populism and consent … But the resemblance stops there, since Ockham’s arguments are grounded on a set of principles wholly different from Marsilius’s.",
+  "url": "https://plato.stanford.edu/entries/medieval-political/"
+ }
+]
