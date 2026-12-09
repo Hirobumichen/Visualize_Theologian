@@ -1,0 +1,1192 @@
+{
+ "package": "深化-主题P1",
+ "task": "按主题编纂",
+ "topics": [
+  {
+   "topic_id": "TP_poverty",
+   "name_zh": "使徒贫穷",
+   "name_en": "apostolic poverty",
+   "name_original": "usus pauper",
+   "domain_id": "D6",
+   "aliases": "贫穷使用｜属灵派｜守规派｜贫穷之争",
+   "description": "修会与神职应在多大程度上放弃财产",
+   "scope_note": "同 TP_christpoverty 区分：此处是修会与神职的财产实践，那里是关于基督与使徒的教义命题。"
+  },
+  {
+   "topic_id": "TP_christpoverty",
+   "name_zh": "基督与使徒的贫穷",
+   "name_en": "poverty of Christ and the apostles",
+   "name_original": "",
+   "domain_id": "D2",
+   "aliases": "绝对贫穷",
+   "description": "基督与使徒是否个人与共同都一无所有（与 TP_poverty 相关）",
+   "scope_note": "1320 年代若望二十二世与方济会之争的核心命题；一般的贫穷理想归 TP_poverty。"
+  }
+ ],
+ "topic_relations": [
+  {
+   "rel_id": "TR015",
+   "topic_a": "TP_poverty",
+   "topic_b": "TP_christpoverty",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR016",
+   "topic_a": "TP_poverty",
+   "topic_b": "TP_mendicant",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR017",
+   "topic_a": "TP_property",
+   "topic_b": "TP_poverty",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  }
+ ],
+ "positions": [
+  {
+   "src_ref": "position-1:Q78",
+   "current_id": "PO00078",
+   "person": {
+    "id": "P_benedict",
+    "name": "努西亚的本笃",
+    "life": "约480–547",
+    "works": "《本笃会规》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "修士不得有任何私产",
+   "statement": "本笃要求从修院中连根铲除私有的恶习：未经院长许可，任何人不得给予或接受任何东西，也不得把任何东西当作自己的，书、写板、笔都不例外，因为修士连自己的身体和意志也不能自行支配；一切所需都向院长领取。",
+   "date_start": 530,
+   "date_end": 560,
+   "context": "《本笃会规》第 33 章，另见第 55 章。",
+   "work": "W_rb",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E65",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "St. Benedict's Rule for Monasteries, trans. L. J. Doyle (Collegeville, MN: Liturgical Press, 1948); Project Gutenberg eBook #50040",
+     "locator": "Regula Benedicti prol. 45–50; 1; 33; 40; 73",
+     "quotation": "a school for the service of the Lord … nothing harsh or burdensome … Anchorites … after long probation in a monastery … to have anything as his own—anything whatever, whether book or tablets or pen … wine is by no means a drink for monks … this minimum Rule which we have written for beginners",
+     "url": "https://www.gutenberg.org/ebooks/50040",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 Project Gutenberg 50040 读到各处译文原句。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-10:Q59",
+   "current_id": "PO00153",
+   "person": {
+    "id": "P_nilS",
+    "name": "尼尔·索尔斯基",
+    "life": "约1433–1508",
+    "works": "《传统》；《规章》（十一章）；书信；圣徒传汇编校订"
+   },
+   "topic": "TP_poverty",
+   "short_label": "修士应靠手工劳动生活，不蓄产业",
+   "statement": "尼尔在《传统》与《规章》中要求修士不占有财产，不纠缠平信徒求施舍（必要时可收少量），而应“以自己手工的正当劳动”维生；他劝“爱贫穷、不占有、谦卑”，反对教堂的奢华装饰。至于 1503 年会议上他提议收回修院村庄的说法，来源是 16 世纪的论战文献，现代学者有争议，这里不据以立论。",
+   "date_start": 1480,
+   "date_end": 1508,
+   "context": "索拉隐修小团体的生活规范；后来被称为“不占有派”的代表，与约瑟夫·沃洛茨基一派相对。",
+   "work": "W_ustavnil",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-10:E62",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Г. П. Федотов, Святые Древней Руси (Paris: YMCA-Press, 1931), гл. 10 «Преподобный Нил Сорский»; PDF of the chapter at booksite.ru",
+     "locator": "第 10 章，约第 168–170 页",
+     "quotation": "монахи должны кормиться «от праведных трудов своего рукоделия» ... «Возлюби нищету и нестяжание и смирение»",
+     "url": "https://www.booksite.ru/civk/data/prepnil.pdf",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在费多托夫此章 PDF 读到此段；同章也转述 1503 年会议说法，本条按标注规则不采用该说。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q53",
+   "current_id": "PO00331",
+   "person": {
+    "id": "P_bonaventure",
+    "name": "波纳文图拉（文德）",
+    "life": "1221–1274",
+    "works": "《心向上帝的旅程》《方济各大传》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "放弃所有权，只保留使用",
+   "statement": "波纳文图拉为方济会的贫穷辩护，把对世物的关系分为所有权、占有、用益权和单纯使用：人可以没有前三者，但不能没有使用。立誓以极端贫穷追随基督的修会应放弃一切所有权，连团体所有也放弃，只在许可下使用他人之物；所有权归教会。",
+   "date_start": 1269,
+   "date_end": 1270,
+   "context": "《穷人辩护书》驳在俗教师阿布维尔的热拉尔对托钵修会的攻击，不早于 1269 年。",
+   "work": "《穷人辩护书》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E50",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Doctoris seraphici S. Bonaventurae Opera omnia, ed. PP. Collegii a S. Bonaventura (Ad Claras Aquas [Quaracchi]: Ex typographia Collegii S. Bonaventurae), tom. VIII (1898)：Apologia pauperum",
+     "locator": "c.11 §5（第 312 页）",
+     "quotation": "circa res temporales quatuor est considerare, scilicet proprietatem, possessionem, usumfructum et simplicem usum; et primis quidem tribus vita mortalium possit carere, ultimo vero tanquam necessario egeat",
+     "url": "https://archive.org/details/doctorisseraphic08bona",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该卷 djvu 全文读到 c.11 §5–6：发愿以极端贫穷追随基督的修会应放弃一切所有权，只满足于他人财物经许可的有限使用，并引格列高利九世答复（所有权归教会、修会只有使用）。卷首导言称此书不早于 1269 年。卷出版年按 Quaracchi 本通行著录，待核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q60",
+   "current_id": "PO00338",
+   "person": {
+    "id": "P_francis",
+    "name": "阿西西的方济各",
+    "life": "约1181–1226",
+    "works": "《太阳颂》、会规、遗嘱"
+   },
+   "topic": "TP_poverty",
+   "short_label": "弟兄不据有任何物、不收钱",
+   "statement": "方济各在 1223 年会规中规定，弟兄们不可把房屋、地方或任何东西据为己有，应像旅客和寄居者那样靠劳动和乞讨为生；严禁以任何方式收受钱币，劳动报酬只收必需品。他把这种贫穷说成效法“为我们成为贫穷”的基督的“至高贫穷”。",
+   "date_start": 1223,
+   "date_end": 1223,
+   "context": "经教宗洪诺留三世以诏书批准的会规（Regula bullata）。会规本身未区分所有权与使用权，那是后来教宗诏书与会内神学家的解释。",
+   "work": "W_regbull",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E57",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Francis of Assisi, Later Rule (Regula bullata, 1223), tr. David Burr；Internet Medieval Sourcebook “St. Francis of Assisi: The Rule of 1223”",
+     "locator": "c.4–6",
+     "quotation": "The brothers should appropriate neither house, nor place, nor anything for themselves; and they should go confidently after alms, serving God in poverty and humility, as pilgrims and strangers in this world.",
+     "url": "https://sourcebooks.fordham.edu/source/stfran-rule.asp",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 Fordham 页读到 c.4（严禁以任何方式收受钱币，包括经中间人）、c.5（劳动报酬只收必需品不收钱）、c.6（全句）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q20",
+   "current_id": "PO00369",
+   "person": {
+    "id": "P_olivi",
+    "name": "皮埃尔·让·奥利维",
+    "life": "1248–1298",
+    "works": "《启示录注》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "贫穷使用属誓愿",
+   "statement": "奥利维主张，方济会士的贫穷誓愿不仅要求放弃所有权，也要求在使用他人之物时遵守严格的“贫穷使用”；但这一要求以“不确定”的方式属于誓愿：并非每次逾越都是死罪，何为贫穷使用要依情况由良心与会规判断，关键在整体上追求以贫穷过谦卑生活。",
+   "date_start": 1279,
+   "date_end": null,
+   "context": "《福音完美问题》第九问引起会内论争，1283 年遭审查。年代取自本包传记摘要，未独立核。",
+   "work": "《福音完美问题》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E19",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Juhana Toivanen & Robert Pasnau, \"Peter John Olivi\", Stanford Encyclopedia of Philosophy (substantive revision 7 Nov 2025)",
+     "locator": "§3.2.1 Poverty; §2.1.4 Freedom of the will（引 Summa II q.57, ad 22, p.368; q.41, pp.696–702）",
+     "quotation": null,
+     "url": "https://plato.stanford.edu/entries/olivi/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了第 3.2.1 节（贫穷使用）与第 2.1.4 节（意志自由，批评安瑟伦的自由定义）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q39",
+   "current_id": "PO00388",
+   "person": {
+    "id": "P_valdes",
+    "name": "瓦勒度",
+    "life": "约1140–约1205",
+    "works": "信仰告白"
+   },
+   "topic": "TP_poverty",
+   "short_label": "发愿不再拥有金银",
+   "statement": "据拉昂编年史，瓦勒度听圣亚历克西斯故事后求问得救之道，归还不义之财、安顿妻女，把大部分财产分给穷人，并发愿此生不再拥有金银、不为明天忧虑；追随者也散尽财物，成为“自愿贫穷的宣誓者”。1179 年教宗赞许了这一誓愿。",
+   "date_start": 1173,
+   "date_end": 1179,
+   "context": "只有敌对的教会编年史等间接记载，本人著作仅存 1180 年信仰告白（本轮未能读到原文）。",
+   "work": "信仰告白",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E36",
+     "purpose": "立场",
+     "nature": "间接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Chronicon universale anonymi Laudunensis (excerpta), ed. G. Waitz, MGH Scriptores 26, Hannover 1882, pp. 442–457",
+     "locator": "s.a. 1173 与其后至 1179 各条（约 pp. 447–449）",
+     "quotation": "facto voto Deo celi se de cetero in vita sua nec aurum nec argentum possessurum nec de crastina cogitaturum",
+     "url": "https://archive.org/details/gri_33125006186817",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org MGH SS 26 OCR 中读到 1173 年皈依的叙述与此誓愿；作者是 13 世纪初拉昂的普雷蒙特雷会士，立场对瓦勒度一派不友善。"
+    },
+    {
+     "evidence_src_ref": "position-5:E37",
+     "purpose": "立场",
+     "nature": "间接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Chronicon universale anonymi Laudunensis (excerpta), ed. G. Waitz, MGH Scriptores 26, Hannover 1882, pp. 442–457",
+     "locator": "s.a. 1179（第三次拉特兰会议条）",
+     "quotation": "Waldesium amplexatus est papa, approbans votum quod fecerat voluntarie paupertatis, inhibens eidem, ne vel ipse aut socii sui predicacionis officium presumerent nisi rogantibus sacerdotibus.",
+     "url": "https://archive.org/details/gri_33125006186817",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 OCR 中读到此段及后文“Quod preceptum modico tempore observaverunt”。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q41",
+   "current_id": "PO00390",
+   "person": {
+    "id": "P_clare",
+    "name": "阿西西的克拉拉（亚西西的加辣）",
+    "life": "1194–1253",
+    "works": "会规"
+   },
+   "topic": "TP_poverty",
+   "short_label": "修院不得拥有产业",
+   "statement": "克拉拉在会规第六章以第一人称回顾自己追随方济各、立志守贫的经过，规定继任院长与修女必须永久遵守神圣贫穷：不得拥有或接受产业，也不得经他人代持任何可称为财产之物，只许保留修院必需、用作菜园的一小块地。",
+   "date_start": 1253,
+   "date_end": 1253,
+   "context": "1253 年 8 月教宗英诺森四世以《Solet annuere》批准；此前 1228 年格列高利九世已确认“清贫特权”。",
+   "work": "会规",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E38",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "The Rule of the Holy Virgin Saint Clare (English trans. 1621), reprinted with Constitutions, 1856",
+     "locator": "c. VI（pp. 24–26）",
+     "quotation": "not to have or receive possessions, or have any property by themselves or by others, interposed for them",
+     "url": "https://archive.org/details/TheRuleOfTheHolyVirginSaintClare",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org OCR 读到第六章全文：以克拉拉第一人称回顾方济各的“生活方式”与遗言，规定继任院长与修女守贫，只准保留修院必需的小块菜园。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-6:Q40",
+   "current_id": "PO00456",
+   "person": {
+    "id": "P_williamSA",
+    "name": "圣阿穆尔的纪尧姆",
+    "life": "约1200–1272",
+    "works": "《论末世之危》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "身强力壮者应劳动不应乞食",
+   "statement": "纪尧姆援引保罗“若有人不肯做工就不可吃饭”和奥古斯丁《论修士劳作》，主张能够也应当用双手谋生的人，若身体闲散而靠乞讨为生，并不是谦卑的功德，而是违背使徒的教训；为基督舍弃一切的人只有在真正贫困、无法劳动时才可以乞食。他以此否定托钵修会以乞讨为成全之路的主张。",
+   "date_start": 1256,
+   "date_end": 1266,
+   "context": "见于他流亡期间所编《公教与教会法经文汇编》（Collectiones），也见于他论“健壮乞食者”的辩论问题；与阿奎那、波纳文图拉为托钵贫穷所作的辩护针锋相对。",
+   "work": "公教与教会法经文汇编（Collectiones catholicae et canonicae scripturae）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-6:E41",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Guillelmus de Sancto Amore, Opera omnia quae reperiri potuerunt (Constantiae [实为巴黎]: apud Alithophilos, 1632)。现代校勘本：G. Geltner (ed. & trans.), De periculis novissimorum temporum (Louvain: Peeters, 2008)。",
+     "locator": "Collectiones catholicae et canonicae scripturae, p. 117",
+     "quotation": "Mendicare igitur cum ocio corporali ei, qui potest et debet victum acquirere manibus operando, non potest esse opus humilitatis.",
+     "url": "https://archive.org/details/bub_gb_NIPMRoGwGRAC",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 1632 年本 OCR 全文读到该段；《汇编》成书年代按通说约 1266 年，未另核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-6:Q49",
+   "current_id": "PO00465",
+   "person": {
+    "id": "P_angela",
+    "name": "福利尼奥的安杰拉（安琪拉）",
+    "life": "约1248–1309",
+    "works": "《安杰拉之书》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "神贫是谦卑之本",
+   "statement": "安杰拉认为“神贫”是神不让灵魂受欺骗的标记：骄傲只存在于自以为拥有什么的人身上，天使和第一个人正因自以为有所拥有而堕落；谦卑只属于确信自己一无所有的贫穷者。她转述神对她说，若贫穷不是极高贵之事，神自己就不会取了它；神使爱子比任何人都更贫穷。",
+   "date_start": 1291,
+   "date_end": 1300,
+   "context": "安杰拉 1291 年入方济第三会、变卖家产济贫之后的教导；与当时方济会内部关于贫穷的争论处在同一环境，但她的论述着重于灵修而非法律意义上的财产。",
+   "work": "W_angela",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-6:E51",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Steegmann, Mary G. (trans.), The Book of Divine Consolation of the Blessed Angela of Foligno, The New Medieval Library (London: Chatto & Windus, 1909)；据 16 世纪意大利文本转译，章次与现代校勘本（Thier–Calufetti, Il Libro della beata Angela da Foligno, Grottaferrata 1985）不同。",
+     "locator": "Treatise I, ch. II 前后, pp. 34–35",
+     "quotation": "If poverty had not been a most noble thing (said God) I myself would not have assumed it.",
+     "url": "https://archive.org/details/divineconsolatio00angeuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该译本 OCR 全文读到该段；同上，未与拉丁校勘本对照。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-6:Q50",
+   "current_id": "PO00466",
+   "person": {
+    "id": "P_agnesP",
+    "name": "波希米亚的阿妮日卡",
+    "life": "1211–1282",
+    "works": "（与克拉拉往来书信，仅克拉拉四封存世）"
+   },
+   "topic": "TP_poverty",
+   "short_label": "请求修院不持产业的特权",
+   "statement": "阿妮日卡要求她在布拉格创立的克拉拉会修院享有“贫穷特权”，即不被迫持有产业，并请求放弃修院原由圣方济各医院获得的收益。格列高利九世 1238 年 4 月以《虔诚信赖》诏书准许，这是他继 1228 年准许圣达米亚诺之后对贫穷修女的最大让步。她自己的书信不存，立场只能从教宗回复她请愿的诏书得知。",
+   "date_start": 1237,
+   "date_end": 1238,
+   "context": "她与阿西西的克拉拉通信期间（克拉拉致她四封信存世）；当时教廷要求贫穷修女遵守允许持产的乌戈利诺会宪。",
+   "work": "（请愿书不存；见格列高利九世诏书 Pia credulitate tenentes, 1238）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-6:E52",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Seton, Walter W., Some New Sources for the Life of Blessed Agnes of Bohemia, British Society of Franciscan Studies 7 (Aberdeen: University Press, 1915), Introduction.",
+     "locator": "Introduction, pp. 9–11（引 Sbaralea, Bullarium Franciscanum I, 236）",
+     "quotation": "Blessed Agnes, on receiving this bull granting her request to enjoy the Privilege of Poverty and to be allowed to resign the revenues of the Hospital",
+     "url": "https://archive.org/details/somenewsourcesfo00setorich",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该书 OCR 全文读到导言相关段落；诏书原文（Bullarium Franciscanum I）未核对。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-7:Q10",
+   "current_id": "PO00481",
+   "person": {
+    "id": "P_ockham",
+    "name": "奥卡姆的威廉",
+    "life": "约1287–1347",
+    "works": "《逻辑大全》《九十日之作》《对话》"
+   },
+   "topic": "TP_christpoverty",
+   "short_label": "方济会只有使用而无所有权",
+   "statement": "在与若望二十二世的贫穷之争中，奥卡姆在《九十日之作》等书中区分自然的使用权与由人定法设立的所有权：方济会放弃一切法律意义上的所有权，只凭施主可随时收回的许可“单纯使用”生活必需品，并认为这正是基督与使徒的生活方式。他判定若望二十二世否认基督与使徒放弃所有权的说法是异端，进而认为若望顽固坚持异端，已失去教宗资格。",
+   "date_start": 1332,
+   "date_end": 1334,
+   "context": "1328 年随米迦勒·切塞纳逃离阿维尼翁，投奔巴伐利亚的路德维希；《九十日之作》1332–1334 年写成。",
+   "work": "《九十日之作》（Opus nonaginta dierum）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-7:E10",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Paul Vincent Spade, Claude Panaccio and Jenny Pelletier, \"William of Ockham\", Stanford Encyclopedia of Philosophy (substantive revision 11 Sep 2024)",
+     "locator": "§1.2; §8.1 Franciscan Poverty, Property Rights, and the Crisis in Avignon; §8.2",
+     "quotation": "The Franciscan Order can, however, renounce rights pertaining to ownership ... but only permission for the simple use of those things, which owners can revoke at any time",
+     "url": "https://plato.stanford.edu/entries/ockham/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读取 SEP 条目 §1.2、§8.1–8.2，内容与陈述相符；未直接查阅《九十日之作》原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-7:Q37",
+   "current_id": "PO00508",
+   "person": {
+    "id": "P_johnXXII",
+    "name": "约翰二十二世（若望二十二世）",
+    "life": "1244–1334",
+    "works": "教令、讲道"
+   },
+   "topic": "TP_christpoverty",
+   "short_label": "否认基督与使徒一无所有",
+   "statement": "针对 1322 年方济会佩鲁贾总会议宣称“基督与使徒无论个人或共同都没有任何财产”，若望二十二世先于 1322 年以《致教规制定者》宣布教廷放弃对方济会财产名义上的所有权，1323 年又以《在一些人中间》（Cum inter nonnullos）宣布：顽固主张基督与使徒个人与共同都一无所有的说法是异端。",
+   "date_start": 1322,
+   "date_end": 1323,
+   "context": "与方济会总会长米迦勒·切塞纳、奥卡姆等人的贫穷之争；1324 年《因有些人》回应反对意见。",
+   "work": "W_cuminter",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-7:E37",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Johann Peter Kirsch, \"Pope John XXII\", The Catholic Encyclopedia, vol. 8, New York: Robert Appleton Company, 1910",
+     "locator": "section on the Franciscan poverty dispute",
+     "quotation": "In 1322 Pope John declared this statement null and void, and in 1323 denounced as heretical the assertion that Christ and the Apostles had no possessions either individually or in common.",
+     "url": "https://www.newadvent.org/cathen/08431a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读取天主教百科全书该条目相关段落；诏书原文（Extravagantes Ioannis XXII, tit. 14）在 archive.org 所藏 Friedberg 本 OCR 中未能检索到，未核原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-8:Q39",
+   "current_id": "PO00568",
+   "person": {
+    "id": "P_clementV",
+    "name": "克雷芒五世（克莱孟五世）",
+    "life": "约1264–1314",
+    "works": "《克雷芒教令集》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "小兄弟会须守会规所载的贫穷使用",
+   "statement": "克雷芒五世在《出自乐园》中裁决方济会内部关于“贫穷使用”的争论：小兄弟会士因会规的誓愿，特别有义务遵守会规中所载的那些严格或贫穷的使用，并按会规规定的方式承担；但他认为宣称“贫穷使用是否包含在福音贫穷誓愿中”的某一方为异端，是僭妄而轻率的。",
+   "date_start": 1312,
+   "date_end": 1312,
+   "context": "维埃纳会议期间，为平息属灵派与住院派之争。",
+   "work": "Exivi de paradiso（1312）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-8:E31",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "H. Denzinger – A. Schönmetzer, Enchiridion symbolorum（archive.org 所藏 DS 本 OCR）",
+     "locator": "DS 891–899（Ad nostrum）；DS 900–904（Fidei catholicae，尤其 902）；Exivi de paradiso 摘录",
+     "quotation": "quod anima rationalis seu intellectiva non sit forma corporis humani per se et essentialiter, tamquam haereticus sit censendus",
+     "url": "https://archive.org/details/denzinger-schonmetzer-enchiridion-symbolorum-1957",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 DS 891–895 命题、DS 902 全段与 Exivi 摘录（“fratres Minores ex professione suae regulae specialiter obligantur ad arctos usus seu pauperes ...”）。Exivi 在该 OCR 中的 DS 编号显示不清，未写入 locator。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q24",
+   "current_id": "PO00624",
+   "person": {
+    "id": "P_ubertino",
+    "name": "卡萨莱的乌贝蒂诺",
+    "life": "1259–约1329",
+    "works": "《被钉十字架的耶稣生命之树》"
+   },
+   "topic": "TP_poverty",
+   "short_label": "会规与遗嘱须按字面遵守",
+   "statement": "1309–1312 年在教廷关于属灵派的辩论中，乌贝蒂诺主张小兄弟会士应按字面遵守方济的会规与遗嘱，认为历任教宗对会规的解释违背会规、导致修会败坏；多数派不肯照办，他就要求为改革派另立会院和会省。辩论促成了 1312 年的《出自乐园》。",
+   "date_start": 1309,
+   "date_end": 1312,
+   "context": "维埃纳会议前后的属灵派与修会多数派之争。",
+   "work": null,
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E16",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "The Catholic Encyclopedia. New York: Robert Appleton Company, vol. 15 (1912), s.v. “Ubertino of Casale”",
+     "locator": "全文",
+     "quotation": null,
+     "url": "https://www.newadvent.org/cathen/15116a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 New Advent 在线全文。该条作者站在守规派一方，对乌贝蒂诺评价负面，叙述事实可用，评价不取。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q25",
+   "current_id": "PO00625",
+   "person": {
+    "id": "P_ubertino",
+    "name": "卡萨莱的乌贝蒂诺",
+    "life": "1259–约1329",
+    "works": "《被钉十字架的耶稣生命之树》"
+   },
+   "topic": "TP_christpoverty",
+   "short_label": "基督与使徒有双重身份",
+   "statement": "1322 年应约翰二十二世之请就“基督与使徒是否有财产”作答，乌贝蒂诺主张应从两种身份看基督与使徒：作为个人，他们放弃了一切财产；作为教会的执事，他们为生活所需和施舍而使用财物和钱。",
+   "date_start": 1322,
+   "date_end": 1322,
+   "context": "1322 年教廷关于基督贫穷的争论，佩鲁贾总会议同年宣布基督绝对贫穷。",
+   "work": null,
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E16",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "The Catholic Encyclopedia. New York: Robert Appleton Company, vol. 15 (1912), s.v. “Ubertino of Casale”",
+     "locator": "全文",
+     "quotation": null,
+     "url": "https://www.newadvent.org/cathen/15116a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 New Advent 在线全文。该条作者站在守规派一方，对乌贝蒂诺评价负面，叙述事实可用，评价不取。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q54",
+   "current_id": "PO00654",
+   "person": {
+    "id": "P_colette",
+    "name": "科尔比的高莱特",
+    "life": "1381–1447",
+    "works": "会规"
+   },
+   "topic": "TP_poverty",
+   "short_label": "改革修院须守极端贫穷",
+   "statement": "高莱特为她改革和新建的克拉拉会修院规定极端的贫穷，修女须赤足，终身守斋并戒肉；这些要求写入她的会宪，1434 年获方济会总会长批准，后经尼古拉五世等教宗认可。",
+   "date_start": 1406,
+   "date_end": 1447,
+   "context": "克拉拉会改革；会宪 1434 年批准。",
+   "work": "W_colConst",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E33",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "The Catholic Encyclopedia. New York: Robert Appleton Company, vol. 4 (1908), s.v. “Colette, Saint”",
+     "locator": "全文",
+     "quotation": null,
+     "url": "https://www.newadvent.org/cathen/04099b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 New Advent 在线全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q60",
+   "current_id": "PO00660",
+   "person": {
+    "id": "P_fitzralph",
+    "name": "理查德·菲茨拉尔夫",
+    "life": "约 1300–1360",
+    "works": "《论救主的贫穷》《为堂区神父辩》《亚美尼亚人问题汇编》、讲道日记"
+   },
+   "topic": "TP_christpoverty",
+   "short_label": "基督贫穷但不乞讨",
+   "statement": "菲茨拉尔夫在《论救主的贫穷》第八卷中主张基督做过木匠、靠劳动为生，虽然贫穷却不贫乏，也不乞讨；贫穷可以是体面的，赤贫乞讨则是可耻的。他否认任何人能放弃原初的、自然的统治权，以此反对方济会说基督是一无所有的乞丐。",
+   "date_start": 1356,
+   "date_end": 1356,
+   "context": "同上；方济会士伍德福德专门撰文反驳。",
+   "work": "W_depauperie",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E36",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Michael W. Dunne, “Richard FitzRalph”, The Stanford Encyclopedia of Philosophy, ed. Edward N. Zalta & Uri Nodelman（2013 年初版，2024 年修订）",
+     "locator": "§6.4; §7; §8",
+     "quotation": "In his dialogue De pauperie Salvatoris (1356), FitzRalph argued that grace alone entitled a person to lordship over temporal things.",
+     "url": "https://plato.stanford.edu/entries/fitzralph/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 该条第 6–8 节全文；其中《亚美尼亚人问题汇编》XVI.12 的引语为该条转引。"
+    }
+   ]
+  }
+ ],
+ "strands": [
+  {
+   "src_ref": "strand-C1:S34",
+   "current_id": "ST00199",
+   "source": {
+    "id": "P_francis",
+    "name": "阿西西的方济各",
+    "life": "约1181–1226",
+    "works": "《太阳颂》、会规、遗嘱"
+   },
+   "target": {
+    "id": "P_clare",
+    "name": "阿西西的克拉拉（亚西西的加辣）",
+    "life": "1194–1253",
+    "works": "会规"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "克拉拉在会规第6章抄入方济各给她们的《生活方式》与临终“遗愿”，后者劝修女们永远持守基督与圣母的贫穷生活，克拉拉据此把严格贫穷写入自己的会规。",
+   "date_start": 1253,
+   "date_end": 1253,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C1:E32",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Paschal Robinson (trans.), The Writings of Saint Francis of Assisi (Philadelphia: Dolphin Press, 1906)",
+     "locator": "“Fragments preserved in the Rule of St Clare”（据《克拉拉会规》第6章）",
+     "quotation": "I, little brother Francis, wish to follow the life and poverty of Jesus Christ our Most High Lord and of His Most Holy Mother ... And I beseech you all, my ladies, and counsel you, to live always in this most holy life and poverty.",
+     "url": "https://neonvagabond.xyz/mirrors/sacred-texts/chr/wosf/wosf08.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 sacred-texts 镜像页读到 Robinson 译文及其说明（两段均保存在《克拉拉会规》第6章）。拉丁原文未核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C1:S55",
+   "current_id": "ST00220",
+   "source": {
+    "id": "P_francis",
+    "name": "阿西西的方济各",
+    "life": "约1181–1226",
+    "works": "《太阳颂》、会规、遗嘱"
+   },
+   "target": {
+    "id": "P_olivi",
+    "name": "皮埃尔·让·奥利维",
+    "life": "1248–1298",
+    "works": "《启示录注》"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "发展",
+   "transmission_type": "direct",
+   "description": "奥利维在《会规注》等著作中以方济各会规所立的贫穷誓愿为依据，主张誓愿不仅放弃所有权，也要求实际使用上的“贫穷使用”，并对其约束方式作了“不确定地”包含的限定。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "重新诠释",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C1:E50",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "David Flood (ed.), Peter Olivi’s Rule Commentary (Wiesbaden: F. Steiner, 1972)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://openlibrary.org/search?q=Peter+Olivi%27s+rule+commentary",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 Open Library 确认此校勘本存在；未读原文。"
+    },
+    {
+     "evidence_src_ref": "strand-C1:E51",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "“Peter John Olivi”, Stanford Encyclopedia of Philosophy (online)",
+     "locator": "论贫穷使用一节",
+     "quotation": "Olivi insisted on these strict standards but claimed that they are part of the vow only indeterminately.",
+     "url": "https://plato.stanford.edu/entries/olivi/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 条目此段。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C2:S9",
+   "current_id": "ST00232",
+   "source": {
+    "id": "P_clare",
+    "name": "阿西西的克拉拉（亚西西的加辣）",
+    "life": "1194–1253",
+    "works": "会规"
+   },
+   "target": {
+    "id": "P_agnesP",
+    "name": "波希米亚的阿妮日卡",
+    "life": "1211–1282",
+    "works": "（与克拉拉往来书信，仅克拉拉四封存世）"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "克拉拉在致阿妮日卡的四封信（1234、1235–1238、1238、1253）中称赞她舍弃王室婚姻、效法“至圣的贫穷”，支持她为布拉格修院争取不持产业的“贫穷特权”（1238 年格列高利九世颁授）。阿妮日卡接受并坚持这一贫穷理想。",
+   "date_start": 1234,
+   "date_end": 1253,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C2:E11",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Clare of Assisi, Second Letter to Agnes of Prague (1235–38), trans. Joan Mueller, in Clare's Letters to Agnes: Texts and Sources (St. Bonaventure, NY: Franciscan Institute, 2001), 53–71; online at Epistolae (Columbia University)",
+     "locator": "Second Letter, §7",
+     "quotation": "been made an imitator of the holiest poverty",
+     "url": "https://epistolae.ctl.columbia.edu/letter/563.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 Epistolae 读到第二封信英译本中的这句，并在该站核对四封信的年代（1234、1235–38、1238、1253）；未对照拉丁原文。"
+    },
+    {
+     "evidence_src_ref": "strand-C2:E12",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Joan Mueller, \"The Privilege of Poverty: Clare of Assisi, Agnes of Prague, and the Struggle for a Franciscan Rule for Women\"（Project MUSE 著录）",
+     "locator": "",
+     "quotation": "",
+     "url": "https://muse.jhu.edu/article/228085/pdf",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "检索结果显示 1238 年 4 月 15 日格列高利九世颁 Pia credulitate tenentes 授予阿妮日卡修院贫穷特权；全文未读。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C2:S10",
+   "current_id": "ST00233",
+   "source": {
+    "id": "P_francis",
+    "name": "阿西西的方济各",
+    "life": "约1181–1226",
+    "works": "《太阳颂》、会规、遗嘱"
+   },
+   "target": {
+    "id": "P_angela",
+    "name": "福利尼奥的安杰拉（安琪拉）",
+    "life": "约1248–1309",
+    "works": "《安杰拉之书》"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "继承",
+   "transmission_type": "indirect",
+   "description": "安杰拉在家人亡故后变卖产业、过补赎生活，约 1291 年加入方济第三会；据传她的皈依与一次见到方济各的神视有关。她对方济各清贫理想的接受是经由方济会团体与方济各崇拜，不是亲炙（方济各卒于 1226 年）。",
+   "date_start": 1291,
+   "date_end": null,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C2:E13",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "研究专著",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Bernard McGinn, The Flowering of Mysticism (New York: Crossroad, 1998), p. 143；另 Wikipedia \"Angela of Foligno\" 引 Catholic Encyclopedia (1907) 关于 1291 年入第三会",
+     "locator": "p. 143",
+     "quotation": "",
+     "url": "https://en.wikipedia.org/wiki/Angela_of_Foligno",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只经维基百科转引（舍弃产业、过补赎生活；约 1291 年入方济第三会；见方济各神视之说出自通俗圣人传），未读 McGinn 原书，也未读安杰拉《之书》原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S19",
+   "current_id": "ST00273",
+   "source": {
+    "id": "P_olivi",
+    "name": "皮埃尔·让·奥利维",
+    "life": "1248–1298",
+    "works": "《启示录注》"
+   },
+   "target": {
+    "id": "P_ubertino",
+    "name": "卡萨莱的乌贝蒂诺",
+    "life": "1259–约1329",
+    "works": "《被钉十字架的耶稣生命之树》"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "乌贝蒂诺 1287 年在佛罗伦萨为奥利维的门徒，后成为托斯卡纳属灵派领袖，写过为奥利维辩护的《致使徒圣座》与论贫穷的著作；1325 年因为奥利维受谴责的观点辩护被控异端。",
+   "date_start": 1287,
+   "date_end": 1325,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E15",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "G. Golubovich, \"Ubertino of Casale\", The Catholic Encyclopedia, vol. 15 (New York: Robert Appleton, 1912)",
+     "locator": "",
+     "quotation": "in 1287, at Florence, was the companion and disciple of Brother Pierre-Jean Olivi … till he had obtained from John XXII (1 Oct., 1317) permission to leave the order and to enter the Benedictine Abbey of Gembloux",
+     "url": "https://www.newadvent.org/cathen/15116a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句，并读到他写过为奥利维辩护的《Sanctitati Apostolicae》、1322 年应约翰二十二世之请陈述贫穷问题、1325 年被控为其师奥利维受谴责的观点辩护（后一句见维基条，转述同一来源）。"
+    },
+    {
+     "evidence_src_ref": "strand-D1:E16",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Juhana Toivanen & Robert Pasnau, \"Peter John Olivi\", Stanford Encyclopedia of Philosophy (rev. 7 Nov 2025)",
+     "locator": "§1",
+     "quotation": "Olivi’s understanding of the Franciscan vow and poverty became influential among the Spirituals",
+     "url": "https://plato.stanford.edu/entries/olivi/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句；属背景证据。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S21",
+   "current_id": "ST00275",
+   "source": {
+    "id": "P_johnXXII",
+    "name": "约翰二十二世（若望二十二世）",
+    "life": "1244–1334",
+    "works": "教令、讲道"
+   },
+   "target": {
+    "id": "P_michaelC",
+    "name": "切塞纳的米迦勒",
+    "life": "约1270–1342",
+    "works": "申诉书"
+   },
+   "topic": "TP_christpoverty",
+   "topic_name": "基督与使徒的贫穷",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "约翰二十二世以一系列诏书否认基督与使徒一无所有、否认使用与所有之分；方济会总会长米迦勒 1328 年在阿维尼翁与教宗正面冲突，出逃后向公会议上诉，坚持方济会的贫穷学说。",
+   "date_start": 1327,
+   "date_end": 1328,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E18",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Paul Vincent Spade, Claude Panaccio & Jenny Pelletier, \"William of Ockham\", Stanford Encyclopedia of Philosophy (rev. 11 Sep 2024)",
+     "locator": "§1.2–1.3；§8.1–8.2",
+     "quotation": "Ockham’s first political work, the Work of Ninety Days, is a scathing line-by-line dissection of John’s Quia vir reprobus … Pope John was not just teaching heresy, but was a heretic himself and had, therefore, effectively abdicated his papacy.",
+     "url": "https://plato.stanford.edu/entries/ockham/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句；同条记 1327 年米迦勒为贫穷之争到阿维尼翁、1328 年与教宗冲突、委托奥卡姆研究诏书、5 月 26 日夜同逃、受路德维希庇护、约 1329 年回慕尼黑，及著作年代（《九十日之作》1332–34，《致小兄弟会书》1334）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S22",
+   "current_id": "ST00276",
+   "source": {
+    "id": "P_johnXXII",
+    "name": "约翰二十二世（若望二十二世）",
+    "life": "1244–1334",
+    "works": "教令、讲道"
+   },
+   "target": {
+    "id": "P_ockham",
+    "name": "奥卡姆的威廉",
+    "life": "约1287–1347",
+    "works": "《逻辑大全》《九十日之作》《对话》"
+   },
+   "topic": "TP_christpoverty",
+   "topic_name": "基督与使徒的贫穷",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "奥卡姆《九十日之作》逐句驳斥约翰二十二世诏书《因有罪之人》，坚持方济会对使用与所有的区分，并由此展开财产与权利的分析。",
+   "date_start": 1332,
+   "date_end": 1334,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E18",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Paul Vincent Spade, Claude Panaccio & Jenny Pelletier, \"William of Ockham\", Stanford Encyclopedia of Philosophy (rev. 11 Sep 2024)",
+     "locator": "§1.2–1.3；§8.1–8.2",
+     "quotation": "Ockham’s first political work, the Work of Ninety Days, is a scathing line-by-line dissection of John’s Quia vir reprobus … Pope John was not just teaching heresy, but was a heretic himself and had, therefore, effectively abdicated his papacy.",
+     "url": "https://plato.stanford.edu/entries/ockham/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句；同条记 1327 年米迦勒为贫穷之争到阿维尼翁、1328 年与教宗冲突、委托奥卡姆研究诏书、5 月 26 日夜同逃、受路德维希庇护、约 1329 年回慕尼黑，及著作年代（《九十日之作》1332–34，《致小兄弟会书》1334）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S11",
+   "current_id": "ST00313",
+   "source": {
+    "id": "P_clare",
+    "name": "阿西西的克拉拉（亚西西的加辣）",
+    "life": "1194–1253",
+    "works": "会规"
+   },
+   "target": {
+    "id": "P_colette",
+    "name": "科尔比的高莱特",
+    "life": "1381–1447",
+    "works": "会规"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "高莱特以恢复克拉拉会规原初的严格为改革目标，在她改革的修院中要求极端贫穷、赤足与长年守斋，把克拉拉坚持的绝对贫穷重新确立为修院生活的核心。",
+   "date_start": 1406,
+   "date_end": 1447,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E11",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Catholic Encyclopedia (1908), “St. Colette”.",
+     "locator": "",
+     "quotation": "For the convents reformed by her she prescribed extreme poverty, to go barefooted, and the observance of perpetual fast and abstinence.",
+     "url": "https://www.newadvent.org/cathen/04099b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在检索摘要中读到此句，以及“高莱特派除严格的克拉拉会规外另守1434年由方济会总会长卡萨莱的威廉批准的会宪”。1908年工具书，非一手研究。"
+    },
+    {
+     "evidence_src_ref": "strand-D2:E12",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Encyclopaedia Britannica, “St. Colette”.",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.britannica.com/biography/Saint-Colette",
+     "verification_status": "AI辅助核对",
+     "verification_note": "检索摘要称她受异象指示要使克拉拉会恢复“圣克拉拉会规原初的严格”。未读全文。"
+    }
+   ]
+  }
+ ],
+ "candidate_people": [
+  {
+   "id": "P_francis",
+   "name": "阿西西的方济各",
+   "life": "约1181–1226",
+   "works": "《太阳颂》、会规、遗嘱",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_clare",
+   "name": "阿西西的克拉拉（亚西西的加辣）",
+   "life": "1194–1253",
+   "works": "会规",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_bonaventure",
+   "name": "波纳文图拉（文德）",
+   "life": "1221–1274",
+   "works": "《心向上帝的旅程》《方济各大传》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_olivi",
+   "name": "皮埃尔·让·奥利维",
+   "life": "1248–1298",
+   "works": "《启示录注》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_ubertino",
+   "name": "卡萨莱的乌贝蒂诺",
+   "life": "1259–约1329",
+   "works": "《被钉十字架的耶稣生命之树》",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_angelo",
+   "name": "克拉雷诺的安杰洛",
+   "life": "约1255–1337",
+   "works": "《七苦难编年史》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_michaelC",
+   "name": "切塞纳的米迦勒",
+   "life": "约1270–1342",
+   "works": "申诉书",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_ockham",
+   "name": "奥卡姆的威廉",
+   "life": "约1287–1347",
+   "works": "《逻辑大全》《九十日之作》《对话》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_johnXXII",
+   "name": "约翰二十二世（若望二十二世）",
+   "life": "1244–1334",
+   "works": "教令、讲道",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_aquinas",
+   "name": "托马斯·阿奎那（多玛斯·阿奎那）",
+   "life": "1225–1274",
+   "works": "《神学大全》《驳异教大全》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_williamSA",
+   "name": "圣阿穆尔的纪尧姆",
+   "life": "约1200–1272",
+   "works": "《论末世之危》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_pecham",
+   "name": "约翰·佩卡姆",
+   "life": "约 1230–1292",
+   "works": "《神父的无知》（1281）、书信登记簿、《光学通论》、神学问题集",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_marsilius",
+   "name": "帕多瓦的马西利奥",
+   "life": "约1275–1342",
+   "works": "《和平保卫者》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_wyclif",
+   "name": "约翰·威克里夫",
+   "life": "约1328–1384",
+   "works": "《论世俗统治》《论教会》《论圣餐》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_fitzralph",
+   "name": "理查德·菲茨拉尔夫",
+   "life": "约 1300–1360",
+   "works": "《论救主的贫穷》《为堂区神父辩》《亚美尼亚人问题汇编》、讲道日记",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_valdes",
+   "name": "瓦勒度",
+   "life": "约1140–约1205",
+   "works": "信仰告白",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_bernardino",
+   "name": "锡耶纳的贝尔纳迪诺（伯尔纳定）",
+   "life": "1380–1444",
+   "works": "讲道集",
+   "in_db": true,
+   "positions_here": 0
+  }
+ ]
+}

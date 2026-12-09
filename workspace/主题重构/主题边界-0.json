@@ -1,0 +1,16 @@
+{
+ "说明": "种子：Hirobumichen 12-09 审查指出奥古斯丁早年‘信仰之始出于人’归自由意志，后期对应立场归恩典，筛一个主题看不到转变。正式的主题边界由 主题边界-N.json 覆盖。",
+ "topics": {},
+ "positions": {
+  "PO00001": {
+   "also_topics": [
+    "TP_grace"
+   ]
+  },
+  "PO00002": {
+   "also_topics": [
+    "TP_freewill"
+   ]
+  }
+ }
+}

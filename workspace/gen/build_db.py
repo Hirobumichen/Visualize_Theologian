@@ -53,12 +53,12 @@ CREATE VIEW v_reading AS SELECT r.year, p.name AS reader, r.mode, w.title, COALE
 CREATE TABLE place(name TEXT PRIMARY KEY, lat REAL, lon REAL, level TEXT);
 CREATE TABLE person_event(person TEXT REFERENCES person(id), event TEXT REFERENCES event(id), role TEXT);
 CREATE TABLE topic_domain(domain_id TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT);
-CREATE TABLE topic(topic_id TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT, name_original TEXT, domain_id TEXT REFERENCES topic_domain(domain_id), aliases TEXT, description TEXT, scope_note TEXT);
+CREATE TABLE topic(topic_id TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT, name_original TEXT, domain_id TEXT REFERENCES topic_domain(domain_id), aliases TEXT, description TEXT, scope_note TEXT, core_question TEXT, facets TEXT, boundary_note TEXT);
 CREATE TABLE topic_relation(rel_id TEXT PRIMARY KEY, topic_a TEXT REFERENCES topic(topic_id), topic_b TEXT REFERENCES topic(topic_id), rel_type TEXT, evidence_id TEXT, status TEXT);
-CREATE TABLE position(position_id TEXT PRIMARY KEY, person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), short_label TEXT, statement TEXT, date_start INT, date_end INT, date_precision TEXT, context_note TEXT, work_id TEXT REFERENCES work(id), work_title TEXT, package TEXT);
-CREATE TABLE idea_strand(strand_id TEXT PRIMARY KEY, source_person_id TEXT REFERENCES person(id), target_person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), relation_type TEXT, transmission_type TEXT, description TEXT, date_start INT, date_end INT, date_precision TEXT, source_position_id TEXT REFERENCES position(position_id), target_position_id TEXT REFERENCES position(position_id), interpretation_tags TEXT, legacy_link_id TEXT, package TEXT, position_link_basis TEXT);
+CREATE TABLE position(position_id TEXT PRIMARY KEY, person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), short_label TEXT, statement TEXT, date_start INT, date_end INT, date_precision TEXT, context_note TEXT, work_id TEXT REFERENCES work(id), work_title TEXT, package TEXT, facet TEXT, also_topics TEXT, src_ref TEXT);
+CREATE TABLE idea_strand(strand_id TEXT PRIMARY KEY, source_person_id TEXT REFERENCES person(id), target_person_id TEXT REFERENCES person(id), topic_id TEXT REFERENCES topic(topic_id), relation_type TEXT, transmission_type TEXT, description TEXT, date_start INT, date_end INT, date_precision TEXT, source_position_id TEXT REFERENCES position(position_id), target_position_id TEXT REFERENCES position(position_id), interpretation_tags TEXT, legacy_link_id TEXT, package TEXT, position_link_basis TEXT, evidence_strength TEXT, src_ref TEXT);
 CREATE TABLE strand_reading(strand_id TEXT REFERENCES idea_strand(strand_id), reader TEXT REFERENCES person(id), work_id TEXT REFERENCES work(id), year INT, mode TEXT, note TEXT, source TEXT, reliability TEXT);
-CREATE TABLE evidence(evidence_id TEXT PRIMARY KEY, source_type TEXT, work_id TEXT REFERENCES work(id), bibliographic_reference TEXT, locator TEXT, quotation TEXT, translation TEXT, url TEXT, verification_status TEXT, verification_note TEXT, checked_date TEXT, package TEXT);
+CREATE TABLE evidence(evidence_id TEXT PRIMARY KEY, source_type TEXT, work_id TEXT REFERENCES work(id), bibliographic_reference TEXT, locator TEXT, quotation TEXT, translation TEXT, url TEXT, verification_status TEXT, verification_note TEXT, checked_date TEXT, package TEXT, source_tier TEXT, src_ref TEXT);
 CREATE TABLE evidence_link(evidence_id TEXT REFERENCES evidence(evidence_id), target_type TEXT, target_id TEXT, purpose TEXT, evidence_nature TEXT, interpretation_status TEXT);
 CREATE TABLE legacy_idea_link(legacy_id TEXT PRIMARY KEY, era TEXT, source TEXT, target TEXT, relation TEXT, topic_text TEXT, note TEXT, reliability TEXT, data_version TEXT, status TEXT, status_note TEXT, strand_ids TEXT, idea_link_keep TEXT, merged_into TEXT, package TEXT, moved_to TEXT);
 CREATE VIEW v_event_chain AS
@@ -117,14 +117,14 @@ def main():
     if os.path.exists(D+'data/TP.json'):
         TP=json.load(open(D+'data/TP.json'))
         def ins(tb,rows,cols):
-            for r in rows: db.execute(f'INSERT INTO {tb} VALUES({",".join("?"*len(cols))})',[r.get(c) for c in cols])
+            for r in rows: db.execute(f'INSERT INTO {tb} VALUES({",".join("?"*len(cols))})',['｜'.join(r[c]) if isinstance(r.get(c),list) else r.get(c) for c in cols])
         ins('topic_domain',TP['domains'],['domain_id','name_zh','name_en'])
-        ins('topic',TP['topics'],['topic_id','name_zh','name_en','name_original','domain_id','aliases','description','scope_note'])
+        ins('topic',TP['topics'],['topic_id','name_zh','name_en','name_original','domain_id','aliases','description','scope_note','core_question','facets','boundary_note'])
         ins('topic_relation',TP['topic_relations'],['rel_id','topic_a','topic_b','rel_type','evidence_id','status'])
-        ins('position',TP['positions'],['position_id','person_id','topic_id','short_label','statement','date_start','date_end','date_precision','context_note','work_id','work_title','package'])
-        ins('idea_strand',TP['strands'],['strand_id','source_person_id','target_person_id','topic_id','relation_type','transmission_type','description','date_start','date_end','date_precision','source_position_id','target_position_id','interpretation_tags','legacy_link_id','package','position_link_basis'])
+        ins('position',TP['positions'],['position_id','person_id','topic_id','short_label','statement','date_start','date_end','date_precision','context_note','work_id','work_title','package','facet','also_topics','src_ref'])
+        ins('idea_strand',TP['strands'],['strand_id','source_person_id','target_person_id','topic_id','relation_type','transmission_type','description','date_start','date_end','date_precision','source_position_id','target_position_id','interpretation_tags','legacy_link_id','package','position_link_basis','evidence_strength','src_ref'])
         ins('strand_reading',TP.get('strand_readings',[]),['strand_id','reader','work_id','year','mode','note','source','reliability'])
-        ins('evidence',TP['evidence'],['evidence_id','source_type','work_id','bibliographic_reference','locator','quotation','translation','url','verification_status','verification_note','checked_date','package'])
+        ins('evidence',TP['evidence'],['evidence_id','source_type','work_id','bibliographic_reference','locator','quotation','translation','url','verification_status','verification_note','checked_date','package','source_tier','src_ref'])
         ins('evidence_link',TP['evidence_links'],['evidence_id','target_type','target_id','purpose','evidence_nature','interpretation_status'])
         for l in TP['legacy']:
             k=l.get('idea_link_keep')

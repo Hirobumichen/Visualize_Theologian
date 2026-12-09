@@ -1,0 +1,562 @@
+[
+ {
+  "n": 1,
+  "evidence_id": "EV01013",
+  "verdict": "部分支持",
+  "how": "读 rmblf.be 2011-10-31 会议日程页：确有 Joni De Mol 报告《‘Closer to God than I ever heard of’. How Johannes Tauler’s Sermons Shaped the Thought of Alijt Bake》（Universiteit Leiden）。页面只有题目，没有正文。",
+  "note": "报告题目支持“陶勒讲道塑造巴克思想”；detail 中根特加利利修院对开本抄本、“院长修女阿莱特”手抄等细节在所引页面里找不到。bib 中的副题与原题略有出入（原题前有引语句）。"
+ },
+ {
+  "n": 2,
+  "evidence_id": "EV00740",
+  "verdict": "支持",
+  "how": "读 archive.org patrologiaecursu125mign 全文 OCR：兴克马尔《论一而非三重神性》（PL 125 约第 498 栏附近，在 473–618 范围内）有“utrum melius sit blasphemare cum Gothescalco et Ratramno, dicendo Te trina deitas in hymno cujus auctorem nesciunt”，与 quotation 一致；上下文论神性为一、不可称三。",
+  "note": ""
+ },
+ {
+  "n": 3,
+  "evidence_id": "EV00907",
+  "verdict": "支持",
+  "how": "读 runeberg.org/chsweden/0159.html（Wordsworth 1911 p.137 OCR）：quotation 各句逐字在页内，并有第十一条警告女性借频繁告解与告解神父长谈的文字。",
+  "note": "detail 中“提出审查神视的六问”在此页找不到，属所引出处之外的补充。"
+ },
+ {
+  "n": 4,
+  "evidence_id": "EV00611",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Guillaumont, Les 'Képhalaia gnostica' d'Évagre le Pontique et l'histoire de l'origénisme…, Paris: Seuil 1962, Patristica Sorbonensia 5。所给 URL 只是 K10plus 检索入口，没有可读全文。",
+  "note": "locator 与 quotation 均为空。书名与主题相合，但无法看到书中是否有 detail 所说的论述。"
+ },
+ {
+  "n": 5,
+  "evidence_id": "EV00866",
+  "verdict": "支持",
+  "how": "读 deutsche-biographie.de/sfz53069.html NDB 条：quotation 在页内；同条还说格尔霍赫的 Verherrlichungslehre 有 monophysitischer Konsequenzen 之虞，与 detail 相符。",
+  "note": ""
+ },
+ {
+  "n": 6,
+  "evidence_id": "EV00751",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Hoffmann & Pokorny, Das Dekret des Bischofs Burchard von Worms: Textstufen, frühe Verbreitung, Vorlagen, München: MGH 1991（MGH Hilfsmittel 12）。没有 URL，网上找不到可读全文。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 7,
+  "evidence_id": "EV00947",
+  "verdict": "支持",
+  "how": "读 encyclopedia.com Blastares 条（NCE）：1335 年完成 Syntagma，按希腊字母排列，收入自注及前人注释，especially Zonaras and the illustrious Theodore balsamon，quotation 逐字在页内。",
+  "note": ""
+ },
+ {
+  "n": 8,
+  "evidence_id": "EV00640",
+  "verdict": "部分支持",
+  "how": "读 newadvent.org/fathers/14082.htm（De baptismo 第 2 卷）：quotation 在第 2 卷第 1 章第 1 节。",
+  "note": "该处讲的是多纳图派援引居普良，不是多纳图本人；detail 提到的已佚《驳多纳图书信》（订正录 1.21）不在所引页面。作为多纳图派→奥古斯丁的论争证据成立，作为多纳图本人的证据较弱。"
+ },
+ {
+  "n": 9,
+  "evidence_id": "EV00955",
+  "verdict": "部分支持",
+  "how": "所引 medieval.bodleian.ox.ac.uk/catalog/work_3657 直接请求被机器人验证（Anubis）挡住，WebFetch 返回 503；经网页检索读到同一目录的人名条 person_89016014 摘要：列有“Antirrhetici duodecim contra Gregoram”与“Antirrhetici tres ad Joannem VI Cantacuzenum”两种作品及抄本。",
+  "note": "能支持“菲洛特奥斯写过多卷驳格里高拉斯之作、卷数有 12 与 15 两种算法”。“应约翰六世之请、分批发表”“圣徒传与礼仪作品意在阻止格里高拉斯影响礼仪”在可读摘要中没有。work_3657 本身未能直接打开。"
+ },
+ {
+  "n": 10,
+  "evidence_id": "EV00841",
+  "verdict": "支持",
+  "how": "读 encyclopedia.com Thierry of Chartres 条（NCE）：Häring 辨认三种《论三位一体》注释，各有重叠与不同，quotation 逐字在页内。",
+  "note": ""
+ },
+ {
+  "n": 11,
+  "evidence_id": "EV00929",
+  "verdict": "支持",
+  "how": "读所引 PDF（Tsvetana Cholova, “Bulgarian Scholars and Clerics in the European Politics…”, Codrul Cosminului）：文中说 Theodosius of Tarnovo 等是西奈的格列高利在帕罗里亚静修院的 direct students；另节说特奥多西在特尔诺沃附近基利法雷沃修院建立文学学校，成为传播静修主义的中心。",
+  "note": "bib 没写作者与篇名，可补为 Tsvetana Cholova。Wikipedia 部分未另核。"
+ },
+ {
+  "n": 12,
+  "evidence_id": "EV00805",
+  "verdict": "支持",
+  "how": "读 archive.org gri_33125006186817（MGH SS 26）全文 OCR：《拉昂佚名编年史》叙第三次拉特兰会议一段有 quotation 原句（Waldesium amplexatus est papa, approbans votum … nisi rogantibus sacerdotibus），后文说他们不久即不服从。",
+  "note": ""
+ },
+ {
+  "n": 13,
+  "evidence_id": "EV00705",
+  "verdict": "部分支持",
+  "how": "读 newadvent.org/fathers/3202210.htm（Ep. 210）：quotation 在第 5 节（父与子“在思想上为二、在位格上为一”，是与埃利安论辩时所说）；第 3 节称撒伯里乌派背弃“伟大的格列高利的传统”。",
+  "note": "detail 前半“祖母玛克里娜把格列高利的话传给他”在 Ep. 210 里找不到（本信只说他由祖母在此地抚养长大）；这一说法见于巴西尔别的书信（如 Ep. 204、223），locator 不涵盖。"
+ },
+ {
+  "n": 14,
+  "evidence_id": "EV00994",
+  "verdict": "部分支持",
+  "how": "cambridge.org 上 Spinka 1943 文章只能读到摘录：说赫尔契茨基在激进圣经主义上 went far beyond 胡斯，坚持 separation of church and state，并有和平主义倾向。正文需订阅，未读。",
+  "note": "摘录支持“比胡斯走得更远、政教分离”；“接受胡斯与威克里夫对教会财富与世俗权力的批判”与“刑罚与战争”的具体论述在摘录里没有。"
+ },
+ {
+  "n": 15,
+  "evidence_id": "EV00770",
+  "verdict": "部分支持",
+  "how": "所引 CEU 页 403；经 OpenAlex 找到原文开放版 journals.openedition.org/res/701（RES 86/3, 2015, pp. 247–266）读取：文中说萨扎瓦修院由普罗科普在奥尔德里赫在位末年（1012–1034）创建，修士用斯拉夫书写并举行斯拉夫语礼仪，1096 年奉布热季斯拉夫二世之命全部被逐；修院与克罗地亚、保加利亚、基辅罗斯来往密切。",
+  "note": "文章讨论的“延续还是复兴”是指 1096 年以后到查理四世时代，斯拉夫礼仪在波希米亚是否有残存；不是 detail 所说“萨扎瓦礼仪是从摩拉维亚延续下来还是经克罗地亚或保加利亚重新传入”。这一句对文章论题的概括有偏差。读取经网页抓取工具摘要，未逐段核对原文。"
+ },
+ {
+  "n": 16,
+  "evidence_id": "EV00829",
+  "verdict": "无法核对",
+  "how": "Open Library 确认书目存在：David Flood, Peter Olivi's Rule Commentary, Wiesbaden: F. Steiner 1972。所给 URL 是 Open Library 检索页，无全文。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 17,
+  "evidence_id": "EV00707",
+  "verdict": "无法核对",
+  "how": "K10plus 确认 Gribomont, “Eustathe le Philosophe et les voyages du jeune Basile de Césarée” (1959) 存在；RHE 1959 文章网上没有可读全文。另读 newadvent.org/fathers/3202223.htm（巴西尔书信 223）作对照：信中确有在亚历山大、埃及、巴勒斯坦、叙利亚见苦修者，回乡后见人仿效、以粗衣、腰带、生皮鞋为谦卑标志而热心加入并为其辩护的自述。",
+  "note": "detail 的叙事其实出自巴西尔书信 223，与所引 Gribomont 文章不是同一出处；所引文章本身未读到。书信 223 里没有点名欧斯塔修斯为这群人之首，这一认定属于研究者的解读。"
+ },
+ {
+  "n": 18,
+  "evidence_id": "EV00924",
+  "verdict": "部分支持",
+  "how": "britannica.com 页面直接请求返回 403；改用限定 britannica.com 的网页检索读到该条及相关条目摘要：方济各在异象中命高莱特把克拉拉会恢复到克拉拉原初会规的严格，1406 年起改革，生前在 17 座修院恢复原初遵守、重申严格贫穷；高莱特派以祈祷、补赎、严格禁闭和严酷禁食著称。",
+  "note": "“恢复原规严格、绝对贫穷”成立；“赤足”在 Britannica 摘要中没有出现；原页正文未能直接读到，只能读到检索摘要。"
+ },
+ {
+  "n": 19,
+  "evidence_id": "EV01017",
+  "verdict": "支持",
+  "how": "读 nonresistance.org NOF_part1_chap4.html（Molnár 导言）：记二人在沃德尼亚尼池堤上讨论圣餐，主教交给他拉丁著作；quotation 逐字在页内（注 97–98），并说此答复标志与塔博尔派决裂。",
+  "note": ""
+ },
+ {
+  "n": 20,
+  "evidence_id": "EV00840",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：The Commentaries on Boethius by Gilbert of Poitiers, ed. N. M. Häring, Toronto: PIMS 1966（Studies and Texts 13）。没有 URL，网上找不到可读全文。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 21,
+  "evidence_id": "EV00699",
+  "verdict": "部分支持",
+  "how": "读 archive.org monumentagerman07hann（MGH SRM 7，Levison 1920）全文 OCR：《热尔曼努斯传》第 12 章（p. 259）说不列颠派使者告知高卢主教佩拉纠派邪说盛行，高卢会议推选热尔曼努斯与卢普斯前往；第 13–18 章叙第一次不列颠之行，章目有“佩拉纠邪说再起而被根除”。Levison 注引普罗斯珀《编年史》429 年条：阿格里科拉散布佩拉纠派学说，教宗切莱斯廷一世应帕拉狄乌斯之请派热尔曼努斯赴不列颠。",
+  "note": "所引传记说是高卢主教会议差派，不是教宗委派；“受教宗委派”出自普罗斯珀，Levison 注已指出两说不同。其余（针对阿格里科拉等不列颠佩拉纠派、热尔曼努斯无著作存世）与文本相合。"
+ },
+ {
+  "n": 22,
+  "evidence_id": "EV00763",
+  "verdict": "支持",
+  "how": "读 archive.org venerabilisbaeda01bede（Plummer 卷 1）全文 OCR：续编年代记 735 年条有 quotation 原句（Ecgberctus episcopus, accepto ab apostolica sede pallio, primus post Paulinum in archiepiscopatum confirmatus est）；同卷《致埃格伯特书》有格列高利定十二主教、约克主教领披肩为都主教的计划。",
+  "note": ""
+ },
+ {
+  "n": 23,
+  "evidence_id": "EV00963",
+  "verdict": "支持",
+  "how": "读 archive.org werkekritischege0010_pt02luth（WA 10.2）全文 OCR：《韦塞尔书信集序》（1522）第 317 页说自己与 monstris istis indulgentiarum et pontificiarum legum et falso nominatae theologiae 作战时 ut me solum esse putarem，随后有 quotation 原句（Hic si mihi antea fuisset lectus… conspirat in unum）。",
+  "note": ""
+ },
+ {
+  "n": 24,
+  "evidence_id": "EV00868",
+  "verdict": "部分支持",
+  "how": "所引 URL 是 Studies in Church History 52 (2016) pp. 87–101 Jan Vandeburie 文章摘要页，摘要说托马的轶事意在提升维特里对格列高利九世的影响和玛丽·德瓦尼的名声。Supplementum 原文与 Mulder-Bakker 英译本未读到。",
+  "note": "摘要能支持“托马续写玛丽传、推崇维特里”；“少年时听过维特里讲道”及维护列日虔修女性的论述不在可读材料中。bib 未写该文作者与篇名。"
+ },
+ {
+  "n": 25,
+  "evidence_id": "EV00771",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Dimitri Obolensky, Six Byzantine Portraits, Oxford: Clarendon Press 1988。archive.org 检索不到此书，没有可读全文。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 26,
+  "evidence_id": "EV00898",
+  "verdict": "支持",
+  "how": "读 en.wikipedia.org/wiki/Jacob_of_Mies：1414 年公开辩论，胡斯在康斯坦茨被捕前 accepted them to some degree，雅库贝克随即给堂区信众施杯。",
+  "note": "quotation 不是逐字引文（原句为 “when Hus, at that time attending the Council of Constance in Konstanz before his arrest, accepted them to some degree, Jacob began to administer the chalice…”）。detail 中“天主教百科称胡斯从未宣讲饼酒同领”在此页找不到。"
+ },
+ {
+  "n": 27,
+  "evidence_id": "EV01006",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Nil Sorsky: The Authentic Writings, trans. David M. Goldfrank, Kalamazoo: Cistercian Publications 2008（Cistercian Studies 221）。archive.org 本 nilsorskyauthent0000nils 是限制借阅本，按规则不绕过。",
+  "note": "locator 与 quotation 均为空；“引述约十六次”无法核对。"
+ },
+ {
+  "n": 28,
+  "evidence_id": "EV00747",
+  "verdict": "支持",
+  "how": "读 archive.org patrologiaecursu150mign 全文 OCR：兰弗朗克《论主的体血》第 4 章（PL 150, 413–414 栏）有“intellecto quod Joannem Scotum extolleres, Paschasium damnares”和韦尔切利会议上“Joannis Scoti liber De eucharistia lectus est, ac damnatus”，quotation 两段均在。",
+  "note": "原文只说是“约翰·司各特的书”；把它认作拉特兰努斯著作是现代研究的看法，所引文本本身不能证明。"
+ },
+ {
+  "n": 29,
+  "evidence_id": "EV00870",
+  "verdict": "不支持",
+  "how": "读 SEP “Medieval Political Philosophy” §9–10：§10 说巴黎的让《论王权与教权》约 1302/03 年 in direct response to James’s On Christian Rulership (Ubl 2003)，即回应的是维泰博的雅各；§9 说雅各受埃吉迪奥《论教会权力》启发。quotation 逐字在 §10。",
+  "note": "所引出处与主张相反：SEP 没有说埃吉迪奥针对巴黎的让而写，而是说让回应雅各。detail 写的“Ubl 2004”与 SEP 所引 Ubl 2003 也不一致。"
+ },
+ {
+  "n": 30,
+  "evidence_id": "EV00665",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：John Behr, The Case against Diodore and Theodore: Texts and their Contexts, Oxford Early Christian Texts（初版 2011，K10plus 另有 2017 年本）。所给 URL 只是 K10plus 检索入口，没有可读全文。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 31,
+  "evidence_id": "EV00284",
+  "verdict": "出处有误",
+  "how": "从德布勒森大学库 dea.lib.unideb.hu 下载 Nemerkényi 文 PDF（Acta Classica 44, 2008, pp. 151–158）。p. 155 正文说第六章有名句 Nam unius lingue uniusque moris regnum inbecille et fragile est；注 26 列出 J. Balogh 1944 年 Corvina 7 论文，题为 «… unius linguae uniusque moris regnum imbecille et fragile est»。同页讨论作者，结论是只能算佚名作者。",
+  "note": "引文本身在文中，主张的核心（单一语言习俗之国脆弱）成立。但 locator 说是 Szovák 论文标题，实为 Balogh 1944 年论文标题。“善待客民”“护持公教、尊重主教”在此文中未见展开；“宫廷教士代笔”与文中“佚名作者”的结论相近但不完全相同。"
+ },
+ {
+  "n": 32,
+  "evidence_id": "EV00257",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：The Epistles of St Symeon the New Theologian, ed. and trans. H. J. M. Turner, Oxford: OUP 2009（OECT）。没有 URL，网上找不到可读全文。",
+  "note": "quotation 为空。"
+ },
+ {
+  "n": 33,
+  "evidence_id": "EV00372",
+  "verdict": "支持",
+  "how": "读 archive.org TheRuleOfTheHolyVirginSaintClare 全文 OCR：第六章（pp. 24–26）以第一人称回顾追随方济各，后规定继任院长与修女 not to have or receive possessions, or have any property by themselves or by others, interposed for them，只许留修院所需、用作菜园的一小块地。quotation 在页内（OCR 断词为 in-terposed）。",
+  "note": ""
+ },
+ {
+  "n": 34,
+  "evidence_id": "EV00215",
+  "verdict": "支持",
+  "how": "读 thelatinlibrary.com/bede/bede3.shtml（HE III.25）：quotation 逐字在威尔弗里德答科尔曼一段，同段指出科尔曼援引的阿纳托利乌斯用十九年周期、并不支持爱尔兰算法；前文威尔弗里德列举罗马、意大利、高卢等全世界教会的做法。",
+  "note": ""
+ },
+ {
+  "n": 35,
+  "evidence_id": "EV00387",
+  "verdict": "无法核对",
+  "how": "archive.org popeslawyersinfi00muld 是限制借阅本（access-restricted），按项目规则不绕过，读不到 pp. 15–18。",
+  "note": "locator 自称“据他处引用”；quotation 为空。同一主张在第 53 条（Muldoon 1980 摘录）可得到部分支持。"
+ },
+ {
+  "n": 36,
+  "evidence_id": "EV00453",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Tamara Grdzelidze (trans.), Georgian Monks on Mount Athos: Two Eleventh-Century Lives of the Hegoumenoi of Iviron, London: Bennett & Bloom 2009。没有 URL，网上找不到可读全文。",
+  "note": "quotation 为空，locator 只写了篇名。"
+ },
+ {
+  "n": 37,
+  "evidence_id": "EV00569",
+  "verdict": "支持",
+  "how": "读 archive.org reverendtauler00tauluoft（Winkworth 1858）全文 OCR：译者导言“Character of Tauler's Preaching”第 127 页有 quotation 原句，接着说他若不是神父会把能做鞋视为大恩、要做得足为人表率；前句说陶勒按服从与爱而非行为本身衡量价值。原讲道见同书第 408 页前后。",
+  "note": "bib 只写“同上 Winkworth 1858”，宜补全。"
+ },
+ {
+  "n": 38,
+  "evidence_id": "EV00135",
+  "verdict": "支持",
+  "how": "读 archive.org nestorianstheirr02badg（Badger 1852 卷 2 附录《珍珠》英译）全文 OCR：第 398–400 页复述聂斯托利答西里尔：“天主之母”不见于先知与使徒著作，只说“人之母”如萨摩撒他的保罗，只说“天主之母”如西门与米南德；quotation 原句在页内，随后说西里尔禁止区分神人二性等于绝罚圣经。",
+  "note": "原文中“像否认基督取了真肉身的人”指的是西门与米南德。"
+ },
+ {
+  "n": 39,
+  "evidence_id": "EV00186",
+  "verdict": "部分支持",
+  "how": "doi.org 指向 Cambridge Core 章节页（Marzo, “Prophecies and Omens…”, in Writing History in Late Antique Iberia, AUP 2022）；正文非开放获取。经 OpenAlex 读到章节摘要和开头：许达提乌斯把帝国之终视为末日临近，大量预言与征兆是帝国崩解的标志，并受伪《多马启示录》影响。",
+  "note": "摘要支持“以末世论眼光看灾难、征兆读作时局与末日信号”。地震、月食、怪鱼的具体记录与“转录主教书信”未在可读部分核到。bib 未写书名与编者。"
+ },
+ {
+  "n": 40,
+  "evidence_id": "EV00283",
+  "verdict": "支持",
+  "how": "读 archive.org monumentapoloni00bielgoog（MPH 1, 1864）全文 OCR：《布鲁诺致亨利王书》第 225–226 页记他手抱十字架入佩切涅格地界、三次被押去处死、在该族停留五个月，quotation 原句（Circiter triginta animas christianitate facta, in digito dei fecimus pacem）在页内，随后佩切涅格人说和约若稳固 omnes libenter erimus christiani，并记为他们祝圣一位主教。",
+  "note": ""
+ },
+ {
+  "n": 41,
+  "evidence_id": "EV00409",
+  "verdict": "支持",
+  "how": "读 archive.org stbernardofclair00bernuoft（Lawlor 1920）全文 OCR：§7（pp. 17–18）说马拉奇在各教会推行教父法规与 the customs of the holy Roman Church，按全世界通行方式唱咏日课，quotation 原句在第 18 页。",
+  "note": "“贝尔纳对爱尔兰旧俗的贬斥带有偏见”是评断，不在所引文本。"
+ },
+ {
+  "n": 42,
+  "evidence_id": "EV00564",
+  "verdict": "无法核对",
+  "how": "所引 archive.org theoleptosofphil0000theo（Sinkewicz 1992 校勘本）是限制借阅本（access-restricted），按项目规则不绕过，读不到正文。",
+  "note": "detail 自称“本轮只确认校勘本存在，未读正文”；本次也只确认了书目信息与 archive.org 条目存在。"
+ },
+ {
+  "n": 43,
+  "evidence_id": "EV00015",
+  "verdict": "支持",
+  "how": "读 newadvent.org/fathers/2806039.htm：第 5 节列新约各卷至 the Revelation of John（共 27 卷），第 6 节 quotation 逐字在页内；第 7 节另列供初学者诵读的书，前文斥伪经。",
+  "note": ""
+ },
+ {
+  "n": 44,
+  "evidence_id": "EV00132",
+  "verdict": "无法核对",
+  "how": "Open Library 确认书目存在：A Woman's Quest for Spiritual Guidance: The Correspondence of Princess Irene Eulogia Choumnaina Palaiologina, Hellenic College Press 1986（Angela Constantinides Hero）。所给 URL 是 Open Library 检索页，无全文。",
+  "note": "locator 与 quotation 均为空；detail 自称是否写过神学论述未能确认。"
+ },
+ {
+  "n": 45,
+  "evidence_id": "EV00145",
+  "verdict": "支持",
+  "how": "读 earlychurchtexts.com 聂斯托利致西里尔第二封信英译：quotation 逐字在页内，前后讲圣经凡说主的安排都指人性的出生与受苦，并随即引马太福音家谱。",
+  "note": ""
+ },
+ {
+  "n": 46,
+  "evidence_id": "EV00479",
+  "verdict": "出处有误",
+  "how": "读 archive.org gerardimagniepi00acqugoog（Acquoy 1857）全文 OCR：quotation 原句（Nollem esse curatus ecclesiae Swollensis una nocte pro pileo meo pleno aureis florenis）在 Acquoy 注释里，约第 22–23 页。注中说这是托马斯·肯皮斯《圣阿格尼斯山编年史》p. 149 所记：德文特本堂神父彼得问格罗特既有学问为何不晋铎，格罗特这样回答。书中另处确实提到他的《驳养姘妇者》（Tractatus/Sermo contra focaristas）及 Clarisse 刊本。",
+  "note": "引文与主张都成立，但 locator 有误：页码不是约 pp. 65–66，引文出处是托马斯·肯皮斯的《编年史》，不是 Sermo contra focaristas。"
+ },
+ {
+  "n": 47,
+  "evidence_id": "EV00603",
+  "verdict": "支持",
+  "how": "读 SEP “Richard FitzRalph” §6–8：第八卷主张基督做过木匠、贫穷不等于悲惨，挑战方济会“基督是一无所有的乞丐”之说；并说他主张无人能放弃 original ownership or natural dominium。quotation 逐字在页内。",
+  "note": "quotation 讲的是“唯恩典赋予统治权”，与本条“基督贫穷但不乞讨”不是同一论点，真正支持主张的是同条目 §8 的木匠一段。“赤贫乞讨是可耻的”在 SEP 里没有这样的原话。"
+ },
+ {
+  "n": 48,
+  "evidence_id": "EV00501",
+  "verdict": "支持",
+  "how": "读 archive.org monksofkublaikha0000unse（Budge 1928）全文 OCR：第 175–177 页枢机问圣灵从父还是从子发出，答“The Father is the cause of the Son, and the Son is the cause of the Spirit”；扫马反问三位既同等怎能一位是另一位的原因，并举灵魂—理性—生命、太阳—光—热为喻。quotation 两句都在页内（中间以省略号略去 Nature (kéyānā) 等）。",
+  "note": ""
+ },
+ {
+  "n": 49,
+  "evidence_id": "EV00549",
+  "verdict": "支持",
+  "how": "读 archive.org regoladelgoverno00domiuoft（Salvi 1860）全文 OCR：第 134–135 页劝母亲对孩子有罚有赏，以 scarpette nuove, o nuovo calamaio 等奖励；接着说古人教童子 La prima cosa insegnavano era il saltero e dottrina sacra，再读加图格言、伊索寓言、波伊提乌、普罗斯珀所辑奥古斯丁要语等无害之书。quotation 在页内。",
+  "note": "“第四部分”未逐页核对卷首分部。"
+ },
+ {
+  "n": 50,
+  "evidence_id": "EV00328",
+  "verdict": "部分支持",
+  "how": "读 cambridge.org 上 McGinn 1971（Church History 40/1）页面：只能读摘录与脚注。脚注提到有学者（如 Ottaviano）指焦阿基诺为三神论，另有研究为他辩护；注 72 引波纳文图拉说焦阿基诺无知地指责“师傅”（伦巴德），其小书在拉特兰会议被定罪。",
+  "note": "可读部分支持“焦阿基诺批评伦巴德、被拉特兰定罪、定罪是否公允有争议”。detail 中“既不生也不被生的至高实在等于第四者”“统一是集合的、类比的，如众人为一民”出自第四次拉特兰会议第 2 条，所引材料可读部分未见。bib 写“同 jo1”，不完整。"
+ },
+ {
+  "n": 51,
+  "evidence_id": "EV00335",
+  "verdict": "支持",
+  "how": "读 archive.org bim_early-english-books-1641-1700_1855_192（PL 192）全文 OCR：《语录》卷一第 17 区分第 1–2 章（约第 569–570 栏）有“ipse idem Spiritus sanctus est amor sive charitas, qua nos diligimus Deum et proximum”，并说这爱德在人心中时即称圣灵被派遣。quotation 在页内。",
+  "note": "“巴黎神学院列为师傅不被遵从的第一条”及“自知不为多数人接受”在所读段落之外，未核。"
+ },
+ {
+  "n": 52,
+  "evidence_id": "EV00227",
+  "verdict": "支持",
+  "how": "下载 documentacatholicaomnia 所附 PL 121 扫描 PDF 并 OCR：第 85 栏、第三章（标题 Per vulvam exisse Christum probat auctor）有 quotation 原句（Non ergo nascituro Christo semita vulvae declinanda, velut turpe aliquod, imo suscipienda tanquam nativitatis ministra），前文论受造身体部位并不可耻，后文说基督不轻视母胎也不避开产门。",
+  "note": ""
+ },
+ {
+  "n": 53,
+  "evidence_id": "EV00386",
+  "verdict": "支持",
+  "how": "读 cambridge.org 上 Muldoon 1980（The Americas 36/3）摘录：学界据拉斯·卡萨斯认为“要求书”采用 13 世纪教会法学家霍斯提恩西斯的意见，即异教徒没有财产与政治管辖权（dominium）；为印第安人辩护者则援引其师英诺森四世的意见。",
+  "note": "locator 自称“全文未读”。摘录支持核心主张与后世影响；“注释 X 3.34.8”“承认教会统治权的异教徒可被容忍”在摘录中没有。"
+ },
+ {
+  "n": 54,
+  "evidence_id": "EV00421",
+  "verdict": "无法核对",
+  "how": "所引 Prinzing 校勘本（CFHB 38, De Gruyter 2002）在 De Gruyter 是付费内容，URL 返回空页，OpenAlex 标为 closed。只读到 Persée 上 REB 63 (2005) 的书评，说文集含婚姻障碍等案件，没有涉及具体编号。",
+  "note": "第 54 与 70 条两个不同主张（近亲婚姻、萨瓦祝圣）共用同一 evidence_id EV00421 和同一 locator“nos. 10, 86, 114”，没有分别指明哪号对应哪件事，宜拆开。"
+ },
+ {
+  "n": 55,
+  "evidence_id": "EV00582",
+  "verdict": "部分支持",
+  "how": "所引 URL 是 Journal of Ecclesiastical History 55/2 上 Peter Linehan 的书评页，无摘要，正文需订阅。书目（García y García 等编，BAC 2002）经该页确认存在。另检索到 RAH 传记辞典 dbe.rah.es/biografias/27016：书成于 1316 年，以卡斯蒂利亚语写给学识不足的教士，讲补赎与常见罪。HAL 上一篇论文说书中列出大量身份与职业的个案。",
+  "note": "“为学识不足的神父用卡斯蒂利亚语写的告解手册、按身份列罪”有旁证；“先七罪宗、再按国王法官商人农夫教士逐一列罪、最后讲圣事”的具体结构没读到原书，未能核对。locator 与 quotation 均为 None。"
+ },
+ {
+  "n": 56,
+  "evidence_id": "EV00134",
+  "verdict": "支持",
+  "how": "读同书全文 OCR：第 404 页第四部分第 1 章“On the number of the Church Sacraments”有 quotation 原句（七件：圣职、圣洗、圣油、体血奉献、赦罪、圣酵、十字圣号），并说这些圣事出于人的需要。",
+  "note": "“婚姻与守贞在同部另章讨论”未逐页核对。"
+ },
+ {
+  "n": 57,
+  "evidence_id": "EV00313",
+  "verdict": "支持",
+  "how": "读 thelatinlibrary.com/bonaventura.itinerarium.html：序言 2–3 以撒拉弗六翼喻六级光照；第一章第 6 节列六种能力 sensus, imaginatio, ratio, intellectus, intelligentia et apex mentis seu synderesis scintilla；第七章第 6 节有 quotation 原句。",
+  "note": ""
+ },
+ {
+  "n": 58,
+  "evidence_id": "EV00396",
+  "verdict": "支持",
+  "how": "读 archive.org monumentagermani0001unse（MGH Ldl 1）全文 OCR：洪贝尔《驳买卖圣职者》卷三第 6 章（p. 205 起）说选立应由教士民众选举、都主教审断、君主同意，如今世俗权力居先、次序颠倒，这样的人不应列为主教；quotation 原句在页内，后文释权杖为牧灵之职、戒指为天上奥秘与教会婚约的信物，授此二物者即僭取全部牧灵权柄。",
+  "note": "bib 写“同上”，宜补全书名与编者。"
+ },
+ {
+  "n": 59,
+  "evidence_id": "EV00556",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Henry Suso, The Exemplar, with Two German Sermons, trans. Frank Tobin, New York: Paulist Press 1989（Classics of Western Spirituality）。所给 URL 只是 K10plus 检索入口，没有可读全文。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 60,
+  "evidence_id": "EV00031",
+  "verdict": "支持",
+  "how": "读 newadvent.org/fathers/350705.htm（《会规》卷五）：第 1 章列八种主要恶习（贪食、淫欲、贪财、愤怒、忧郁、怠惰、虚荣、骄傲），quotation 逐字在页内，并说此后各卷逐一讨论。",
+  "note": ""
+ },
+ {
+  "n": 61,
+  "evidence_id": "EV00131",
+  "verdict": "无法核对",
+  "how": "K10plus 确认书目存在：Dyan Elliott, Proving Woman, Princeton UP 2004；所给 URL 是 Open Library 检索页。archive.org 本 provingwomanfema0000elli 是限制借阅本，按规则不绕过。",
+  "note": "locator 与 quotation 均为空。"
+ },
+ {
+  "n": 62,
+  "evidence_id": "EV00174",
+  "verdict": "支持",
+  "how": "读 newadvent.org/fathers/3703.htm（NPNF 13《降生赞美诗》）：第 8 首有“To Your Mother, Lord, no man knew what name to give. Should he call her Virgin, her Child stood…”；第 12 首有 quotation 原句，后接“She gave the little vest of the Body to Him that covers all”。",
+  "note": ""
+ },
+ {
+  "n": 63,
+  "evidence_id": "EV00498",
+  "verdict": "部分支持",
+  "how": "读 archive.org monumenta03geseuoft（MGH Ldl 3）全文 OCR：第 VIII 篇“Ex opusculo de gloria et honore filii hominis”从约第 396 页起。Sackur 导言说只节录作者与历任教宗往来的段落，写于 1163 年前后、受萨尔茨堡大主教埃伯哈德鼓励；所节录正文讲他把著作上呈尤金三世、阿纳斯塔修斯四世、哈德良四世及枢机，寻求认可。",
+  "note": "MGH 本只是节录，不含基督论论证本身；“荣耀的人子分享父的荣耀与尊荣”须查 PL 194 全文，所引版本不能证明。locator 说正文始于约 p. 384，实际 OCR 显示约 p. 396。quotation 为空。"
+ },
+ {
+  "n": 64,
+  "evidence_id": "EV00593",
+  "verdict": "支持",
+  "how": "读所引 PDF（Płotka, Studia Philosophiae Christianae 56, 2020, SI 1）：正文与注 30、32、35 有 quotation 两段拉丁原文，并有英译“Thou shalt not steal, Thou shalt not kill … prima facie to contain heresy”。",
+  "note": "quotation 用省略号把两部不同著作的句子接成一段：前半出自 Ad aperiendam (1416)（注 35），后半出自 Quoniam error (1417)（注 30），宜分开标注。"
+ },
+ {
+  "n": 65,
+  "evidence_id": "EV00456",
+  "verdict": "支持",
+  "how": "读 archive.org twocitieschronic0000otto（Mierow 1928）全文 OCR：卷四序言（pp. 271–275）列反对者理由（两剑、教产出自君王恩赐，引奥古斯丁）与支持者理由（神借君士坦丁抬举教会），第 274 页有 quotation 两句（that former state seems to have been better, this present condition more fortunate. However I agree with the holy Roman Church … what she possesses can legitimately be possessed）。",
+  "note": ""
+ },
+ {
+  "n": 66,
+  "evidence_id": "EV00529",
+  "verdict": "支持",
+  "how": "读 gutenberg.org Project Gutenberg #26961（Fiorilli 本）第 71 章：魔鬼化为光明，起初使人欢喜，越久越留下厌倦与黑暗；来自神的造访 nel primo aspecto 先有圣洁的敬畏，随后有喜乐、安稳和对德行的渴慕；并说愿望不应放在神慰与神视上，而应放在德行上。",
+  "note": "quotation 拼写被现代化：原文作“timore sancto nel primo aspecto”，包内写作“santo … aspetto”。"
+ },
+ {
+  "n": 67,
+  "evidence_id": "EV00368",
+  "verdict": "支持",
+  "how": "读 MDZ 数字版 Friedberg《格拉提安教令集》C.27 q.2 c.34 页：其后格拉提安按语有 quotation 原句（coniugium desponsatione initiatur, commixtione perficitur…），前文正是调和“订婚者称配偶”与“不是配偶”两类说法。",
+  "note": "“后来与巴黎学派纯合意论形成对照”在所引文本之外。"
+ },
+ {
+  "n": 68,
+  "evidence_id": "EV00220",
+  "verdict": "支持",
+  "how": "读 archive.org reginonisabbati00wassgoog（Wasserschleben 1840）全文 OCR：卷二第 371 章（Cap. CCCLXXI）要主教把巫术逐出堂区、驱逐行此术者；随后说某些妇女受魔鬼幻象诱惑，相信夜间随异教女神狄安娜骑兽远行，quotation 原句在页内；并命神父向民众宣讲这些全属虚假，信以为真即偏离正信、回到异教错误。",
+  "note": "“后称主教教规”是后世名称，不在文本中。"
+ },
+ {
+  "n": 69,
+  "evidence_id": "EV00337",
+  "verdict": "支持",
+  "how": "读同一 PL 192 全文 OCR：《语录》卷四第 2 区分开头（约第 841 栏，OCR 较乱）列出新法圣事 Baptismus, Confirmatio, … Eucharistia, Poenitentia, Unctio extrema, Ordo, Conjugium，并分别说哪些是对罪的补救、哪些赐恩典。",
+  "note": "包内 quotation 为空（None）。“区别于只表记而不赋予恩典的旧约礼仪”在卷四第 1 区分，不在所列 locator。"
+ },
+ {
+  "n": 70,
+  "evidence_id": "EV00421",
+  "verdict": "无法核对",
+  "how": "所引 Prinzing 校勘本（CFHB 38, De Gruyter 2002）在 De Gruyter 是付费内容，URL 返回空页，OpenAlex 标为 closed。只读到 Persée 上 REB 63 (2005) 的书评，说文集含婚姻障碍等案件，没有涉及具体编号。",
+  "note": "第 54 与 70 条两个不同主张（近亲婚姻、萨瓦祝圣）共用同一 evidence_id EV00421 和同一 locator“nos. 10, 86, 114”，没有分别指明哪号对应哪件事，宜拆开。"
+ },
+ {
+  "n": 71,
+  "evidence_id": "EV00903",
+  "verdict": "出处有误",
+  "how": "所引 URL（redalyc 35516013）实为 Víctor Sanz Santacruz, “Juan de Segovia y Nicolás de Cusa frente al Islam”, Anuario de Historia de la Iglesia 16 (2007), pp. 181–194，不是 Wolf 2014 的书。该文摘要与正文说二人 1433 年在巴塞尔会议结识，库萨 1437 年转向教宗一方而疏远，1453 年后恢复旧谊；注 4、8 提到塞哥维亚 1454 年 12 月 2 日来信和库萨 1454 年 12 月 29 日回信，讨论伊斯兰与《古兰经》。",
+  "note": "detail 内容由所引 PDF 支持，但 bib 与 URL 不符：bib 写的是 Anne Marie Wolf 2014 年专书（locator“附录”也指该书），URL 却是另一篇论文。宜把 bib 改成 Sanz Santacruz 2007。"
+ },
+ {
+  "n": 72,
+  "evidence_id": "EV00648",
+  "verdict": "支持",
+  "how": "读 newadvent.org/fathers/1102146.htm：Letter 146 (A.D. 413) 致佩拉纠，开头称谢对方来信，语气客气，篇幅很短。",
+  "note": "“此后以多部专书驳斥”不在此信内，属常识性补充。"
+ },
+ {
+  "n": 73,
+  "evidence_id": "EV00912",
+  "verdict": "支持",
+  "how": "读 en.wikipedia.org/wiki/Cola_di_Rienzo：1343 年出使阿维尼翁，教宗 gave him an official position at his court；信息框记 1347 年 6 月 26 日由克雷芒六世承认为罗马 Rector；同年 10 月教宗授权使节废黜并审判他，随后以诏书谴责。quotation 逐字在页内。",
+  "note": "quotation 前半（彼特拉克来信）与本条关系无关，后半才是支持本条的内容。"
+ },
+ {
+  "n": 74,
+  "evidence_id": "EV00910",
+  "verdict": "部分支持",
+  "how": "所引 URL 是 en.wikipedia.org/wiki/Jean_Gerson：说格尔森是最早为贞德辩护、认定其超自然使命为真的人之一，去世前不久写了支持贞德的小册子；参考文献列 Hobbins, Daniel (2005). “Jean Gerson's Authentic Tract on Joan of Arc: Super facto puellae…”. Mediaeval Studies 67: 99–155, doi:10.1484/J.MS.2.306518。",
+  "note": "关系类型与 detail 均为 None，只能证明格尔森写文为贞德辩护，二人无直接交往。bib 作者“未核”可补为 Daniel Hobbins，卷 67，pp. 99–155；包内 bib 未写卷页。"
+ },
+ {
+  "n": 75,
+  "evidence_id": "EV00681",
+  "verdict": "支持",
+  "how": "读 thelatinlibrary.com/cassiodorus/varia1.shtml：卷一第 10 封与第 45 封标题均为 BOETHIO V. I. (ATQUE) PATRICIO THEODERICUS REX，即卡西奥多鲁斯以狄奥多里克名义致波伊提乌。",
+  "note": "“同在狄奥多里克朝任高官”是常识性补充，此页只证明公文往来。"
+ },
+ {
+  "n": 76,
+  "evidence_id": "EV00911",
+  "verdict": "部分支持",
+  "how": "读 newadvent.org/cathen/02505b.htm（天主教百科 Bernardine of Siena 条）：1427 年（原文作 8 June）在圣彼得大殿当着教宗受审，St. John Capistran having charge of the saint's defence；参考文献部分又说 1446 年应卡佩斯特拉诺之请编成一部贝尔纳迪诺传。",
+  "note": "“受审时担任辩护”成立；“卡佩斯特拉诺是贝尔纳迪诺的门徒”在此页没有明说。quotation 前半讲文森特·费雷尔预言，与本条无关。"
+ },
+ {
+  "n": 77,
+  "evidence_id": "EV00691",
+  "verdict": "支持",
+  "how": "读 newadvent.org/fathers/28081.htm（Apologia contra Arianos, NPNF II/4）：第 1 节（开篇）说乌尔萨基乌斯与瓦伦斯先前诬告他、后来改变主意；第 13、28 节记二人是派往马雷奥提斯调查的一方；第 58 节收二人致教宗尤利乌斯的认错信和致亚他那修的信。",
+  "note": ""
+ },
+ {
+  "n": 78,
+  "evidence_id": "EV00912",
+  "verdict": "支持",
+  "how": "读同一维基百科页：1347 年彼特拉克写信敦促科拉继续事业，称他为新卡米卢斯、布鲁图、罗慕路斯；1352 年 8 月科拉在阿维尼翁受三名枢机审判、被判死刑未执行，彼特拉克为其获释求情（appeals from Petrarch for his release）。",
+  "note": ""
+ },
+ {
+  "n": 79,
+  "evidence_id": "EV00691",
+  "verdict": "支持",
+  "how": "读 newadvent.org/fathers/28081.htm（Apologia contra Arianos, NPNF II/4）：第 1 节（开篇）说乌尔萨基乌斯与瓦伦斯先前诬告他、后来改变主意；第 13、28 节记二人是派往马雷奥提斯调查的一方；第 58 节收二人致教宗尤利乌斯的认错信和致亚他那修的信。",
+  "note": ""
+ },
+ {
+  "n": 80,
+  "evidence_id": "EV00889",
+  "verdict": "部分支持",
+  "how": "读 SEP “Medieval Political Philosophy” 奥卡姆一节：说奥卡姆与同时代的马西利奥都重视民众同意，但论证原则完全不同；前文说奥卡姆投靠巴伐利亚的路德维希。quotation 逐字在页内。",
+  "note": "关系类型与 detail 均为 None。此出处只说明二人同时代、观点部分相似，没有说明二人有直接交往。"
+ }
+]

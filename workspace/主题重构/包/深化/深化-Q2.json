@@ -1,0 +1,1387 @@
+{
+ "package": "深化-Q2",
+ "task": "复核质检筛出的思想线",
+ "strands": [
+  {
+   "src_ref": "strand-A1:S6",
+   "current_id": "ST00006",
+   "source": {
+    "id": "P_origen",
+    "name": "奥利金（奥利振）",
+    "life": "约185–254",
+    "works": "《论首要原理》《驳克尔苏斯》"
+   },
+   "target": {
+    "id": "P_gregNy",
+    "name": "尼撒的格列高利（额我略）",
+    "life": "约335–395",
+    "works": "《驳欧诺米乌斯》《摩西生平》"
+   },
+   "topic": "TP_apokatastasis",
+   "topic_name": "万物复归",
+   "relation_type": "继承",
+   "transmission_type": "inferred",
+   "description": "格列高利在多部著作中设想万物最终复归于善，现代研究多把这一设想追溯到奥利金；格列高利本人未在相关处点名奥利金，传承路径属推断。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据",
+    "相似≠传播风险：推测传播且只有现代研究或编者推断"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E6",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Ilaria L. E. Ramelli, The Christian Doctrine of Apokatastasis: A Critical Assessment from the New Testament to Eriugena, Supplements to Vigiliae Christianae 120 (Leiden: Brill, 2013)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://sru.k10plus.de/opac-de-627",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "K10plus 查到多篇书评（含 McClymond 2015 的批评性书评），确认书存在；未读论尼撒的格列高利一章，未定位页码。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S68",
+   "current_id": "ST00068",
+   "source": {
+    "id": "P_diodore",
+    "name": "塔尔苏斯的狄奥多罗",
+    "life": "?–约390",
+    "works": "残篇"
+   },
+   "target": {
+    "id": "P_theodoreM",
+    "name": "摩普绥提亚的狄奥多尔",
+    "life": "约350–428",
+    "works": "释经与教理讲授"
+   },
+   "topic": "TP_christnatures",
+   "topic_name": "基督的神人二性",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "狄奥多尔继承狄奥多罗严格区分基督神人二性的基督论；二人后来一同被西里尔等人攻击。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E58",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "John Behr, The Case against Diodore and Theodore: Texts and their Contexts, Oxford Early Christian Texts (Oxford: Oxford University Press, 2011)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://sru.k10plus.de/opac-de-627",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "K10plus 查到 2013 年书评与 2017 年重印本，确认书存在；未读导论。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S79",
+   "current_id": "ST00079",
+   "source": {
+    "id": "P_proclus",
+    "name": "普罗克洛",
+    "life": "412–485",
+    "works": "《神学要义》"
+   },
+   "target": {
+    "id": "P_dionysius",
+    "name": "伪狄奥尼修斯",
+    "life": "约500",
+    "works": "《天阶体系》《神秘神学》"
+   },
+   "topic": "TP_evil",
+   "topic_name": "恶的本性",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "托名狄奥尼修斯《论神名》4.18–35 论恶的部分大段依赖普罗克洛《论恶的存在》，1895 年 Koch 与 Stiglmayr 各自独立证明这一点。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E70",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Hugo Koch, 'Proklus als Quelle des Pseudo-Dionysius Areopagita in der Lehre vom Bösen', Philologus 54 (1895), 438–454; Josef Stiglmayr, 'Der Neuplatoniker Proclus als Vorlage des sogen. Dionysius Areopagita in der Lehre vom Übel', Historisches Jahrbuch 16 (1895), 253–273, 721–748",
+     "locator": "",
+     "quotation": "",
+     "url": "https://dc2.philarchive.org/rec/KOCXPA",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "网络检索确认两文存在（Koch 一文页码另有著录作 442–458）；未读原文。两文各自独立证明《论神名》4.18–35 论恶的部分依赖普罗克洛《论恶的存在》，为学界通说。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S11",
+   "current_id": "ST00117",
+   "source": {
+    "id": "P_honorius",
+    "name": "霍诺留一世（和诺理一世）",
+    "life": "?–638",
+    "works": "致塞尔吉乌斯书信"
+   },
+   "target": {
+    "id": "P_sergius",
+    "name": "君士坦丁堡的塞尔吉乌斯",
+    "life": "?–638",
+    "works": "《信仰宣示》起草"
+   },
+   "topic": "TP_christwill",
+   "topic_name": "基督的意志",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "霍诺留在回信中认可“一个意志”的说法；塞尔吉乌斯随后起草、由皇帝颁布的《信仰宣示》按霍诺留的措辞，要求承认基督一个意志、禁谈一能或二能。霍诺留本意是否只是措辞问题，学界看法不一。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E14",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "John Chapman, “Pope Honorius I”, The Catholic Encyclopedia, vol. 7. New York: Robert Appleton, 1910.",
+     "locator": "“The Ecthesis of Heraclius”一节",
+     "quotation": "In conformity with the words of Honorius it orders all the subjects of Heraclius to confess one Will in our Lord",
+     "url": "https://www.newadvent.org/cathen/07452b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到该条目原文。是 1910 年工具书的表述，未核《信仰宣示》希腊原文（ACO ser. 2, I）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S29",
+   "current_id": "ST00135",
+   "source": {
+    "id": "P_paschasius",
+    "name": "帕斯卡西乌斯·拉德贝图斯",
+    "life": "约790–865",
+    "works": "《论主的体血》"
+   },
+   "target": {
+    "id": "P_ratramnus",
+    "name": "科尔比的拉特兰努斯",
+    "life": "?–约870",
+    "works": "《论主的体血》《论预定》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "inferred",
+   "description": "拉特兰努斯应秃头查理之问写《论主的体血》，认为圣餐中的身体是“在象征中”而非与历史身体同一，与帕斯卡西乌斯的同一论相反。推断理由：两人同院，帕斯卡西乌斯的书已呈献查理，但拉特兰努斯未点名回应。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "相似≠传播风险：推测传播且只有现代研究或编者推断"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E34",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Willemien Otten, “Between Augustinian Sign and Carolingian Reality: The Presence of Ambrose and Augustine in the Eucharistic Debate between Paschasius Radbertus and Ratramnus of Corbie”, Nederlands Archief voor Kerkgeschiedenis 80 (2000): 137–156.",
+     "locator": "pp. 137–156",
+     "quotation": "",
+     "url": "https://doi.org/10.1163/187124000x00098",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 OpenAlex 查到题名、卷页，未读全文。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E35",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Owen M. Phelan, “Horizontal and Vertical Theologies: ‘Sacraments’ in the Works of Paschasius Radbertus and Ratramnus of Corbie”, Harvard Theological Review 103 (2010): 271–290.",
+     "locator": "pp. 271–290",
+     "quotation": "",
+     "url": "https://doi.org/10.1017/s0017816010000635",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 OpenAlex 查到题名、卷页，未读全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B2:S6",
+   "current_id": "ST00156",
+   "source": {
+    "id": "P_columbanus",
+    "name": "科伦巴努斯（高隆邦）",
+    "life": "约543–615",
+    "works": "会规、补赎书、书信"
+   },
+   "target": {
+    "id": "P_bathild",
+    "name": "巴尔蒂尔德",
+    "life": "约 630–约 680",
+    "works": ""
+   },
+   "topic": "TP_monasticrule",
+   "topic_name": "修道会规与院规",
+   "relation_type": "接受未明",
+   "transmission_type": "indirect",
+   "description": "巴尔蒂尔德与其子克洛泰尔三世创建科尔比修院，首任院长特奥德弗里德及首批修士来自科伦巴努斯所建的吕克瑟伊，院规以本笃会规结合科伦巴努斯传统。她经吕克瑟伊接受这一修道模式，但对科伦巴努斯本人主张的态度无从判断。",
+   "date_start": 657,
+   "date_end": 661,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B2:E9",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "“Monastery of Corbie”, The Catholic Encyclopedia, vol. 4, New York: Robert Appleton, 1908",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.newadvent.org/cathen/04355d.htm",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在检索摘要中看到条目说科尔比由巴尔蒂尔德创建、首批修士来自吕克瑟伊；原始史料《巴尔蒂尔德传》的章次本轮未核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C1:S13",
+   "current_id": "ST00178",
+   "source": {
+    "id": "P_hughSV",
+    "name": "圣维克托的于格",
+    "life": "约1096–1141",
+    "works": "《学问指南》《论圣事》"
+   },
+   "target": {
+    "id": "P_richardSV",
+    "name": "圣维克托的理查德",
+    "life": "?–1173",
+    "works": "《论三一》"
+   },
+   "topic": "TP_contemplation",
+   "topic_name": "默观与灵魂上升",
+   "relation_type": "发展",
+   "transmission_type": "direct",
+   "description": "理查德在圣维克托修院承接于格的默观神学，在《小便雅悯》《大便雅悯》中把于格的默观思想发展为更系统的灵魂上升阶梯与默观分类。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C1:E13",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Richard of St. Victor, The Twelve Patriarchs; The Mystical Ark; Book Three of The Trinity, trans. Grover A. Zinn (New York: Paulist Press, 1979)",
+     "locator": "译者导言",
+     "quotation": "",
+     "url": "https://openlibrary.org/search?q=The+twelve+patriarchs+Richard+of+St+Victor",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 Open Library 确认此书存在；导言论于格对理查德的影响为一般认识，本轮未读到具体页。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C1:S30",
+   "current_id": "ST00195",
+   "source": {
+    "id": "P_joachim",
+    "name": "菲奥雷的焦阿基诺",
+    "life": "约1135–1202",
+    "works": "《和谐之书》《启示录释》"
+   },
+   "target": {
+    "id": "P_olivi",
+    "name": "皮埃尔·让·奥利维",
+    "life": "1248–1298",
+    "works": "《启示录注》"
+   },
+   "topic": "TP_apocalypse",
+   "topic_name": "启示录与预言解释",
+   "relation_type": "发展",
+   "transmission_type": "direct",
+   "description": "奥利维1297年的《启示录讲章》采用焦阿基诺把启示录读作教会历史分期的解经框架，并结合方济各会的处境推进其对当前末世危机的解释。",
+   "date_start": 1297,
+   "date_end": 1297,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C1:E30",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "David Burr, Olivi’s Peaceable Kingdom: A Reading of the Apocalypse Commentary (Philadelphia: University of Pennsylvania Press, 1993)",
+     "locator": "论焦阿基诺遗产与“Bonaventure and Olivi: When Fidelity Leads to Divergence”两章",
+     "quotation": "",
+     "url": "https://openlibrary.org/search?q=Olivi%27s+Peaceable+Kingdom",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "Open Library 确认此书存在；网络检索到其目录中有论焦阿基诺与论波纳文图拉—奥利维关系的章名。未读正文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C1:S51",
+   "current_id": "ST00216",
+   "source": {
+    "id": "P_aquinas",
+    "name": "托马斯·阿奎那（多玛斯·阿奎那）",
+    "life": "1225–1274",
+    "works": "《神学大全》《驳异教大全》"
+   },
+   "target": {
+    "id": "P_tempier",
+    "name": "艾蒂安·唐皮耶",
+    "life": "?–1279",
+    "works": "1270/1277 谴责"
+   },
+   "topic": "TP_aristotle",
+   "topic_name": "亚里士多德的接受",
+   "relation_type": "批判",
+   "transmission_type": "inferred",
+   "description": "1277年219条中若干条被认为涉及阿奎那的学说（如个体化原则、独立实体与处所等）。Wippel 认为谴责确实指向阿奎那的部分立场，Hissette 则认为涉及有限。",
+   "date_start": 1277,
+   "date_end": 1277,
+   "date_precision": "year",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "相似≠传播风险：推测传播且只有现代研究或编者推断"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C1:E47",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "J. M. M. H. Thijssen, “Condemnation of 1277”, Stanford Encyclopedia of Philosophy (online)",
+     "locator": "论谴责对象一节",
+     "quotation": "Siger of Brabant and Boethius of Dacia have been singled out as the most prominent targets of the 1277 censure. Yet, their identification should be qualified ... John Wippel has argued (against Roland Hissette) that Aquinas’ teaching was also implied in Tempier’s condemnation",
+     "url": "https://plato.stanford.edu/entries/condemnation/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 条目这两段。Wippel 1995（The Modern Schoolman 72）与 Hissette 1977 原书未读，Hissette 1977 只在 Open Library 确认存在。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C2:S7",
+   "current_id": "ST00230",
+   "source": {
+    "id": "P_bernardS",
+    "name": "西尔维斯特里斯的贝尔纳",
+    "life": "约 1085–约 1160",
+    "works": "《宇宙志》"
+   },
+   "target": {
+    "id": "P_alanus",
+    "name": "里尔的阿兰",
+    "life": "约1128–1203",
+    "works": "《驳异端》《自然的哀诉》"
+   },
+   "topic": "TP_natphil",
+   "topic_name": "自然哲学与宇宙",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "里尔的阿兰《自然的哀诉》以自然女神为主角。据《新天主教百科》，这一形象以波伊提乌的“哲学”和西尔维斯特里斯的贝尔纳《宇宙志》中的 Natura 为模型，把自然写成上帝在生成与延续之事上的代理者。",
+   "date_start": 1160,
+   "date_end": 1170,
+   "date_precision": "circa",
+   "tags": "重新诠释",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C2:E9",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "P. Ellard, \"Alan of Lille\", New Catholic Encyclopedia (2nd ed., 2003; online at Encyclopedia.com)",
+     "locator": "",
+     "quotation": "the goddess Nature, modeled on Boethius' Philosophia and Bernard Silvester's Natura, is the major protagonist",
+     "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alan-lille",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 Encyclopedia.com 读到此句；只是百科条目的判断，未读专门研究。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C2:S12",
+   "current_id": "ST00235",
+   "source": {
+    "id": "P_nersesshnorhali",
+    "name": "恩典者内尔谢斯",
+    "life": "1102–1173",
+    "works": "《埃德萨哀歌》（1145/46）、《耶稣圣子》（1152）、《通谕》（1166）、致曼努埃尔一世书信、大量颂歌"
+   },
+   "target": {
+    "id": "P_nerseslambron",
+    "name": "兰布伦的内尔谢斯",
+    "life": "1153–1198",
+    "works": "《会议演说》（1179）、《礼仪注释》、致列翁二世书、拉丁与希腊文著作译本"
+   },
+   "topic": "TP_schism",
+   "topic_name": "分裂与合一",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "恩典者内尔谢斯任大公牧首期间与曼努埃尔一世皇帝通信，商谈亚美尼亚教会与希腊教会的合一。其侄兰布伦的内尔谢斯成为合一的热心倡导者，在 1178/1179 年由这次谈判引出的赫罗姆克拉会议上发表呼吁两教会和睦的著名演说。“延续叔父路线”属研究推断，所引材料未明说。",
+   "date_start": 1179,
+   "date_end": 1179,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C2:E15",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "\"Nerses of Lambron\", Catholic Encyclopedia, vol. 10 (New York, 1911), online at New Advent",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.newadvent.org/cathen/10754b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到：为大公牧首内尔谢斯四世之侄，作叔父挽歌；热心倡导希腊与亚美尼亚教会合一；1179 年赫罗姆克拉会议演说。该条未说他延续叔父路线。"
+    },
+    {
+     "evidence_src_ref": "strand-C2:E16",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "研究专著",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Charles A. Frazee, \"The Christian Church in Cilician Armenia,\" Speculum 51 (1976); Christopher MacEvitt, The Crusades and the Christian World of the East (2008)；经 Wikipedia \"Council of Hromkla\" 转引",
+     "locator": "",
+     "quotation": "",
+     "url": "https://en.wikipedia.org/wiki/Council_of_Hromkla",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "维基百科据 Frazee、MacEvitt 叙述内尔谢斯四世与曼努埃尔一世的合一通信、会议在其死后由格列高利四世主持；未读两种研究原文。Frazee 文章卷期据记忆，待核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C3:S3",
+   "current_id": "ST00240",
+   "source": {
+    "id": "P_peterCh",
+    "name": "皮埃尔·勒尚特尔",
+    "life": "?–1197",
+    "works": "《圣事与灵魂劝告大全》《简言》（Verbum abbreviatum）"
+   },
+   "target": {
+    "id": "P_jacquesV",
+    "name": "维特里的雅克",
+    "life": "约1160–1240",
+    "works": "《玛丽·德瓦尼传》《西方史》、示范讲道"
+   },
+   "topic": "TP_pastoral",
+   "topic_name": "牧灵与讲道",
+   "relation_type": "援引",
+   "transmission_type": "inferred",
+   "description": "维特里在《西方史》第 8 章把勒尚特尔立为巴黎讲道改革的典范：称他“言行相符”，以德行为教导增重，并述讷伊的富尔克入其学堂记取道德训言、回乡讲道。维特里本人是否亲炙勒尚特尔不明。推断理由：维特里约 1190 年代在巴黎求学，所述圈子正是他自己所属的讲道改革群体。",
+   "date_start": 1219,
+   "date_end": 1225,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C3:E2",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "暂定解释",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Jacques de Vitry, Historia Occidentalis, ed. John Frederick Hinnebusch (Spicilegium Friburgense 17), Fribourg: University Press, 1972",
+     "locator": "cap. VIII “De magistro Petro cantore Parisiensi”，p. 94；编者导言注（论维特里可能是勒尚特尔的学生）",
+     "quotation": "erat tunc temporis magister Petrus, venerabilis cantor parisiensis, vir potens in opere et sermone ... Cepit enim facere et docere",
+     "url": "https://archive.org/details/jacques-de-vitry-historia-occidentalis",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org OCR 全文读到第 8 章正文与“富尔克入其学堂”一节，以及导言中“may have been a student of Peter Cantor”的说法。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C3:S14",
+   "current_id": "ST00251",
+   "source": {
+    "id": "P_innocentIII",
+    "name": "英诺森三世（依诺增爵三世）",
+    "life": "1161–1216",
+    "works": "《论人生之悲惨》、书信"
+   },
+   "target": {
+    "id": "P_abbeville",
+    "name": "让·达布维尔",
+    "life": "约 1180–1237",
+    "works": "巴利亚多利德（1228）、列伊达（1229）使节会议法令、《主日讲道集》"
+   },
+   "topic": "TP_reform",
+   "topic_name": "教会改革",
+   "relation_type": "继承",
+   "transmission_type": "indirect",
+   "description": "阿布维尔的约翰 1228 年作为第四次拉特兰会议后首位赴西班牙的教宗使节，以推行该会议的改革法令为任务，在莱里达等地召开使节会议。接受的是英诺森三世主持制定的会议法令，不是与其本人交往。",
+   "date_start": 1228,
+   "date_end": 1230,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C3:E10",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Peter Linehan, “Councils and synods in thirteenth-century Castile and Aragon”, in G. J. Cuming and D. Baker (eds), Councils and Assemblies (Studies in Church History 7), Cambridge: Cambridge University Press, 1971, pp. 101–112, DOI 10.1017/S042420840001648X",
+     "locator": "摘要",
+     "quotation": "an Archbishop of Tarragona who was, in every respect, John of Abbeville’s spiritual heir",
+     "url": "https://www.cambridge.org/core/product/identifier/CBO9780511665820A013/type/BOOK_PART",
+     "verification_status": "AI辅助核对",
+     "verification_note": "只读到出版社页面的摘要（含 1228 年派遣、拉特兰会议后首位使节、1229–1237 年两人保持联系、阿尔巴拉特为其精神继承人），正文未读。出版年本页写 1970，丛书卷通常标 1971，合并时请核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S8",
+   "current_id": "ST00262",
+   "source": {
+    "id": "P_ruusbroec",
+    "name": "吕斯布鲁克",
+    "life": "1293–1381",
+    "works": "《属灵婚礼之饰》"
+   },
+   "target": {
+    "id": "P_groote",
+    "name": "格尔特·格罗特",
+    "life": "1340–1384",
+    "works": "讲道、书信"
+   },
+   "topic": "TP_contemplation",
+   "topic_name": "默观与灵魂上升",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "格罗特敬吕斯布鲁克如父如友，并经他把吕斯布鲁克的影响带入温德斯海姆一系；但他对吕斯布鲁克书中某些措辞感到不安，请求修改或缓和。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "选择性接受",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E7",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "V. Scully, \"Blessed John Ruysbroeck\", The Catholic Encyclopedia, vol. 13 (New York: Robert Appleton, 1912)",
+     "locator": "",
+     "quotation": "Gerard Groote in particular venerated him as a father and loved him as a friend. … His devoted friend, Gerard Groote, a trained theologian, confessed to a feeling of uneasiness over certain of his phrases and passages, and begged him to change or modify them",
+     "url": "https://www.newadvent.org/cathen/13280c.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句；约 1378 年来访一事见维基百科条（引 McGinn），未核原书。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S34",
+   "current_id": "ST00288",
+   "source": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "target": {
+    "id": "P_hereford",
+    "name": "赫里福德的尼古拉",
+    "life": "?–约1417",
+    "works": "译经"
+   },
+   "topic": "TP_reform",
+   "topic_name": "教会改革",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "赫里福德是牛津的主要威克里夫派之一，1382 年黑衣修士会议谴责威克里夫命题后被传至大主教面前；天主教百科称他在牛津比威克里夫更激进。后来他向教宗上诉，晚年回归正统，入加尔都西会。",
+   "date_start": 1382,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E25",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "F. Urquhart, \"Lollards\", The Catholic Encyclopedia, vol. 9 (New York: Robert Appleton, 1910)",
+     "locator": "",
+     "quotation": "the leading Wycliffites, Hereford, Repingdon, and Ashton, had to appear before the archbishop. … Nicholas Hereford must have been a man of an uncommon spirit, for at Oxford he had been much more extreme than Wyclif",
+     "url": "https://www.newadvent.org/cathen/09333a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句；该条同处记奥尔德卡斯尔 1413 年受审、出逃与起事。晚年入加尔都西会见维基百科 Nicholas Hereford 条。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S38",
+   "current_id": "ST00292",
+   "source": {
+    "id": "P_hus",
+    "name": "扬·胡斯",
+    "life": "约1372–1415",
+    "works": "《论教会》、伯利恒堂讲道"
+   },
+   "target": {
+    "id": "P_gerson",
+    "name": "让·格尔森",
+    "life": "1363–1429",
+    "works": "《论辨别诸灵》《论教会权力》"
+   },
+   "topic": "TP_churchdef",
+   "topic_name": "教会的本质",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "1414 年格尔森从胡斯的《论六种错误》与《论教会》中摘出若干命题，送交布拉格大主教康拉德，警告其异端性质；在康斯坦茨主导对胡斯的谴责。",
+   "date_start": 1414,
+   "date_end": 1415,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E28",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "J. Wilhelm, \"Jan Hus\", The Catholic Encyclopedia, vol. 7 (New York: Robert Appleton, 1910)",
+     "locator": "",
+     "quotation": "he was greatly influenced by the writings of Wyclif. Though forty five propositions of the latter were proscribed in 1403 … Hus translated Wyclif’s \"Trialogus\" into Czech … Out of this and the \"De ecclesiâ\" Gerson extracted a number of propositions which he submitted to Archbishop Konrad von Vechta",
+     "url": "https://www.newadvent.org/cathen/07584b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句（“this”指 1414 年张贴的《论六种错误》）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S11",
+   "current_id": "ST00313",
+   "source": {
+    "id": "P_clare",
+    "name": "阿西西的克拉拉（亚西西的加辣）",
+    "life": "1194–1253",
+    "works": "会规"
+   },
+   "target": {
+    "id": "P_colette",
+    "name": "科尔比的高莱特",
+    "life": "1381–1447",
+    "works": "会规"
+   },
+   "topic": "TP_poverty",
+   "topic_name": "使徒贫穷",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "高莱特以恢复克拉拉会规原初的严格为改革目标，在她改革的修院中要求极端贫穷、赤足与长年守斋，把克拉拉坚持的绝对贫穷重新确立为修院生活的核心。",
+   "date_start": 1406,
+   "date_end": 1447,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E11",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Catholic Encyclopedia (1908), “St. Colette”.",
+     "locator": "",
+     "quotation": "For the convents reformed by her she prescribed extreme poverty, to go barefooted, and the observance of perpetual fast and abstinence.",
+     "url": "https://www.newadvent.org/cathen/04099b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在检索摘要中读到此句，以及“高莱特派除严格的克拉拉会规外另守1434年由方济会总会长卡萨莱的威廉批准的会宪”。1908年工具书，非一手研究。"
+    },
+    {
+     "evidence_src_ref": "strand-D2:E12",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Encyclopaedia Britannica, “St. Colette”.",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.britannica.com/biography/Saint-Colette",
+     "verification_status": "AI辅助核对",
+     "verification_note": "检索摘要称她受异象指示要使克拉拉会恢复“圣克拉拉会规原初的严格”。未读全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S16",
+   "current_id": "ST00318",
+   "source": {
+    "id": "P_milic",
+    "name": "克罗梅日什的扬·米利奇",
+    "life": "约 1320s–1374",
+    "works": "《论敌基督小书》《讲道集》（Abortivus, Gratiae Dei）"
+   },
+   "target": {
+    "id": "P_hus",
+    "name": "扬·胡斯",
+    "life": "约1372–1415",
+    "works": "《论教会》、伯利恒堂讲道"
+   },
+   "topic": "TP_reform",
+   "topic_name": "教会改革",
+   "relation_type": "接受未明",
+   "transmission_type": "inferred",
+   "description": "胡斯未见过米利奇。推断依据：伯利恒礼拜堂由米利奇的门人于1391年创立，胡斯1402年起在此讲道；扬诺夫的马蒂亚斯推崇米利奇并影响胡斯一代。米利奇作为布拉格改革“先声”的谱系部分出自后人构建，具体影响程度有争议。",
+   "date_start": 1402,
+   "date_end": 1415,
+   "date_precision": "circa",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "相似≠传播风险：推测传播且只有现代研究或编者推断",
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E18",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Masaryk University 研究成果 “Against the Antichrist ‘in persona’. Tradition and Transmission in (and before) the Bohemian Reformation”；Encyclopaedia Britannica, “John Milíč”。",
+     "locator": "",
+     "quotation": "",
+     "url": "https://muni.cz/en/research/publications/1544236",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "检索摘要：伯利恒礼拜堂1391年由米利奇门人所建，胡斯1402年起任讲道神父；扬诺夫的马蒂亚斯极推崇米利奇。未读全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S19",
+   "current_id": "ST00321",
+   "source": {
+    "id": "P_ewostatewos",
+    "name": "埃沃斯塔特沃斯",
+    "life": "1273–1352",
+    "works": "无传世著作"
+   },
+   "target": {
+    "id": "P_zarayaqob",
+    "name": "扎拉·雅各布",
+    "life": "1399–1468",
+    "works": "《光之书》《降生之书》（归于他名下）"
+   },
+   "topic": "TP_liturgy",
+   "topic_name": "礼仪与历法",
+   "relation_type": "继承",
+   "transmission_type": "indirect",
+   "description": "埃沃斯塔特沃斯主张同守星期六与星期日两个安息日，其门人坚持此说近百年。扎拉·雅各布经由埃沃斯塔特沃斯派接受这一主张，促成折中并于1450年德卜雷·米特马克会议上使埃及来的主教接受。",
+   "date_start": 1442,
+   "date_end": 1450,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E19",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Wikipedia, “Ewostatewos”; “Zara Yaqob”。研究可查 Taddesse Tamrat, Church and State in Ethiopia, 1270–1527 (Oxford: Clarendon Press, 1972)。",
+     "locator": "",
+     "quotation": "",
+     "url": "https://en.wikipedia.org/wiki/Ewostatewos",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到维基摘要：埃沃斯塔特沃斯派约1442年已接受折中，两位埃及主教到1450年德卜雷·米特马克会议才同意。Taddesse Tamrat 一书本轮未读，只作出处定位。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S25",
+   "current_id": "ST00327",
+   "source": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "target": {
+    "id": "P_repingdon",
+    "name": "菲利普·雷平顿",
+    "life": "约 1345–1424",
+    "works": "主教登记簿（1405–1419）、主日讲道集"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "同年秋（一说11月）雷平顿弃绝威克里夫派主张，恢复圣统共融，此后仕途显达（1404年林肯主教）。其弃绝是否出于真心，史家看法不一。",
+   "date_start": 1382,
+   "date_end": 1382,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "同一对人同一主题先后关系不同，但年代相同（须写明先后，或连到前后两个立场）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E24",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Catholic Encyclopedia, “Philip Repington”; New Catholic Encyclopedia（encyclopedia.com 所载）“Repington, Philip (Repyngdon)”。",
+     "locator": "",
+     "quotation": "In it Repingdon defended Wyclif’s doctrine on the Eucharist.",
+     "url": "https://www.newadvent.org/cathen/12776a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "检索摘要中读到：校长里格邀其作基督圣体节讲道，为威克里夫圣餐教义辩护；1382年6月停职、7月绝罚；弃绝时间各书说法不一（秋季／11月）；其真诚与否有讨论。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D3:S12",
+   "current_id": "ST00342",
+   "source": {
+    "id": "P_palamas",
+    "name": "格列高利·帕拉马斯",
+    "life": "1296–1359",
+    "works": "《为神圣静修者辩护》《一百五十章》"
+   },
+   "target": {
+    "id": "P_symeonT",
+    "name": "帖撒罗尼迦的西美昂",
+    "life": "?–1429",
+    "works": "《驳一切异端对话》《论神圣礼仪与圣事》、讲道与牧函、《圣德米特里新神迹记》"
+   },
+   "topic": "TP_hesychasm",
+   "topic_name": "静修与耶稣祷文",
+   "relation_type": "继承",
+   "transmission_type": "indirect",
+   "description": "帖撒罗尼迦大主教西美昂（1416/17–1429 在任）在著作中维护静修传统，研究者称他为“论战型的静修者”，他论耶稣祷文的篇章收入《爱美集》。他接受的是帕拉马斯之后已经定型的静修派传统，故记为间接。",
+   "date_start": 1416,
+   "date_end": 1429,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D3:E16",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Wikipedia, “Symeon of Thessalonica”（英文版，2026-12-09 访问），所列研究：D. Balfour, “St Symeon of Thessalonica: A Polemical Hesychast” (1982)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://en.wikipedia.org/wiki/Symeon_of_Thessalonica",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "Wikipedia 正文只说他 1416/17–1429 任大主教、论耶稣祷文的作品收入《爱美集》，没有直接说他是帕拉马斯派；“论战型的静修者”只见于所列 Balfour 研究的题名，未读该文（刊物与卷期未核）。检索摘要中其他资料称他为帕拉马斯派，未逐一核实。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E2:S8",
+   "current_id": "ST00386",
+   "source": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "target": {
+    "id": "P_eck",
+    "name": "约翰·埃克",
+    "life": "1486–1543",
+    "works": "《方尖标》《驳路德》"
+   },
+   "topic": "TP_papal",
+   "topic_name": "教宗权威",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "1519 年 7 月莱比锡辩论中，埃克与路德把论题扩展到教宗权威、炼狱、赎罪券与补赎；两人在教宗权威是否正当、从何而来的问题上当面交锋，埃克为教宗权威辩护，批驳路德的立场。",
+   "date_start": 1519,
+   "date_end": 1519,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E2:E7",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "“Leipzig Disputation”, Wikipedia (English)",
+     "locator": "Background; Event",
+     "quotation": "Karlstadt ... challenged Johann Eck ... to a public debate concerning the doctrines of free will and grace ... he and Eck expanded the terms of the debate to include matters such as the existence of purgatory, the sale of indulgences, the need for and methods of penance and the legitimacy of papal authority.",
+     "url": "https://en.wikipedia.org/wiki/Leipzig_Disputation",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到条目原文，并对上埃克批评《九十五条》引出卡尔施塔特挑战一句。未读辩论记录（WA 2 / WA 59）或《方尖标》原文；方尖标与九十五条的关系另见库中 W_obel 与阅读史记录。"
+    }
+   ]
+  },
+  {
+   "src_ref": "后续-S1:S3",
+   "current_id": "ST00402",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_vincent",
+    "name": "勒兰的文森特",
+    "life": "?–约445",
+    "works": "《备忘录》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "批判",
+   "transmission_type": "inferred",
+   "description": "文森特《备忘录》第 26 章批评异端许诺其成员不须劳苦、不须祈求叩门就得到特别的恩典。传统上认为这是不点名地批评奥古斯丁派的预定论；也有学者认为文森特并不反奥古斯丁，所批未必指他。推测依据是该章措辞与高卢修士对预定论的反驳相合。",
+   "date_start": 434,
+   "date_end": 434,
+   "date_precision": "circa",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "后续-S1:E6",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Vincent of Lérins, Commonitorium. Trans. C. A. Heurtley. NPNF 2nd ser., vol. 11. Buffalo: Christian Literature Publishing, 1894.",
+     "locator": "Commonitorium 26 (§69)",
+     "quotation": "there is a certain great and special and altogether personal grace of God, so that whosoever pertain to their number, without any labour, without any effort, without any industry, even though they neither ask, nor seek, nor knock, have such a dispensation from God",
+     "url": "https://www.newadvent.org/fathers/3506.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 所载 NPNF 译文第 26 章末读到；全书检索未见奥古斯丁之名（与 Guarino 所说一致）。"
+    },
+    {
+     "evidence_src_ref": "后续-S1:E7",
+     "purpose": "反证",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Thomas G. Guarino, \"Was St. Vincent of Lérins Anti-Augustinian?\" First Things (online).",
+     "locator": "",
+     "quotation": "there has emerged a strengthening scholarly consensus that the Objectiones may not be the work of the Lerinian after all.",
+     "url": "https://firstthings.com/was-st-vincent-of-lerins-anti-augustinian/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了网页全文：文中梳理 Vossius、Harnack 的暗批说及其依据，又举文森特编奥古斯丁摘录集为反证。此文是面向一般读者的文章，学术份量有限；网站标注日期 2025-07-22。"
+    }
+   ]
+  },
+  {
+   "src_ref": "后续-S1:S13",
+   "current_id": "ST00412",
+   "source": {
+    "id": "P_zonaras",
+    "name": "约安尼斯·佐纳拉斯",
+    "life": "活跃约1100–1160后",
+    "works": "《历史摘要》《教规注释》（注使徒、会议及教父教规）"
+   },
+   "target": {
+    "id": "P_balsamon",
+    "name": "特奥多罗斯·巴尔萨蒙",
+    "life": "约1130/1140–1195后",
+    "works": "《教规注释》（注《十四题教会法汇编》及历次会议、教父教规）《答亚历山大牧首马可问》及若干短论"
+   },
+   "topic": "TP_canonlaw",
+   "topic_name": "教会法的编纂与权威",
+   "relation_type": "援引",
+   "transmission_type": "direct",
+   "description": "巴尔萨蒙在为《十四题教规集》及拜占庭教会法全集作注时，大量利用稍早的佐纳拉斯的教规注释。依赖的具体程度与方式尚待专门研究核实。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "后续-S1:E26",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "\"Balsamon, Theodore.\" New Catholic Encyclopedia (via Encyclopedia.com).",
+     "locator": "",
+     "quotation": "he clarified the whole collection of Byzantine law, relying strongly on work of the earlier canonist Zonaras.",
+     "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balsamon-theodore",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了条目原文；只有这一句，未见具体论证或文献。"
+    }
+   ]
+  },
+  {
+   "src_ref": "后续-S1:S19",
+   "current_id": "ST00418",
+   "source": {
+    "id": "P_ockham",
+    "name": "奥卡姆的威廉",
+    "life": "约1287–1347",
+    "works": "《逻辑大全》《九十日之作》《对话》"
+   },
+   "target": {
+    "id": "P_gerson",
+    "name": "让·格尔森",
+    "life": "1363–1429",
+    "works": "《论辨别诸灵》《论教会权力》"
+   },
+   "topic": "TP_potentia",
+   "topic_name": "神的绝对能力与规定能力",
+   "relation_type": "接受未明",
+   "transmission_type": "inferred",
+   "description": "格尔森常被归入奥卡姆以来的“温和唯名论”，其关于神的约定与救恩秩序的说法被一些研究视为对奥卡姆派绝对能力/规定能力之分的修订；另一些研究认为他并不效忠奥卡姆。推测依据是神学框架的相近，未见他直接援引奥卡姆的文本。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "相似≠传播风险：推测传播且只有现代研究或编者推断"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "后续-S1:E36",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "D. Catherine Brown, Pastor and Laity in the Theology of Jean Gerson. Cambridge: Cambridge University Press, 1987.",
+     "locator": "ch. 4 \"The Means of Salvation\", pp. 79–115",
+     "quotation": "In past and recent scholarship Gerson has generally been labelled as a nominalist theologian. He is characterised in this way, for example, by Oberman and some of his pupils",
+     "url": "https://cambridge.org/core/books/pastor-and-laity-in-the-theology-of-jean-gerson/means-of-salvation/54F121C644AC76B24C4A8FE0D74B30E3",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只读到剑桥网站该章开头的预览，未读全章。"
+    },
+    {
+     "evidence_src_ref": "后续-S1:E37",
+     "purpose": "反证",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Mark S. Burrows, \"Jean Gerson after Constance: 'Via Media et Regia' as a Revision of the Ockhamist Covenant.\" Church History 59, no. 4 (1990): 467–481. doi:10.2307/3169143.",
+     "locator": "p. 467 及脚注",
+     "quotation": "",
+     "url": "https://www.cambridge.org/core/product/000579AC66140B8AF0ED01749F329A5C",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只读到剑桥网站首页预览（经抓取工具概述：脚注说格尔森常与奥卡姆、达伊、比尔同列“温和唯名论”，但并不首先效忠奥卡姆），未读全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "后续-S2:S5",
+   "current_id": "ST00423",
+   "source": {
+    "id": "P_nilS",
+    "name": "尼尔·索尔斯基",
+    "life": "约1433–1508",
+    "works": "《传统》；《规章》（十一章）；书信；圣徒传汇编校订"
+   },
+   "target": {
+    "id": "P_josephV",
+    "name": "约瑟夫·沃洛茨基",
+    "life": "1439/1440–1515",
+    "works": "《启蒙者》；《修院规章》（长短两本）；书信"
+   },
+   "topic": "TP_churchproperty",
+   "topic_name": "教会财产",
+   "relation_type": "批判",
+   "transmission_type": "unknown",
+   "description": "传统叙述说：1503 年莫斯科会议上尼尔主张修院不应拥有村庄，约瑟夫一派为修院地产辩护，二人成为“非拥产派”与“拥产派”两方的代表。近来的文本研究认为这种二人对立的叙述是 16 世纪中叶以后的论战文献建构的。约瑟夫是否针对尼尔本人的主张写过反驳，本轮未找到文本，故传播方式记为不清楚。",
+   "date_start": 1503,
+   "date_end": 1503,
+   "date_precision": "year",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "相似≠传播风险：推测传播且只有现代研究或编者推断",
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "后续-S2:E7",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Konstantin Gavrilkin, “Possessors (Joseph of Volotsk)”, in John Anthony McGuckin 编, The Encyclopedia of Eastern Orthodox Christianity, Wiley-Blackwell, 2011",
+     "locator": "“Possessors (Joseph of Volotsk)” 条",
+     "quotation": "argued for the church’s and monasteries’ rights of landownership for administering social welfare",
+     "url": "https://azbyka.ru/otechnik/world/the-encyclopedia-of-eastern-orthodox-christianity/253",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到该条：约瑟夫一方为修院地产辩护，“拥产派”是尼尔追随者给的贬称；条目未写 1503 年会议，也未说约瑟夫直接反驳尼尔本人。出版年据该书通行版本，未在页面上核对。"
+    },
+    {
+     "evidence_src_ref": "后续-S2:E8",
+     "purpose": "反证",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "David M. Goldfrank, “Possessors and Non-Possessors”, Encyclopedia of Russian History（Macmillan Reference USA, 2004），encyclopedia.com 本",
+     "locator": "“Possessors and Non-Possessors” 条",
+     "quotation": "Recent textual analysis questions the traditional assumption",
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/possessors-and-non-possessors",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到该条：传统认为尼尔 1503 年在会上建议伊凡三世没收修院村庄（此假定到 1550 年已定型），近来的文本分析对此提出质疑；条目参考书目列 Ostrowski 1986。"
+    },
+    {
+     "evidence_src_ref": "后续-S2:E15",
+     "purpose": "反证",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Donald Ostrowski, “Church Polemics and Monastic Land Acquisition in Sixteenth-Century Muscovy”, Slavonic and East European Review 64 (1986)",
+     "locator": "pp. 355–379",
+     "quotation": "",
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/possessors-and-non-possessors",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 Goldfrank 条目的参考书目中见到此文（上一轮检索也有提及），全文未读；文章论点据书名与上一轮所见摘要概括。"
+    }
+   ]
+  }
+ ],
+ "evidence_without_locator": [
+  {
+   "evidence_src_ref": "strand-A1:E63",
+   "source_type": "原典译本",
+   "source_tier": "原典",
+   "bibliographic_reference": "Nestorius, Reply to Cyril's Second Letter (Early Church Texts, trans. after ACO I.1.1)",
+   "quotation": "the holy virgin is more accurately termed mother of Christ than mother of God",
+   "url": "https://www.earlychurchtexts.com/public/nestorius_second_letter_to_cyril.htm",
+   "verification_note": "在 earlychurchtexts 读到：聂斯托利说圣经讲出生与受苦时指的是基督的人性而非神性，童贞女更准确的称呼是“基督之母”。",
+   "used_for": [
+    {
+     "target": "ST00073",
+     "purpose": "接受方式"
+    }
+   ]
+  },
+  {
+   "evidence_src_ref": "strand-C2:E7",
+   "source_type": "工具书",
+   "source_tier": "一般参考",
+   "bibliographic_reference": "P. Ellard, \"Thierry of Chartres\", New Catholic Encyclopedia (2nd ed., 2003; online at Encyclopedia.com)",
+   "quotation": "Thierry uses these glosses as a platform for expounding on his own ideas.",
+   "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/thierry-chartres",
+   "verification_note": "在 Encyclopedia.com 读到：Häring 辨认出三种蒂埃里《论三位一体》注释，内容部分重叠，以及上引一句。该条未说明注释的具体内容。",
+   "used_for": [
+    {
+     "target": "ST00229",
+     "purpose": "接受方式"
+    }
+   ]
+  },
+  {
+   "evidence_src_ref": "strand-D1:E43",
+   "source_type": "工具书",
+   "source_tier": "一般参考",
+   "bibliographic_reference": "P. Robinson, \"St. Bernardine of Siena\", The Catholic Encyclopedia, vol. 2 (New York: Robert Appleton, 1907)",
+   "quotation": "About 1406 S. Vincent Ferrer, while preaching at Alexandria in Piedmont, foretold that his mantle should descend upon one who was then listening to him … St. John Capistran having charge of the saint’s defence.",
+   "url": "https://www.newadvent.org/cathen/02505b.htm",
+   "verification_note": "读到原句；“预言”属圣徒传传统，只作背景。",
+   "used_for": [
+    {
+     "target": "LL0770",
+     "purpose": "接触发生"
+    }
+   ]
+  },
+  {
+   "evidence_src_ref": "strand-D2:E9",
+   "source_type": "工具书",
+   "source_tier": "一般参考",
+   "bibliographic_reference": "Encyclopaedia Britannica, “The Book of the City of Ladies”.",
+   "quotation": "based in part on Giovanni Boccaccio’s De claris mulieribus",
+   "url": "https://www.britannica.com/topic/The-Book-of-the-City-of-Ladies",
+   "verification_note": "在检索摘要中读到该句；未读全文。",
+   "used_for": [
+    {
+     "target": "ST00312",
+     "purpose": "接触发生"
+    }
+   ]
+  },
+  {
+   "evidence_src_ref": "strand-D3:E7",
+   "source_type": "工具书",
+   "source_tier": "一般参考",
+   "bibliographic_reference": "H. D. Hunter, “Blastares, Matthew”, New Catholic Encyclopedia（Encyclopedia.com 在线版）",
+   "quotation": "those of his predecessors, especially Zonaras and the illustrious Theodore balsamon.",
+   "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/blastares-matthew",
+   "verification_note": "读到该条：1335 年完成《汇编》，一部教会法与世俗法的百科式汇编，加入自注及前人注释，尤其佐纳拉斯与巴尔萨蒙。未核 Rhalles–Potles 第 6 卷原文。",
+   "used_for": [
+    {
+     "target": "ST00336",
+     "purpose": "接受方式"
+    },
+    {
+     "target": "ST00337",
+     "purpose": "接受方式"
+    }
+   ]
+  },
+  {
+   "evidence_src_ref": "后续-S1:E25",
+   "source_type": "工具书",
+   "source_tier": "学术工具书",
+   "bibliographic_reference": "\"Thomas of Cantimpré.\" Complete Dictionary of Scientific Biography (via Encyclopedia.com).",
+   "quotation": "He presumably was a pupil of Albertus Magnus at Cologne and Paris between 1245 and 1248.",
+   "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/thomas-cantimpre",
+   "verification_note": "读了 Encyclopedia.com 所载条目原文。",
+   "used_for": [
+    {
+     "target": "LL0639",
+     "purpose": "反证"
+    }
+   ]
+  }
+ ]
+}

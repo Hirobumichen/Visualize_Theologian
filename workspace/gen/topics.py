@@ -39,6 +39,8 @@ for f in sorted(glob.glob(B + '人工核验/抽样-*.xlsx')):
             human[eid] = dict(status='核验发现问题', reviewer=who, date=str(date or ''), note=f'{verdict}；{note or ""}')
 strands, positions, evidence, elinks, newtopics = [], [], [], [], []
 DROP = set()
+SRC = {}  # src_ref（包:ref）→ 编号，供深化包引用已有记录
+REVISE, DROPEV, DROPLINK, BOUNDS = [], set(), [], []
 for f in sorted(glob.glob(B + '结果/结果-*.py')):
     pkg = os.path.basename(f)[3:-3]
     try: m = runpy.run_path(f)
@@ -52,7 +54,8 @@ for f in sorted(glob.glob(B + '结果/结果-*.py')):
         if e.get('work_id') and e['work_id'] not in works: log.append(f'{pkg} {e["ref"]} work_id {e["work_id"]} 不在库中'); e['work_id'] = None
         evidence.append(dict(evidence_id=eid, source_type=e.get('source_type'), work_id=e.get('work_id'), bibliographic_reference=e.get('bib'),
             locator=e.get('locator'), quotation=e.get('quotation'), translation=e.get('translation'), url=e.get('url'),
-            verification_status=vs, verification_note=e.get('verification_note'), checked_date=e.get('checked_date'), package=pkg))
+            verification_status=vs, verification_note=e.get('verification_note'), checked_date=e.get('checked_date'), package=pkg, src_ref=f"{pkg}:{e['ref']}"))
+        SRC[f"{pkg}:{e['ref']}"] = eid
     def tp(t, where):
         if t in TID: return t
         if isinstance(t, str) and t.startswith('NEW:'):
@@ -67,22 +70,22 @@ for f in sorted(glob.glob(B + '结果/结果-*.py')):
         if bad: log.append(f'{pkg} {s["ref"]} 人物 id 不在库 {[s.get(k) for k in bad]}'); continue
         if s.get('relation_type') not in RTYPE: log.append(f'{pkg} {s["ref"]} relation_type {s.get("relation_type")} 无效'); continue
         if s.get('transmission_type') not in TTYPE: log.append(f'{pkg} {s["ref"]} transmission_type 无效'); s['transmission_type'] = 'unknown'
-        sid = 'ST%05d' % (len(strands) + 1); ref[s['ref']] = sid
+        sid = 'ST%05d' % (len(strands) + 1); ref[s['ref']] = sid; SRC[f"{pkg}:{s['ref']}"] = sid
         strands.append(dict(strand_id=sid, source_person_id=s['source'], target_person_id=s['target'], topic_id=tp(s.get('topic'), s['ref']),
             relation_type=s['relation_type'], transmission_type=s['transmission_type'], description=s.get('description'),
             date_start=s.get('date_start'), date_end=s.get('date_end'), date_precision=s.get('date_precision') or 'unknown',
             source_position_id=None, target_position_id=None, interpretation_tags=s.get('tags') or '', legacy_link_id=s.get('legacy'), package=pkg, src_ref=f"{pkg}:{s['ref']}"))
     for q in m.get('POSITIONS', []):
         if q.get('person') not in people: log.append(f'{pkg} {q["ref"]} 人物 {q.get("person")} 不在库'); continue
-        pid = 'PO%05d' % (len(positions) + 1); ref[q['ref']] = pid
+        pid = 'PO%05d' % (len(positions) + 1); ref[q['ref']] = pid; SRC[f"{pkg}:{q['ref']}"] = pid
         sl = q.get('short_label') or ''
         if len(re.sub(r'[^一-鿿]', '', sl)) > 15: log.append(f'{pkg} {q["ref"]} short_label 超过 15 字')
         w = q.get('work'); wid = w if w in works else None
         positions.append(dict(position_id=pid, person_id=q['person'], topic_id=tp(q.get('topic'), q['ref']), short_label=sl, statement=q.get('statement'),
             date_start=q.get('date_start'), date_end=q.get('date_end'), date_precision=q.get('date_precision') or 'unknown',
-            context_note=q.get('context'), work_id=wid, work_title=None if wid else w, package=pkg))
+            context_note=q.get('context'), work_id=wid, work_title=None if wid else w, package=pkg, src_ref=f"{pkg}:{q['ref']}"))
     for k in m.get('LINKS', []):
-        e, t = ref.get(k.get('evidence')), ref.get(k.get('target'))
+        e, t = ref.get(k.get('evidence')) or SRC.get(k.get('evidence')), ref.get(k.get('target')) or SRC.get(k.get('target'))
         if str(k.get('target', '')).startswith('LL'): continue
         if not e or not t: log.append(f'{pkg} 证据链接 {k.get("evidence")}→{k.get("target")} 找不到对象'); continue
         elinks.append(dict(evidence_id=e, target_type='strand' if t.startswith('ST') else 'position', target_id=t, purpose=k.get('purpose'),
@@ -120,12 +123,42 @@ for f in sorted(glob.glob(B + '结果/结果-*.py')):
         t = k.get('target')
         if isinstance(t, str) and t.startswith('LL') and t in LS and k.get('evidence') in ref:
             elinks.append(dict(evidence_id=ref[k['evidence']], target_type='idea_link', target_id=t, purpose=k.get('purpose'), evidence_nature=k.get('nature'), interpretation_status=k.get('interpretation')))
+    for r in m.get('REVISE', []): REVISE.append((pkg, r))
+    if m.get('BOUNDARY'): BOUNDS.append((pkg, m['BOUNDARY']))
+    DROPEV.update(m.get('DROP_EVIDENCE', []))
+    DROPLINK += [(pkg, x) for x in m.get('DROP_LINKS', [])]
     for n in m.get('NEWTOPIC', []):
         if n.get('name_zh') in TNAME: continue
         newtopics.append((pkg, 'NEWTOPIC', json.dumps(n, ensure_ascii=False)))
+# 深化包：修改或删除已有思想线、立场（按 src_ref），撤下证据或证据链接
+SF = {'relation_type', 'transmission_type', 'description', 'date_start', 'date_end', 'date_precision', 'interpretation_tags', 'topic_id'}
+PF = {'short_label', 'statement', 'date_start', 'date_end', 'date_precision', 'context_note', 'topic_id'}
+BYID = {x['strand_id']: x for x in strands}; BYID.update({q['position_id']: q for q in positions})
+for pkg, r in REVISE:
+    oid = SRC.get(r.get('target')); o = BYID.get(oid)
+    if not o: log.append(f'{pkg} REVISE 找不到 {r.get("target")}'); continue
+    if r.get('drop'):
+        if oid.startswith('ST'): DROP.add(oid)
+        else: positions[:] = [q for q in positions if q['position_id'] != oid]
+        log.append(f'{pkg} 删除 {oid}（{r.get("target")}）：{r.get("why", "")}'); continue
+    ok = SF if oid.startswith('ST') else PF
+    for k, v in (r.get('set') or {}).items():
+        if k not in ok: log.append(f'{pkg} REVISE {oid} 字段 {k} 不可改'); continue
+        if k == 'topic_id' and v not in TID: log.append(f'{pkg} REVISE {oid} 主题 {v} 不在词表'); continue
+        o[k] = v
+    o['revised_by'] = (o.get('revised_by', '') + ' ' + pkg).strip()
+dev = {SRC.get(x) for x in DROPEV}
+evidence[:] = [e for e in evidence if e['evidence_id'] not in dev]
+for pkg, x in DROPLINK:
+    e, t = SRC.get(x.get('evidence')), SRC.get(x.get('target'))
+    n0 = len(elinks); elinks[:] = [l for l in elinks if not (l['evidence_id'] == e and l['target_id'] == t)]
+    if len(elinks) == n0: log.append(f'{pkg} DROP_LINKS 没有命中 {x}')
+elinks[:] = [l for l in elinks if l['evidence_id'] not in dev]
 DROPID = {x['strand_id'] for x in strands if x['src_ref'] in DROP or x['strand_id'] in DROP}
 strands = [x for x in strands if x['strand_id'] not in DROPID]
 elinks = [x for x in elinks if x['target_id'] not in DROPID]
+_POS = {q['position_id'] for q in positions}
+elinks = [x for x in elinks if x['target_type'] != 'position' or x['target_id'] in _POS]
 for l in LS.values(): l['strands'] = [s for s in l['strands'] if s not in DROPID]
 
 # 思想线与立场关联：同人同主题的立场按年代匹配（只连接已有立场，不由思想线推出立场）
@@ -157,6 +190,42 @@ for x in strands:
 for e in evidence:
     h = human.get(e['evidence_id'])
     if h: e.update(verification_status=h['status'], verification_note=(e['verification_note'] or '') + f'｜人工：{h["reviewer"]} {h.get("date","")} {h.get("note","")}')
+# 主题边界：核心问题、立场所答的问题（facet）、立场兼属的其他主题（主题重构/主题边界*.json，后读覆盖先读）
+for f, bd in [(f, json.load(open(f))) for f in sorted(glob.glob(B + '主题边界*.json'))] + BOUNDS:
+    TPX = {t['topic_id']: t for t in topics}; PX = {q['position_id']: q for q in positions}
+    for k, v in bd.get('topics', {}).items():
+        if k in TPX: TPX[k].update({kk: vv for kk, vv in v.items() if kk in ('core_question', 'facets', 'boundary_note')})
+        else: log.append(f'{f} 主题 {k} 不在词表')
+    for k, v in bd.get('positions', {}).items():
+        k = SRC.get(k, k)
+        if k not in PX: log.append(f'{f} 立场 {k} 不存在'); continue
+        if 'facet' in v:
+            fs = TPX.get(PX[k]['topic_id'], {}).get('facets') or []
+            if v['facet'] != '核心问题' and v['facet'] not in fs: log.append(f'{f} 立场 {k} 的 facet {v["facet"]} 不在该主题 facets 中')
+            PX[k]['facet'] = v['facet']
+        if 'also_topics' in v: PX[k]['also_topics'] = [t for t in v['also_topics'] if t in TPX and t != PX[k]['topic_id']]
+# 证据来源等级：原典 / 学术研究 / 学术工具书 / 一般参考（网络百科、1907–14 年《天主教百科全书》等旧版工具书、展览说明、博客）
+GEN_URL = re.compile(r'wikipedia\.org|newadvent\.org/cathen|catholic\.com/encyclopedia|britannica\.com|blogspot\.|exhibitions?\.|wordpress\.com|orthodoxwiki|ordinariate|kwx\.liehendr')
+GEN_BIB = re.compile(r'Wikipedia|维基|Catholic Encyclopedia(?!.*New Catholic)|天主教百科全书|展览|exhibition|Dictionary of National Biography \(18|DNB 18|博客|blog', re.I)
+REF_URL = re.compile(r'plato\.stanford\.edu|deutsche-biographie|konziliengeschichte|hls-dhs-dss|iranicaonline|gedsh|treccani|encyclopedia\.com|pinakes|medieval\.bodleian|data\.mgh\.de/databases|jewishvirtuallibrary|unive\.it/project/rap')
+def tier(e):
+    u, b, st = e.get('url') or '', e.get('bibliographic_reference') or '', e.get('source_type') or ''
+    if st in ('原典', '原典译本'): return '原典'
+    if GEN_URL.search(u) or GEN_BIB.search(b): return '一般参考'
+    if st == '工具书' or REF_URL.search(u): return '学术工具书'
+    return '学术研究'
+for e in evidence: e['source_tier'] = tier(e)
+# 思想线证据强度：有原典的接触/接受证据＝文本依据；有学术研究或学术工具书＝研究支持；否则＝研究线索
+EVX = {e['evidence_id']: e for e in evidence}
+LK = collections.defaultdict(list)
+for l in elinks: LK[l['target_id']].append(l)
+for x in strands:
+    ls = [(l, EVX.get(l['evidence_id'], {})) for l in LK[x['strand_id']] if l.get('purpose') != '反证']
+    text = any(e.get('source_tier') == '原典' and l.get('purpose') in ('接触发生', '接受方式') and l.get('evidence_nature') in ('直接历史证据', '间接历史证据') for l, e in ls)
+    sch = any(e.get('source_tier') in ('原典', '学术研究', '学术工具书') and l.get('evidence_nature') != '编者推断' for l, e in ls)
+    if text and x['transmission_type'] != 'inferred': x['evidence_strength'] = '文本依据'
+    elif sch: x['evidence_strength'] = '研究支持'
+    else: x['evidence_strength'] = '研究线索'
 # 证据缺失检查
 has = collections.Counter(l['target_id'] for l in elinks)
 for s in strands:
@@ -174,6 +243,7 @@ stats = dict(legacy_total=len(leg), legacy_by_status=dict(collections.Counter(l[
     human_verified=sum(e['verification_status'] in HUMAN for e in evidence), human_reviewed_rows=len(HUMAN_RESULTS),
     ai_assisted=sum(e['verification_status'] == 'AI辅助核对' for e in evidence),
     pending_legacy=sum(l['status'] in ('待处理', '待补充证据') for l in leg),
+    evidence_by_tier=dict(collections.Counter(e['source_tier'] for e in evidence)), strand_strength=dict(collections.Counter(x['evidence_strength'] for x in strands)),
     people_with_positions=len({q['person_id'] for q in positions}), topics=len(topics), newtopic_requests=len(newtopics))
 json.dump(HUMAN_RESULTS, open(B + '人工核验/人工结果汇总.json', 'w'), ensure_ascii=False, indent=1)
 stats.update(strands_with_source_position=sum(1 for x in strands if x['source_position_id']), strands_with_target_position=sum(1 for x in strands if x['target_position_id']), strands_with_reading=len({r['strand_id'] for r in SR}), strand_reading_links=len(SR))

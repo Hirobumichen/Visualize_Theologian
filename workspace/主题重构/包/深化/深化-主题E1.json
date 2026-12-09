@@ -1,0 +1,1209 @@
+{
+ "package": "深化-主题E1",
+ "task": "按主题编纂",
+ "topics": [
+  {
+   "topic_id": "TP_eucharist",
+   "name_zh": "圣餐中的临在",
+   "name_en": "Eucharistic presence",
+   "name_original": "transsubstantiatio",
+   "domain_id": "D4",
+   "aliases": "圣体｜变体说｜象征说",
+   "description": "饼酒与基督身体是什么关系，基督怎样临在",
+   "scope_note": "“变体”一词 12 世纪才出现，1215 年进入会议文献；之前的争论（9 世纪、11 世纪）写原话。"
+  }
+ ],
+ "topic_relations": [
+  {
+   "rel_id": "TR034",
+   "topic_a": "TP_eucharist",
+   "topic_b": "TP_communion",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  }
+ ],
+ "positions": [
+  {
+   "src_ref": "position-1:Q87",
+   "current_id": "PO00087",
+   "person": {
+    "id": "P_narsai",
+    "name": "纳尔塞",
+    "life": "约399–502",
+    "works": "韵文讲道"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "圣灵降临使饼酒成王的身体",
+   "statement": "纳尔塞描写感恩礼：司祭呼求圣灵降临，住在饼酒之中，使之成为君王弥赛亚的身体和血；圣灵降在祭品上而不移动处所，使其神性的能力住在饼酒中。领受者凭信心确信“君王的身体住在看得见的饼中”，其中宣告死人的复活。",
+   "date_start": null,
+   "date_end": null,
+   "context": "讲道第 17 篇与第 21 篇，对东方教会礼仪中呼求圣灵祷文（epiclesis）的早期讲解。",
+   "work": "《礼仪讲道》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E70",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "R. H. Connolly (trans.), The Liturgical Homilies of Narsai, Texts and Studies 8.1 (Cambridge: Cambridge University Press, 1909)",
+     "locator": "Homily 17 (A), pp. 14, 20; Homily 21 (C), p. 60; introduction (genuineness of Hom. 17)",
+     "quotation": "Two natures, it is said, and two hypostases (qnome) is our Lord in one person (parsopa) … The Spirit descends upon the oblation … and causes the power of His Godhead to dwell in the bread and wine … the Body of the King dwells in the visible bread",
+     "url": "https://archive.org/details/liturgicalhomili00narsuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该书 OCR 全文中读到三处译文（页眉 14、20、60）；导言中康诺利结论“little doubt that Homily xvii is a genuine work of Narsai”。基督论一段在 OCR 中有标记符号，是否为后人增补未能判定。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q89",
+   "current_id": "PO00089",
+   "person": {
+    "id": "P_theodoreM",
+    "name": "摩普绥提亚的狄奥多尔",
+    "life": "约350–428",
+    "works": "释经与教理讲授"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "主说“这是我的身体”而非象征",
+   "statement": "狄奥多尔指出主递饼时不说“这是我身体的象征”，而说“这是我的身体”；递杯时也不说“这是我血的象征”。他认为饼酒在领受恩典、圣灵降临之后，不应按其本性看待，而应当作主的身体和血来领受。",
+   "date_start": null,
+   "date_end": null,
+   "context": "关于洗礼与圣餐的教理讲授（明加纳《伍德布鲁克研究》第 6 卷），年代同上未查实。",
+   "work": "《教理讲授》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E72",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "A. Mingana (ed. & trans.), Commentary of Theodore of Mopsuestia on the Lord's Prayer and on the Sacraments of Baptism and the Eucharist, Woodbrooke Studies 6 (Cambridge: W. Heffer & Sons, 1933); tertullian.org online",
+     "locator": "Catechetical homily on the Eucharist（网页正文）",
+     "quotation": "when He gave the bread He did not say: \"This is the symbol of my body,\" but: \"This is my body\"; likewise when He gave the cup He did not say: \"This is the symbol of my blood\" but: \"This is my blood,\"",
+     "url": "https://www.tertullian.org/fathers/theodore_of_mopsuestia_lordsprayer_02_text.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 tertullian.org 读到译文原句；讲授篇次与页码未从网页定位。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q25",
+   "current_id": "PO00238",
+   "person": {
+    "id": "P_paschasius",
+    "name": "帕斯卡西乌斯·拉德贝图斯",
+    "life": "约790–865",
+    "works": "《论主的体血》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "圣体即生于马利亚的那同一个肉身",
+   "statement": "帕斯卡西乌斯主张：神的意愿无所不能，祝圣之后饼酒虽保留饼酒的外形，却应信其无非是基督的肉与血，并且“不是别的肉身，正是生于马利亚、受难于十字架、从坟墓复活的那个”；同时这肉身以奥秘的方式临在，供信者属灵地领受。",
+   "date_start": 831,
+   "date_end": 844,
+   "context": "约 831–833 年为科尔比修院的萨克森新院写成《论主的体血》，约 844 年修订后献给秃头查理；年代按通说，未另核。",
+   "work": "论主的体血（De corpore et sanguine Domini）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E26",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Paschasius Radbertus, De corpore et sanguine Domini, PL 120, cols. 1267–1350",
+     "locator": "c. 1.2, PL 120, col. 1269",
+     "quotation": "non alia plane quam quae nata est de Maria et passa in cruce et resurrexit de sepulcro",
+     "url": "https://www.documentacatholicaomnia.eu/04z/z_0790-0865__Paschasius_Radbertus_Corbeiensis_Abbas__De_Corpore_Et_Sanguine_Domini_Liber__MLT.pdf.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 PL 扫描本第 1 章第 2 节 OCR 文字（PL 扫描本经 documentacatholicaomnia.eu 下载，本线程用 tesseract 拉丁语模型 OCR 后阅读）。成书年代未独立核对。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q27",
+   "current_id": "PO00240",
+   "person": {
+    "id": "P_ratramnus",
+    "name": "科尔比的拉特兰努斯",
+    "life": "?–约870",
+    "works": "《论主的体血》《论预定》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "外形是象征，实体是真体血",
+   "statement": "拉特兰努斯应秃头查理之问回答：信众在教会口中所领的体血，按可见的外形是“象征”（figura），按不可见的实体即神圣圣言的能力，才真是基督的体血；外表所见不是事物本身，而是事物的影像，心智所领会的才是事物的真实。他因此否认圣体与生于马利亚、已复活不朽的身体是同一的。",
+   "date_start": 843,
+   "date_end": 845,
+   "context": "约 840 年代中期应秃头查理询问而写《论主的体血》，针对“在奥秘中还是在真实中”两个问题；年代按通说，未另核。",
+   "work": "论主的体血（De corpore et sanguine Domini）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E28",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Ratramnus Corbeiensis, De corpore et sanguine Domini, PL 121, cols. 125–170",
+     "locator": "cc. 5, 49, 76–77",
+     "quotation": "figurae sunt secundum speciem visibilem; at vero secundum invisibilem substantiam, id est divini potentiam Verbi, vere corpus et sanguis Christi existunt",
+     "url": "https://www.documentacatholicaomnia.eu/04z/z_0800-0868__Ratramnus_Corbeiensis__De_Corpore_Et_Sanguine_Domini_Liber__MLT.pdf.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 PL 扫描本第 5、49、76–77 章 OCR 文字（PL 扫描本经 documentacatholicaomnia.eu 下载，本线程用 tesseract 拉丁语模型 OCR 后阅读）（含“Exterius igitur quod apparet, non est ipsa res, sed imago rei”）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q37",
+   "current_id": "PO00250",
+   "person": {
+    "id": "P_lanfranc",
+    "name": "兰弗朗克",
+    "life": "约1005–1089",
+    "works": "《论主的体血》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "本质转为主身体，外形保留",
+   "statement": "兰弗朗克驳贝伦加尔时主张：祭台上经司铎奥秘祝圣的地上实体，因神的大能不可言说地转变为主身体的本质，而饼酒的外形及某些性质保留，免得领受者见生肉血而惊惧；基督的身体同时在天父右边完整不朽。因此可以说领受的就是取自童贞女的那个身体，就本质而言是，就外形而言又不是。",
+   "date_start": 1063,
+   "date_end": 1068,
+   "context": "约 1060 年代在卡昂任院长时写《论主的体血》驳图尔的贝伦加尔，回应贝伦加尔对 1059 年罗马会议誓词的攻击；年代按通说（一说 1063 年前后），未另核。",
+   "work": "论主的体血（De corpore et sanguine Domini）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E38",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Lanfrancus Cantuariensis, De corpore et sanguine Domini adversus Berengarium Turonensem, PL 150, cols. 407–442",
+     "locator": "c. 18, PL 150, col. 430 附近（栏号按 OCR 页眉推定）",
+     "quotation": "Credimus igitur terrenas substantias … converti in essentiam Dominici corporis, reservatis ipsarum rerum speciebus, et quibusdam aliis qualitatibus",
+     "url": "https://www.documentacatholicaomnia.eu/04z/z_1005-1089__Lanfrancus_Cantuariensis_Archiepiscopus__De_Corpore_Et_Sanguine_Domini__MLT.pdf.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 PL 扫描本第 18 章 OCR 文字（PL 扫描本经 documentacatholicaomnia.eu 下载，本线程用 tesseract 拉丁语模型 OCR 后阅读）；“变体”一词此时尚未出现，此处只记“本质转变”。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q11",
+   "current_id": "PO00289",
+   "person": {
+    "id": "P_berengar",
+    "name": "图尔的贝伦加尔",
+    "life": "约999–1088",
+    "works": "《论圣餐》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "饼不失原有，而得所未有",
+   "statement": "贝伦加尔反对祝圣后饼酒消失、祭台上只剩感官可触的基督肉体“小块”的说法，认为这是帕斯卡修斯和洪贝尔一派的错误。他主张祝圣后的饼“不失去原来所是的，而取得原来所不是的”：饼酒仍在，同时成为基督身体和血的圣事，使人得永生。",
+   "date_start": 1065,
+   "date_end": 1070,
+   "context": "《论圣餐：驳兰弗朗克》（Rescriptum），回应兰弗朗克《论主的身体与血》；他在 1059 年被迫签署洪贝尔起草的誓词，此书写于其后。年代学界多定在 1060 年代后期。",
+   "work": "W_bersynod",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E11",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Berengarius Turonensis, De sacra coena adversus Lanfrancum liber posterior, ed. A. F. & F. Th. Vischer (Berlin: Haude & Spener, 1834)",
+     "locator": "约第 109–110 页（按 OCR 页码推断）",
+     "quotation": "panem consecratum in mensa dominica non amittere, quod erat, sed assumere, quod non erat",
+     "url": "https://archive.org/details/berengariituron00lanfgoog",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该书 djvu 全文读到此句；附近多处反驳“祝圣后祭台上感官上存在基督肉体的一小块”的说法，并点名帕斯卡修斯与洪贝尔。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q15",
+   "current_id": "PO00293",
+   "person": {
+    "id": "P_aelfric",
+    "name": "恩舍姆的埃尔弗里克",
+    "life": "约 955–约 1010",
+    "works": "《天主教讲道集》两辑、《圣徒传》、《拉丁文法》《对话》、《创世记》译文"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "饼酒属灵地是基督体血",
+   "statement": "埃尔弗里克在复活节讲道中说，祝圣后的饼酒外表、味道仍是饼和酒，按本性会腐朽；但按神话语的大能，它们真是基督的身体和血，不是以肉体的方式，而是以属灵的方式。他区分基督受难的身体与被祝圣为圣餐的“属灵身体”，以洗礼水外形不变而内里改变作比。",
+   "date_start": 990,
+   "date_end": 995,
+   "context": "《天主教讲道集》第二辑第十五篇，取材于科尔比的拉特兰努斯等加洛林作者；16 世纪英格兰改革者曾刊印此篇以支持己见。",
+   "work": "W_aelfch",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E14",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "The Homilies of the Anglo-Saxon Church: The First Part, containing the Sermones Catholici, or Homilies of Ælfric, ed. and tr. Benjamin Thorpe, vol. 2 (London: Ælfric Society, 1846)",
+     "locator": "Catholic Homilies II.15 “Sermo de sacrificio in die Pascae”（第 268–271 页）",
+     "quotation": "Hit is on gecynde brosniendlic hlaf, and brosniendlic win, and is æfter mihte godcundes wordes soðlice Cristes lichama and his blod; na swa-ðeah lichamlice, ac gastlice.",
+     "url": "https://archive.org/details/homiliesofanglos02aelfuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该卷 djvu 全文读到古英语原文与 Thorpe 英译（“they are truly, after the hallowing, Christ's body and his blood through a ghostly mystery”），并以洗礼水外形不变而内里改变作比。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q42",
+   "current_id": "PO00320",
+   "person": {
+    "id": "P_aquinas",
+    "name": "托马斯·阿奎那（多玛斯·阿奎那）",
+    "life": "1225–1274",
+    "works": "《神学大全》《驳异教大全》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "饼的实体全变为基督身体",
+   "statement": "托马斯认为基督的真身在圣餐中，不是靠位移来到，也不是像在处所中那样被包含，而是饼的整个实体转变为基督身体的实体，饼的偶性仍然留存。他说这种转变是超自然的，只能出于神的大能，可以专称为“变体”。",
+   "date_start": 1272,
+   "date_end": 1273,
+   "context": "《神学大全》第三集第七十五题，属第三集圣事部分，写于 1272–1273 年那不勒斯时期，未完成。",
+   "work": "W_summa",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E39",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Thomas Aquinas, Summa Theologica, tr. Fathers of the English Dominican Province, 2nd rev. ed. (London: Burns Oates & Washbourne, 1920), New Advent 在线本",
+     "locator": "III q.75 a.4 co.",
+     "quotation": "Hence this is not a formal, but a substantial conversion; nor is it a kind of natural movement: but, with a name of its own, it can be called \"transubstantiation.\"",
+     "url": "https://www.newadvent.org/summa/4075.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 英译本读到 III q.75 a.4 正解该句；同条说基督身体并非以位移或处所方式在圣事中，而是由饼的实体转变为基督身体。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-6:Q53",
+   "current_id": "PO00469",
+   "person": {
+    "id": "P_eudesS",
+    "name": "厄德·德·叙利",
+    "life": "?–1208",
+    "works": "《巴黎教区会议法令》（约 1200–1208）"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "祝圣之后才举扬圣体",
+   "statement": "厄德·德·叙利在巴黎教区法令中规定，司铎在念祝圣经文前只能把面饼略举至胸前，不得举高让人看见；须在说出“这是我的身体”之后，才把圣体高举，使众人都能看见。这一规定针对当时巴黎神学家（如吃书者彼得、唱诗长彼得）主张面饼要等酒也被祝圣后才变质的意见，确认面饼在其本身的祝圣经文说出时即已成为基督的身体，并防止信众朝拜尚未祝圣的面饼。",
+   "date_start": 1196,
+   "date_end": 1208,
+   "context": "他任巴黎主教期间陆续颁布的教区法令，后被法国西部、诺曼底与英格兰多地抄用；他是否是最早作此规定的人，现代学者（如 V. L. Kennedy 1944）有讨论。",
+   "work": "W_statParis",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-6:E56",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Thurston, Herbert, “The Elevation”, The Catholic Encyclopedia, vol. 5 (New York: Robert Appleton, 1909).",
+     "locator": "s.v. “Elevation”",
+     "quotation": "Eudes de Sully, Bishop of Paris from 1196 to 1208, seems to have been the first to direct in his episcopal statutes that after the consecratory words the Host should be \"elevated so that it can be seen by all\".",
+     "url": "https://www.newadvent.org/cathen/05380b.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到该词条原文，含其与吃书者彼得、唱诗长彼得之说的关系；法令原文（Pontal, Les statuts synodaux français du XIIIe siècle I, Paris 1971；Mansi 22）未能取得。"
+    },
+    {
+     "evidence_src_ref": "position-6:E57",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Pontal, Odette (ed.), Les statuts synodaux français du XIIIe siècle, t. I: Les statuts de Paris et le synodal de l’Ouest (Paris: Bibliothèque nationale, 1971).",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只确认校勘本存在且收厄德法令，未读原文，条目编号未知。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-7:Q7",
+   "current_id": "PO00478",
+   "person": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "祝圣后饼仍存留",
+   "statement": "威克里夫在《论圣餐》中承认自己曾努力按后来教会的意思解释“变体”，但现在认为那种解释与早期教会相悖；他主张祝圣之后饼的实体仍然存留在偶性之下，基督的身体以圣事的方式临在，饼作为其记号，并否认偶性可以没有主体而独存。",
+   "date_start": 1379,
+   "date_end": 1380,
+   "context": "约 1379–1380 年在牛津的圣餐论争中写成；1381 年牛津校长委员会、1382 年黑衣修士会议谴责其圣餐论。",
+   "work": "W_wyclif",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-7:E7",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Iohannis Wyclif De eucharistia tractatus maior, ed. Johann Loserth, London: Wyclif Society (Trübner), 1892",
+     "locator": "cap. II, p. 52",
+     "quotation": "licet quondam laboraverim ad describendum transsubstanciacionem concorditer ad sensum prioris ecclesie, tamen modo videtur michi quod contrarientur, posteriori ecclesia oberrante ... remanet panis subiectus accidentibus post consecracionem",
+     "url": "https://archive.org/details/iohanniswyclifde12wycl",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该校勘本 OCR 全文第 2 章（页眉 p. 51–52）读到此段。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-8:Q44",
+   "current_id": "PO00573",
+   "person": {
+    "id": "P_bessarion",
+    "name": "贝萨里昂",
+    "life": "1403–1472",
+    "works": "《驳柏拉图诬蔑者》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "祝圣由主的建立圣言完成",
+   "statement": "贝萨里昂在佛罗伦萨会议上声明：东方教会也认为弥撒中的祝圣由主的建立圣言完成；希腊礼仪在其后所加的呼求圣灵祷文，与拉丁弥撒正典中的一段祈祷相当。他主要依据金口约翰的说法。",
+   "date_start": 1439,
+   "date_end": 1439,
+   "context": "合一诏书定稿后应拉丁方要求所作的声明；希腊主教不愿把此问题写入诏书。另撰有论圣体的专文（本轮未核）。",
+   "work": null,
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-8:E33",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Ludwig Mohler, Kardinal Bessarion als Theologe, Humanist und Staatsmann, Bd. 1: Darstellung, Paderborn: Schöningh, 1923（Quellen und Forschungen aus dem Gebiete der Geschichte 20）",
+     "locator": "pp. 161（教父表面矛盾论）；pp. 174–175（祝圣圣言声明）；pp. 336–337（教父倚重柏拉图）",
+     "quotation": "daß die Konsekration in der Messe sich durch die Einsetzungsworte des Herrn vollziehe",
+     "url": "https://archive.org/details/kardinalbessario0000ludw",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该书全文读到三处论述（页码据 OCR 页眉）。Mohler 所据原典（Oratio dogmatica，PG 161；会议 Acta graeca；In calumniatorem Platonis II）本轮未直接读。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-8:Q61",
+   "current_id": "PO00590",
+   "person": {
+    "id": "P_mikulasP",
+    "name": "佩尔赫日莫夫的米库拉什",
+    "life": "约 1385–约 1459〔卒年 1457/1459 两说〕",
+    "works": "《塔博尔派神父事件编年》（Chronicon continens causam sacerdotum Taboriensium）、《塔博尔派信纲》"
+   },
+   "topic": "TP_eucharist",
+   "short_label": "塔博尔派的圣体说",
+   "statement": "米库拉什不接受实体转变的传统说法，主张基督在圣体中以圣事的、属灵的方式临在；他一方面与布拉格派辩论，另一方面又撰文反对更激进的皮卡特派把圣体完全视为象征。其确切立场学界有不同概括。（本轮未读原文。）",
+   "date_start": 1420,
+   "date_end": 1434,
+   "context": "1420 年代塔博尔派与布拉格派的圣餐论争。",
+   "work": "塔博尔派信纲（Confessio Taboritarum）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-8:E46",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Howard Kaminsky, A History of the Hussite Revolution, Berkeley: University of California Press, 1967",
+     "locator": "",
+     "quotation": "",
+     "url": "https://archive.org/details/historyofhussite0000kami",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "确认书目（K10plus、archive.org 限制借阅本），未读正文。米库拉什撰文反对皮卡特派一事另见维基百科 Peter Kániš 条（非学术证据，仅作线索）。"
+    }
+   ]
+  }
+ ],
+ "strands": [
+  {
+   "src_ref": "strand-B1:S28",
+   "current_id": "ST00134",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_paschasius",
+    "name": "帕斯卡西乌斯·拉德贝图斯",
+    "life": "约790–865",
+    "works": "《论主的体血》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "援引",
+   "transmission_type": "direct",
+   "description": "帕斯卡西乌斯《论主的体血》大量引用奥古斯丁论圣事的文字，但用以证明祝圣后的饼酒就是生于马利亚、受难的同一身体；奥古斯丁区分记号与实在的语言在他这里被纳入实在论解释。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "重新诠释",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E34",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Willemien Otten, “Between Augustinian Sign and Carolingian Reality: The Presence of Ambrose and Augustine in the Eucharistic Debate between Paschasius Radbertus and Ratramnus of Corbie”, Nederlands Archief voor Kerkgeschiedenis 80 (2000): 137–156.",
+     "locator": "pp. 137–156",
+     "quotation": "",
+     "url": "https://doi.org/10.1163/187124000x00098",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 OpenAlex 查到题名、卷页，未读全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S29",
+   "current_id": "ST00135",
+   "source": {
+    "id": "P_paschasius",
+    "name": "帕斯卡西乌斯·拉德贝图斯",
+    "life": "约790–865",
+    "works": "《论主的体血》"
+   },
+   "target": {
+    "id": "P_ratramnus",
+    "name": "科尔比的拉特兰努斯",
+    "life": "?–约870",
+    "works": "《论主的体血》《论预定》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "inferred",
+   "description": "拉特兰努斯应秃头查理之问写《论主的体血》，认为圣餐中的身体是“在象征中”而非与历史身体同一，与帕斯卡西乌斯的同一论相反。推断理由：两人同院，帕斯卡西乌斯的书已呈献查理，但拉特兰努斯未点名回应。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "相似≠传播风险：推测传播且只有现代研究或编者推断"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E34",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Willemien Otten, “Between Augustinian Sign and Carolingian Reality: The Presence of Ambrose and Augustine in the Eucharistic Debate between Paschasius Radbertus and Ratramnus of Corbie”, Nederlands Archief voor Kerkgeschiedenis 80 (2000): 137–156.",
+     "locator": "pp. 137–156",
+     "quotation": "",
+     "url": "https://doi.org/10.1163/187124000x00098",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 OpenAlex 查到题名、卷页，未读全文。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E35",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Owen M. Phelan, “Horizontal and Vertical Theologies: ‘Sacraments’ in the Works of Paschasius Radbertus and Ratramnus of Corbie”, Harvard Theological Review 103 (2010): 271–290.",
+     "locator": "pp. 271–290",
+     "quotation": "",
+     "url": "https://doi.org/10.1017/s0017816010000635",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 OpenAlex 查到题名、卷页，未读全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S30",
+   "current_id": "ST00136",
+   "source": {
+    "id": "P_ratramnus",
+    "name": "科尔比的拉特兰努斯",
+    "life": "?–约870",
+    "works": "《论主的体血》《论预定》"
+   },
+   "target": {
+    "id": "P_berengar",
+    "name": "图尔的贝伦加尔",
+    "life": "约999–1088",
+    "works": "《论圣餐》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "继承",
+   "transmission_type": "indirect",
+   "description": "贝伦加尔在致兰弗朗克信中推崇“约翰·司各特”的圣餐论、指斥帕斯卡西乌斯；1050 年韦尔切利会议宣读并谴责的“约翰·司各特论圣餐书”多被认为即拉特兰努斯的著作。贝伦加尔经由这部误题作者的书接受了象征论。",
+   "date_start": 1049,
+   "date_end": 1050,
+   "date_precision": "circa",
+   "tags": "有争议的影响说",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E36",
+     "purpose": "接触发生",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Lanfranc of Bec, De corpore et sanguine Domini adversus Berengarium Turonensem, PL 150, 407–442.",
+     "locator": "c. 4（PL 150, 413–414）",
+     "quotation": "intellecto quod Joannem Scotum extolleres, Paschasium damnares ... Joannis Scoti liber De eucharistia lectus est, ac damnatus",
+     "url": "https://archive.org/details/patrologiaecursu150mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 150 OCR 全文读到第 4 章：贝伦加尔信被读出、罗马会议定罪、韦尔切利会议宣读并谴责“约翰·司各特之书”；同段兰弗朗克引贝伦加尔“Erat autem Burgundus in sententia vulgi, Paschasii, atque Lanfranci”并答以宁与俗众同守公教信仰。栏号 413–414 据 OCR 页码。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E37",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Jean de Montclos, Lanfranc et Bérenger: la controverse eucharistique du XIe siècle (Spicilegium Sacrum Lovaniense 37). Louvain: Spicilegium Sacrum Lovaniense, 1971.",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 K10plus 查到书目，未读。用作“约翰·司各特之书”身份讨论的出处，书中具体结论未核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S31",
+   "current_id": "ST00137",
+   "source": {
+    "id": "P_berengar",
+    "name": "图尔的贝伦加尔",
+    "life": "约999–1088",
+    "works": "《论圣餐》"
+   },
+   "target": {
+    "id": "P_lanfranc",
+    "name": "兰弗朗克",
+    "life": "约1005–1089",
+    "works": "《论主的体血》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "兰弗朗克《论主的体血》逐段引出贝伦加尔的文字加以驳斥，主张饼酒在祝圣后转变为基督真实的肉与血，并以权威与论证两方面为“教会公信”辩护。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E36",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Lanfranc of Bec, De corpore et sanguine Domini adversus Berengarium Turonensem, PL 150, 407–442.",
+     "locator": "c. 4（PL 150, 413–414）",
+     "quotation": "intellecto quod Joannem Scotum extolleres, Paschasium damnares ... Joannis Scoti liber De eucharistia lectus est, ac damnatus",
+     "url": "https://archive.org/details/patrologiaecursu150mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 150 OCR 全文读到第 4 章：贝伦加尔信被读出、罗马会议定罪、韦尔切利会议宣读并谴责“约翰·司各特之书”；同段兰弗朗克引贝伦加尔“Erat autem Burgundus in sententia vulgi, Paschasii, atque Lanfranci”并答以宁与俗众同守公教信仰。栏号 413–414 据 OCR 页码。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S32",
+   "current_id": "ST00138",
+   "source": {
+    "id": "P_paschasius",
+    "name": "帕斯卡西乌斯·拉德贝图斯",
+    "life": "约790–865",
+    "works": "《论主的体血》"
+   },
+   "target": {
+    "id": "P_lanfranc",
+    "name": "兰弗朗克",
+    "life": "约1005–1089",
+    "works": "《论主的体血》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "继承",
+   "transmission_type": "inferred",
+   "description": "贝伦加尔把兰弗朗克与帕斯卡西乌斯同归“俗众之见”，兰弗朗克在《论主的体血》中不否认，宁愿与“俗众”同守公教信仰，即接受帕斯卡西乌斯所代表的实在论。推断理由即此同代人的归类；兰弗朗克是否直接读帕斯卡西乌斯未见证据。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E36",
+     "purpose": "接受方式",
+     "nature": "间接历史证据",
+     "interpretation": "暂定解释",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Lanfranc of Bec, De corpore et sanguine Domini adversus Berengarium Turonensem, PL 150, 407–442.",
+     "locator": "c. 4（PL 150, 413–414）",
+     "quotation": "intellecto quod Joannem Scotum extolleres, Paschasium damnares ... Joannis Scoti liber De eucharistia lectus est, ac damnatus",
+     "url": "https://archive.org/details/patrologiaecursu150mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 150 OCR 全文读到第 4 章：贝伦加尔信被读出、罗马会议定罪、韦尔切利会议宣读并谴责“约翰·司各特之书”；同段兰弗朗克引贝伦加尔“Erat autem Burgundus in sententia vulgi, Paschasii, atque Lanfranci”并答以宁与俗众同守公教信仰。栏号 413–414 据 OCR 页码。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-C1:S20",
+   "current_id": "ST00185",
+   "source": {
+    "id": "P_peterB",
+    "name": "布吕的皮埃尔",
+    "life": "?–约1131",
+    "works": "无"
+   },
+   "target": {
+    "id": "P_peterV",
+    "name": "可敬者彼得（可敬者伯多禄）",
+    "life": "约1092–1156",
+    "works": "《驳撒拉森派》《驳布吕派》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "indirect",
+   "description": "《驳布吕派》第四条反驳布吕派否认弥撒中基督身体与血的真实临在、并认为不应向神献祭的主张，彼得以经文与教父论证弥撒中基督身体与血的真实。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-C1:E19",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Petrus Venerabilis, Epistola sive Tractatus adversus Petrobrusianos haereticos, in Patrologia Latina 189 (Paris, 1854); critical ed. J. Fearns, CCCM 10 (Turnhout, 1968)",
+     "locator": "致主教们的引言：五条要目",
+     "quotation": "Primum haereticorum capitulum negat parvulos ... Christi baptismate posse salvari ... Quartum capitulum ... veritatem corporis et sanguinis Domini ... negat ... Quintum capitulum sacrificia, orationes, eleemosynas ... pro defunctis ... deridet",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_1854_189",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 PL 189 OCR 中读到五条要目全文。Fearns 本未核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S2",
+   "current_id": "ST00256",
+   "source": {
+    "id": "P_johnP",
+    "name": "巴黎的让",
+    "life": "约1255–1306",
+    "works": "《论王权与教权》"
+   },
+   "target": {
+    "id": "P_giles",
+    "name": "罗马的埃吉迪奥",
+    "life": "约1243–1316",
+    "works": "《论教会权力》《论君主统治》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "约 1305–06 年，曾在腓力四世与卜尼法斯之争中与让对立的埃吉迪奥，参加审查巴黎的让的圣餐学说的委员会，该委员会谴责了让的说法。",
+   "date_start": 1305,
+   "date_end": 1306,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E1",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Roberto Lambertini, \"Giles of Rome\", Stanford Encyclopedia of Philosophy (first published 2001; substantive revision 7 Aug 2025)",
+     "locator": "§1 Life；政治著作一节",
+     "quotation": "Around 1305–6 he took part in a commission which examined and condemned the eucharistic doctrine of John of Paris, a former adversary of Giles’ during the conflict between Philip the Fair and Boniface. … Karl Ubl (2004) argues with strong arguments against previous assumptions, that Giles wrote in reaction to John of Paris’ De regia potestate et papali.",
+     "url": "https://plato.stanford.edu/entries/giles/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "用 curl 取 SEP 全文，读到上述两段及“1295 年卜尼法斯八世任命其为布尔日大主教”“probably a pupil of Aquinas’ in the years 1269–1272”“Gregory’s brand of doctrinal Augustinianism … rather than … Giles of Rome”等句（后一句在格列高利条）。未核 Ubl 2004 原书。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S23",
+   "current_id": "ST00325",
+   "source": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "target": {
+    "id": "P_brinton",
+    "name": "托马斯·布林顿",
+    "life": "?–1389",
+    "works": "讲道集（103 篇）"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "indirect",
+   "description": "布林顿作为罗切斯特主教出席1382年黑修士会议，赞同谴责从威克里夫著作中摘出的命题（其中前几条涉及圣餐中饼的实体存留与基督的临在）。他接触的是会议摘出的命题清单；他本人对这些命题的具体论述未见。",
+   "date_start": 1382,
+   "date_end": 1382,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E23",
+     "purpose": "接触发生",
+     "nature": "间接历史证据",
+     "interpretation": "暂定解释",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Dictionary of National Biography (1885–1900), “Brinton, Thomas”，引 Fasciculi Zizaniorum, pp. 286, 287, 498。",
+     "locator": "",
+     "quotation": "He was present at the council of Blackfriars in May–July 1382, which condemned the doctrines of Wycliffe",
+     "url": "https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Dictionary_of_National_Biography%2C_1885-1900/Brinton%2C_Thomas",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 DNB 镜像页摘要中读到此句及“并赞同该谴责”；Fasciculi Zizaniorum 原页未核。黑修士会议所谴责命题的具体内容（圣餐相关条目）本轮未对原文，据通行史实。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S24",
+   "current_id": "ST00326",
+   "source": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "target": {
+    "id": "P_repingdon",
+    "name": "菲利普·雷平顿",
+    "life": "约 1345–1424",
+    "works": "主教登记簿（1405–1419）、主日讲道集"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "1382年雷平顿在牛津应校长里格之邀作基督圣体节讲道，为威克里夫的圣餐教义辩护，因而在黑修士会议后被停职并受绝罚。",
+   "date_start": 1382,
+   "date_end": 1382,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "同一对人同一主题先后关系不同，但年代相同（须写明先后，或连到前后两个立场）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E24",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Catholic Encyclopedia, “Philip Repington”; New Catholic Encyclopedia（encyclopedia.com 所载）“Repington, Philip (Repyngdon)”。",
+     "locator": "",
+     "quotation": "In it Repingdon defended Wyclif’s doctrine on the Eucharist.",
+     "url": "https://www.newadvent.org/cathen/12776a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "检索摘要中读到：校长里格邀其作基督圣体节讲道，为威克里夫圣餐教义辩护；1382年6月停职、7月绝罚；弃绝时间各书说法不一（秋季／11月）；其真诚与否有讨论。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D2:S25",
+   "current_id": "ST00327",
+   "source": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "target": {
+    "id": "P_repingdon",
+    "name": "菲利普·雷平顿",
+    "life": "约 1345–1424",
+    "works": "主教登记簿（1405–1419）、主日讲道集"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "同年秋（一说11月）雷平顿弃绝威克里夫派主张，恢复圣统共融，此后仕途显达（1404年林肯主教）。其弃绝是否出于真心，史家看法不一。",
+   "date_start": 1382,
+   "date_end": 1382,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "同一对人同一主题先后关系不同，但年代相同（须写明先后，或连到前后两个立场）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D2:E24",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Catholic Encyclopedia, “Philip Repington”; New Catholic Encyclopedia（encyclopedia.com 所载）“Repington, Philip (Repyngdon)”。",
+     "locator": "",
+     "quotation": "In it Repingdon defended Wyclif’s doctrine on the Eucharist.",
+     "url": "https://www.newadvent.org/cathen/12776a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "检索摘要中读到：校长里格邀其作基督圣体节讲道，为威克里夫圣餐教义辩护；1382年6月停职、7月绝罚；弃绝时间各书说法不一（秋季／11月）；其真诚与否有讨论。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D3:S5",
+   "current_id": "ST00335",
+   "source": {
+    "id": "P_mikulasP",
+    "name": "佩尔赫日莫夫的米库拉什",
+    "life": "约 1385–约 1459〔卒年 1457/1459 两说〕",
+    "works": "《塔博尔派神父事件编年》（Chronicon continens causam sacerdotum Taboriensium）、《塔博尔派信纲》"
+   },
+   "target": {
+    "id": "P_rokycana",
+    "name": "扬·罗基察纳",
+    "life": "约1396–1471",
+    "works": "讲道集"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "1443 年库特纳霍拉会议上，布拉格一方要求米库拉什给出圣餐教义的明确界定，他为塔博尔派主张辩护（基督的身体不像某些人所说那样就在圣事中）。1444 年议会认可罗基察纳的神学立场，判塔博尔派的教导为谬误。",
+   "date_start": 1443,
+   "date_end": 1444,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D3:E5",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Wikipedia, “Mikuláš of Pelhřimov”（英文版，2026-12-09 访问）",
+     "locator": "",
+     "quotation": "the provincial congress approved the theological positions of Jan Rokycana and the teaching of the theologians of Tábor was condemned as false",
+     "url": "https://en.wikipedia.org/wiki/Mikul%C3%A1%C5%A1_of_Pelh%C5%99imov",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到该条关于 1443 年库特纳霍拉会议无果、1444 年议会裁决、塔博尔派圣餐论表述及 1452 年被囚波杰布拉迪的句子。属二手工具书，未核原始会议文献。"
+    },
+    {
+     "evidence_src_ref": "strand-D3:E6",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Martin Nodl, 英文摘要题“The Synod of Kutná Hora (1443), the Land Diet (1444) and the Formation of a Distinctive Czech National Church: History and Memory”（捷克文论文；刊名据文件名推断为 Listy filologické 第 147 卷）",
+     "locator": "英文摘要，pp. 47–48",
+     "quotation": "the main argument of Tabor, represented by the priest Mikuláš Biskupec of Pelhřimov, against the authoritative decrees related to the concept of the sacrament of the altar and the permitted form of church ritual",
+     "url": "https://www.ics.cas.cz/upload/__files/LFsum147_1a2_Nodl.pdf",
+     "verification_status": "AI辅助核对",
+     "verification_note": "下载 PDF 并读到英文摘要原文；PDF 只是摘要和参考文献页，未读捷克文正文。刊名、年份未在页面上看到。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E2:S21",
+   "current_id": "ST00399",
+   "source": {
+    "id": "P_mikulasP",
+    "name": "佩尔赫日莫夫的米库拉什",
+    "life": "约 1385–约 1459〔卒年 1457/1459 两说〕",
+    "works": "《塔博尔派神父事件编年》（Chronicon continens causam sacerdotum Taboriensium）、《塔博尔派信纲》"
+   },
+   "target": {
+    "id": "P_chelcicky",
+    "name": "彼得·赫尔契茨基",
+    "life": "约1390–约1460",
+    "works": "《信仰之网》"
+   },
+   "topic": "TP_eucharist",
+   "topic_name": "圣餐中的临在",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "赫尔契茨基与塔博尔派主教米库拉什当面讨论过圣餐，并读过米库拉什交给他的拉丁著作；约 1424 年他写《驳塔博尔主教米库拉什》，反驳塔博尔派的圣餐论，与塔博尔派决裂。",
+   "date_start": 1424,
+   "date_end": null,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E2:E21",
+     "purpose": "接触发生",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Enrico C. S. Molnár, “Peter Chelčický and His Life”, introduction to Peter Chelčický, The Net of Faith, part 1 ch. 4 (web edition, nonresistance.org)",
+     "locator": "Part 1, ch. 4（注 90–99）",
+     "quotation": "Probably in 1424 Chelčický wrote his final answer to Bishop Nicholas, the Replika proti Mikuláši Biskupci Táborskému, which put an end to his friendly but strained relations with the Táborites.",
+     "url": "https://nonresistance.org/docs_htm/~Net_of_Faith/NOF_part1_chap4.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在网页读到原段落及上下文（沃德尼亚尼会面讨论圣餐、米库拉什交给他拉丁著作、该答复主要讨论圣餐）。原书出版信息网页上未写全；捷克文原典（Straka 1930 年版）未读。"
+    },
+    {
+     "evidence_src_ref": "strand-E2:E22",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "“Petr Chelčický’s Defense of Sacramental Communion: Response to Mikuláš Biskupec of Tábor”, The Bohemian Reformation and Religious Practice 6 (2007), 133–142",
+     "locator": "",
+     "quotation": "",
+     "url": "https://hds.hebis.de/herder/Record/HEB39320653X",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在图书馆目录见到书目，作者姓名目录摘要未显示，未读全文。"
+    }
+   ]
+  }
+ ],
+ "candidate_people": [
+  {
+   "id": "P_ambrose",
+   "name": "安布罗斯（安博）",
+   "life": "约340–397",
+   "works": "《论神职人员的职责》、赞美诗、书信",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_augustine",
+   "name": "奥古斯丁（奥斯定）",
+   "life": "354–430",
+   "works": "《忏悔录》《上帝之城》《论三位一体》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_paschasius",
+   "name": "帕斯卡西乌斯·拉德贝图斯",
+   "life": "约790–865",
+   "works": "《论主的体血》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_ratramnus",
+   "name": "科尔比的拉特兰努斯",
+   "life": "?–约870",
+   "works": "《论主的体血》《论预定》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_berengar",
+   "name": "图尔的贝伦加尔",
+   "life": "约999–1088",
+   "works": "《论圣餐》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_lanfranc",
+   "name": "兰弗朗克",
+   "life": "约1005–1089",
+   "works": "《论主的体血》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_lombard",
+   "name": "彼得·伦巴德（伯多禄·隆巴）",
+   "life": "约1100–1160",
+   "works": "《四部语录》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_aquinas",
+   "name": "托马斯·阿奎那（多玛斯·阿奎那）",
+   "life": "1225–1274",
+   "works": "《神学大全》《驳异教大全》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_bonaventure",
+   "name": "波纳文图拉（文德）",
+   "life": "1221–1274",
+   "works": "《心向上帝的旅程》《方济各大传》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_scotus",
+   "name": "邓斯·司各脱（若望·董思高）",
+   "life": "约1266–1308",
+   "works": "《牛津论著》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_ockham",
+   "name": "奥卡姆的威廉",
+   "life": "约1287–1347",
+   "works": "《逻辑大全》《九十日之作》《对话》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_wyclif",
+   "name": "约翰·威克里夫",
+   "life": "约1328–1384",
+   "works": "《论世俗统治》《论教会》《论圣餐》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_repingdon",
+   "name": "菲利普·雷平顿",
+   "life": "约 1345–1424",
+   "works": "主教登记簿（1405–1419）、主日讲道集",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_hus",
+   "name": "扬·胡斯",
+   "life": "约1372–1415",
+   "works": "《论教会》、伯利恒堂讲道",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_jakoubek",
+   "name": "斯特日布罗的雅库贝克",
+   "life": "约1372–1429",
+   "works": "论饼酒两领",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_biel",
+   "name": "加布里埃尔·比尔",
+   "life": "约 1410/1415–1495",
+   "works": "《弥撒正典解释》《语录注》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_luther",
+   "name": "马丁·路德",
+   "life": "1483–1546",
+   "works": "《九十五条》《驳经院神学》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_bessarion",
+   "name": "贝萨里昂",
+   "life": "1403–1472",
+   "works": "《驳柏拉图诬蔑者》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_markE",
+   "name": "马可·欧根尼科斯",
+   "life": "1392–1444",
+   "works": "书信、论炼狱",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_eudesS",
+   "name": "厄德·德·叙利",
+   "life": "?–1208",
+   "works": "《巴黎教区会议法令》（约 1200–1208）",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_juliana",
+   "name": "科尔尼隆的朱莉安娜",
+   "life": "约1192–1258",
+   "works": "无",
+   "in_db": true,
+   "positions_here": 0
+  }
+ ]
+}

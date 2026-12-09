@@ -39,13 +39,17 @@ Review details are in `workspace/三轮审查/总报告.md`. The reviews were th
 
 主题共 119 个，分 10 个领域。每条思想传播和立场都附证据（`evidence`），并分开标明三件事：证据性质（直接历史证据、间接历史证据、现代学术研究、编者推断）、学界解释状态（公认、有争议、暂定、无法确定）和核验状态。旧版 1135 条思想关系逐条处理，去向记在 `legacy_idea_link`：已迁移 604、拆分迁移 129、合并迁移 6、转入其他数据系统 140、待补充证据 76、存在争议 21、经核验排除 159。
 
-**核验状态要分清**：证据条目中“AI辅助核对”816 条，表示 AI 读到了原文或可靠译文中的相应段落并对上了内容；“仅完成出处定位”200 条，只确认出处存在；“尚未独立核验”2 条。**目前没有任何一条经过人工核对**，“AI辅助核对”不是人工核验。人工核对状态只能由有审阅人署名的登记（`workspace/主题重构/人工核验/*.tsv`）写入，整理线程自己填写的“人工核对”在合并时一律降为“尚未独立核验”。
+**核验状态要分清**：证据条目中“AI辅助核对”852 条，表示 AI 读到了原文或可靠译文中的相应段落并对上了内容；“仅完成出处定位”218 条，只确认出处存在；“尚未独立核验”3 条。**目前没有任何一条经过人工核对**，“AI辅助核对”不是人工核验。人工核对状态只能由有审阅人署名的登记（`workspace/主题重构/人工核验/*.tsv`）写入，整理线程自己填写的“人工核对”在合并时一律降为“尚未独立核验”。
+
+**来源等级与证据强度**（1.2 起）：证据按来源分为四级（`evidence.source_tier`）：原典（含译本）717 条、学术研究 212 条、学术工具书 71 条、一般参考（维基百科、1907–14 年版《天主教百科全书》、展览说明等）73 条。一般参考只作研究线索，不单独证明思想传播。每条思想传播据其证据定为三档（`idea_strand.evidence_strength`）：文本依据（原典中有接触或接受的证据）、研究支持（有学术研究或原典支持，但没有直接的接触证据）、研究线索（只有一般参考或推断，作研究假说看待）；只有研究线索的人物之间，思想网画成淡色虚线。
 
 标注规则见 `workspace/主题重构/标注指南.md`，迁移统计与字段说明见 `workspace/主题重构/文档/`。
 
 Earlier versions recorded intellectual relations between people as undifferentiated “influence”, “inheritance” or “criticism”, without topic or strength of evidence. Version 1.0 splits them into three kinds of record: personal connections (`idea_link`), topic-based lines of transmission (`idea_strand`, marked direct, indirect or inferred) and positions (`position`). Similar positions do not imply influence; without evidence of reception they are only set side by side. There are 119 topics in 10 domains. Every line and position carries evidence, with separate marks for the nature of the evidence, the state of scholarly interpretation and the verification status. Each of the 1,135 earlier links was processed, and its outcome is recorded in `legacy_idea_link`.
 
-**Verification status**: 816 evidence records are “AI-assisted check” (an AI read the relevant passage of the original or a reliable translation and matched the content), 200 are “reference located only” and 2 are “not independently verified”. **No record has yet been checked by a person**; an AI-assisted check is not human verification. A human-checked status can only be written from a signed entry in `workspace/主题重构/人工核验/*.tsv`.
+**Verification status**: 852 evidence records are “AI-assisted check” (an AI read the relevant passage of the original or a reliable translation and matched the content), 218 are “reference located only” and 3 are “not independently verified”. **No record has yet been checked by a person**; an AI-assisted check is not human verification. A human-checked status can only be written from a signed entry in `workspace/主题重构/人工核验/*.tsv`.
+
+**Source tiers and strength of evidence** (from 1.2): evidence is graded by source in four tiers (`evidence.source_tier`): primary sources, including translations (717); scholarship (212); reference works (71); and general references such as Wikipedia, the 1907–14 *Catholic Encyclopedia* and exhibition texts (73). General references serve only as research leads and never by themselves prove transmission. Each line of transmission is rated in one of three grades (`idea_strand.evidence_strength`): text-based (primary sources attest contact or reception), scholarship-supported (supported by scholarship or primary sources, but with no direct evidence of contact) and research lead (only general references or inference; a hypothesis). Pairs of people linked only by research leads are drawn with faint dashed lines in the thinker network.
 
 ## 5. 已知局限 / Known limitations
 

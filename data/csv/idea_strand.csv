@@ -1,400 +1,417 @@
-﻿strand_id,source_person_id,target_person_id,topic_id,relation_type,transmission_type,description,date_start,date_end,date_precision,source_position_id,target_position_id,interpretation_tags,legacy_link_id,package,position_link_basis
-ST00001,P_origen,P_eusebiusC,TP_bibletext,继承,direct,优西比乌在潘菲鲁斯身边利用凯撒利亚所藏奥利金手抄本与六文本合参从事圣经校勘，并与潘菲鲁斯合写《为奥利金辩护》，延续奥利金的经文考据之学。,,,unknown,,,,LL0001,strand-A1,
-ST00002,P_origen,P_arius,TP_sonorigin,修正,inferred,旧说认为阿里乌把奥利金的圣子从属说推向“子有开始”。阿里乌现存书信未援引奥利金，二者的关系是后世论战与现代研究的推断，学界对阿里乌思想来源（奥利金、安提阿传统或哲学）看法不一。,,,unknown,PO00020,PO00019,有争议的影响说,LL0002,strand-A1,同人同主题，按年代自动匹配
-ST00003,P_origen,P_athanasius,TP_sonorigin,援引,direct,亚他那修在《论尼西亚决议》中引“勤勉的奥利金”的话证明圣言与父永远共存，同时说奥利金探讨性的文字不代表其定见，即只选取对尼西亚有利的部分作权威。,,,unknown,PO00020,PO00015,选择性接受,LL0003,strand-A1,同人同主题，按年代自动匹配
-ST00004,P_origen,P_evagrius,TP_contemplation,发展,direct,埃瓦格里乌斯在《概要》（Kephalaia gnostica）等著作中把奥利金关于理性存在堕落与回归、默观上升的宇宙论，改造成修道者由修行到默观的灵修体系。,,,unknown,,PO00195,重新诠释,LL0004,strand-A1,同人同主题，按年代自动匹配
-ST00005,P_origen,P_gregNy,TP_senses,继承,direct,格列高利在《雅歌讲道》序言中明言奥利金曾勤勉研究《雅歌》，并为属灵（寓意）解经辩护，自己的讲道沿用这一读法。,,,unknown,PO00021,,,LL0006,strand-A1,同人同主题，按年代自动匹配
-ST00006,P_origen,P_gregNy,TP_apokatastasis,继承,inferred,格列高利在多部著作中设想万物最终复归于善，现代研究多把这一设想追溯到奥利金；格列高利本人未在相关处点名奥利金，传承路径属推断。,,,unknown,PO00023,PO00066,有争议的影响说,LL0006,strand-A1,同人同主题，按年代自动匹配
-ST00007,P_origen,P_jerome,TP_senses,继承,direct,哲罗姆 383 年在罗马翻译奥利金《雅歌》讲道并作序盛赞，早期注释大量借用奥利金的寓意与经文考据。,383,383,year,PO00021,,,LL0007,strand-A1,同人同主题，按年代自动匹配
-ST00008,P_origen,P_jerome,TP_apokatastasis,批判,direct,奥利金之争后，哲罗姆在致阿维图斯书中逐条摘引《论首要原理》中关于世界终结时灵魂获释、轮回等论述，斥为异端。,409,410,circa,PO00023,,,LL0007,strand-A1,同人同主题，按年代自动匹配
-ST00009,P_origen,P_epiphanius,TP_soul,批判,direct,埃皮法尼乌斯在致耶路撒冷的约翰书中指责奥利金主张灵魂原是天上的天使、因罪被囚入身体。,,,unknown,PO00022,,,LL0008,strand-A1,同人同主题，按年代自动匹配
-ST00010,P_origen,P_epiphanius,TP_resurrection,批判,direct,同一书信中，埃皮法尼乌斯指责奥利金在《诗篇》第一篇注等处否认此肉身的复活。,,,unknown,,,,LL0008,strand-A1,
-ST00011,P_origen,P_theophilus,TP_heresy,批判,direct,提阿非罗约 400 年起转而谴责奥利金派修士，并在节期书信中驳斥奥利金的学说。苏格拉底把这一转向写成利用修士冲突打击对手的权谋。,,,unknown,,,,LL0009,strand-A1,
-ST00012,P_arius,P_alexander,TP_sonorigin,批判,direct,亚历山大在致拜占庭的亚历山大书中驳斥阿里乌“子出于无”“有时没有子”之说，主张父永远是父，因为子永远与父同在。,,,unknown,PO00019,,,LL0012,strand-A1,同人同主题，按年代自动匹配
-ST00013,P_alexander,P_arius,TP_sonorigin,批判,direct,阿里乌在致尼科米底亚的优西比乌书中转述亚历山大“神永远在，子永远在”“子与父同为非生”的教导并加以反对，自称因说子有开始而受迫害。,,,unknown,,PO00019,,LL0012,strand-A1,同人同主题，按年代自动匹配
-ST00014,P_arius,P_athanasius,TP_sonorigin,批判,direct,亚他那修在《驳阿里乌派讲辞》第一篇摘引阿里乌《塔利亚》，逐句反驳子是受造、有开始之说，并以“同质”论证子永恒出于父。,,,unknown,PO00019,PO00015,,LL0014,strand-A1,同人同主题，按年代自动匹配
-ST00015,P_marcellus,P_eusebiusC,TP_trinity,批判,direct,凯撒利亚的优西比乌在马塞卢斯被罢黜后写书驳斥其著作，指其把圣言视为父的一个能力、否认子的独立位格，近于撒伯里乌主义。,,,unknown,,,,LL0016,strand-A1,
-ST00016,P_marcellus,P_photinus,TP_trinity,发展,direct,福提努斯是马塞卢斯的门徒，采用老师否认子在道成肉身前有独立位格的主张，并推进为基督只是人的说法。,,,unknown,,,,LL0017,strand-A1,
-ST00017,P_aetius,P_eunomius,TP_sonorigin,继承,direct,欧诺米乌斯到亚历山大城从埃提乌斯受教，继承其以“非生”为神的本质、由此推出子与父本质不同的论证。,,,unknown,,PO00093,,LL0021,strand-A1,同人同主题，按年代自动匹配
-ST00018,P_eunomius,P_basil,TP_divnames,批判,direct,巴西尔在《驳欧诺米乌斯》中反驳“非生即神的本质”之说，主张人对神的称呼出于概念（epinoia），并不等于认识神的本质。,,,unknown,PO00094,PO00013,,LL0022,strand-A1,同人同主题，按年代自动匹配
-ST00019,P_basil,P_eunomius,TP_divnames,批判,direct,欧诺米乌斯写《为辩护的辩护》五卷答复巴西尔的《驳欧诺米乌斯》。,,,unknown,PO00013,PO00094,,LL0022,strand-A1,同人同主题，按年代自动匹配
-ST00020,P_eunomius,P_gregNy,TP_divnames,批判,direct,尼撒的格列高利续写长篇《驳欧诺米乌斯》，以神的本性不可变、善无限为据，论证神的本质超出人的理解。,,,unknown,PO00094,,,LL0023,strand-A1,同人同主题，按年代自动匹配
-ST00021,P_basil,P_gregNy,TP_creation,发展,direct,格列高利在《论人的造成》献辞中称巴西尔为共同的父亲与老师，说本书补完巴西尔《创世六日讲道》未及详论的人的创造。,,,unknown,,,,LL0024,strand-A1,
-ST00022,P_apollinaris,P_gregN,TP_christsoul,批判,direct,纳齐安的格列高利在致克雷多尼乌斯第一书中反驳“基督没有人的心智”之说，提出“凡未曾取的就未曾医治”。,382,382,circa,,PO00062,,LL0027,strand-A1,同人同主题，按年代自动匹配
-ST00023,P_plotinus,P_porphyry,TP_platonism,继承,direct,波菲利师从普罗提诺，受老师生前委托整理编订其著作为《九章集》，并写《普罗提诺传》。,,,unknown,,,,LL0029,strand-A1,
-ST00024,P_plotinus,P_victorinus,TP_trinity,修正,inferred,维克托里努斯在反阿里乌著作中借新柏拉图主义框架讲三一。其直接来源是普罗提诺还是波菲利，学界有争论（Hadot 主张以波菲利为主）。,,,unknown,,PO00192,有争议的影响说,LL0030,strand-A1,同人同主题，按年代自动匹配
-ST00025,P_plotinus,P_augustine,TP_contemplation,继承,indirect,386 年奥古斯丁读了经维克托里努斯译成拉丁文的柏拉图派之书，受其提醒“回到自己里面”，由内省向上观看不变之光。,386,386,circa,PO00185,,选择性接受,LL0033,strand-A1,同人同主题，按年代自动匹配
-ST00026,P_plotinus,P_augustine,TP_platonism,修正,indirect,奥古斯丁说在柏拉图派之书中读到与“太初有道”同义的内容，学会寻求非物质的真理，但书中没有道成肉身与谦卑之道，他据此对柏拉图主义作基督教的取舍。,386,386,circa,,,选择性接受,LL0033,strand-A1,
-ST00027,P_porphyry,P_augustine,TP_magic,批判,direct,奥古斯丁在《上帝之城》第 10 卷批评波菲利为“通神术”留余地，认为借仪式与精灵洁净灵魂是魔术的另一名称。,415,417,circa,PO00048,,,LL0034,strand-A1,同人同主题，按年代自动匹配
-ST00028,P_porphyry,P_augustine,TP_incarnmotive,批判,direct,同卷中奥古斯丁指责波菲利因藐视肉身而拒绝承认基督藉道成肉身洁净人，是骄傲。,415,417,circa,,,,LL0034,strand-A1,
-ST00029,P_porphyry,P_eusebiusC,TP_apologetics,批判,direct,优西比乌写《驳波菲利》二十五卷（已佚），回应波菲利《驳基督徒》对圣经与基督教的攻击。,,,unknown,PO00047,,,LL0035,strand-A1,同人同主题，按年代自动匹配
-ST00030,P_julian,P_gregN,TP_classical,批判,direct,格列高利在《驳尤利安》第一篇中反驳尤利安禁止基督徒教授古典学问的法令，认为言辞学问不属于异教宗教。,,,unknown,PO00180,PO00063,,LL0036,strand-A1,同人同主题，按年代自动匹配
-ST00031,P_julian,P_cyril,TP_apologetics,批判,direct,西里尔认为尤利安《驳加利利人》动摇了许多信徒，作长篇《驳尤利安》逐段引述并反驳，原书约一半存世，尤利安残篇主要靠这部书保存。,,,unknown,PO00179,,,LL0037,strand-A1,同人同主题，按年代自动匹配
-ST00032,P_ambrose,P_augustine,TP_senses,继承,direct,奥古斯丁在米兰听安布罗斯讲道，安布罗斯以“字句叫人死，精意叫人活”为准则作属灵解经，解除了奥古斯丁对旧约的疑难。,384,386,circa,,,,LL0038,strand-A1,
-ST00033,P_symmachus,P_ambrose,TP_tolerance,批判,direct,384 年叙马库斯请求恢复元老院胜利女神祭坛，安布罗斯致信瓦伦提尼安二世并逐点驳斥其请愿，主张皇帝不得支持异教崇拜。,384,384,year,,PO00051,,LL0039,strand-A1,同人同主题，按年代自动匹配
-ST00034,P_cyprian,P_donatus,TP_baptism,援引,direct,多纳图派援引西普里安“教会外无洗礼”的书信与《论大公教会合一》，主张为从公教会转来的人重洗。,,,unknown,,,选择性接受,LL0040,strand-A1,
-ST00035,P_cyprian,P_augustine,TP_sacvalidity,修正,direct,奥古斯丁在《论洗礼》中重读西普里安，不接受其“异端施洗无效”的结论，却保留他作为殉道者的权威，论证西普里安本人也未因此分裂教会。,400,401,circa,PO00056,PO00005,重新诠释,LL0041,strand-A1,同人同主题，按年代自动匹配
-ST00036,P_cyprian,P_augustine,TP_schism,继承,direct,奥古斯丁接受并强调西普里安维护教会合一、不因分歧而离开共融的立场，用来反驳多纳图派分裂。,400,401,circa,PO00055,,选择性接受,LL0041,strand-A1,同人同主题，按年代自动匹配
-ST00037,P_tertullian,P_cyprian,TP_virtue,继承,direct,西普里安每日读德尔图良，称他为“老师”；其《论忍耐之益》以德尔图良《论忍耐》为蓝本，但从不提德尔图良之名。,,,unknown,,,选择性接受,LL0042,strand-A1,
-ST00038,P_donatus,P_optatus,TP_sacvalidity,批判,indirect,奥普塔图斯在驳多纳图派（主要针对帕尔梅尼亚努斯）的著作中提出：施洗者只是工人，圣事因自身而圣，不因人而圣，反对以施行者的圣洁决定圣事效力。,,,unknown,,,,LL0043,strand-A1,
-ST00039,P_optatus,P_augustine,TP_sacvalidity,发展,direct,奥古斯丁熟知并称引奥普塔图斯，在反多纳图派著作中把“圣事不因施行者而失效”的论点发展成系统的圣事效力论。,,,unknown,,PO00005,,LL0044,strand-A1,同人同主题，按年代自动匹配
-ST00040,P_tyconius,P_augustine,TP_rulesexeg,继承,direct,奥古斯丁在《论基督教教义》第 3 卷逐条介绍并评述提科尼乌斯的七条释经规则，推荐学者使用，同时指出其局限。,426,427,circa,PO00186,,,LL0045,strand-A1,同人同主题，按年代自动匹配
-ST00041,P_tyconius,P_augustine,TP_churchdef,修正,direct,奥古斯丁接受提科尼乌斯“主的身体两分”这条规则的实质，但主张改称“真的与混杂的主身体”，因为伪善者不能算基督身体的一部分。,426,427,circa,PO00187,,,LL0045,strand-A1,同人同主题，按年代自动匹配
-ST00042,P_donatus,P_tyconius,TP_churchdef,批判,indirect,提科尼乌斯身为多纳图派，却主张教会在世上是好坏混杂的身体，反对本派只有自己才是纯洁教会的立场，因而被本派绝罚。,,,unknown,,PO00187,,LL0046,strand-A1,同人同主题，按年代自动匹配
-ST00043,P_donatus,P_augustine,TP_sacvalidity,批判,direct,奥古斯丁写过《驳多纳图书信》（已佚，《订正录》1.21 著录），并在《论洗礼》等书中反驳多纳图派以施行者圣洁定圣事效力、主张重洗的立场。,,,unknown,,PO00005,,LL0047,strand-A1,同人同主题，按年代自动匹配
-ST00044,P_pelagius,P_augustine,TP_grace,批判,direct,415 年前后一部佩拉纠的书（《论本性》）到了奥古斯丁手中，奥古斯丁写《论本性与恩典》，反驳以人性能力对抗神恩之说。,415,415,circa,,PO00002,,LL0048,strand-A1,同人同主题，按年代自动匹配
-ST00045,P_augustine,P_pelagius,TP_grace,批判,direct,佩拉纠在罗马听人引《忏悔录》“赐你所命，命你所愿”，不能接受，几乎与引者争吵（奥古斯丁晚年追述）。,,,unknown,PO00002,,,LL0048,strand-A1,同人同主题，按年代自动匹配
-ST00046,P_pelagius,P_augustine,TP_originalsin,批判,direct,奥古斯丁在《论基督的恩典与原罪》第 2 卷中论证佩拉纠与科勒斯提乌斯一样否认婴儿承受原罪，并加以驳斥。,418,418,circa,PO00091,PO00003,,LL0048,strand-A1,同人同主题，按年代自动匹配
-ST00047,P_pelagius,P_caelestius,TP_originalsin,继承,direct,据奥古斯丁，科勒斯提乌斯是佩拉纠的门徒，比老师说得更直白：否认婴儿承受原罪、说亚当之罪只害了自己，411 年在迦太基受审时拒绝收回。,,,unknown,PO00091,,,LL0049,strand-A1,同人同主题，按年代自动匹配
-ST00048,P_julianE,P_augustine,TP_originalsin,批判,direct,奥古斯丁读到尤利安四卷书的摘录后写《论婚姻与情欲》第 2 卷，此后又写《驳尤利安》与未完成之作，坚持原罪经由生育中的情欲传递。,420,421,circa,,PO00003,,LL0050,strand-A1,同人同主题，按年代自动匹配
-ST00049,P_augustine,P_julianE,TP_sexuality,批判,direct,尤利安写四卷书答复奥古斯丁《论婚姻与情欲》第 1 卷，为婚姻与性欲本身之善辩护，反对把情欲视为原罪的传递途径。,419,421,circa,,,,LL0050,strand-A1,
-ST00050,P_pelagius,P_jerome,TP_freewill,批判,direct,哲罗姆在致克特西丰书中驳斥佩拉纠所谓人凭意志可以无罪的主张，并指其来自哲学家与异端；随后写《驳佩拉纠派对话》。,414,415,circa,PO00090,,,LL0051,strand-A1,同人同主题，按年代自动匹配
-ST00051,P_rufinus,P_jerome,TP_heresy,批判,direct,402 年哲罗姆写《驳鲁菲努斯辩护书》，针对鲁菲努斯所译《论首要原理》的译序与为奥利金辩护的文字，指其借翻译掩护奥利金异端，并自辩清白。,402,402,year,,,,LL0052,strand-A1,
-ST00052,P_jerome,P_rufinus,TP_heresy,批判,direct,鲁菲努斯写《驳哲罗姆辩护书》，指哲罗姆早年同样翻译、推崇奥利金，前后矛盾。,,,unknown,,,,LL0052,strand-A1,
-ST00053,P_jerome,P_augustine,TP_bibletext,批判,direct,奥古斯丁致信哲罗姆，质疑抛开七十士本、据希伯来文重译旧约的做法，担心造成东西方教会经文不一。,403,403,circa,PO00027,,,LL0053,strand-A1,同人同主题，按年代自动匹配
-ST00054,P_jerome,P_augustine,TP_lying,批判,direct,奥古斯丁读到哲罗姆《加拉太书注》把保罗当面责备彼得解释为二人预先商定的“作假”，认为这等于承认圣经中有善意的谎言，致信反对。,394,397,circa,,PO00010,,LL0053,strand-A1,同人同主题，按年代自动匹配
-ST00055,P_augustine,P_jerome,TP_lying,批判,direct,哲罗姆回信坚持自己对加拉太书 2 章的解释，并反驳奥古斯丁的质疑。,404,404,circa,PO00010,,,LL0053,strand-A1,同人同主题，按年代自动匹配
-ST00056,P_ambrosiaster,P_augustine,TP_originalsin,援引,direct,奥古斯丁在《驳佩拉纠派二书》中引一部被他归于“圣希拉里”的罗马书注释（今认为是安布罗斯托名者所作），以“众人在亚当里犯了罪，如在一团之中”支持原罪论。,420,421,circa,,PO00003,,LL0055,strand-A1,同人同主题，按年代自动匹配
-ST00057,P_augustine,P_orosius,TP_history,发展,direct,奥罗修斯奉奥古斯丁之命写《反异教史七卷》，用历代灾祸史料补充《上帝之城》驳“灾祸因弃神而来”的论证。,417,418,circa,PO00008,,,LL0056,strand-A1,同人同主题，按年代自动匹配
-ST00058,P_augustine,P_prosper,TP_grace,继承,direct,普罗斯珀从高卢致信奥古斯丁，报告马赛等地修士反对其恩典与预定论，奥古斯丁写《论圣徒的预定》《论坚忍的恩赐》答复；普罗斯珀此后在高卢为奥古斯丁恩典论辩护。,428,429,circa,PO00002,,,LL0057,strand-A1,同人同主题，按年代自动匹配
-ST00059,P_augustine,P_cassian,TP_grace,批判,inferred,卡西安《会谈录》第 13 篇主张善意的起初有时出于人的本性，再由神的恩典引导完成。全篇未点奥古斯丁之名，是否针对奥古斯丁，学界多数认为是，但有争议；普罗斯珀当时即把它读作反奥古斯丁之作。,,,unknown,PO00002,,有争议的影响说,LL0058,strand-A1,同人同主题，按年代自动匹配
-ST00060,P_cassian,P_prosper,TP_grace,批判,direct,普罗斯珀写《驳会谈者》，逐条摘引卡西安《会谈录》第 13 篇的命题并加以驳斥。,,,unknown,,,,LL0059,strand-A1,
-ST00061,P_augustine,P_vincent,TP_predest,批判,inferred,文森特《备忘录》第 26 章批评异端许诺“不劳而获的特别神恩”，有学者认为是暗批奥古斯丁派的预定论，也有学者否认。,434,434,circa,PO00004,,有争议的影响说,LL0060,strand-A1,同人同主题，按年代自动匹配
-ST00062,P_augustine,P_caesarius,TP_semipel,继承,direct,凯撒里乌斯主持 529 年奥朗日会议，会议条文多取自奥古斯丁（经普罗斯珀摘编），确认恩典先于人的向善意志。,529,529,year,,PO00069,,LL0061,strand-A1,同人同主题，按年代自动匹配
-ST00063,P_augustine,P_caesarius,TP_pastoral,援引,direct,凯撒里乌斯大量改写、删节奥古斯丁讲道词，供高卢乡村神父宣讲。,,,unknown,,,,LL0061,strand-A1,
-ST00064,P_evagrius,P_cassian,TP_virtue,继承,inferred,卡西安《会规》第 5–12 卷讨论八种主要恶习，与埃瓦格里乌斯的八种恶念体系相合，但从不提其名；一般认为经埃及修道圈传入。,,,unknown,PO00194,PO00036,选择性接受,LL0062,strand-A1,同人同主题，按年代自动匹配
-ST00065,P_cassian,P_benedict,TP_monasticrule,继承,direct,《本笃会规》规定晚饭后读《会谈录》，末章把卡西安的《会谈录》《会规》列为修士德行的工具。,,,unknown,PO00033,PO00076,,LL0063,strand-A1,同人同主题，按年代自动匹配
-ST00066,P_basil,P_benedict,TP_monasticrule,援引,indirect,《本笃会规》末章称“我们的圣父巴西尔的会规”为修士德行的工具；本笃所读应是鲁菲努斯的拉丁译本。,,,unknown,,PO00076,,LL0064,strand-A1,同人同主题，按年代自动匹配
-ST00067,P_diodore,P_theodoreM,TP_alexantioch,继承,direct,狄奥多尔在安提阿随狄奥多罗过修道生活并受教；狄奥多罗的解经只讲字面与历史意义，狄奥多尔继承并发展了这一方法。,,,unknown,,,,LL0070,strand-A1,
-ST00068,P_diodore,P_theodoreM,TP_christnatures,继承,direct,狄奥多尔继承狄奥多罗严格区分基督神人二性的基督论；二人后来一同被西里尔等人攻击。,,,unknown,,PO00088,,LL0070,strand-A1,同人同主题，按年代自动匹配
-ST00069,P_theodoreM,P_nestorius,TP_christnatures,继承,inferred,聂斯托利区分基督二性的基督论常被视为出自狄奥多尔。6 世纪的埃瓦格里乌斯转述说，聂斯托利赴任途中在摩普绥提亚见狄奥多尔并受其教导；此说晚出且立场敌对，是否亲受其教不确定。,,,unknown,PO00088,PO00162,有争议的影响说,LL0072,strand-A1,同人同主题，按年代自动匹配
-ST00070,P_athanasius,P_cyril,TP_theotokos,援引,direct,西里尔在论“生神者”的书信中援引亚他那修，视其为亚历山大传统的权威，支持称马利亚为“神之母”。,,,unknown,,PO00025,,LL0075,strand-A1,同人同主题，按年代自动匹配
-ST00071,P_apollinaris,P_cyril,TP_christnatures,援引,indirect,西里尔所用“圣言的一个本性成了肉身”的说法，出自阿波利纳里斯派伪托亚他那修的《致约维安书》；西里尔以为是亚他那修的话而引用。,,,unknown,,PO00024,重新诠释,LL0076,strand-A1,同人同主题，按年代自动匹配
-ST00072,P_nestorius,P_cyril,TP_theotokos,批判,direct,西里尔在致聂斯托利第二、三封信中反驳其不愿称马利亚为“神之母”，主张教父放胆这样称呼，因为与圣言位格结合的身体由她而生。,430,430,year,PO00161,PO00025,,LL0077,strand-A1,同人同主题，按年代自动匹配
-ST00073,P_cyril,P_nestorius,TP_theotokos,批判,direct,聂斯托利回复西里尔第二封信，坚持圣经讲出生与受苦指基督的人性，称童贞女为“基督之母”更准确。,430,430,year,PO00025,PO00161,,LL0077,strand-A1,同人同主题，按年代自动匹配
-ST00074,P_cyril,P_eutyches,TP_christnatures,援引,direct,欧迪奇在 448 年受审时以西里尔和亚他那修为据，坚持基督在结合后只有一个本性；其文集收有西里尔所引的伪托亚他那修文本。是否歪曲了西里尔，后世与现代学界看法不一。,448,448,year,PO00024,,疑似误读|选择性接受,LL0078,strand-A1,同人同主题，按年代自动匹配
-ST00075,P_eutyches,P_leo,TP_christnatures,批判,direct,449 年利奥致弗拉维安的《大卷》指欧迪奇因狂妄与无知陷入错误，阐明基督二性在一个位格中各保其特性。,449,449,year,,PO00053,,LL0079,strand-A1,同人同主题，按年代自动匹配
-ST00076,P_cyril,P_theodoret,TP_christnatures,批判,direct,狄奥多勒代表东方派逐条反驳西里尔的十二绝罚，认为其混淆二性。,430,431,circa,PO00024,PO00163,,LL0080,strand-A1,同人同主题，按年代自动匹配
-ST00077,P_theodoreM,P_theodoret,TP_christnatures,继承,direct,狄奥多勒推崇狄奥多尔为“全教会的博士”，其基督论与解经属安提阿传统，现代研究认为直接承袭狄奥多尔。,,,unknown,PO00088,PO00163,,LL0081,strand-A1,同人同主题，按年代自动匹配
-ST00078,P_leo,P_gelasius,TP_papal,继承,inferred,格拉修沿用利奥关于彼得继承与罗马首座的论述，作为其“两权”主张的前提。,,,unknown,PO00054,,,LL0083,strand-A1,同人同主题，按年代自动匹配
-ST00079,P_proclus,P_dionysius,TP_evil,继承,direct,托名狄奥尼修斯《论神名》4.18–35 论恶的部分大段依赖普罗克洛《论恶的存在》，1895 年 Koch 与 Stiglmayr 各自独立证明这一点。,,,unknown,,PO00082,,LL0084,strand-A1,同人同主题，按年代自动匹配
-ST00080,P_proclus,P_dionysius,TP_platonism,继承,direct,托名狄奥尼修斯的等级、流出与回归体系吸收普罗克洛的新柏拉图主义框架，并以基督教术语重述。,,,unknown,,,重新诠释,LL0084,strand-A1,
-ST00081,P_gregNy,P_dionysius,TP_contemplation,继承,inferred,托名狄奥尼修斯《神秘神学》以摩西进入黑暗喻灵魂上升，常被认为承袭尼撒的格列高利《摩西传》中“光明的黑暗”的意象。,,,unknown,,PO00081,,LL0085,strand-A1,同人同主题，按年代自动匹配
-ST00082,P_porphyry,P_boethius,TP_universals,发展,direct,波伊提乌两度注释波菲利《导论》，针对其中搁置的三个共相问题给出亚里士多德式回答，由此把共相问题带入拉丁中世纪。,,,unknown,PO00046,,,LL0086,strand-A1,同人同主题，按年代自动匹配
-ST00083,P_augustine,P_boethius,TP_trinity,继承,direct,波伊提乌在《论三位一体》序中请读者检验“从圣奥古斯丁著作中落到我心里的论证种子”是否结出果子，自承承接奥古斯丁的三一论。,,,unknown,,PO00038,,LL0087,strand-A1,同人同主题，按年代自动匹配
-ST00084,P_cassian,P_cassiodorus,TP_freewill,批判,direct,卡西奥多鲁斯在《教育要义》中推荐修士读卡西安，但提醒其论自由意志处曾受普罗斯珀批评，应谨慎阅读。,,,unknown,,,选择性接受,LL0089,strand-A1,
-ST00085,P_eusebiusC,P_jerome,TP_history,发展,direct,哲罗姆翻译优西比乌《编年史》，补入罗马史料，并自写从君士坦丁二十年到 378 年的续编，说自己“部分是译者、部分是作者”。,381,382,circa,PO00042,,,LL0091,strand-A1,同人同主题，按年代自动匹配
-ST00086,P_eusebiusC,P_rufinus,TP_history,发展,direct,401 年鲁菲努斯受托翻译优西比乌《教会史》，并自写两卷，续到狄奥多西之死。,401,401,year,PO00042,,,LL0092,strand-A1,同人同主题，按年代自动匹配
-ST00087,P_ulfilas,P_auxentius,TP_sonorigin,继承,direct,奥克森提乌斯由乌尔菲拉抚养教育，在书信中记录乌尔菲拉临终信经，并自承其信仰。,,,unknown,,,,LL0094,strand-A1,
-ST00088,P_theodoreM,P_narsai,TP_alexantioch,继承,direct,纳尔塞在埃德萨与尼西比斯学校讲授狄奥多尔的解经，并作韵文讲道颂扬狄奥多罗、狄奥多尔、聂斯托利“三博士”。,,,unknown,,,,LL0100,strand-A1,
-ST00089,P_cyril,P_severus,TP_christnatures,继承,direct,塞维鲁以西里尔的“道成肉身的神言的一个本性”为判断基督论的标准，在主教任前致奥伊库梅尼乌斯伯爵的书信中逐段引用西里尔《致苏克森苏斯第二书》《致聂斯托利第二书》等，论证不可说“二性”各自行事。,508,512,circa,PO00024,PO00092,,LL0103,strand-A2,同人同主题，按年代自动匹配
-ST00090,P_leo,P_severus,TP_christnatures,批判,direct,塞维鲁直接引用利奥《大卷》“二性各保其固有属性而无减损”一句，指其把唯一的基督分成两个本性，并以西里尔的话反驳；对《大卷》与卡尔西顿定义的攻击贯穿他的著作。,508,512,circa,PO00053,PO00092,,LL0104,strand-A2,同人同主题，按年代自动匹配
-ST00091,P_dionysius,P_severus,TP_christnatures,援引,direct,塞维鲁在基督论书信中把“伟大的狄奥尼修斯”当作权威引用（尤其《书信》4 关于基督“新的神人活动”一语），用来支持一性论立场；他是现存最早引用该文集的作者之一。引用确凿，但他对文集整体思想接受到什么程度不易判断。,,,unknown,,PO00092,,LL0107,strand-A2,同人同主题，按年代自动匹配
-ST00092,P_macrina,P_basil,TP_asceticism,继承,direct,据尼撒的格列高利《玛克里娜传》，巴西尔从雅典学成返乡、以辞章自负，玛克里娜引导他转向“哲学”生活：放弃名声与财产，转入亲手劳作的苦修生活。巴西尔本人著作从未提及此事，故这一影响只有格列高利一方的叙述。,,,unknown,,,有争议的影响说,LL0109,strand-A2,
-ST00093,P_macrina,P_gregNy,TP_soul,继承,direct,格列高利在巴西尔死后作对话《论灵魂与复活》，以临终的姐姐玛克里娜为“老师”，由她论证灵魂在身体解体后仍存续、并给出灵魂的定义，格列高利自居受教者。这些观点是否真出自玛克里娜，还是格列高利借她之口立论，学界有分歧。,,,unknown,,PO00065,有争议的影响说,LL0110,strand-A2,同人同主题，按年代自动匹配
-ST00094,P_macrina,P_gregNy,TP_resurrection,继承,direct,同一对话后半部分由“老师”玛克里娜为身体复活辩护：灵魂认得并守着原属身体的元素，复活即这些元素重新聚合成同一个人。格列高利表示接受并称之为对复活信仰的辩护。对话体的归属问题同上一条。,,,unknown,,,有争议的影响说,LL0110,strand-A2,
-ST00095,P_pelagius,P_palladius,TP_grace,批判,indirect,帕拉迪乌斯反对的是佩拉纠派教义在不列颠的传播：据普罗斯珀《编年史》，佩拉纠派主教之子阿格里科拉以其教义败坏不列颠教会，执事帕拉迪乌斯建议教宗切莱斯廷派热尔曼努斯前往。经由阿格里科拉一派间接接触佩拉纠思想；帕拉迪乌斯本人无著作，其恩典论细节不详。,429,,year,,,,LL0118,strand-A2,
-ST00096,P_pelagius,P_germanusAux,TP_grace,批判,indirect,热尔曼努斯受教宗委派于 429 年赴不列颠，驱逐佩拉纠派、使不列颠人回归公教信仰。他针对的是阿格里科拉等不列颠佩拉纠派，而非佩拉纠本人；热尔曼努斯无著作存世，对恩典问题的具体论证只能从后出的康斯坦提乌斯《热尔曼努斯传》得知。,429,,year,,,,LL0129,strand-A2,
-ST00097,P_priscillian,P_hydatius,TP_heresy,批判,indirect,许达提乌斯在《编年史》中把普里西利安定性为“堕入灵知派异端”，并记下 447 年教宗利奥经阿斯托加主教托里比乌斯的执事寄来反普里西利安派的书信，又抱怨部分加利西亚人阳奉阴违。他接触的是 5 世纪加利西亚仍存的普里西利安派，不是普里西利安本人。,,,unknown,,PO00200,,LL0139,strand-A2,同人同主题，按年代自动匹配
-ST00098,P_jerome,P_hydatius,TP_history,继承,direct,许达提乌斯在《编年史》序言中说明自己沿用优西比乌—哲罗姆编年的体例与纪年，从哲罗姆止笔处续写；并自述幼年在圣地亲眼见过哲罗姆。这是对哲罗姆编年史学框架的直接继承，而非对其神学的接受。,,,unknown,,PO00201,,LL0140,strand-A2,同人同主题，按年代自动匹配
-ST00099,P_hesychius,P_augustine,TP_eschatology,批判,direct,赫西基乌斯来信认为末日的日子与时辰虽不可求，却可从征兆判断主的再来是否临近。奥古斯丁在长信《论世界末日》（《书信》199）中逐条辨析他引用的经文，强调“这不是你们可以知道的”，连使徒也不知道时候，反对据征兆推算末日将近，主张只需时刻警醒。,419,420,circa,,,,LL0148,strand-A2,
-ST00100,P_origen,P_gregthaum,TP_classical,继承,direct,《致奥利金谢辞》第 13 章记奥利金要求学生通读一切哲学家与诗人的著作，只排除否认神与神意的无神论者，以此为认识万物之因作准备。作者对这一读书方法备加称颂，表明接受了奥利金对异教学问的利用方式。《谢辞》作者是否即行奇迹者格列高利，少数学者（Nautin）有异议。,,,unknown,,PO00158,,LL0152,strand-A2,同人同主题，按年代自动匹配
-ST00101,P_gregthaum,P_basil,TP_trinity,援引,indirect,巴西尔说祖母玛克里娜把行奇迹者格列高利的话传给他，以此证明自己信仰正统（经家族口传间接接受）。面对新撒伯里乌派援引格列高利“父与子在思想上为二、在位格上为一”的说法，他辩称那是与异教徒埃利安论辩时的权宜措辞，并非教义表述，从而把格列高利重新解释为反撒伯里乌派的权威。,,,unknown,PO00160,PO00012,重新诠释,LL0154,strand-A2,同人同主题，按年代自动匹配
-ST00102,P_eustathiusS,P_basil,TP_asceticism,继承,direct,巴西尔晚年追述：他在埃及、巴勒斯坦、叙利亚见过的苦修者令他仰慕，回到本乡看到一群人仿效那种生活，便以粗衣、腰带、生皮鞋为谦卑的标志，热心加入并为他们辩护，不理会有人指其教义有问题。这群人即以塞巴斯特的欧斯塔修斯为首的苦修者，巴西尔的苦修理想由此起步。,,,unknown,,,,LL0155,strand-A2,
-ST00103,P_eustathiusS,P_basil,TP_spirit,批判,direct,决裂后巴西尔把欧斯塔修斯称为“反圣灵派异端的首领”，指其签署与欧诺米乌斯同样亵渎圣灵的信式，前后信式反复无常，并请西方主教对他加以纠正。巴西尔在圣灵神性问题上明确反对欧斯塔修斯一派的立场。,,,unknown,,PO00011,,LL0156,strand-A2,同人同主题，按年代自动匹配
-ST00104,P_cyril,P_dioscorus,TP_christnatures,继承,direct,迪奥斯科鲁斯曾在西里尔手下任执事长，继任后以西里尔的基督论（尤其“一个本性”的表述）为正统标准：449 年以弗所会议据此恢复欧迪奇、废黜弗拉维安；451 年卡尔西顿会议上他援引西里尔等教父，拒绝合一之后再说“二性”。,451,,year,PO00024,,,LL0179,strand-A2,同人同主题，按年代自动匹配
-ST00105,P_augustine,P_fulgentius,TP_grace,继承,direct,富尔根提乌斯与流放撒丁岛的北非主教在联名答复中，就自由意志与神的恩典问题引教宗霍尔米斯达的话，指出罗马教会的立场“可在蒙福的奥古斯丁多部著作，尤其致普罗斯珀与希拉留的书中充分看到”，以奥古斯丁晚期恩典论为准绳，回应高卢浮士德一派。,,,unknown,PO00002,,,LL0191,strand-A2,同人同主题，按年代自动匹配
-ST00106,P_augustine,P_fulgentius,TP_predest,继承,direct,富尔根提乌斯在《致莫尼穆斯》第一卷讨论义人与恶人的双重预定，主张神只预定施恩或审判，并不预定罪，称读者可从“圣奥古斯丁的书”与普罗斯珀的答辩中得到教导，并提到有高卢人曾指责奥古斯丁《论圣徒的预定》，由普罗斯珀为之辩护。,,,unknown,PO00004,PO00197,,LL0191,strand-A2,同人同主题，按年代自动匹配
-ST00107,P_augustine,P_gregory,TP_grace,修正,direct,格列高利推重奥古斯丁著作，曾劝非洲长官读奥古斯丁而不必求他自己的“糠秕”；他在恩典问题上以奥古斯丁为底，但更强调人在恩典中的合作、补赎与德行修炼，学界常称“温和的奥古斯丁主义”。,,,unknown,PO00002,,选择性接受,LL0201,strand-B1,同人同主题，按年代自动匹配
-ST00108,P_cassian,P_gregory,TP_virtue,修正,inferred,格列高利在《约伯记道德论》XXXI.45 列出以骄傲为“众罪之后”和根源的七主罪，与卡西安八念表项目相合，但把骄傲移出列表置于根部、并入沮丧与怠惰、加入嫉妒。推断理由：两表结构对应，学界通说视为改造卡西安。,,,unknown,PO00036,,,LL0202,strand-B1,同人同主题，按年代自动匹配
-ST00109,P_cassian,P_columbanus,TP_discernment,继承,direct,科伦巴努斯《修士会规》第 8 章“论分辨”沿用卡西安《会谈录》第 2 篇的分辨论：分辨是在过与不及之间取中道、辨别善恶的德性，缺了它苦修会走向过度。Walker 校勘本在此章逐处标出卡西安出处。,,,unknown,,,,LL0208,strand-B1,
-ST00110,P_isidore,P_bede,TP_natphil,援引,direct,比德《论万物本性》以伊西多尔的同名著作和《词源》为主要材料之一，同时大量取用老普林尼，对伊西多尔的说法有取舍。比德对伊西多尔总体态度本条未作判断，故记“援引”。,,,unknown,,,选择性接受,LL0213,strand-B1,
-ST00111,P_gregory,P_bede,TP_pastoral,继承,direct,比德 734 年致约克主教埃格伯特书中，要求主教首先研读保罗致提摩太、提多书和格列高利论“治理者生活与过失”的著作，即《牧职规章》与福音讲道集，把格列高利的牧职理想作为主教自我要求的范本。,734,734,year,PO00165,,,LL0214,strand-B1,同人同主题，按年代自动匹配
-ST00112,P_augustine,P_bede,TP_history,继承,direct,比德在《论时间》与《论时间的计算》中以“世界六期”组织世界编年，沿用奥古斯丁把世界历史分为六个时代的框架，并在此框架内按希伯来本重算年代。,,,unknown,PO00008,PO00171,,LL0215,strand-B1,同人同主题，按年代自动匹配
-ST00113,P_bede,P_boniface,TP_pastoral,接受未明,direct,卜尼法斯 746–751 年间三次写信回英格兰求抄比德著作，称比德为“教会之灯”，特别索要其全年福音讲道集，说是讲道时方便有用的手册，另求《箴言注》。可见他把比德著作用于传教讲道，但如何吸收其内容无记载。,746,751,circa,,,,LL0217,strand-B1,
-ST00114,P_dionysius,P_maximus,TP_christwill,修正,direct,狄奥尼修斯《书信》4 说基督有“一种新的神人能力”，一能论者据此立论。马克西姆《疑难·致托马斯》第 5 篇逐句注释这句话，把“神人能力”解释为神性与人性两种能力的结合，用以支持二能二志论。,,,unknown,,PO00214,重新诠释,LL0222,strand-B1,同人同主题，按年代自动匹配
-ST00115,P_dionysius,P_maximus,TP_liturgy,发展,direct,马克西姆《教会秘义》序言称狄奥尼修斯已在《教会阶层论》中阐释礼仪象征，自己不重复其说，只补其未及之处；正文把教堂与礼仪各环节解作宇宙、人与灵魂上升的象征，在狄奥尼修斯框架上推进。,,,unknown,,,,LL0222,strand-B1,
-ST00116,P_sergius,P_maximus,TP_christwill,批判,direct,塞尔吉乌斯起草的《信仰宣示》（638）规定承认基督只有一个意志。马克西姆在 645 年与皮洛士的辩论及多篇神学短论中逐条驳斥一志说，主张意志属于本性，基督既有两性便有神、人两个意志。,,,unknown,PO00311,PO00214,,LL0224,strand-B1,同人同主题，按年代自动匹配
-ST00117,P_honorius,P_sergius,TP_christwill,继承,direct,霍诺留在回信中认可“一个意志”的说法；塞尔吉乌斯随后起草、由皇帝颁布的《信仰宣示》按霍诺留的措辞，要求承认基督一个意志、禁谈一能或二能。霍诺留本意是否只是措辞问题，学界看法不一。,,,unknown,,PO00311,,LL0225,strand-B1,同人同主题，按年代自动匹配
-ST00118,P_maximus,P_martinI,TP_christwill,继承,direct,马丁一世主持的 649 年拉特兰会议谴责一志论与《模式》，确认基督有两个本性意志。会议文书据研究主要由马克西姆及其希腊修士圈子用希腊文起草，会议立场即马克西姆的二意志论。,649,649,year,PO00214,,,LL0226,strand-B1,同人同主题，按年代自动匹配
-ST00119,P_maximus,P_johnD,TP_christnatures,继承,direct,大马士革的约翰在《正统信仰阐述》中论基督位格、二性结合与属性相通时大量采录马克西姆的表述与概念，把马克西姆的卡尔西顿派基督论整理为系统教本。,,,unknown,,,综合,LL0227,strand-B1,
-ST00120,P_maximus,P_johnD,TP_christwill,继承,direct,约翰在《正统信仰阐述》论基督的两个意志与两种能力的章节中沿用马克西姆的意志分析（如本性意志与意向意志之分），确认基督有神、人两个意志。,,,unknown,PO00214,PO00217,,LL0227,strand-B1,同人同主题，按年代自动匹配
-ST00121,P_leoIII,P_johnD,TP_icons,批判,indirect,约翰在哈里发治下写三篇护像论，回应拜占庭帝国的禁像政策，论证圣像所受敬礼归于原型、道成肉身使描绘基督成为可能。他未点名皇帝，所知禁像措施应得自传闻与文书。,,,unknown,,PO00216,有争议的影响说,LL0228,strand-B1,同人同主题，按年代自动匹配
-ST00122,P_leoIII,P_johnD,TP_twopowers,批判,indirect,约翰在护像论中否认君主有权为教会立法或改动教父传统：会议不属于君王，捆绑与释放之权给了使徒及其继承者；国家的治理属君王，教会的治理属牧者与教师。这是针对皇帝干预圣像问题而发。,,,unknown,,,有争议的影响说,LL0228,strand-B1,
-ST00123,P_tarasius,P_theodulf,TP_icons,批判,indirect,狄奥多尔夫为查理曼起草的《加洛林书》逐条驳斥 787 年会议（由塔拉修斯主持）的护像决议及与会者言论，既反对毁像也反对对圣像行崇敬礼。法兰克人所据的是会议文书拙劣的拉丁译本，译本把敬礼译作崇拜（adoratio）。,,,unknown,,PO00254,疑似误读,LL0232,strand-B1,同人同主题，按年代自动匹配
-ST00124,P_felix,P_alcuin,TP_adoptionism,批判,direct,阿尔昆在《驳费利克斯七卷》中逐条驳斥费利克斯“基督按人性是神的义子”的说法，主张基督只有一个位格、按人性也是神的本子，并用费利克斯本人的回信作靶子。,,,unknown,,PO00174,,LL0233,strand-B1,同人同主题，按年代自动匹配
-ST00125,P_elipandus,P_beatus,TP_adoptionism,批判,direct,贝亚图斯与奥斯马的埃特里乌斯在《驳埃利潘杜斯》两卷中回应埃利潘杜斯的嗣子论书信，坚持基督作为一个位格是神的本子，反对按人性称其为“义子”。,785,785,circa,,,,LL0234,strand-B1,
-ST00126,P_benedict,P_benedictA,TP_monasticrule,继承,direct,阿尼亚纳的本笃以努西亚的本笃会规为标准：在《会规协和》中把其他古代会规的相关段落逐章排列在本笃会规各章之下，并借 816–817 年亚琛改革推动其成为帝国修院通行的会规。,,,unknown,PO00076,PO00300,,LL0240,strand-B1,同人同主题，按年代自动匹配
-ST00127,P_gottschalk,P_rabanus,TP_predest,批判,direct,拉巴努斯约 846–847 年致弗留利伯爵埃伯哈德书，批评戈特沙尔克宣讲“神的预定束缚每个人，未被预定得生者徒劳努力”，认为此说使人绝望，并引普罗斯佩尔等教父反驳，要求禁止其传道；848 年美因茨会议加以谴责。,846,848,circa,PO00243,PO00287,,LL0243,strand-B1,同人同主题，按年代自动匹配
-ST00128,P_gottschalk,P_rabanus,TP_monasticrule,批判,direct,戈特沙尔克主张自己幼年被父母献入修院不能约束成年后的意愿，要求还俗；拉巴努斯写《论献童》反驳，认为父母献子入院与本人誓愿同样有效。,,,unknown,,,,LL0243,strand-B1,
-ST00129,P_augustine,P_gottschalk,TP_predest,发展,direct,戈特沙尔克在《长篇信仰告白》中大段引用奥古斯丁，主张神预知一切而只预定善，并以“双重预定”（选民得生、弃民受罚）概括奥古斯丁的预定论；“双重”一语他自称取自伊西多尔。同时代对手指其曲解奥古斯丁，现代学者多认为他较为忠实。,,,unknown,PO00004,PO00243,选择性接受,LL0244,strand-B1,同人同主题，按年代自动匹配
-ST00130,P_gottschalk,P_hincmar,TP_predest,批判,direct,兴克马尔在《论预定·后篇》等著作中反驳戈特沙尔克的双重预定论，坚持神只预定得救者、对恶人只是预知并公义地惩罚，基督为所有人受死。,859,860,circa,PO00243,,,LL0245,strand-B1,同人同主题，按年代自动匹配
-ST00131,P_gottschalk,P_hincmar,TP_trinity,批判,direct,戈特沙尔克为赞美诗中的“三重神性”（trina deitas）辩护；兴克马尔写《论一而非三重神性》加以驳斥，主张三位共有一个神性，不能称神性为三，并把戈特沙尔克与拉特兰努斯一并点名。,,,unknown,,PO00264,,LL0245,strand-B1,同人同主题，按年代自动匹配
-ST00132,P_dionysius,P_eriugena,TP_divnames,继承,direct,爱留根纳在《自然区分论》卷一说神学分为肯定与否定两部分，“不是出于我们，而是依据圣狄奥尼修斯的权威”，并据此讨论“超本质”“超真理”等名称属哪一部分；他在狄奥尼修斯译本序中也概述了这一划分。,,,unknown,PO00080,PO00247,,LL0249,strand-B1,同人同主题，按年代自动匹配
-ST00133,P_maximus,P_eriugena,TP_exitus,继承,direct,爱留根纳在《自然区分论》卷一引“可敬的马克西姆”《疑难》，论凡从无中获得存在者都在运动，神既是万物的原因也是万物的终点，以此支撑万物出于神、复归于神的总体框架。他本人翻译了马克西姆的《疑难》。,,,unknown,,,,LL0250,strand-B1,
-ST00134,P_augustine,P_paschasius,TP_eucharist,援引,direct,帕斯卡西乌斯《论主的体血》大量引用奥古斯丁论圣事的文字，但用以证明祝圣后的饼酒就是生于马利亚、受难的同一身体；奥古斯丁区分记号与实在的语言在他这里被纳入实在论解释。,,,unknown,,PO00238,重新诠释,LL0251,strand-B1,同人同主题，按年代自动匹配
-ST00135,P_paschasius,P_ratramnus,TP_eucharist,批判,inferred,拉特兰努斯应秃头查理之问写《论主的体血》，认为圣餐中的身体是“在象征中”而非与历史身体同一，与帕斯卡西乌斯的同一论相反。推断理由：两人同院，帕斯卡西乌斯的书已呈献查理，但拉特兰努斯未点名回应。,,,unknown,PO00238,PO00240,,LL0252,strand-B1,同人同主题，按年代自动匹配
-ST00136,P_ratramnus,P_berengar,TP_eucharist,继承,indirect,贝伦加尔在致兰弗朗克信中推崇“约翰·司各特”的圣餐论、指斥帕斯卡西乌斯；1050 年韦尔切利会议宣读并谴责的“约翰·司各特论圣餐书”多被认为即拉特兰努斯的著作。贝伦加尔经由这部误题作者的书接受了象征论。,1049,1050,circa,PO00240,PO00289,有争议的影响说,LL0253,strand-B1,同人同主题，按年代自动匹配
-ST00137,P_berengar,P_lanfranc,TP_eucharist,批判,direct,兰弗朗克《论主的体血》逐段引出贝伦加尔的文字加以驳斥，主张饼酒在祝圣后转变为基督真实的肉与血，并以权威与论证两方面为“教会公信”辩护。,,,unknown,PO00289,PO00250,,LL0254,strand-B1,同人同主题，按年代自动匹配
-ST00138,P_paschasius,P_lanfranc,TP_eucharist,继承,inferred,贝伦加尔把兰弗朗克与帕斯卡西乌斯同归“俗众之见”，兰弗朗克在《论主的体血》中不否认，宁愿与“俗众”同守公教信仰，即接受帕斯卡西乌斯所代表的实在论。推断理由即此同代人的归类；兰弗朗克是否直接读帕斯卡西乌斯未见证据。,,,unknown,PO00238,PO00250,,LL0255,strand-B1,同人同主题，按年代自动匹配
-ST00139,P_cyrilS,P_methodius,TP_vernacular,发展,direct,据《美多德传》第 15 章，美多德先前与“哲学家”（西里尔）只译出诗篇、福音、使徒书信和部分礼仪书；晚年他带两名书手在半年内把除马加比书外的全部圣经译成斯拉夫语，又译法典与教父著作，扩展了兄弟俩的斯拉夫语译经事业。,,,unknown,,PO00275,,LL0259,strand-B1,同人同主题，按年代自动匹配
-ST00140,P_gregory,P_alfred,TP_pastoral,继承,direct,阿尔弗雷德在古英语《牧职规章》序中说，鉴于拉丁学问衰落，他请普莱格蒙德、阿塞尔等人讲解后亲自把此书译成英语，给王国每个主教座送一部，并规定书不得离开教堂，以格列高利的牧职规范作为复兴主教学问与教导的基础。,890,899,decade,PO00165,,,LL0261,strand-B1,同人同主题，按年代自动匹配
-ST00141,P_regino,P_burchard,TP_canonlaw,继承,direct,布尔夏德编《教令集》时把雷吉诺《教会会议审案二书》作为主要底本之一，大量采录其条文并重新分卷编排，部分条文改换出处标注。,,,unknown,PO00233,,选择性接受,LL0263,strand-B1,同人同主题，按年代自动匹配
-ST00142,P_romuald,P_damian,TP_eremitic,继承,indirect,达米安在罗穆亚尔德系的丰特阿韦拉纳隐修院出家，并写《罗穆亚尔德传》把罗穆亚尔德树为隐修典范；传中第 16–27 章阐述的独修理论成为达米安本人提倡的隐修生活的蓝本。,,,unknown,,,,LL0272,strand-B1,
-ST00143,P_mohammed,P_johnD,TP_islam,批判,indirect,约翰《论异端》第 100 章把“以实玛利人的宗教”列为异端，说穆罕默德受一名阿里乌派修士影响而自造经典，并点名“妇女”“筵席”“黄牛”“神的母驼”等章加以驳斥。他对古兰经的了解来自生活在哈里发治下的见闻与部分文本。,,,unknown,,PO00218,,LL0278,strand-B1,同人同主题，按年代自动匹配
-ST00144,P_isidore,P_rabanus,TP_senses,修正,direct,拉巴努斯《论万物》以伊西多尔《词源》为骨架，按自己的次序重排词条，并在字面释义之后给许多事物加上神秘或道德意义，把一部世俗百科改成服务于释经的工具书。,,,unknown,,,重新诠释,LL0280,strand-B1,
-ST00145,P_augustine,P_eriugena,TP_predest,修正,direct,爱留根纳奉命写《论预定》驳戈特沙尔克，以奥古斯丁为主要权威，却用辩证法论证神是单纯的，只能有一个预定，恶与惩罚不是神所预定，从而既否定“双重预定”，也改动了奥古斯丁的预定框架。,,,unknown,PO00004,PO00244,重新诠释,LL0282,strand-B1,同人同主题，按年代自动匹配
-ST00146,P_boethius,P_gerbert,TP_logic,继承,direct,据里歇尔，热尔贝尔在兰斯讲辩证法时依次讲解维克托里努斯与波伊提乌所译波菲利《导论》、亚里士多德《范畴篇》《解释篇》、西塞罗《论题》及波伊提乌六卷注，再讲波伊提乌的论题、直言与假言三段论、定义、划分诸书。,,,unknown,,PO00315,,LL0285,strand-B1,同人同主题，按年代自动匹配
-ST00147,P_theodoreT,P_burchard,TP_penance,援引,indirect,布尔夏德《教令集》补赎卷收录标作“出自西奥多补赎书”的条文，作为补赎量刑的权威之一。这些条文来自西奥多门人编集的裁决，经中间汇编传到布尔夏德，他对西奥多本人的态度无从判断。,,,unknown,,PO00235,,LL0287,strand-B1,同人同主题，按年代自动匹配
-ST00148,P_mohammed,P_timothyI,TP_islam,修正,direct,提摩太一世在哈里发马赫迪面前答问时说，穆罕默德教人信独一神、远离偶像与恶行，所以“走在先知的道上”；但在同一场对话里他不承认穆罕默德是圣经所预言的先知，也不接受其否认三一与道成肉身。,781,782,circa,,PO00231,选择性接受,LL0289,strand-B1,同人同主题，按年代自动匹配
-ST00149,P_gildas,P_columbanus,TP_monasticrule,援引,indirect,科伦巴努斯致格列高利一世书第三问，问修士为求更完善的生活而违背初誓、不经院长同意离院者如何处置，并举芬尼安曾就此请教吉尔达斯、吉尔达斯答复“极为精当”为先例。他只间接知道这个答复。,,,unknown,,PO00219,,LL0298,strand-B1,同人同主题，按年代自动匹配
-ST00150,P_gildas,P_columbanus,TP_ordination,援引,direct,科伦巴努斯在同一封信中问能否与违反教规、以钱买得圣秩的主教共融，并援引吉尔达斯称这类买卖圣职者为“瘟疫”（《不列颠的毁灭》67）作为权威。,,,unknown,,,,LL0298,strand-B1,
-ST00151,P_adomnan,P_bede,TP_holyland,继承,direct,比德在《英吉利教会史》V.15–17 摘录阿多姆南据阿尔库尔夫口述写成的《论圣地》，介绍伯利恒、耶路撒冷等地，并说另有一部自己早先从该书节录的“简编”（即比德的《论圣地》）。比德接受该书的地志内容，作删节编排，未见异议。,702,731,circa,,,选择性接受,LL0320,strand-B2,
-ST00152,P_bede,P_egbertY,TP_episcopate,接受未明,direct,比德在致埃格伯特书中援引格列高利一世为英格兰设两个都主教区、各辖十二主教的计划，劝埃格伯特在国王支持下增设主教座，使约克依教廷法令获得都主教地位。次年埃格伯特从教廷领受披肩，成为保利努斯之后约克首位大主教；是否因比德之议，史料没有说明。,734,735,year,PO00173,,,LL0321,strand-B2,同人同主题，按年代自动匹配
-ST00153,P_aethelwold,P_aelfric,TP_monasticrule,继承,direct,埃尔弗里克任恩舍姆院长后，为本院修士节录其师埃塞尔沃尔德主持编订的《修道规约》（Regularis Concordia），写成《致恩舍姆修士书》，按本院情况删简修道院日常规程。,1005,,circa,,,选择性接受,LL0324,strand-B2,
-ST00154,P_bede,P_aelfric,TP_pastoral,继承,direct,埃尔弗里克在《天主教讲道集》第一辑拉丁序中列出他解经讲道所依从的作者：奥古斯丁、哲罗姆、比德、格列高利、斯马拉格都斯，偶尔用海莫。他把比德的福音讲道与解经材料改写成古英语讲道，供平信徒听讲；部分比德材料可能经保罗执事的讲道集转手。,990,,decade,,,选择性接受,LL0325,strand-B2,
-ST00155,P_columbanus,P_eligius,TP_monasticrule,继承,indirect,埃利吉乌斯为索利尼亚克修院所立特许状规定，修士须遵行“至福教父本笃与科伦巴努斯的会规”，首任院长雷马克卢斯及首批修士来自科伦巴努斯所建的吕克瑟伊。埃利吉乌斯经吕克瑟伊传统接受科伦巴努斯会规，并与本笃会规并行。,632,,circa,PO00219,,综合,LL0330,strand-B2,同人同主题，按年代自动匹配
-ST00156,P_columbanus,P_bathild,TP_monasticrule,接受未明,indirect,巴尔蒂尔德与其子克洛泰尔三世创建科尔比修院，首任院长特奥德弗里德及首批修士来自科伦巴努斯所建的吕克瑟伊，院规以本笃会规结合科伦巴努斯传统。她经吕克瑟伊接受这一修道模式，但对科伦巴努斯本人主张的态度无从判断。,657,661,circa,PO00219,,,LL0331,strand-B2,同人同主题，按年代自动匹配
-ST00157,P_romuald,P_brunoQ,TP_eremitic,继承,direct,布鲁诺 1001 年在佩雷乌姆随罗穆亚尔德过隐修生活，后在《五兄弟传》中记述罗穆亚尔德门下本笃与约翰等隐修士的生活与殉道，把这种结合隐修与传教的理想当作典范，自己也走上隐修后传教的道路。,1001,1008,circa,,,,LL0362,strand-B2,
-ST00158,P_methodius,P_procopius,TP_liturgy,继承,indirect,普罗科普约 1032 年创建的萨扎瓦修院以斯拉夫语举行礼仪，直到 1096 年修士被逐。这一礼仪最终出自西里尔与美多德在摩拉维亚开创的传统，但它是在波希米亚持续传下来的，还是经克罗地亚或保加利亚重新传入，学界有争议。,1032,1096,circa,,,有争议的影响说,LL0367,strand-B2,
-ST00159,P_cyrilS,P_clementO,TP_liturgy,继承,direct,克利门特在摩拉维亚随西里尔学习斯拉夫文字与斯拉夫语礼仪经文，886 年后在保加利亚库特米切维察以斯拉夫语教授门徒、讲道和举行礼仪，延续西里尔开创的斯拉夫语礼仪与书面语传统。,886,916,circa,,,,LL0369,strand-B2,
-ST00160,P_methodius,P_clementO,TP_liturgy,继承,direct,美多德 885 年去世、其门徒被逐出摩拉维亚后，克利门特把美多德主持的斯拉夫语礼仪与译经传统带到保加利亚，在鲍里斯一世支持下培养斯拉夫语神职。,886,916,circa,,,,LL0370,strand-B2,
-ST00161,P_basil,P_johnExarch,TP_creation,继承,direct,约翰·埃克萨赫的古斯拉夫语《六日》是汇编，主体取材于巴西尔《创世六日讲道》，兼采其他希腊作者，并加入作者自己关于保加利亚的段落。他借此把巴西尔对创世六日的解释引入斯拉夫语文献。,,,unknown,,,综合｜选择性接受,LL0377,strand-B2,
-ST00162,P_theodoreS,P_theodosiusP,TP_monasticrule,继承,indirect,据《往年纪事》，狄奥多西任洞窟修院院长后，向来自斯图迪奥修院的修士米哈伊尔求得该院规章，抄录后在本院施行，涵盖唱经、礼仪、餐食等，此后罗斯各修院相继采用。规章出自狄奥多尔所改革的斯图迪奥修院传统，但所传具体文本未必是狄奥多尔本人所写。,,,unknown,,PO00409,,LL0383,strand-B2,同人同主题，按年代自动匹配
-ST00163,P_abrahamK,P_babaiG,TP_monasticrule,继承,inferred,巴拜在亚伯拉罕创建的伊兹拉大修院修道，604 年任该院第三任院长，整顿纪律、驱逐违规修士，并为本院制定规章。推断理由：亚伯拉罕的规章（571 年）与其继任者达迪绍及巴拜的规章作为同一修院的立法一起流传；巴拜规章本身仅存阿拉伯文译本，与亚伯拉罕规章的文本关系本轮未核。,,,unknown,,,,LL0389,strand-B2,
-ST00164,P_theodulf,P_radulfB,TP_pastoral,继承,direct,布尔日的拉乌尔为本教区神父所颁的主教法令，大量采用奥尔良的狄奥多尔夫的第一部主教法令，内容涉及神父的学习、祈祷、讲道与对平信徒的教导。拉乌尔在序言中说要以正统著作取代混乱的补赎书。,,,unknown,PO00256,,,LL0397,strand-B2,同人同主题，按年代自动匹配
-ST00165,P_theodulf,P_attoV,TP_pastoral,继承,direct,韦尔切利的阿托所编约百条的《法令集》专论神职纪律，来源除教会会议法规与教宗教令（含伪作）外，还有奥尔良的狄奥多尔夫的第一部主教法令，阿托将其条文编入并用于本教区神职人员。,924,961,circa,PO00256,,,LL0400,strand-B2,同人同主题，按年代自动匹配
-ST00166,P_hildebrand,P_henryIV,TP_twopowers,批判,direct,亨利四世1076年致书“非教宗、乃伪修士”的伊尔德布兰多，否认教宗可废黜受膏君王，主张君王除背弃信仰外只受神审判，直接回应格列高利对王权的处置权主张。,1076,1076,year,,,,LL0404,strand-C1,
-ST00167,P_gregory,P_hildebrand,TP_pastoral,援引,direct,格列高利七世在致梅斯主教赫尔曼书中明引格列高利一世《牧职规章》“有德者受迫而就任，无德者虽受迫亦不可就任”，用来论证君王与神职者应以敬畏之心承担治理之职。,1081,1081,year,PO00165,,,LL0405,strand-C1,同人同主题，按年代自动匹配
-ST00168,P_hildebrand,P_urbanII,TP_reform,继承,direct,乌尔班二世1088年即位通函要求各方像信任格列高利一样信任他，声明愿完全追随格列高利的足迹，“他所弃者我弃，他所定罪者我定罪”，公开承接格列高利改革路线。,1088,1088,year,,,,LL0406,strand-C1,
-ST00169,P_hildebrand,P_urbanII,TP_investiture,发展,direct,乌尔班二世在梅尔菲、克莱蒙等会议上重申格列高利七世的禁止平信徒叙任，并把禁令扩及神职者向平信徒行效忠礼。,1095,1095,year,PO00336,,,LL0406,strand-C1,同人同主题，按年代自动匹配
-ST00170,P_burchard,P_ivo,TP_canonlaw,发展,direct,伊沃的《教令集》以布尔夏德《教令集》为主要底本之一，大量整段收入其条目，同时补入罗马法与格列高利改革时期的材料，扩展了布尔夏德的汇编。,,,unknown,,PO00419,,LL0407,strand-C1,同人同主题，按年代自动匹配
-ST00171,P_ivo,P_gratian,TP_canonlaw,发展,direct,伊沃在其教令集序言中提出区分不变的规范与可因慈悲而豁免的规定，以调和相互冲突的法规；格拉提安在《教令集》中沿用并系统化了这种以区分调和矛盾法规的方法。,,,unknown,PO00419,PO00385,,LL0408,strand-C1,同人同主题，按年代自动匹配
-ST00172,P_augustine,P_anselm,TP_trinity,继承,direct,安瑟伦在《独白》序言中说反复检查后找不到书中有不合教父、尤其是奥古斯丁著作之处，并请认为书中有新奇或错误之处的读者先细读奥古斯丁《论三位一体》。,1076,1076,circa,,,,LL0411,strand-C1,
-ST00173,P_roscelin,P_anselm,TP_trinity,批判,direct,安瑟伦听闻罗瑟林主张三位是彼此分离的“三物”、如三位天使，若习惯允许即可称“三神”，遂致书博韦主教并写《论圣言成肉身》加以驳斥。,1094,1094,circa,,,,LL0412,strand-C1,
-ST00174,P_roscelin,P_anselm,TP_universals,批判,direct,安瑟伦在驳罗瑟林的《论圣言成肉身》中斥责“本时代的辩证法异端”以普遍实体为“声音之气”，认为不明白多人在种上为一人的人，也无法理解三位为一神。,1094,1094,circa,,,,LL0412,strand-C1,
-ST00175,P_william,P_abelard,TP_universals,批判,direct,据阿伯拉尔《劫难史》，他在纪尧姆门下辩论时迫使老师放弃“同一事物在本质上整个存在于每个个体中”的共相说，改称“无差别地”存在。,,,unknown,,PO00346,,LL0414,strand-C1,同人同主题，按年代自动匹配
-ST00176,P_abelard,P_bernard,TP_faithreason,批判,direct,贝尔纳第190封书信（致英诺森二世的论著）第4章驳斥阿伯拉尔《神学》把信仰界定为“估计”（aestimatio），认为这使信仰沦为可随意议论的意见。,1140,1140,circa,,,,LL0416,strand-C1,
-ST00177,P_abelard,P_bernard,TP_atonement,批判,direct,同一书信第5–9章反驳阿伯拉尔所谓基督道成肉身并非为把人从魔鬼权下解救出来之说，主张救赎同时彰显慈悲与公义，基督来世不只为教导也为解救。,1140,1140,circa,PO00347,,,LL0416,strand-C1,同人同主题，按年代自动匹配
-ST00178,P_hughSV,P_richardSV,TP_contemplation,发展,direct,理查德在圣维克托修院承接于格的默观神学，在《小便雅悯》《大便雅悯》中把于格的默观思想发展为更系统的灵魂上升阶梯与默观分类。,,,unknown,,,,LL0419,strand-C1,
-ST00179,P_hughSV,P_lombard,TP_sacnumber,修正,direct,伦巴德《语录》第四卷大量取材于格《论圣事》，但在圣事定义上把重心由于格的“有形元素以相似表象恩典”转为“恩典的记号并且是其原因”，并据此划定七件圣事。,1157,1157,circa,PO00353,PO00352,选择性接受,LL0420,strand-C1,同人同主题，按年代自动匹配
-ST00180,P_abelard,P_lombard,TP_tradition,修正,direct,伦巴德采用阿伯拉尔《是与否》并列冲突权威再加调和的做法来组织《语录》，但回避阿伯拉尔的争议结论，把方法用于整理而非质疑教父传统。,1157,1157,circa,PO00349,,选择性接受,LL0421,strand-C1,同人同主题，按年代自动匹配
-ST00181,P_gilbert,P_bernard,TP_trinity,批判,direct,1148年兰斯会议上贝尔纳指控吉尔贝在注波伊提乌时区分“神”与“神性”等，使神的本质与位格分离；奥托《腓特烈行传》详记此事经过与双方论点。,1148,1148,year,PO00452,,,LL0423,strand-C1,同人同主题，按年代自动匹配
-ST00182,P_bernard,P_peterV,TP_monreform,批判,direct,可敬者彼得第28封书信致贝尔纳，逐条回应熙笃会对克吕尼修道习惯（衣着、饮食、财产、劳动等）的指责，为克吕尼辩护，同时强调两种修道道路可同归一处。,,,unknown,,,,LL0424,strand-C1,
-ST00183,P_henryL,P_bernard,TP_baptism,批判,direct,贝尔纳第241封书信致图卢兹伯爵，列举洛桑的亨利一派造成“教堂无民、民无司铎”、圣事不被视为神圣，并特别指责其拒绝给基督徒婴儿施洗。,1145,1145,year,,,,LL0427,strand-C1,
-ST00184,P_peterB,P_peterV,TP_baptism,批判,indirect,可敬者彼得《驳布吕派》第一条反驳布吕的皮埃尔“未到理解年龄的婴儿不能借洗礼得救，他人的信仰无助于他们”之说。彼得据其追随者的传述与文字了解其主张。,,,unknown,,PO00383,,LL0428,strand-C1,同人同主题，按年代自动匹配
-ST00185,P_peterB,P_peterV,TP_eucharist,批判,indirect,《驳布吕派》第四条反驳布吕派否认弥撒中基督身体与血的真实临在、并认为不应向神献祭的主张，彼得以经文与教父论证弥撒中基督身体与血的真实。,,,unknown,,,,LL0428,strand-C1,
-ST00186,P_peterB,P_peterV,TP_purgatory,批判,indirect,《驳布吕派》第五条反驳布吕派嘲笑为亡者所献的祭献、祈祷与施舍，认为这些对死者毫无帮助的主张，彼得为生者可以帮助亡者的教会惯例辩护。,,,unknown,,,,LL0428,strand-C1,
-ST00187,P_peterB,P_henryL,TP_baptism,修正,inferred,可敬者彼得称亨利为布吕的皮埃尔“邪恶的继承者”，说他对其学说“不是改正而是改变”，并提出更多条目；贝尔纳亦指亨利一派拒绝婴儿洗礼。二人是否构成同一传承，依据主要来自对手。,,,unknown,,,有争议的影响说,LL0429,strand-C1,
-ST00188,P_bernard,P_suger,TP_monreform,修正,direct,约1127年叙热整顿圣但尼的修院生活，贝尔纳致书称许；但叙热其后重建修院教堂时大举使用贵重装饰并著书说明其意义，被部分学者视为对熙笃式反装饰批评的回应。,1127,,circa,,,选择性接受｜有争议的影响说,LL0431,strand-C1,
-ST00189,P_augustine,P_ottoF,TP_history,继承,direct,奥托在《编年史》第一卷序言中说本书“主要追随奥古斯丁与奥罗修斯”，以奥古斯丁关于上帝之城兴起、发展与终局的论述为框架，叙述两城在世界历史中的消长。,1146,1146,circa,PO00008,PO00472,,LL0434,strand-C1,同人同主题，按年代自动匹配
-ST00190,P_gratian,P_alexIII,TP_canonlaw,发展,direct,亚历山大三世在位期间发出大量教令答复各地诉讼，以格拉提安《教令集》为共同法律基础并补其不足，这些教令后来成为《五部古编》与《额外教令集》的重要来源。,1159,1181,year,PO00385,,,LL0440,strand-C1,同人同主题，按年代自动匹配
-ST00191,P_valdes,P_alexIII,TP_lay,修正,direct,1179年第三次拉特兰会议期间，亚历山大三世接纳瓦勒度并批准其自愿贫穷之誓，但禁止他和同伴未经司铎邀请擅自讲道，即接受其贫穷生活而限制平信徒讲道。,1179,1179,year,PO00389,,选择性接受,LL0442,strand-C1,同人同主题，按年代自动匹配
-ST00192,P_valdes,P_alanus,TP_lay,批判,indirect,里尔的阿兰《驳异端》第二卷专驳瓦勒度派，主张教会中位卑者若非由上级差派便不得讲道，讲道职分如同圣秩须经授予，擅自讲道即是篡夺。,,,unknown,PO00389,,,LL0443,strand-C1,同人同主题，按年代自动匹配
-ST00193,P_lombard,P_joachim,TP_trinity,批判,direct,焦阿基诺著小书攻击伦巴德《语录》中“有一至高实在即父、子、圣灵”的说法，指其把共同本质当作第四者而成“四位一体”；1215年第四次拉特兰会议反而谴责焦阿基诺此书。,,,unknown,,PO00342,,LL0444,strand-C1,同人同主题，按年代自动匹配
-ST00194,P_joachim,P_gerardB,TP_joachimism,修正,direct,杰拉尔多1254年在巴黎发表《永恒福音导论》，把焦阿基诺的主要著作当作圣灵时代的“永恒福音”，宣称将取代新约，超出焦阿基诺本人的论述，1255年阿纳尼委员会审查后被谴责。,1254,1255,year,PO00341,PO00427,重新诠释｜疑似误读,LL0445,strand-C1,同人同主题，按年代自动匹配
-ST00195,P_joachim,P_olivi,TP_apocalypse,发展,direct,奥利维1297年的《启示录讲章》采用焦阿基诺把启示录读作教会历史分期的解经框架，并结合方济各会的处境推进其对当前末世危机的解释。,1297,1297,year,,,,LL0446,strand-C1,
-ST00196,P_joachim,P_olivi,TP_joachimism,修正,direct,奥利维在同书中接受焦阿基诺关于历史将进入第三时期的设想，但把它与方济各及其贫穷生活联系起来，同时避开“永恒福音”取代新约的说法。,1297,1297,year,PO00341,,选择性接受｜重新诠释,LL0446,strand-C1,同人同主题，按年代自动匹配
-ST00197,P_joachim,P_bonaventure,TP_joachimism,修正,direct,波纳文图拉任总会长时压制会内焦阿基诺派，但在1273年《六日讲》中吸收焦阿基诺的历史对应与分期思路，把期待的新时期限定在教会与新约之内。,1273,1273,year,PO00341,,选择性接受,LL0447,strand-C1,同人同主题，按年代自动匹配
-ST00198,P_lombard,P_innocentIII,TP_trinity,继承,direct,英诺森三世主持的第四次拉特兰会议第2条宣称“与彼得·伦巴德一同信并宣认”存在一至高实在即父、子、圣灵，神内只有三位一体而非四位，正式采纳伦巴德的表述。,1215,1215,year,,,,LL0448,strand-C1,
-ST00199,P_francis,P_clare,TP_poverty,继承,direct,克拉拉在会规第6章抄入方济各给她们的《生活方式》与临终“遗愿”，后者劝修女们永远持守基督与圣母的贫穷生活，克拉拉据此把严格贫穷写入自己的会规。,1253,1253,year,PO00338,PO00390,,LL0452,strand-C1,同人同主题，按年代自动匹配
-ST00200,P_innocentIV,P_hostiensis,TP_property,批判,direct,英诺森四世在教令注释中承认异教徒依自然法可合法拥有统治权与财产；霍斯提恩西斯反驳此说，主张基督降临后异教徒的合法统治权已移归教会。,,,unknown,PO00404,PO00407,,LL0459,strand-C1,同人同主题，按年代自动匹配
-ST00201,P_avicenna,P_averroes,TP_aristotle,批判,direct,伊本·路世德在亚里士多德注释中批评伊本·西那的哲学不够亚里士多德化，在逻辑、形而上学等问题上与其展开严厉争辩，力求恢复他所理解的亚里士多德原意。,,,unknown,,,,LL0460,strand-C1,
-ST00202,P_avicenna,P_averroes,TP_godexist,批判,direct,伊本·路世德拒绝伊本·西那先验的形而上学神存在论证，认为其既非证明也不足以说服，主张应由自然中的运动等经验特征出发推论第一推动者。,,,unknown,PO00374,,,LL0460,strand-C1,同人同主题，按年代自动匹配
-ST00203,P_avicenna,P_albert,TP_natphil,援引,indirect,阿尔伯特注释亚里士多德自然哲学著作时，把伊本·西那归入广义的“逍遥学派”，常引其论述来解释、补充亚里士多德，并非全盘接受。经拉丁译本接触。,,,unknown,,,选择性接受,LL0461,strand-C1,
-ST00204,P_averroes,P_siger,TP_intellect,继承,indirect,西格尔在《论灵魂第三卷问题集》中依伊本·路世德的注释读亚里士多德，主张理智是与身体分离、为全人类所共有的单一实体。经拉丁译本《大注》接触。,,,unknown,PO00371,PO00444,,LL0462,strand-C1,同人同主题，按年代自动匹配
-ST00205,P_averroes,P_aquinas,TP_intellect,批判,indirect,阿奎那在《论理智单一》开篇指出“源于阿威罗伊著作”的错误：可能理智是与身体分离、不作为其形式、且全人类唯一的实体，随后逐段解读亚里士多德以反驳之。,1270,1270,year,PO00371,PO00319,,LL0463,strand-C1,同人同主题，按年代自动匹配
-ST00206,P_maimonides,P_aquinas,TP_divnames,批判,indirect,阿奎那在《神学大全》第一集第13题第2节记“拉比摩西”认为神名只表示排除（如说神是活的，只是说神不像无生物），随即举三条理由认为此说不能成立。经拉丁译本接触。,,,unknown,PO00377,,,LL0464,strand-C1,同人同主题，按年代自动匹配
-ST00207,P_maimonides,P_aquinas,TP_creation,继承,indirect,阿奎那在《语录注》第二卷第1区分讨论世界永恒时援用拉比摩西的比喻（不能由成年人的状况推断胎儿的状况）及其“这类理由并非证明”的判断，赞同双方都不能被证明。,1252,1256,circa,PO00378,PO00318,选择性接受,LL0464,strand-C1,同人同主题，按年代自动匹配
-ST00208,P_dionysius,P_aquinas,TP_divnames,发展,direct,阿奎那专门注释伪狄奥尼修斯《神名论》，并在全部著作中大量引用，把其肯定、否定与超越三重言说神的进路纳入自己以类比论神名的体系。,,,unknown,PO00080,,综合,LL0468,strand-C1,同人同主题，按年代自动匹配
-ST00209,P_augustine,P_bonaventure,TP_illumination,发展,direct,波纳文图拉在《论基督的知识》辩论问题中发展奥古斯丁的光照论，认为确定的认识须有神作为心灵之光来保证，并尝试把它与亚里士多德式的抽象认识结合。,1254,1254,circa,,PO00329,综合,LL0469,strand-C1,同人同主题，按年代自动匹配
-ST00210,P_williamSA,P_aquinas,TP_mendicant,批判,direct,阿奎那1256年作《驳攻击敬神者》，逐条反驳世俗教师一派关于修会士不得任教、讲道、听告解及不得靠乞讨为生的论点，也反驳把托钵修会与“永恒福音”和末世危机相联系的指控。,1256,1256,year,PO00455,,,LL0472,strand-C1,同人同主题，按年代自动匹配
-ST00211,P_williamSA,P_bonaventure,TP_mendicant,批判,direct,波纳文图拉在巴黎以《论福音的完满》辩论问题回应世俗教师对托钵修会的攻击，论证自愿贫穷、乞讨与服从属于福音的完满。,1255,1256,circa,PO00455,,,LL0473,strand-C1,同人同主题，按年代自动匹配
-ST00212,P_gerardB,P_williamSA,TP_joachimism,批判,direct,纪尧姆在《论末世的危险》中把杰拉尔多宣扬“永恒福音”视为末世危险已临的征兆，借此攻击托钵修会为假先知。,1256,1256,year,PO00427,,,LL0474,strand-C1,同人同主题，按年代自动匹配
-ST00213,P_aquinas,P_siger,TP_intellect,批判,direct,西格尔在《论理智灵魂》中回应阿尔伯特与托马斯关于理智是身体形式的立场，指出其困难，但对自己原先的理智单一说也有所收敛。,,,unknown,PO00319,PO00444,选择性接受,LL0475,strand-C1,同人同主题，按年代自动匹配
-ST00214,P_siger,P_tempier,TP_intellect,批判,inferred,唐皮耶1270年谴责的13条错误中，第1条即“所有人的理智在数目上是同一个”，学界一般认为针对以西格尔为代表的文学院教师；谴责令本身未点名。,1270,1270,year,PO00444,,,LL0476,strand-C1,同人同主题，按年代自动匹配
-ST00215,P_siger,P_tempier,TP_faithreason,批判,inferred,1277年谴责令序言指责部分文学院教师称某些命题“依哲学为真而依公教信仰不为真”，仿佛有两种相反的真理。西格尔是否为主要目标，学界在 Hissette 研究后有所保留。,1277,1277,year,PO00443,,有争议的影响说,LL0476,strand-C1,同人同主题，按年代自动匹配
-ST00216,P_aquinas,P_tempier,TP_aristotle,批判,inferred,1277年219条中若干条被认为涉及阿奎那的学说（如个体化原则、独立实体与处所等）。Wippel 认为谴责确实指向阿奎那的部分立场，Hissette 则认为涉及有限。,1277,1277,year,,,有争议的影响说,LL0477,strand-C1,
-ST00217,P_grosseteste,P_bacon,TP_bibletext,继承,direct,培根在《第三著作》等书中称只有林肯主教罗伯特兼通学问以从事翻译，赞其延请通希腊文者、把狄奥尼修斯与大马士革的约翰译成拉丁文，据此主张拉丁学者必须学习原文语言。,1267,1272,circa,,,,LL0478,strand-C1,
-ST00218,P_albert,P_bacon,TP_education,批判,direct,培根在《哲学研究纲要》中点名阿尔伯特与托马斯，批评托钵修会青年未受充分的学艺训练便入会并成为权威；《小著作》中对一位“幼年入会”的在世名师的指责亦常被认为指阿尔伯特。,1272,1272,circa,,,,LL0480,strand-C1,
-ST00219,P_bonaventure,P_olivi,TP_apocalypse,继承,direct,奥利维在《启示录讲章》中沿用波纳文图拉把方济各视为启示录“第六印的天使”的解释，并在此基础上发展出与波纳文图拉有所不同的末世论推论。,1297,1297,year,,,选择性接受,LL0481,strand-C1,
-ST00220,P_francis,P_olivi,TP_poverty,发展,direct,奥利维在《会规注》等著作中以方济各会规所立的贫穷誓愿为依据，主张誓愿不仅放弃所有权，也要求实际使用上的“贫穷使用”，并对其约束方式作了“不确定地”包含的限定。,,,unknown,PO00338,PO00369,重新诠释,LL0482,strand-C1,同人同主题，按年代自动匹配
-ST00221,P_maimonides,P_nachmanides,TP_senses,批判,direct,纳赫曼尼德在《托拉注》创世记18:1处引迈蒙尼德《迷途指津》II.42 把三位访客一段读作先知异象的说法，逐层反驳，称“这些话与经文相抵触，听都不可听，何况相信”，坚持按经文叙事理解。,,,unknown,,,,LL0486,strand-C1,
-ST00222,P_robertM,P_stephenH,TP_monreform,继承,direct,斯蒂芬随罗贝尔离开莫莱姆，在新修院延续罗贝尔严格遵守本笃会规的改革计划；罗贝尔奉命返回莫莱姆后，斯蒂芬任院长时把这一计划制度化。,1098,,year,,,,LL0492,strand-C1,
-ST00223,P_celestine,P_bonifaceVIII,TP_papal,继承,direct,卜尼法斯八世在《第六书》1.7.1 中说切莱斯廷五世曾与枢机们商定颁令宣布罗马教宗可自由辞位，为免日久遗忘或再起争议，特将此令收入宪令集，确认其效力。,1298,1298,year,,,,LL0495,strand-C1,
-ST00224,P_anselm,P_aquinas,TP_godexist,批判,direct,阿奎那在《神学大全》I q.2 a.1 把“神是不能设想有比之更大者”的论证列为第二条反对意见，答复说即使理解了这个名称，也只能推出神存在于理智中，不能推出实存，因此“神存在”对我们并非自明。阿奎那没有点名安瑟伦，把此条认作针对《宣讲》是通行解读。,1266,1268,circa,PO00357,PO00316,,LL0500,strand-C2,同人同主题，按年代自动匹配
-ST00225,P_innocentIII,P_bonifaceVIII,TP_twopowers,继承,inferred,卜尼法斯八世 1303 年承认阿尔布雷希特为国王时称月亮的光全得自太阳，以此说明世俗权力来自教会权威。英诺森三世 1198 年信件已用“两大光体”比喻教宗权与王权。卜尼法斯未点名英诺森，推测理由：教廷文书传统中同一比喻的延续；具体传递途径未查明。,1303,1303,year,PO00324,PO00343,,LL0497,strand-C2,同人同主题，按年代自动匹配
-ST00226,P_photius,P_bekkos,TP_filioque,批判,direct,贝科斯转向支持合一后写《驳佛提乌论圣灵之书》，逐段摘录佛提乌反“和子”的论证（《圣灵奥秘论》）并逐条反驳。Pinakes 著录对该书所驳文本的归属有“托名佛提乌”的保留，归属问题待查。,,,unknown,PO00267,PO00504,,LL0514,strand-C2,同人同主题，按年代自动匹配
-ST00227,P_boethius,P_gilbert,TP_trinity,发展,direct,吉尔贝通过注释波伊提乌四篇《神学短论》，特别是《论三位一体》，阐发自己的三一论：三位彼此区分，又与刻画各位的关系属性相区分。这一解释在 1148 年兰斯审查中受到质疑，此后他为注释加写了表明正统的序言。,,1148,circa,PO00038,PO00452,重新诠释,LL0501,strand-C2,同人同主题，按年代自动匹配
-ST00228,P_boethius,P_gilbert,TP_simplicity,发展,direct,吉尔贝把源自波伊提乌《论七公理》的“所是者”（id quod est）与“所以是者”（id quo est）之分用到神身上，称神性是神之为神的“形式”。明谷的贝尔纳等对手认为这割裂了神与神性，主张神性就是神。据研究，吉尔贝本人无意破坏神的单纯。,,1148,circa,,,重新诠释,LL0501,strand-C2,
-ST00229,P_boethius,P_thierry,TP_trinity,发展,direct,蒂埃里留下三种波伊提乌《论三位一体》注释（Häring 辨认），内容部分重叠、部分各异；研究者认为他借注释阐发自己的见解，而不只是逐句解说。具体如何借数学讲三一，本轮未读到注释原文，description 不作展开。,,,unknown,PO00038,,,LL0519,strand-C2,同人同主题，按年代自动匹配
-ST00230,P_bernardS,P_alanus,TP_natphil,继承,direct,里尔的阿兰《自然的哀诉》以自然女神为主角。据《新天主教百科》，这一形象以波伊提乌的“哲学”和西尔维斯特里斯的贝尔纳《宇宙志》中的 Natura 为模型，把自然写成上帝在生成与延续之事上的代理者。,1160,1170,circa,,,重新诠释,LL0520,strand-C2,
-ST00231,P_hadewijch,P_ruusbroec,TP_mysticism,发展,direct,吕斯布鲁克读过并珍视哈德维希的抄本，晚年仍向同院修士推荐。早期作品《恋人之国》《精神的婚礼》采用她的宫廷之爱（Minne）语汇和“灵魂为自由的王子”等意象，《十二贝居安女》逐字引用她的诗。他把这些语汇放进三位一体的合一框架中加以发挥。,,,unknown,PO00408,PO00605,,LL0507,strand-C2,同人同主题，按年代自动匹配
-ST00232,P_clare,P_agnesP,TP_poverty,继承,direct,克拉拉在致阿妮日卡的四封信（1234、1235–1238、1238、1253）中称赞她舍弃王室婚姻、效法“至圣的贫穷”，支持她为布拉格修院争取不持产业的“贫穷特权”（1238 年格列高利九世颁授）。阿妮日卡接受并坚持这一贫穷理想。,1234,1253,year,PO00390,PO00466,,LL0555,strand-C2,同人同主题，按年代自动匹配
-ST00233,P_francis,P_angela,TP_poverty,继承,indirect,安杰拉在家人亡故后变卖产业、过补赎生活，约 1291 年加入方济第三会；据传她的皈依与一次见到方济各的神视有关。她对方济各清贫理想的接受是经由方济会团体与方济各崇拜，不是亲炙（方济各卒于 1226 年）。,1291,,circa,PO00338,PO00465,,LL0511,strand-C2,同人同主题，按年代自动匹配
-ST00234,P_euthymiusath,P_giorgiath,TP_bibletext,修正,direct,格奥尔吉在伊维龙修院继续尤西米乌斯的格鲁吉亚文译经事业，修订福音书译本，并更贴近希腊原文地重译诗篇。Metzger 称其工作是尤西米乌斯工作的延续，在一定程度上也是对它的校正。,,,unknown,,,,LL0563,strand-C2,
-ST00235,P_nersesshnorhali,P_nerseslambron,TP_schism,继承,direct,恩典者内尔谢斯任大公牧首期间与曼努埃尔一世皇帝通信，商谈亚美尼亚教会与希腊教会的合一。其侄兰布伦的内尔谢斯成为合一的热心倡导者，在 1178/1179 年由这次谈判引出的赫罗姆克拉会议上发表呼吁两教会和睦的著名演说。“延续叔父路线”属研究推断，所引材料未明说。,1179,1179,circa,,,,LL0565,strand-C2,
-ST00236,P_montecorvino,P_georgeOngut,TP_easternchurch,继承,direct,据孟高维诺 1305 年书信，原属东方教会（聂斯脱利派）的汪古部阔里吉思经他劝化归入罗马教会，受了小品，身着圣服辅祭他的弥撒，因此被其他聂斯脱利派信徒指为背教；阔里吉思死后，他带过来的部众又被其兄弟拉回原教会。,,1298,circa,,,,LL0573,strand-C2,
-ST00237,P_becket,P_foliot,TP_twopowers,批判,direct,1166 年 9 月福利奥写公开信 Multiplicem nobis 反驳贝克特。他主张教士与世俗两种权力各自独立而应互相配合，教会的使命依赖强有力的保护者国王；在他看来，贝克特新近坚持的教士优越会削弱国王的合法强制权，迫使国王与教会对立。,1166,1166,year,PO00502,,,LL0577,strand-C2,同人同主题，按年代自动匹配
-ST00238,P_aquinas,P_pecham,TP_soul,批判,direct,佩卡姆反对阿奎那“人身上只有一个实体形式”之说，认为由此推出圣徒遗体不再是同一身体；1285 年致枢机书承认这是“托马修士的意见”，并自称亲闻阿奎那在巴黎神学院师前将此类论点交付公断。任大主教后在牛津谴责托马斯派此说。,1270,1286,circa,,PO00368,,LL0591,strand-C3,同人同主题，按年代自动匹配
-ST00239,P_bonifaceVIII,P_winchelsey,TP_churchproperty,继承,direct,卜尼法斯八世 1296 年颁《教士与平信徒》，禁止世俗权力未经教宗许可向教士征税。坎特伯雷大主教温切尔西据此在 1297 年要求本省教士拒绝向爱德华一世纳税，把教宗诏书的原则用于英格兰的教士赋税之争。,1296,1297,year,PO00345,,,LL0594,strand-C3,同人同主题，按年代自动匹配
-ST00240,P_peterCh,P_jacquesV,TP_pastoral,援引,inferred,维特里在《西方史》第 8 章把勒尚特尔立为巴黎讲道改革的典范：称他“言行相符”，以德行为教导增重，并述讷伊的富尔克入其学堂记取道德训言、回乡讲道。维特里本人是否亲炙勒尚特尔不明。推断理由：维特里约 1190 年代在巴黎求学，所述圈子正是他自己所属的讲道改革群体。,1219,1225,circa,PO00394,,,LL0599,strand-C3,同人同主题，按年代自动匹配
-ST00241,P_valdes,P_stephenB,TP_lay,批判,indirect,艾蒂安记述瓦勒度请人把福音书与教父语录译成俗语，变卖家产后在街巷讲道并派男女平信徒四出讲道，斥为“僭取使徒职分”，并说其由擅自讲道而至不服从、被绝罚。消息得自见过早期领袖的人，以及为瓦勒度抄写译本的里昂司铎贝尔纳·伊德罗斯。,1250,1261,circa,PO00389,,,LL0603,strand-C3,同人同主题，按年代自动匹配
-ST00242,P_dominic,P_humbertR,TP_monasticrule,发展,indirect,安贝尔入会时多明我已去世。他任总会长（1254–1263）期间主持修会礼仪的统一，并整理新版章程；又注释修会采用的奥古斯丁会规，致力于发展多明我会草创时期确立的会规与章程体制。传播经由修会的会规与章程，不是本人交往。,1254,1263,year,,,,LL0605,strand-C3,
-ST00243,P_joachim,P_salimbene,TP_joachimism,继承,direct,萨林贝内 1240 年代受普罗万的杰拉尔迪诺等人劝说研读焦阿基诺著作（含今认为伪托的《耶利米书注》），1248 年在耶尔与迪涅的于格整日讨论其学说，信奉以 1260 年为界的时代预言，自认是“焦阿基诺派”。,1247,1260,circa,PO00341,PO00425,有争议的影响说,LL0621,strand-C3,同人同主题，按年代自动匹配
-ST00244,P_joachim,P_salimbene,TP_joachimism,修正,direct,腓特烈二世死后、1260 年平安过去，萨林贝内自称“完全放弃了这一学说，决意只信亲眼所见”。但他 1280 年代写《编年史》时仍援引焦阿基诺对经文的解释，把“两个修会”的预言用于方济会与多明我会。放弃的是按年代的预言，不是全部解经。,1260,1288,circa,PO00341,PO00425,选择性接受,LL0621,strand-C3,同人同主题，按年代自动匹配
-ST00245,P_hildebrand,P_bernold,TP_ordination,继承,direct,贝尔诺尔德在《辩护书》中为格列高利七世 1075 年致康斯坦茨主教奥托书中的法令辩护：法令反对买卖圣职者和不守独身的教士。他论证这些法令合乎教会法与圣经，与之相反的习惯应受谴责。,1076,,circa,PO00337,PO00512,,LL0626,strand-C3,同人同主题，按年代自动匹配
-ST00246,P_henryIV,P_bernold,TP_twopowers,批判,indirect,亨利一派指责拒绝向被废黜、被绝罚者（指亨利四世）守臣服誓的人为背誓者。贝尔诺尔德在《论解除誓约》中驳斥此说，为教宗解除臣民誓约的做法辩护。他针对的是亨利支持者的论点，没有直接回应亨利本人的文书。,,,unknown,,,,LL0627,strand-C3,
-ST00247,P_bernard,P_gerhoch,TP_sacvalidity,批判,direct,格尔霍赫主张分裂者与异端者所行的圣事无效。1135 年他在《论买卖圣职者》中针对贝尔纳的看法为自己的学说辩护，也就是反对承认分裂者所行圣事的效力。两人另有私交，此处只记这一议题上的分歧。,1135,,year,,,,LL0628,strand-C3,
-ST00248,P_abelard,P_gerhoch,TP_christnatures,批判,unknown,约 1141 年起，格尔霍赫攻击法国经院学者（阿伯拉尔、吉尔伯特等）论基督人性的学说，强调基督人性受荣耀，因此被指有一性论倾向。他接触的是阿伯拉尔本人著作还是其门人的说法，现有材料说不清，故传播方式记 unknown。,1141,,circa,,PO00515,,LL0629,strand-C3,同人同主题，按年代自动匹配
-ST00249,P_jacquesV,P_cantimpre,TP_lay,继承,direct,康坦普雷的托马续写维特里的《玛丽·德瓦尼传》，继承维特里为列日地区虔修女性（mulieres religiosae）作传、维护其宗教生活方式的做法，并自述少年时听过维特里讲道。,1230,,circa,,,,LL0637,strand-C3,
-ST00250,P_raymondP,P_albalatP,TP_heresy,继承,direct,塔拉戈纳大主教阿尔巴拉特继续巴塞罗那未竟的异端审查，向佩尼亚福特咨询。佩尼亚福特撰写指南，把涉案者分为嫌疑者、信从者、庇护者、窝藏者、辩护者与再犯者，并订定各类的判决与和解程式；阿尔巴拉特以此作为教省审查的依据。,1241,1242,year,,PO00471,,LL0643,strand-C3,同人同主题，按年代自动匹配
-ST00251,P_innocentIII,P_abbeville,TP_reform,继承,indirect,阿布维尔的约翰 1228 年作为第四次拉特兰会议后首位赴西班牙的教宗使节，以推行该会议的改革法令为任务，在莱里达等地召开使节会议。接受的是英诺森三世主持制定的会议法令，不是与其本人交往。,1228,1230,year,,,,LL0645,strand-C3,
-ST00252,P_abbeville,P_albalatP,TP_reform,继承,direct,阿尔巴拉特 1229 年作为莱里达圣器司铎结识阿布维尔的约翰，此后通信往来至约翰 1237 年去世；1238 年任塔拉戈纳大主教后延续这位使节的改革方向。Linehan 称他“在各方面都是约翰的精神继承人”。,1238,1251,circa,,,,LL0646,strand-C3,
-ST00253,P_jonRaude,P_arni,TP_canonlaw,继承,direct,阿德尼主教 1275 年在冰岛通过的基督教法主要依据尼达洛斯大主教约恩·勒伊迪的基督教法，另取古拉廷法与灰鹅法典的什一税条款，并采入《额外书》《教令集》的条文，用以取代灰鹅法典的教会法部分。,1275,,year,,,综合,LL0650,strand-C3,
-ST00254,P_nifont,P_kirik,TP_penance,继承,direct,基里克把向诺夫哥罗德主教尼丰特请教的牧灵问题连同主教的答复记成《问答》，涉及领圣体后呕吐的补赎日数、重罪者补赎期能否缩短、器皿洁净礼等，作为自己施行补赎与礼仪的依据。,1130,1156,circa,,,,LL0664,strand-C3,
-ST00255,P_johnP,P_giles,TP_twopowers,批判,inferred,按 Ubl 2004 的论证，埃吉迪奥约 1302 年的《论教会权力》是针对巴黎的让《论王权与教权》而写，系统主张世俗权力源于并从属于教会权力；传统看法则认为让在回应教宗派。方向本身有争议。,1302,1303,circa,,PO00564,有争议的影响说,LL0683,strand-D1,同人同主题，按年代自动匹配
-ST00256,P_johnP,P_giles,TP_eucharist,批判,direct,约 1305–06 年，曾在腓力四世与卜尼法斯之争中与让对立的埃吉迪奥，参加审查巴黎的让的圣餐学说的委员会，该委员会谴责了让的说法。,1305,1306,circa,,,,LL0683,strand-D1,
-ST00257,P_porete,P_eckhart,TP_contemplation,接受未明,inferred,埃克哈特 1311 年回巴黎后与审判波雷特的审判官巴黎的威廉同住；其德语讲道与《单纯灵魂之镜》在灵魂的“消融”、贫穷与精神自由、神为深渊等处高度相似。是否读过此书，学界仍有争论。,1311,,circa,,PO00489,有争议的影响说,LL0691,strand-D1,同人同主题，按年代自动匹配
-ST00258,P_dionysius,P_eckhart,TP_divnames,继承,direct,埃克哈特的思想是奥古斯丁与狄奥尼修斯式基督教新柏拉图主义与经院亚里士多德主义的综合；其讲道与拉丁著作中的灵修路径被视为典型的否定神学（尤其是狄奥尼修斯式）神秘主义。,,,unknown,PO00080,,综合,LL0692,strand-D1,同人同主题，按年代自动匹配
-ST00259,P_aquinas,P_eckhart,TP_simplicity,修正,direct,埃克哈特在《三部集》序中似追随托马斯以“存在”为首，却把“神是存在本身”反转为“存在即神”；在《巴黎问题集》第一问中更主张神因理解而存在，理解先于存在。,,,unknown,,,重新诠释,LL0693,strand-D1,
-ST00260,P_eckhart,P_tauler,TP_contemplation,修正,direct,陶勒在科隆总学馆期间与埃克哈特相熟（在斯特拉斯堡听其讲道只是可能）。他沿用埃克哈特的“灵魂深处”等观念，但不如其思辨，更清楚、实用、面向平信徒。,,,unknown,PO00489,PO00601,选择性接受,LL0694,strand-D1,同人同主题，按年代自动匹配
-ST00261,P_eckhart,P_suso,TP_contemplation,继承,direct,苏索 1324–27 年在科隆从学于埃克哈特，写《真理小书》为其学说辩护，因此受到攻击；其后著作虽带埃克哈特影响，却避开受谴责的说法。《永恒智慧时辰书》称埃克哈特体现了“属灵哲学”。,,,unknown,PO00489,PO00587,选择性接受,LL0695,strand-D1,同人同主题，按年代自动匹配
-ST00262,P_ruusbroec,P_groote,TP_contemplation,继承,direct,格罗特敬吕斯布鲁克如父如友，并经他把吕斯布鲁克的影响带入温德斯海姆一系；但他对吕斯布鲁克书中某些措辞感到不安，请求修改或缓和。,,,unknown,PO00604,,选择性接受,LL0697,strand-D1,同人同主题，按年代自动匹配
-ST00263,P_aquinas,P_scotus,TP_divnames,批判,direct,司各脱同意人对神的认识始于受造物，但主张某些谓词可以单义地同时用于神与受造物，反对托马斯只能类比述说的看法，并用托马斯“一切概念来自受造物”的前提反驳类比说（《牛津讲章》I d.3 p.1 q.1–2）。,,,unknown,,,,LL0699,strand-D1,
-ST00264,P_aquinas,P_scotus,TP_willintellect,批判,direct,司各脱有意把自己的意志自由学说作为托马斯学说的替代：托马斯以意志为理智欲求、自由源于理智，司各脱则另立意志的自由根据。,,,unknown,,,,LL0699,strand-D1,
-ST00265,P_scotus,P_ockham,TP_universals,批判,direct,奥卡姆否认存在共同本性与形式区分，只承认心中的普遍概念；他拒斥司各脱实在论所依赖的概念与实在同构的前提，认为当时的共相实在论自相矛盾。,,,unknown,PO00546,PO00480,,LL0700,strand-D1,同人同主题，按年代自动匹配
-ST00266,P_ockham,P_buridan,TP_logic,修正,direct,布里丹接触过奥卡姆《逻辑大全》，其《辩证法概要》受奥卡姆唯名论“新路”启发，却从不提奥卡姆之名，并把教学内容放回西班牙的彼得《逻辑概要》的传统框架中。,,,unknown,,,选择性接受,LL0701,strand-D1,
-ST00267,P_ockham,P_buridan,TP_natphil,批判,direct,布里丹《物理学问题集》I q.8 明确反对奥卡姆派否认量的形式；SEP 提醒他同时针对的还有萨克森的阿尔伯特等同时代人，不只奥卡姆本人。,,,unknown,,,,LL0701,strand-D1,
-ST00268,P_ockham,P_nicholasA,TP_natphil,继承,direct,奥特雷库尔的尼古拉追随奥卡姆，否认运动是内在于运动物体的另一种实在之物，并借此为世界永恒的论题辩护。,,,unknown,,,,LL0702,strand-D1,
-ST00269,P_ockham,P_gregoryR,TP_predest,批判,direct,奥卡姆大体采纳奥里奥尔的“消极原因”预定说；格列高利在意大利接触到奥卡姆等牛津学者的著作，斥这类“消极原因”与“积极原因”说都是佩拉纠主义，回到无条件预定的传统立场。,,,unknown,,PO00629,,LL0703,strand-D1,同人同主题，按年代自动匹配
-ST00270,P_ockham,P_bradwardine,TP_grace,批判,direct,布拉德沃丁《为神的理由，驳佩拉纠》视奥卡姆对自由意志的强调为当时最大的威胁，主张恩典先于意志。奥卡姆是否其主要或唯一目标，研究者看法不一。,,,unknown,,PO00606,,LL0704,strand-D1,同人同主题，按年代自动匹配
-ST00271,P_augustine,P_bradwardine,TP_grace,继承,direct,布拉德沃丁以奥古斯丁的恩典论为本，在《为神的理由，驳佩拉纠》中反对当时的“新佩拉纠派”，被研究者（Oberman 1957）称为十四世纪的奥古斯丁派。,,,unknown,PO00002,PO00606,,LL0705,strand-D1,同人同主题，按年代自动匹配
-ST00272,P_augustine,P_gregoryR,TP_predest,继承,direct,格列高利在预定问题上大量直接引用奥古斯丁原话（此处至少 43 次），并参与甄别奥古斯丁真伪著作；他据罗马书 9:13 主张无条件的拣选与弃绝。,,,unknown,PO00004,PO00629,,LL0706,strand-D1,同人同主题，按年代自动匹配
-ST00273,P_olivi,P_ubertino,TP_poverty,继承,direct,乌贝蒂诺 1287 年在佛罗伦萨为奥利维的门徒，后成为托斯卡纳属灵派领袖，写过为奥利维辩护的《致使徒圣座》与论贫穷的著作；1325 年因为奥利维受谴责的观点辩护被控异端。,1287,1325,circa,PO00369,PO00624,,LL0707,strand-D1,同人同主题，按年代自动匹配
-ST00274,P_olivi,P_angelo,TP_monasticrule,继承,direct,安杰洛《小兄弟会会规释义》使用了此前的会规注释，尤其是奥利维的《会规释义》；但两人在某些解读上有差别（Burr）。,,,unknown,,,选择性接受,LL0708,strand-D1,
-ST00275,P_johnXXII,P_michaelC,TP_christpoverty,批判,direct,约翰二十二世以一系列诏书否认基督与使徒一无所有、否认使用与所有之分；方济会总会长米迦勒 1328 年在阿维尼翁与教宗正面冲突，出逃后向公会议上诉，坚持方济会的贫穷学说。,1327,1328,year,PO00508,,,LL0710,strand-D1,同人同主题，按年代自动匹配
-ST00276,P_johnXXII,P_ockham,TP_christpoverty,批判,direct,奥卡姆《九十日之作》逐句驳斥约翰二十二世诏书《因有罪之人》，坚持方济会对使用与所有的区分，并由此展开财产与权利的分析。,1332,1334,year,PO00508,PO00481,,LL0711,strand-D1,同人同主题，按年代自动匹配
-ST00277,P_johnXXII,P_ockham,TP_papal,批判,direct,奥卡姆断定约翰二十二世在被指出错误后仍坚持，故不仅教导异端，本人即异端，已等于自行失去教宗之位；《致小兄弟会书》与《对话》进一步反对教宗“权力全能”。,1334,,circa,,,,LL0711,strand-D1,
-ST00278,P_averroes,P_marsilius,TP_aristotle,接受未明,unknown,马西利奥的集体审慎与人法学说借用拉丁阿威罗伊派观念，研究者指出其立场与阿威罗伊《尼各马可伦理学》注疏高度相似；该注疏 13 世纪已有拉丁译本并见于巴黎，但马西利奥是否直接读过、经约翰·冉丹还是别的途径，不能确定。,,,unknown,,,有争议的影响说,LL0715,strand-D1,
-ST00279,P_ockham,P_marsilius,TP_conciliar,批判,inferred,Briguglia 2012 认为马西利奥晚年的《小保卫者》可能是在回应奥卡姆：奥卡姆否认公会议无误，马西利奥则坚持公会议无误，认为真理在同一信仰的信徒对话中显现。,,,unknown,,PO00537,有争议的影响说,LL0716,strand-D1,同人同主题，按年代自动匹配
-ST00280,P_johnXXII,P_fournier,TP_beatific,批判,direct,约翰二十二世主张义人的灵魂到最后审判后才面见神；富尼耶即位为本笃十二世后听取各方意见、组织神学家考查教父文献，1336 年以《称颂神》定义无罪可补的义人灵魂死后即直观神。,1336,,year,PO00507,PO00547,,LL0718,strand-D1,同人同主题，按年代自动匹配
-ST00281,P_bonifaceVIII,P_dante,TP_reform,批判,direct,《地狱篇》第 19 歌买卖圣职者一层，尼古拉三世误把但丁当作提前到来的卜尼法斯，斥他以欺诈夺取“美丽的女士”（教会）而后糟践她，借此谴责卜尼法斯的买卖圣职与贪婪。但丁的流亡亦与卜尼法斯干预佛罗伦萨有关。,,,unknown,,,,LL0719,strand-D1,
-ST00282,P_aquinas,P_dante,TP_faithreason,继承,direct,《天堂篇》的但丁与托马斯一致，认为哲学的价值最终在于为信仰预备心智（Par. 4.118–32；29.13–45）；他对《伦理学》的熟悉大多来自托马斯注疏。但他也像大阿尔伯特那样看重自然理性，在胚胎与灵魂问题上与托马斯不同。,,,unknown,PO00317,,选择性接受,LL0721,strand-D1,同人同主题，按年代自动匹配
-ST00283,P_bridget,P_gerson,TP_discernment,批判,direct,1415 年康斯坦茨会议重审比吉塔启示的权威，格尔森为此写《论辨别诸灵》，提出审查神视的六问。他承认批准或驳回都有困难，抱怨启示未正式提交会议审查，第十一条显然针对比吉塔，警告女性借频繁告解与告解神父长谈的危害。,1415,,year,,PO00498,,LL0730,strand-D1,同人同主题，按年代自动匹配
-ST00284,P_augustine,P_wyclif,TP_churchdef,修正,direct,威克里夫以奥古斯丁《上帝之城》中天上与地上之城的区分为起点，但把奥古斯丁的比喻按字面理解：圣而公的教会是由预定之恩结合的得救者的神秘团体，弃绝者永远被排除在外。,,,unknown,,PO00479,重新诠释,LL0731,strand-D1,同人同主题，按年代自动匹配
-ST00285,P_bradwardine,P_wyclif,TP_providence,继承,direct,早期威克里夫在《论神的知识》中论证受造物不能成为神之知识的原因，所用论据之一是布拉德沃丁所重的“神的共同因果”：受造物的一切因果作用都以神在先的因果为前提。,,,unknown,PO00607,,,LL0732,strand-D1,同人同主题，按年代自动匹配
-ST00286,P_bradwardine,P_wyclif,TP_justification,批判,direct,布拉德沃丁在《为神的理由》中主张理性受造物可凭“相称功德”得救；威克里夫则主张受造物只能凭“合宜功德”从神得赏，Campi 认为这是有意与布拉德沃丁辩证对立。,,,unknown,,,,LL0732,strand-D1,
-ST00287,P_grosseteste,P_wyclif,TP_logic,继承,direct,威克里夫追随格罗斯泰斯特《论真理》，主张每个语言命题依“真”的两种意义（自然的与人为的）而有双重意指；又借用格罗斯泰斯特称“存在”为“含混的类”的说法。,,,unknown,,,,LL0733,strand-D1,
-ST00288,P_wyclif,P_hereford,TP_reform,继承,direct,赫里福德是牛津的主要威克里夫派之一，1382 年黑衣修士会议谴责威克里夫命题后被传至大主教面前；天主教百科称他在牛津比威克里夫更激进。后来他向教宗上诉，晚年回归正统，入加尔都西会。,1382,,year,,,,LL0734,strand-D1,
-ST00289,P_wyclif,P_hus,TP_churchdef,继承,direct,胡斯深受威克里夫著作影响，曾把《三人对话》译成捷克文；其《论教会》（1413）大段吸收威克里夫同名著作，但研究者（Herold 2001）指出两人教会论并非完全一致，胡斯没有接受威克里夫的全部激进结论。,1413,,year,PO00479,PO00474,选择性接受,LL0740,strand-D1,同人同主题，按年代自动匹配
-ST00290,P_jakoubek,P_hus,TP_communion,继承,direct,雅库贝克 1414 年在布拉格推行平信徒饼酒同领；胡斯在康斯坦茨被捕前对他的看法在一定程度上表示接受。天主教百科则称胡斯本人从未宣讲饼酒同领，接受程度有分歧。,1414,1415,year,,,选择性接受,LL0742,strand-D1,
-ST00291,P_jakoubek,P_rokycana,TP_communion,继承,direct,罗基察纳在布拉格追随并协助雅库贝克，1429 年后接任饼酒同领派（圣杯派）温和一翼的组织者，延续以饼酒同领为核心的路线。,1429,,circa,,PO00638,,LL0743,strand-D1,同人同主题，按年代自动匹配
-ST00292,P_hus,P_gerson,TP_churchdef,批判,direct,1414 年格尔森从胡斯的《论六种错误》与《论教会》中摘出若干命题，送交布拉格大主教康拉德，警告其异端性质；在康斯坦茨主导对胡斯的谴责。,1414,1415,year,PO00474,,,LL0746,strand-D1,同人同主题，按年代自动匹配
-ST00293,P_ockham,P_ailly,TP_conciliar,继承,direct,阿伊编过奥卡姆《对话》的节本，其康斯坦茨时期的会议理论被研究者称为“奥卡姆式理论”（Roberts 1935），Oakley 把他的政治思想与奥卡姆派的唯意志论联系起来。他对《对话》的兴趣起初是否就在教会权力上，有不同看法（Murdoch 1981）。,,,unknown,,PO00609,,LL0748,strand-D1,同人同主题，按年代自动匹配
-ST00294,P_ockham,P_ailly,TP_potentia,继承,indirect,阿伊属奥卡姆派唯名论传统，运用神的绝对能力与规定能力之分（Oakley 1963 专论）；接受途径包括奥卡姆著作与其后的唯名论学派，具体经由哪些文本待查。,,,unknown,,,,LL0748,strand-D1,
-ST00295,P_dionysius,P_cusa,TP_divnames,发展,direct,库萨在科隆经海默里希接触大阿尔伯特的狄奥尼修斯注疏；《论有学识的无知》以神为“对立面的一致”，既回到狄奥尼修斯的否定神学，又超出了它。,1440,,year,PO00080,PO00484,,LL0757,strand-D1,同人同主题，按年代自动匹配
-ST00296,P_eckhart,P_cusa,TP_divnames,接受未明,inferred,文克《论无名之学》攻击《论有学识的无知》时引埃克哈特德语著作三段；Khorkov 认为库萨读过埃克哈特德语著作，文克也在反对重新评价埃克哈特的企图。库萨在《辩护》中如何为埃克哈特辩护，本轮未读到原文。,,,unknown,,PO00484,,LL0758,strand-D1,同人同主题，按年代自动匹配
-ST00297,P_markE,P_bessarion,TP_filioque,批判,direct,费拉拉—佛罗伦萨会议后，贝萨里昂写《驳论》反驳马可·欧根尼科斯（及普拉努德斯）的著作，为圣灵也从子发出辩护。,,,unknown,,PO00572,,LL0759,strand-D1,同人同主题，按年代自动匹配
-ST00298,P_julianN,P_kempe,TP_discernment,继承,direct,肯普把自己的启示讲给诺里奇隐修女朱利安，以辨其中有无欺骗；朱利安劝她顺从神放在她灵魂里的感动，但若违背神的荣耀与众人益处，便不是善灵而是恶灵的感动。,,,unknown,,PO00636,,LL0768,strand-D1,同人同主题，按年代自动匹配
-ST00299,P_bridget,P_kempe,TP_mysticism,援引,direct,肯普听神父诵读“圣比吉塔之书”，在书中记基督对她说“正如我对圣比吉塔说话，我也这样对你说”，并肯定比吉塔书中句句属实；在罗马她拜访比吉塔去世的房间，以比吉塔为自己神视的先例与权威。,,,unknown,,,,LL0769,strand-D1,
-ST00300,P_hostiensis,P_wlodkowic,TP_property,批判,direct,弗拉基米里在康斯坦茨的论著中驳斥霍斯提恩西斯：后者认为异教徒拒绝基督信仰即置身自然法与国法之外，其生命财产任由教宗处置；弗拉基米里主张异教徒并未因基督降生失去自然权利，教宗与皇帝都不能把他们久已合法占有的土地授予他人。,1415,1416,circa,PO00407,PO00640,,LL0777,strand-D1,同人同主题，按年代自动匹配
-ST00301,P_hostiensis,P_wlodkowic,TP_justwar,批判,direct,弗拉基米里反对霍斯提恩西斯“对异教徒的一切攻击都合法”的看法，并据此批评条顿骑士团对普鲁士、立陶宛异教民族的征服战争。,1415,1416,circa,,PO00642,,LL0777,strand-D1,同人同主题，按年代自动匹配
-ST00302,P_innocentIV,P_wlodkowic,TP_property,继承,direct,弗拉基米里以英诺森四世（与阿奎那）的权威为据，论证异教徒保有自然权利与合法统治；英诺森四世教令注疏认为异教徒可无罪地拥有统治权与司法权。,1415,1416,circa,PO00404,PO00640,,LL0778,strand-D1,同人同主题，按年代自动匹配
-ST00303,P_barlaam,P_palamas,TP_hesychasm,批判,direct,巴尔拉姆攻击阿索斯静修士的身体祷法与“见光”经验，斥为梅撒利安派。帕拉马斯在《为圣静修者辩护》（三组论）中逐条反驳，论证静修实践不排斥圣事、身体可参与祈祷。,1338,1341,circa,,PO00492,,LL0790,strand-D2,同人同主题，按年代自动匹配
-ST00304,P_barlaam,P_palamas,TP_faithreason,批判,direct,在和子句论争中，巴尔拉姆主张关于神的命题不能作严格证明（只能作辩证推理），并据否定神学强调神不可知。帕拉马斯反对这种立场，主张神学中可以有证明性论证，并拒绝由极端否定神学推出的不可知论。,1330,1341,decade,,PO00494,,LL0790,strand-D2,同人同主题，按年代自动匹配
-ST00305,P_barlaam,P_palamas,TP_essenergies,批判,direct,巴尔拉姆认为静修士所见的他泊山之光是受造之光。帕拉马斯在回应中区分不可认识的神的本质与可被分有的非受造能量，以此说明人如何真实地与神相交而不认识神的本质。,1338,1341,circa,,PO00493,,LL0790,strand-D2,同人同主题，按年代自动匹配
-ST00306,P_akindynos,P_palamas,TP_essenergies,批判,direct,阿金迪诺斯从调停者转为帕拉马斯的主要反对者后，帕拉马斯写《驳阿金迪诺斯》（Antirrhetikoi）多卷，逐条反驳他对本质与能量之分的指责，为非受造能量之说辩护。,1340,1349,decade,,PO00493,,LL0791,strand-D2,同人同主题，按年代自动匹配
-ST00307,P_palamas,P_akindynos,TP_essenergies,批判,direct,阿金迪诺斯写长篇驳论逐段反驳帕拉马斯的著作（包括致阿金迪诺斯的第三封信），攻击本质与能量之分，指其为“新说”（创新），认为它破坏神的单一。,1340,1349,decade,PO00493,,,LL0791,strand-D2,同人同主题，按年代自动匹配
-ST00308,P_palamas,P_gregoras,TP_essenergies,批判,direct,1351年会议后，格里高拉斯写《驳论》（Antirrhetika）攻击帕拉马斯的本质与能量之分及非受造之光说，坚持反帕拉马斯立场。,1351,1359,circa,PO00493,PO00646,,LL0792,strand-D2,同人同主题，按年代自动匹配
-ST00309,P_gregoras,P_palamas,TP_essenergies,批判,direct,帕拉马斯晚年写多篇《驳格里高拉斯》，回应格里高拉斯对其能量论的攻击；Rigo 据文献把这批著作定在约1356年初至1357年初。,1356,1357,circa,PO00646,PO00493,,LL0792,strand-D2,同人同主题，按年代自动匹配
-ST00310,P_dionysius,P_palamas,TP_essenergies,援引,direct,帕拉马斯在《三组论》中引狄奥尼修斯所说“出自不可分有之神的眷顾之能：存在本身、生命本身、神性本身”，以及“神”“生命”等名指“出自神的神化之能”，用作区分神的本质与可分有之能的教父依据。这一读法是否合于狄奥尼修斯原意，学界有讨论。,1338,1341,circa,,PO00493,重新诠释,LL0797,strand-D2,同人同主题，按年代自动匹配
-ST00311,P_maximus,P_palamas,TP_deification,继承,direct,帕拉马斯在《三组论》中援引马克西姆“神化是位格性的、直接的、无始的光照”“神化之恩的实在永远出自永恒的神”等语，接受其神化论，并用来论证神化之恩是非受造的。,1338,1341,circa,PO00215,,,LL0798,strand-D2,同人同主题，按年代自动匹配
-ST00312,P_boccaccio,P_christine,TP_women,修正,direct,《妇女城》大量取材薄伽丘《名媛录》（可能经其法译本），克里斯蒂娜公开引薄伽丘为权威，但改写了他对许多女性的评价，用这些事例反驳贬低女性能力的传统；书末圣女部分不取自薄伽丘。,1404,1405,circa,,PO00650,选择性接受｜重新诠释,LL0801,strand-D2,同人同主题，按年代自动匹配
-ST00313,P_clare,P_colette,TP_poverty,继承,direct,高莱特以恢复克拉拉会规原初的严格为改革目标，在她改革的修院中要求极端贫穷、赤足与长年守斋，把克拉拉坚持的绝对贫穷重新确立为修院生活的核心。,1406,1447,circa,PO00390,PO00654,,LL0804,strand-D2,同人同主题，按年代自动匹配
-ST00314,P_clare,P_colette,TP_monasticrule,发展,direct,高莱特派修院遵守克拉拉会规，同时另订会宪（1434年由方济会总会长卡萨莱的威廉批准），在克拉拉会规框架上补充具体规定。,1434,1434,year,PO00391,,,LL0804,strand-D2,同人同主题，按年代自动匹配
-ST00315,P_fitzralph,P_wyclif,TP_property,发展,direct,菲茨拉尔夫在《论救主的贫穷》中主张一切正当统治权都以恩典为根据、归根于神的统治权，原用于反对托钵修会。威克里夫在《论神的统治》等书中接过这一框架，进一步用来否定身处罪中的神职人员与教会的财产统治权。,1370,1379,decade,PO00659,PO00477,重新诠释,LL0807,strand-D2,同人同主题，按年代自动匹配
-ST00316,P_bridget,P_katarina,TP_monasticrule,继承,direct,比吉塔死后，卡塔琳娜主持瓦斯泰纳团体，并在罗马为母亲所立的“救主会规”争取教宗确认（格列高利十一世1377年，乌尔班六世1378或1379年，资料年份不一），使其会规成为比吉塔修会的制度基础。,1375,1380,circa,PO00510,,,LL0813,strand-D2,同人同主题，按年代自动匹配
-ST00317,P_groote,P_busch,TP_devotio,继承,indirect,布施生于格罗特死后，经温德斯海姆修会（格罗特门人拉德温斯等所创）接受新虔敬运动。他在《温德斯海姆编年史》中把整个运动追溯到格罗特及其追随者，并首先以“新虔敬”统称这一运动，同时把这一理想推行到北德意志修院改革中。,1417,1480,circa,,PO00666,,LL0814,strand-D2,同人同主题，按年代自动匹配
-ST00318,P_milic,P_hus,TP_reform,接受未明,inferred,胡斯未见过米利奇。推断依据：伯利恒礼拜堂由米利奇的门人于1391年创立，胡斯1402年起在此讲道；扬诺夫的马蒂亚斯推崇米利奇并影响胡斯一代。米利奇作为布拉格改革“先声”的谱系部分出自后人构建，具体影响程度有争议。,1402,1415,circa,PO00653,,有争议的影响说,LL0820,strand-D2,同人同主题，按年代自动匹配
-ST00319,P_gregorySin,P_theodosiusT,TP_hesychasm,继承,direct,特奥多西在帕罗里亚师从西奈的格列高利，接受其静修祈祷与修道理想，后在特尔诺沃附近创立基利法雷沃修院与学校，被视为把静修主义引入第二保加利亚帝国的人。,,1346,circa,,,,LL0825,strand-D2,
-ST00320,P_theodosiusT,P_euthymiusT,TP_hesychasm,继承,direct,叶夫蒂米在基利法雷沃师从特奥多西，承接其静修传统，后任特尔诺沃牧首。有资料称他也直接受教于西奈的格列高利，说法不一。,,,unknown,,,,LL0826,strand-D2,
-ST00321,P_ewostatewos,P_zarayaqob,TP_liturgy,继承,indirect,埃沃斯塔特沃斯主张同守星期六与星期日两个安息日，其门人坚持此说近百年。扎拉·雅各布经由埃沃斯塔特沃斯派接受这一主张，促成折中并于1450年德卜雷·米特马克会议上使埃及来的主教接受。,1442,1450,year,,PO00592,,LL0836,strand-D2,同人同主题，按年代自动匹配
-ST00322,P_pecham,P_pagula,TP_pastoral,继承,direct,佩卡姆1281年《神父的无知》规定神父以俗语讲解信条、十诫、慈善事工、七罪宗、诸德、圣事等纲目。帕古拉《神父之眼》在讲道部分沿用了这一纲目，作为堂区神父教导信众的内容。,1320,1328,circa,PO00367,,,LL0842,strand-D2,同人同主题，按年代自动匹配
-ST00323,P_pecham,P_thoresby,TP_pastoral,继承,direct,1357年索尔斯比在约克教省重申佩卡姆的教理纲目，并让人译成英语韵文（即《平信徒教理》），讲六项基本教理，要求神父学会并教给堂区信众。,1357,1357,year,PO00367,,,LL0843,strand-D2,同人同主题，按年代自动匹配
-ST00324,P_pagula,P_mirk,TP_pastoral,继承,direct,米尔克《堂区神父须知》以英语韵文改编帕古拉《神父之眼》第一部分（Pars oculi，讲听告解等），抄本跋语自称译自“Pars oculi”，供学识有限的副堂神父使用。,,,unknown,,,,LL0845,strand-D2,
-ST00325,P_wyclif,P_brinton,TP_eucharist,批判,indirect,布林顿作为罗切斯特主教出席1382年黑修士会议，赞同谴责从威克里夫著作中摘出的命题（其中前几条涉及圣餐中饼的实体存留与基督的临在）。他接触的是会议摘出的命题清单；他本人对这些命题的具体论述未见。,1382,1382,year,PO00478,,,LL0851,strand-D2,同人同主题，按年代自动匹配
-ST00326,P_wyclif,P_repingdon,TP_eucharist,继承,direct,1382年雷平顿在牛津应校长里格之邀作基督圣体节讲道，为威克里夫的圣餐教义辩护，因而在黑修士会议后被停职并受绝罚。,1382,1382,year,PO00478,,,LL0852,strand-D2,同人同主题，按年代自动匹配
-ST00327,P_wyclif,P_repingdon,TP_eucharist,批判,direct,同年秋（一说11月）雷平顿弃绝威克里夫派主张，恢复圣统共融，此后仕途显达（1404年林肯主教）。其弃绝是否出于真心，史家看法不一。,1382,1382,year,PO00478,,,LL0852,strand-D2,同人同主题，按年代自动匹配
-ST00328,P_clergue,P_beatriceP,TP_marriage,接受未明,direct,据贝阿特丽丝1320年在富尼耶面前的供词，克莱格曾对她说：婚姻在双方相互许诺时即已成立，教会祝福只是世俗排场；与丈夫或与他人同房罪是一样的；神并未禁止近亲婚姻。供词未说明她当时在多大程度上接受了这些说法。,,,unknown,PO00663,,,LL0867,strand-D2,同人同主题，按年代自动匹配
-ST00329,P_raymondP,P_bartolomeoSC,TP_penance,发展,indirect,巴尔托洛梅奥1338年的《比萨大全》按字母编排良心案例，其基础是弗赖堡的约翰的《告解者大全》，而后者取材于拉蒙《补赎案例大全》。巴尔托洛梅奥经此间接承接拉蒙的告解案例体系，并改为字母排序、补充教会法材料。,1338,1338,year,PO00334,,,LL0875,strand-D2,同人同主题，按年代自动匹配
-ST00330,P_catherine,P_gdominici,TP_monreform,接受未明,indirect,多米尼奇是卡普阿的雷蒙（卡特琳娜的告解神父）推动的多明我会守规改革的主要推行者，早期守规派视卡特琳娜为改革之“母”。但这一谱系部分出自卡法里尼等人的事后构建，卡特琳娜本人对多米尼奇的直接影响缺少证据。,1380,1419,circa,,,有争议的影响说,LL0878,strand-D2,
-ST00331,P_ockham,P_megenberg,TP_twopowers,批判,direct,康拉德在 1350 年代写成驳奥卡姆的政论，题献查理四世，反驳奥卡姆对查理四世当选的质疑，站在教宗一方维护教权对帝位的主导，针对的是奥卡姆在帝国与教廷之争中的政治论述。,1350,1359,decade,PO00482,,,LL0897,strand-D3,同人同主题，按年代自动匹配
-ST00332,P_ockham,P_megenberg,TP_universals,批判,indirect,康拉德终身持实在论，在巴黎参与艺学院针对奥卡姆学说的章程，反对当时在巴黎学生中流行的奥卡姆主义。他攻击的主要是巴黎的奥卡姆派教学，故记为经由奥卡姆学派间接接触。,1342,,circa,PO00480,,,LL0897,strand-D3,同人同主题，按年代自动匹配
-ST00333,P_lull,P_eimeric,TP_heresy,批判,direct,艾梅里克在柳利著作中挑出大量“异端”与“谬误”，推动格列高利十一世 1376 年禁读并谴责其若干论题，此后在《驳柳利派对话》等多篇论著中持续攻击柳利及其追随者。这份谴责文书的真伪当时即受柳利派质疑。,1376,1397,year,,,,LL0908,strand-D3,
-ST00334,P_radewijns,P_zerbolt,TP_devotio,发展,direct,泽博尔特的两部灵修著作取材于拉德温斯的《小书》：相同之处在所用引文而非结构，泽博尔特扩充了材料，有时回到原著出处。他在拉德温斯的共同生活之家中，把这一传统的默想与灵魂上升的教导写成更系统的著作。,,1398,unknown,,PO00584,,LL0899,strand-D3,同人同主题，按年代自动匹配
-ST00335,P_mikulasP,P_rokycana,TP_eucharist,批判,direct,1443 年库特纳霍拉会议上，布拉格一方要求米库拉什给出圣餐教义的明确界定，他为塔博尔派主张辩护（基督的身体不像某些人所说那样就在圣事中）。1444 年议会认可罗基察纳的神学立场，判塔博尔派的教导为谬误。,1443,1444,year,PO00590,,,LL0932,strand-D3,同人同主题，按年代自动匹配
-ST00336,P_balsamon,P_blastares,TP_canonlaw,援引,direct,布拉斯塔雷斯 1335 年编成按字母排序的教会法与世俗法汇编《字母汇编》，除自注外收入前人注释，尤其是佐纳拉斯与巴尔萨蒙的注释。他以巴尔萨蒙的注释为权威材料，赞同到什么程度不能一概而论。,1335,,year,PO00439,PO00600,,LL0942,strand-D3,同人同主题，按年代自动匹配
-ST00337,P_zonaras,P_blastares,TP_canonlaw,援引,direct,《字母汇编》（1335）在汇集教规时收入佐纳拉斯的教规注释，与巴尔萨蒙注释并列为主要的前人注释。布拉斯塔雷斯把它们当作解释教规的权威材料来用。,1335,,year,,PO00600,,LL0943,strand-D3,同人同主题，按年代自动匹配
-ST00338,P_blastares,P_dusan,TP_canonlaw,继承,indirect,《字母汇编》在 1349 年前已译成塞尔维亚文并取得法律效力。杜尚法典的编纂者把它大幅删节（只留约三分之一），去掉纯教会条文，保留适用的民法部分，与《杜尚法典》合抄，部分条文还影响了法典正文。经由塞尔维亚译者与编纂者完成。,1349,,year,PO00600,,选择性接受,LL0944,strand-D3,同人同主题，按年代自动匹配
-ST00339,P_theoleptos,P_palamas,TP_hesychasm,继承,direct,据菲洛特奥斯《帕拉马斯颂》，帕拉马斯尚在俗时受特奥利普托斯指导，学习警醒与心祷，特奥利普托斯是他“最好的属灵父亲与向导”。Sinkewicz 认为接触只可能在 1307–1308 年，帕拉马斯当时约 11–12 岁，直接影响可忽略不计。,1307,1308,circa,,PO00492,有争议的影响说,LL0950,strand-D3,同人同主题，按年代自动匹配
-ST00340,P_palamas,P_philotheos,TP_essenergies,继承,direct,菲洛特奥斯是帕拉马斯的密友和帕拉马斯派主要作者：约 1339 年起草最重要的帕拉马斯派文献之一《圣山宣言》，为帕拉马斯作生平与日课，1368 年主持会议封他为圣人并宣布其为教会博士，在本质与能量的区分上维护帕拉马斯的神学。,1339,1368,circa,PO00493,PO00559,,LL0955,strand-D3,同人同主题，按年代自动匹配
-ST00341,P_gregoras,P_philotheos,TP_essenergies,批判,direct,菲洛特奥斯应约翰六世之请，写成多卷《驳格里高拉斯》（卷数有 12 和 15 两说），分批发表，反驳这位反帕拉马斯史家的论点；他的圣徒传与礼仪作品也意在阻止格里高拉斯的著作影响礼仪。,,,unknown,PO00646,PO00559,,LL0957,strand-D3,同人同主题，按年代自动匹配
-ST00342,P_palamas,P_symeonT,TP_hesychasm,继承,indirect,帖撒罗尼迦大主教西美昂（1416/17–1429 在任）在著作中维护静修传统，研究者称他为“论战型的静修者”，他论耶稣祷文的篇章收入《爱美集》。他接受的是帕拉马斯之后已经定型的静修派传统，故记为间接。,1416,1429,year,PO00492,,,LL0961,strand-D3,同人同主题，按年代自动匹配
-ST00343,P_hus,P_chelcicky,TP_churchdef,发展,direct,赫尔契茨基接受胡斯（及威克里夫）对教会财富与世俗权力的批判，并进一步主张真教会应与国家权力、刑罚和战争完全分开，比胡斯走得更远。,,,unknown,PO00474,,,LL0981,strand-E1,同人同主题，按年代自动匹配
-ST00344,P_plethon,P_ficino,TP_platonism,接受未明,indirect,费奇诺在 1492 年《普罗提诺》译本序中说，科西莫在 1439 年佛罗伦萨会议期间常听卜列东讲柏拉图，由此萌生复兴柏拉图学问的念头。影响经科西莫转述，学园是否真正建立有争议。,1492,,year,,,有争议的影响说,LL0986,strand-E1,
-ST00345,P_bessarion,P_ficino,TP_platonism,接受未明,direct,贝萨里昂《驳诽谤柏拉图者》约 1469 年在罗马印行后，费奇诺致信贝萨里昂称赞此书为柏拉图辩护，并把自己的柏拉图工作与之相连；他具体吸收了哪些论点尚未核实。,1469,,circa,PO00574,,,LL0987,strand-E1,同人同主题，按年代自动匹配
-ST00346,P_pico,P_ficino,TP_platonism,批判,direct,皮科《论存在与一》（1491）主张柏拉图并未把“一”置于“存在”之上，矛头指向新柏拉图派的“学园”解释；费奇诺在随后的《巴门尼德》注中坚持“一”超越存在，被学者视为对皮科的回应。,1492,,circa,,,,LL0989,strand-E1,
-ST00347,P_pico,P_reuchlin,TP_jewish,发展,direct,罗伊希林 1490 年在意大利结识皮科及其圈子，接受皮科以卡巴拉印证基督教真理的设想，在《论奇妙之言》（1494）和《论卡巴拉技艺》（1517）中自己研读希伯来文献，把基督教卡巴拉发展成系统著作。,1494,1517,year,PO00117,PO00122,,LL0992,strand-E1,同人同主题，按年代自动匹配
-ST00348,P_nider,P_kramer,TP_magic,援引,direct,克雷默在《女巫之锤》中大量引用尼德《蚁丘》中的巫术案例与论述，作为女巫存在及其作恶方式的权威材料；女巫形象并非克雷默独创，而是在尼德等人基础上汇编。,1486,,circa,PO00578,PO00108,,LL1001,strand-E1,同人同主题，按年代自动匹配
-ST00349,P_joachim,P_columbus,TP_eschatology,援引,indirect,哥伦布在 1501 年致双王、为《预言书》作引的信末，引“卡拉布里亚的焦阿基诺院长”说重建锡安圣殿的人将出自西班牙，以此论证自己的使命。这句预言实出维拉诺瓦的阿瑙，是托名焦阿基诺的传统。,1501,,year,,,疑似误读,LL1005,strand-E1,
-ST00350,P_savonarola,P_machiavelli,TP_religionpolity,援引,direct,马基雅维利在《君主论》第 6 章以萨伏那洛拉为例，说明“武装的先知都胜利了，没有武装的都失败了”：民众不再相信他时，他没有办法维持新秩序。他把萨伏那洛拉当作政治上的反面例证，而非接受其宗教主张。,1513,,circa,,,,LL1009,strand-E1,
-ST00351,P_valla,P_erasmus,TP_bibletext,继承,direct,伊拉斯谟 1504 年在鲁汶附近帕克修院发现瓦拉的《新约校注》抄本，1505 年在巴黎刊行并作序，为用希腊文抄本校正拉丁通行本的做法辩护；这一方法后来用于他自己的希腊文新约。,1505,,year,PO00539,,,LL1011,strand-E1,同人同主题，按年代自动匹配
-ST00352,P_valla,P_erasmus,TP_classical,继承,direct,青年伊拉斯谟在约 1489 年致科内利斯·赫拉德的信中为瓦拉辩护，称赞他驳斥“野蛮人”的谬误、使几乎埋没的文学复兴；他后来摘编瓦拉《拉丁语之优雅》，把瓦拉的古典拉丁标准当作学习范本。,1489,,circa,,,,LL1011,strand-E1,
-ST00353,P_colet,P_erasmus,TP_method,接受未明,direct,1499 年伊拉斯谟在牛津见科利特公开讲解保罗书信，致信称赞他恢复“古老而真正的神学”，但谢绝科利特请他讲旧约的邀请；1504 年他写信给科利特说自己急于投身“圣经研究”。科利特在多大程度上促成这一转向，学界有不同看法。,1499,1504,year,,,有争议的影响说,LL1012,strand-E1,
-ST00354,P_lefevre,P_erasmus,TP_bibletext,批判,direct,勒菲弗尔在 1516 年再版的保罗书信注中批评伊拉斯谟按七十士译本译《希伯来书》2:7（“比天使小一点”），主张应依希伯来文《诗篇》8 理解为“比神小一点”；伊拉斯谟 1517 年写《致法贝尔的辩护书》逐条反驳。,1516,1517,year,,,,LL1014,strand-E1,
-ST00355,P_groote,P_wessel,TP_devotio,继承,indirect,甘斯福特在兹沃勒受共同生活弟兄会教育并在当地任教，深受格罗特开创的新虔敬运动影响；他后来写的《默想阶梯》使他跻身新虔敬的灵修导师之列。传承经弟兄会而来，未见他直接读格罗特著作的证据。,1432,1449,circa,,,,LL1016,strand-E1,
-ST00356,P_wessel,P_luther,TP_indulgence,援引,direct,路德 1522 年为甘斯福特书信集作序，说自己在反对赎罪券、教宗法令和经院神学时以为孤军奋战，读到甘斯福特才发现“如果早读过他，敌人会以为路德的一切都取自韦塞尔”。这是事后认同，不是思想来源。,1522,,year,,PO00096,选择性接受,LL1017,strand-E1,同人同主题，按年代自动匹配
-ST00357,P_ficino,P_colet,TP_platonism,接受未明,direct,科利特与费奇诺有书信往来，并在自藏的费奇诺《书信集》上作批注、抄录费奇诺书信；他吸收了费奇诺的柏拉图主义语汇，但具体接受范围以 Jayne 的研究为据，本轮未读原文。,,,unknown,,,选择性接受,LL1018,strand-E1,
-ST00358,P_reuchlin,P_pfefferkorn,TP_jewish,批判,direct,罗伊希林在 1510 年的鉴定和 1511 年《眼镜》中反对没收焚毁犹太书籍，普费弗科恩随即以《手镜》（1511）、《火镜》（1513）等小册子攻击罗伊希林的立场，坚持犹太书籍应予没收。,1511,1513,year,PO00122,,,LL1019,strand-E1,同人同主题，按年代自动匹配
-ST00359,P_brant,P_geiler,TP_pastoral,援引,direct,盖勒 1498–1499 年在斯特拉斯堡座堂以布兰特《愚人船》为纲作系列讲道，逐章借书中的愚人类型讲罪与悔改；讲稿后以《愚人船》拉丁本形式刊印（1510/1511）。,1498,1499,year,,,,LL1022,strand-E1,
-ST00360,P_ockham,P_biel,TP_potentia,继承,direct,比尔的《语录注集》以奥卡姆的《语录注》为底本系统整理，沿用奥卡姆区分神的绝对能力与规定能力的框架来讨论恩典、功德与圣事；Oberman 认为这一区分是比尔神学的枢纽。,,,unknown,,,,LL1023,strand-E1,
-ST00361,P_biel,P_luther,TP_freewill,批判,direct,路德 1517 年《驳经院神学论纲》第 6、10、13 条注明“驳司各脱、加布里埃尔”，否认意志能凭本性顺从正确理性、能凭本性爱神过于万有，认为没有恩典的意志必然作恶。,1517,,year,,PO00097,,LL1024,strand-E1,同人同主题，按年代自动匹配
-ST00362,P_biel,P_luther,TP_grace,批判,direct,同一论纲第 20、23、54、55、57、61 条注明“驳加布里埃尔”，反对“友爱之行出于本性”、恩典只是与行为“并存”等说法，主张友爱之行本身出于先行的恩典；并否认“尽其所能”能为恩典作准备（第 33 条）。,1517,,year,,,,LL1024,strand-E1,
-ST00363,P_staupitz,P_luther,TP_penance,继承,direct,路德 1518 年把《九十五条论纲释义》献给施陶皮茨时回忆：施陶皮茨曾对他说，真正的悔改始于对公义和神的爱，而不是其终点；这句话“像勇士的利箭”留在他心里，使他重读圣经中论悔改的经文。,1518,,year,,PO00095,,LL1025,strand-E1,同人同主题，按年代自动匹配
-ST00364,P_augustine,P_luther,TP_grace,继承,direct,路德 1516 年致斯帕拉丁信中以奥古斯丁反佩拉纠著作（《论圣灵与字句》《论罪的功过与赦免》等）为准绳，批评伊拉斯谟把保罗所说的“律法之义”限于礼仪；他在罗马书讲章中大量援用这些著作论恩典与原罪。,1516,,year,PO00002,,,LL1026,strand-E1,同人同主题，按年代自动匹配
-ST00365,P_augustine,P_luther,TP_justification,修正,direct,路德 1545 年拉丁文集序回顾说，他在《论圣灵与字句》中发现奥古斯丁也把“神的义”解为神使人称义的义，但认为奥古斯丁对“算为义”讲得不完全清楚。路德接受其框架，而把称义讲成归算，是对奥古斯丁的修正。,,1545,unknown,,,重新诠释｜选择性接受,LL1026,strand-E1,
-ST00366,P_augustine,P_karlstadt,TP_grace,继承,direct,卡尔施塔特 1517 年起研读奥古斯丁原著后放弃经院立场，为《论圣灵与字句》作注（1517–1519），据奥古斯丁论恩典先于一切善功、律法字句叫人死，用来支持维滕堡反经院神学的主张。,1517,1519,circa,PO00002,,,LL1027,strand-E1,同人同主题，按年代自动匹配
-ST00367,P_tauler,P_luther,TP_mysticism,继承,direct,路德 1516 年在陶勒讲道集上写批注，同年致斯帕拉丁信称陶勒讲道是最纯正、最合福音的神学；1518 年又说在陶勒的德语讲道里找到比一切经院博士更扎实的神学。他主要吸收陶勒论受苦、舍己与内在的教导。,1516,1518,year,,,选择性接受｜重新诠释,LL1029,strand-E1,
-ST00368,P_bernard,P_luther,TP_grace,援引,direct,路德常引贝尔纳讲道，把他当作反对经院人论、强调白白恩典与个人信心的盟友；据梅兰希顿的路德传，爱尔福特一位老修士曾以贝尔纳讲道开导他相信罪得赦免。路德接受的程度和范围学界有争论。,,,unknown,PO00321,,选择性接受,LL1030,strand-E1,同人同主题，按年代自动匹配
-ST00369,P_luther,P_tetzel,TP_indulgence,批判,direct,特泽尔自认被九十五条论纲针对，请温皮纳起草反论纲在奥得河畔法兰克福答辩（1518 年 1 月），又于 1518 年发表德文《驳斥》，逐条反驳路德《论赎罪券与恩典讲道》，维护赎罪券效力。,1518,,year,PO00096,,,LL1036,strand-E1,同人同主题，按年代自动匹配
-ST00370,P_tetzel,P_luther,TP_indulgence,批判,direct,路德 1518 年 6 月刊印《关于教宗赎罪券与恩典之讲道的自由》，专门回应特泽尔的《驳斥》，重申赎罪券不能免除神所要求的补赎。,1518,,year,,PO00096,,LL1036,strand-E1,同人同主题，按年代自动匹配
-ST00371,P_erasmus,P_luther,TP_bibletext,援引,direct,伊拉斯谟 1516 年希腊文新约一出版，路德就在罗马书讲授中使用这一版本及其注释，借希腊原文校看拉丁通行本；他使用的是文本工具，不等于接受伊拉斯谟的神学。,1516,,year,,,选择性接受,LL1037,strand-E1,
-ST00372,P_erasmus,P_luther,TP_justification,批判,direct,路德 1516 年 10 月致斯帕拉丁信批评伊拉斯谟的保罗注释把“行为之义”“律法之义”只解作旧约礼仪，又不明说罗马书 5 章讲原罪，请斯帕拉丁转告伊拉斯谟。,1516,,year,,,,LL1037,strand-E1,
-ST00373,P_erasmus,P_luther,TP_freewill,批判,direct,伊拉斯谟 1524 年发表《论自由意志》，路德 1525 年以《论意志的捆绑》逐点反驳，否认人在得救之事上有自由抉择，两人由此公开决裂。,1525,,year,,PO00097,,LL1037,strand-E1,同人同主题，按年代自动匹配
-ST00374,P_lefevre,P_luther,TP_senses,援引,direct,路德第一次讲诗篇（1513–1515）时使用勒菲弗尔的《五重诗篇》，在注释中把勒菲弗尔与奥古斯丁、利拉的尼古拉并列为把诗句一律解作指基督的权威。,1513,1515,circa,,,,LL1038,strand-E1,
-ST00375,P_hus,P_luther,TP_churchdef,继承,direct,莱比锡辩论后波希米亚人把胡斯《论教会》寄给路德（1519 年 10 月）。路德 1520 年 2 月致斯帕拉丁信说：“我一直在教导和持守胡斯的全部教训却不自知……我们都是胡斯派而不自知。”,1519,1520,year,PO00474,,,LL1044,strand-E1,同人同主题，按年代自动匹配
-ST00376,P_maimonides,P_abravanel,TP_faithreason,修正,direct,阿布拉瓦内尔在《信仰之首》（1494）等著作中为迈蒙尼德的十三信条辩护，同时在先知论、创世等问题上批评迈蒙尼德的哲学化解释，在理性主义与传统之间取舍。,1494,,year,,,选择性接受,LL1051,strand-E1,
-ST00377,P_weselJ,P_luther,TP_heresy,援引,direct,路德 1539 年《论公会议与教会》说，韦塞尔的约翰曾以著作主导爱尔福特的教学，自己就是读他的书得硕士的；又以他被多明我会宗教裁判官定罪为例，说明裁判官如何轻率地把人定为异端。,1539,,year,,,,LL1054,strand-E1,
-ST00378,P_aquinas,P_torquemadaJ,TP_papal,继承,direct,托尔克马达作为多明我会托马斯派，在《论教会大全》（约 1453）中依循托马斯的教会论与权力学说，为教宗的完全权力辩护、反驳公会议至上论。,1453,,circa,,,,LL1056,strand-E1,
-ST00379,P_averroes,P_pomponazzi,TP_intellect,批判,direct,蓬波纳齐在《论灵魂不朽》第 4 章逐条驳斥阿威罗伊“全人类共有一个可能理智”的解释，称其最为虚妄、不可理解，也背离亚里士多德原意；他据亚里士多德灵魂论主张理智属于个人的灵魂。,1516,1516,year,PO00371,PO00107,,LL1057,strand-E2,同人同主题，按年代自动匹配
-ST00380,P_aquinas,P_pomponazzi,TP_soul,批判,direct,蓬波纳齐在《论灵魂不朽》第 8 章检讨托马斯关于个人理智灵魂不朽、可分离的论证，认为按自然哲学和亚里士多德不能成立；他声明只是“以怀疑而非断言的方式”提出，并表示信仰上接受灵魂不朽。,1516,1516,year,,PO00105,,LL1058,strand-E2,同人同主题，按年代自动匹配
-ST00381,P_groote,P_standonck,TP_devotio,继承,indirect,斯坦东克少年时在共同生活弟兄会的学舍（据通行传记在豪达）受教，接受新虔敬的严格纪律；后在巴黎办蒙泰古学院，并请温德斯海姆律修会士到法国推行该派守规改革。传播经由格罗特身后的弟兄会与温德斯海姆团体。,,,unknown,,,,LL1059,strand-E2,
-ST00382,P_standonck,P_erasmus,TP_asceticism,批判,direct,伊拉斯谟 1495 年前后寄宿斯坦东克主持的蒙泰古学院，后来在《对话集》中讥讽从该院出来的学生饿得瘦骨嶙峋、满身虱子，矛头指向斯坦东克为该院定下的苛刻苦修与饮食制度。,,,unknown,,,,LL1060,strand-E2,
-ST00383,P_erasmus,P_zwingli,TP_bibletext,继承,direct,茨温利在艾因西德伦据伊拉斯谟 1516 年 3 月出版的第一版希腊文新约，亲手抄写保罗书信与希伯来书（1517 年 6 月抄毕），页边录伊拉斯谟的注释，接受其回到希腊原文读经的做法。,1516,1517,year,,,,LL1063,strand-E2,
-ST00384,P_erasmus,P_zwingli,TP_saints,发展,direct,茨温利自述八九年前读伊拉斯谟的诗《耶稣的诉怨》，从中得出“除基督外不需要别的中保”，进而否定向圣徒求代祷。他也指出伊拉斯谟本人另有诗作向圣安妮、圣米迦勒求代祷，可见他只取其一端并推得更远。,1514,1523,circa,,,重新诠释｜选择性接受,LL1063,strand-E2,
-ST00385,P_luther,P_eck,TP_indulgence,批判,direct,埃克 1518 年写《方尖标》，逐条评注并批驳路德《九十五条》中关于赎罪券的论点，由此引出卡尔施塔特与路德的回应和次年的莱比锡辩论。,1518,1518,year,PO00096,PO00128,,LL1064,strand-E2,同人同主题，按年代自动匹配
-ST00386,P_luther,P_eck,TP_papal,批判,direct,1519 年 7 月莱比锡辩论中，埃克与路德把论题扩展到教宗权威、炼狱、赎罪券与补赎；两人在教宗权威是否正当、从何而来的问题上当面交锋，埃克为教宗权威辩护，批驳路德的立场。,1519,1519,year,,PO00129,,LL1064,strand-E2,同人同主题，按年代自动匹配
-ST00387,P_karlstadt,P_eck,TP_freewill,批判,direct,卡尔施塔特为路德辩护而向埃克挑战，1519 年莱比锡辩论首先在两人之间就自由意志与恩典进行；埃克在辩论中批驳卡尔施塔特关于意志与恩典的论纲。,1519,1519,year,,,,LL1065,strand-E2,
-ST00388,P_charlesVII,P_pius,TP_nationalchurch,批判,direct,庇护二世力主废除查理七世 1438 年颁布的《布尔日国事诏书》，在《回忆录》中称法国主教因此沦为俗人的奴仆、圣职任免听凭国王与权贵，并在曼托瓦会议上向法国使节提出抗议，1461 年促成路易十一暂时废止该诏书。,1459,1461,year,,,,LL1068,strand-E2,
-ST00389,P_gregorySin,P_nilS,TP_hesychasm,继承,direct,尼尔·索尔斯基的《规章》（论心智的工作）把西奈的格列高利列为主要依据之一，引述约十六次，用于讲心祷、诸念的抵御与静修的方法，承接阿索斯—西奈一脉的静修传统。,,,unknown,,PO00152,,LL1083,strand-E2,同人同主题，按年代自动匹配
-ST00390,P_markE,P_scholarios,TP_schism,继承,direct,马可·欧根尼科斯 1444 年临终前劝斯科拉里奥斯接替自己领导反合一派。此后斯科拉里奥斯接过马可拒绝佛罗伦萨合一的立场，成为反合一派首领，后任君士坦丁堡宗主教。,1444,,year,,,,LL1084,strand-E2,
-ST00391,P_wyclif,P_pecock,TP_saints,批判,indirect,皮科克《抑制》开篇要为平信徒指责的十一项神职“做法”辩护，首两项即教堂中设圣像、往圣徒纪念地朝圣与奉献。他批驳的是罗拉德派的说法，传播经由罗拉德派著作与口头争论，书中仅一次点名“威克里夫及其同派的书”。,1449,1455,circa,,,,LL1088,strand-E2,
-ST00392,P_wyclif,P_pecock,TP_churchproperty,批判,indirect,《抑制》为神职占有地产辩护，反驳“君士坦丁捐赠时有天使宣告毒药注入教会”一类说法；编者巴宾顿指出这些说法见于威克里夫《对话》第 4 卷第 18 章和论神职占产的论著，皮科克所驳当经罗拉德派转述。,1449,1455,circa,,PO00101,,LL1088,strand-E2,同人同主题，按年代自动匹配
-ST00393,P_wyclif,P_pecock,TP_tradition,批判,indirect,针对罗拉德派凡事须以圣经为据的主张，皮科克在《抑制》第一部第 2 章提出：凡人凭本性理性能够认识的道德律与事奉，并不以圣经为根基，圣经也不负责为之立基，从而以理性限制唯圣经的论证。,1449,1455,circa,,,,LL1088,strand-E2,
-ST00394,P_acarletti,P_luther,TP_penance,批判,direct,1520 年 12 月 10 日路德在维滕贝格埃尔斯特门外，把卡莱蒂的告解手册《安杰洛大全》与教会法典籍、绝罚诏书一同焚毁，公开否定这部宗教改革前最通行的良心案例与告解指南。,1520,1520,year,PO00142,PO00095,,LL1107,strand-E2,同人同主题，按年代自动匹配
-ST00395,P_tauler,P_bake,TP_contemplation,接受未明,direct,根特加利利修院的一部对开本抄本由“院长修女阿莱特”手抄，收陶勒讲道并夹有她自撰的讲章，说明巴克直接阅读并抄录陶勒。有研究主张陶勒讲道塑造了她的内在十字架灵修，但她具体接受了哪些主张，本轮未能确定。,,,unknown,PO00601,,,LL1116,strand-E2,同人同主题，按年代自动匹配
-ST00396,P_geiler,P_zollernF,TP_reform,继承,direct,措伦在弗赖堡与埃尔富特结识盖勒，书信显示他视盖勒为导师、深受其影响；1486 年任奥格斯堡主教后推动对在俗神职与修院的全面改革，研究认为这一改革意图主要受盖勒启发。,1486,1505,circa,,,,LL1117,strand-E2,
-ST00397,P_osma,P_carrillo,TP_penance,批判,direct,卡里略在阿尔卡拉召集神学家审议奥斯马《论告解》，谴责其命题：按种类告罪出于教会法规而非神法、死罪凭内心痛悔即可赦免、须先完成补赎才得赦罪等；同年教宗诏书《Licet ea》予以确认。,1479,1479,year,,,,LL1121,strand-E2,
-ST00398,P_osma,P_carrillo,TP_indulgence,批判,direct,同一次阿尔卡拉审议还谴责奥斯马“罗马教宗不能免除炼狱之罚”“不能豁免普世教会所定之事”的命题，即否认教宗以大赦免除死后罪罚的权力。,1479,1479,year,,,,LL1121,strand-E2,
-ST00399,P_mikulasP,P_chelcicky,TP_eucharist,批判,direct,赫尔契茨基与塔博尔派主教米库拉什当面讨论过圣餐，并读过米库拉什交给他的拉丁著作；约 1424 年他写《驳塔博尔主教米库拉什》，反驳塔博尔派的圣餐论，与塔博尔派决裂。,1424,,circa,PO00590,,,LL1131,strand-E2,同人同主题，按年代自动匹配
+﻿strand_id,source_person_id,target_person_id,topic_id,relation_type,transmission_type,description,date_start,date_end,date_precision,source_position_id,target_position_id,interpretation_tags,legacy_link_id,package,position_link_basis,evidence_strength,src_ref
+ST00001,P_origen,P_eusebiusC,TP_bibletext,继承,direct,优西比乌在潘菲鲁斯身边利用凯撒利亚所藏奥利金手抄本与六文本合参从事圣经校勘，并与潘菲鲁斯合写《为奥利金辩护》，延续奥利金的经文考据之学。,,,unknown,,,,LL0001,strand-A1,,文本依据,strand-A1:S1
+ST00003,P_origen,P_athanasius,TP_sonorigin,援引,direct,亚他那修在《论尼西亚决议》中引“勤勉的奥利金”的话证明圣言与父永远共存，同时说奥利金探讨性的文字不代表其定见，即只选取对尼西亚有利的部分作权威。,,,unknown,PO00020,PO00015,选择性接受,LL0003,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S3
+ST00004,P_origen,P_evagrius,TP_contemplation,发展,direct,埃瓦格里乌斯在《概要》（Kephalaia gnostica）等著作中把奥利金关于理性存在堕落与回归、默观上升的宇宙论，改造成修道者由修行到默观的灵修体系。,,,unknown,,PO00195,重新诠释,LL0004,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S4
+ST00005,P_origen,P_gregNy,TP_senses,继承,direct,格列高利在《雅歌讲道》序言中明言奥利金曾勤勉研究《雅歌》，并为属灵（寓意）解经辩护，自己的讲道沿用这一读法。,,,unknown,PO00021,,,LL0006,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S5
+ST00006,P_origen,P_gregNy,TP_apokatastasis,继承,inferred,格列高利在多部著作中设想万物最终复归于善，现代研究多把这一设想追溯到奥利金；格列高利本人未在相关处点名奥利金，传承路径属推断。,,,unknown,PO00023,PO00066,有争议的影响说,LL0006,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S6
+ST00007,P_origen,P_jerome,TP_senses,继承,direct,哲罗姆 383 年在罗马翻译奥利金《雅歌》讲道并作序盛赞，早期注释大量借用奥利金的寓意与经文考据。,383,383,year,PO00021,,,LL0007,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S7
+ST00008,P_origen,P_jerome,TP_apokatastasis,批判,direct,奥利金之争后，哲罗姆在致阿维图斯书中逐条摘引《论首要原理》中关于世界终结时灵魂获释、轮回等论述，斥为异端。,409,410,circa,PO00023,,,LL0007,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S8
+ST00009,P_origen,P_epiphanius,TP_soul,批判,direct,埃皮法尼乌斯在致耶路撒冷的约翰书中指责奥利金主张灵魂原是天上的天使、因罪被囚入身体。,,,unknown,PO00022,,,LL0008,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S9
+ST00010,P_origen,P_epiphanius,TP_resurrection,批判,direct,同一书信中，埃皮法尼乌斯指责奥利金在《诗篇》第一篇注等处否认此肉身的复活。,,,unknown,,,,LL0008,strand-A1,,文本依据,strand-A1:S10
+ST00011,P_origen,P_theophilus,TP_heresy,批判,direct,提阿非罗约 400 年起转而谴责奥利金派修士，并在节期书信中驳斥奥利金的学说。苏格拉底把这一转向写成利用修士冲突打击对手的权谋。,,,unknown,,,,LL0009,strand-A1,,文本依据,strand-A1:S11
+ST00012,P_arius,P_alexander,TP_sonorigin,批判,direct,亚历山大在致拜占庭的亚历山大书中驳斥阿里乌“子出于无”“有时没有子”之说，主张父永远是父，因为子永远与父同在。,,,unknown,PO00019,,,LL0012,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S12
+ST00013,P_alexander,P_arius,TP_sonorigin,批判,direct,阿里乌在致尼科米底亚的优西比乌书中转述亚历山大“神永远在，子永远在”“子与父同为非生”的教导并加以反对，自称因说子有开始而受迫害。,,,unknown,,PO00019,,LL0012,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S13
+ST00014,P_arius,P_athanasius,TP_sonorigin,批判,direct,亚他那修在《驳阿里乌派讲辞》第一篇摘引阿里乌《塔利亚》，逐句反驳子是受造、有开始之说，并以“同质”论证子永恒出于父。,,,unknown,PO00019,PO00015,,LL0014,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S14
+ST00015,P_marcellus,P_eusebiusC,TP_trinity,批判,direct,凯撒利亚的优西比乌在马塞卢斯被罢黜后写书驳斥其著作，指其把圣言视为父的一个能力、否认子的独立位格，近于撒伯里乌主义。,,,unknown,,,,LL0016,strand-A1,,文本依据,strand-A1:S15
+ST00016,P_marcellus,P_photinus,TP_trinity,发展,direct,福提努斯是马塞卢斯的门徒，采用老师否认子在道成肉身前有独立位格的主张，并推进为基督只是人的说法。,,,unknown,,,,LL0017,strand-A1,,文本依据,strand-A1:S16
+ST00017,P_aetius,P_eunomius,TP_sonorigin,继承,direct,欧诺米乌斯到亚历山大城从埃提乌斯受教，继承其以“非生”为神的本质、由此推出子与父本质不同的论证。,,,unknown,,PO00093,,LL0021,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S17
+ST00018,P_eunomius,P_basil,TP_divnames,批判,direct,巴西尔在《驳欧诺米乌斯》中反驳“非生即神的本质”之说，主张人对神的称呼出于概念（epinoia），并不等于认识神的本质。,,,unknown,PO00094,PO00013,,LL0022,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S18
+ST00019,P_basil,P_eunomius,TP_divnames,批判,direct,欧诺米乌斯写《为辩护的辩护》五卷答复巴西尔的《驳欧诺米乌斯》。,,,unknown,PO00013,PO00094,,LL0022,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S19
+ST00020,P_eunomius,P_gregNy,TP_divnames,批判,direct,尼撒的格列高利续写长篇《驳欧诺米乌斯》，以神的本性不可变、善无限为据，论证神的本质超出人的理解。,,,unknown,PO00094,,,LL0023,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S20
+ST00021,P_basil,P_gregNy,TP_creation,发展,direct,格列高利在《论人的造成》献辞中称巴西尔为共同的父亲与老师，说本书补完巴西尔《创世六日讲道》未及详论的人的创造。,,,unknown,,,,LL0024,strand-A1,,文本依据,strand-A1:S21
+ST00022,P_apollinaris,P_gregN,TP_christsoul,批判,direct,纳齐安的格列高利在致克雷多尼乌斯第一书中反驳“基督没有人的心智”之说，提出“凡未曾取的就未曾医治”。,382,382,circa,,PO00062,,LL0027,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S22
+ST00023,P_plotinus,P_porphyry,TP_platonism,继承,direct,波菲利师从普罗提诺，受老师生前委托整理编订其著作为《九章集》，并写《普罗提诺传》。,,,unknown,,,,LL0029,strand-A1,,文本依据,strand-A1:S23
+ST00025,P_plotinus,P_augustine,TP_contemplation,继承,indirect,386 年奥古斯丁读了经维克托里努斯译成拉丁文的柏拉图派之书，受其提醒“回到自己里面”，由内省向上观看不变之光。,386,386,circa,PO00185,,选择性接受,LL0033,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S25
+ST00026,P_plotinus,P_augustine,TP_platonism,修正,indirect,奥古斯丁说在柏拉图派之书中读到与“太初有道”同义的内容，学会寻求非物质的真理，但书中没有道成肉身与谦卑之道，他据此对柏拉图主义作基督教的取舍。,386,386,circa,,,选择性接受,LL0033,strand-A1,,文本依据,strand-A1:S26
+ST00027,P_porphyry,P_augustine,TP_magic,批判,direct,奥古斯丁在《上帝之城》第 10 卷批评波菲利为“通神术”留余地，认为借仪式与精灵洁净灵魂是魔术的另一名称。,415,417,circa,PO00048,,,LL0034,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S27
+ST00028,P_porphyry,P_augustine,TP_incarnmotive,批判,direct,同卷中奥古斯丁指责波菲利因藐视肉身而拒绝承认基督藉道成肉身洁净人，是骄傲。,415,417,circa,,,,LL0034,strand-A1,,文本依据,strand-A1:S28
+ST00029,P_porphyry,P_eusebiusC,TP_apologetics,批判,direct,优西比乌写《驳波菲利》二十五卷（已佚），回应波菲利《驳基督徒》对圣经与基督教的攻击。,,,unknown,PO00047,,,LL0035,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S29
+ST00030,P_julian,P_gregN,TP_classical,批判,direct,格列高利在《驳尤利安》第一篇中反驳尤利安禁止基督徒教授古典学问的法令，认为言辞学问不属于异教宗教。,,,unknown,PO00180,PO00063,,LL0036,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S30
+ST00031,P_julian,P_cyril,TP_apologetics,批判,direct,西里尔认为尤利安《驳加利利人》动摇了许多信徒，作长篇《驳尤利安》逐段引述并反驳，原书约一半存世，尤利安残篇主要靠这部书保存。,,,unknown,PO00179,,,LL0037,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S31
+ST00032,P_ambrose,P_augustine,TP_senses,继承,direct,奥古斯丁在米兰听安布罗斯讲道，安布罗斯以“字句叫人死，精意叫人活”为准则作属灵解经，解除了奥古斯丁对旧约的疑难。,384,386,circa,,,,LL0038,strand-A1,,文本依据,strand-A1:S32
+ST00033,P_symmachus,P_ambrose,TP_tolerance,批判,direct,384 年叙马库斯请求恢复元老院胜利女神祭坛，安布罗斯致信瓦伦提尼安二世并逐点驳斥其请愿，主张皇帝不得支持异教崇拜。,384,384,year,,PO00051,,LL0039,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S33
+ST00034,P_cyprian,P_donatus,TP_baptism,援引,direct,多纳图派援引西普里安“教会外无洗礼”的书信与《论大公教会合一》，主张为从公教会转来的人重洗。,,,unknown,,,选择性接受,LL0040,strand-A1,,文本依据,strand-A1:S34
+ST00035,P_cyprian,P_augustine,TP_sacvalidity,修正,direct,奥古斯丁在《论洗礼》中重读西普里安，不接受其“异端施洗无效”的结论，却保留他作为殉道者的权威，论证西普里安本人也未因此分裂教会。,400,401,circa,PO00056,PO00005,重新诠释,LL0041,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S35
+ST00036,P_cyprian,P_augustine,TP_schism,继承,direct,奥古斯丁接受并强调西普里安维护教会合一、不因分歧而离开共融的立场，用来反驳多纳图派分裂。,400,401,circa,PO00055,,选择性接受,LL0041,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S36
+ST00037,P_tertullian,P_cyprian,TP_virtue,继承,direct,西普里安每日读德尔图良，称他为“老师”；其《论忍耐之益》以德尔图良《论忍耐》为蓝本，但从不提德尔图良之名。,,,unknown,,,选择性接受,LL0042,strand-A1,,文本依据,strand-A1:S37
+ST00038,P_donatus,P_optatus,TP_sacvalidity,批判,indirect,奥普塔图斯在驳多纳图派（主要针对帕尔梅尼亚努斯）的著作中提出：施洗者只是工人，圣事因自身而圣，不因人而圣，反对以施行者的圣洁决定圣事效力。,,,unknown,,,,LL0043,strand-A1,,文本依据,strand-A1:S38
+ST00039,P_optatus,P_augustine,TP_sacvalidity,发展,direct,奥古斯丁熟知并称引奥普塔图斯，在反多纳图派著作中把“圣事不因施行者而失效”的论点发展成系统的圣事效力论。,,,unknown,,PO00005,,LL0044,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S39
+ST00040,P_tyconius,P_augustine,TP_rulesexeg,继承,direct,奥古斯丁在《论基督教教义》第 3 卷逐条介绍并评述提科尼乌斯的七条释经规则，推荐学者使用，同时指出其局限。,426,427,circa,PO00186,,,LL0045,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S40
+ST00041,P_tyconius,P_augustine,TP_churchdef,修正,direct,奥古斯丁接受提科尼乌斯“主的身体两分”这条规则的实质，但主张改称“真的与混杂的主身体”，因为伪善者不能算基督身体的一部分。,426,427,circa,PO00187,,,LL0045,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S41
+ST00042,P_donatus,P_tyconius,TP_churchdef,批判,indirect,提科尼乌斯身为多纳图派，却主张教会在世上是好坏混杂的身体，反对本派只有自己才是纯洁教会的立场，因而被本派绝罚。,,,unknown,,PO00187,,LL0046,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S42
+ST00043,P_donatus,P_augustine,TP_sacvalidity,批判,direct,奥古斯丁写过《驳多纳图书信》（已佚，《订正录》1.21 著录），并在《论洗礼》等书中反驳多纳图派以施行者圣洁定圣事效力、主张重洗的立场。,,,unknown,,PO00005,,LL0047,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S43
+ST00044,P_pelagius,P_augustine,TP_grace,批判,direct,415 年前后一部佩拉纠的书（《论本性》）到了奥古斯丁手中，奥古斯丁写《论本性与恩典》，反驳以人性能力对抗神恩之说。,415,415,circa,,PO00002,,LL0048,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S44
+ST00045,P_augustine,P_pelagius,TP_grace,批判,direct,佩拉纠在罗马听人引《忏悔录》“赐你所命，命你所愿”，不能接受，几乎与引者争吵（奥古斯丁晚年追述）。,,,unknown,PO00002,,,LL0048,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S45
+ST00046,P_pelagius,P_augustine,TP_originalsin,批判,direct,奥古斯丁在《论基督的恩典与原罪》第 2 卷中论证佩拉纠与科勒斯提乌斯一样否认婴儿承受原罪，并加以驳斥。,418,418,circa,PO00091,PO00003,,LL0048,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S46
+ST00047,P_pelagius,P_caelestius,TP_originalsin,继承,direct,据奥古斯丁，科勒斯提乌斯是佩拉纠的门徒，比老师说得更直白：否认婴儿承受原罪、说亚当之罪只害了自己，411 年在迦太基受审时拒绝收回。,,,unknown,PO00091,,,LL0049,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S47
+ST00048,P_julianE,P_augustine,TP_originalsin,批判,direct,奥古斯丁读到尤利安四卷书的摘录后写《论婚姻与情欲》第 2 卷，此后又写《驳尤利安》与未完成之作，坚持原罪经由生育中的情欲传递。,420,421,circa,,PO00003,,LL0050,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S48
+ST00049,P_augustine,P_julianE,TP_sexuality,批判,direct,尤利安写四卷书答复奥古斯丁《论婚姻与情欲》第 1 卷，为婚姻与性欲本身之善辩护，反对把情欲视为原罪的传递途径。,419,421,circa,,,,LL0050,strand-A1,,文本依据,strand-A1:S49
+ST00050,P_pelagius,P_jerome,TP_freewill,批判,direct,哲罗姆在致克特西丰书中驳斥佩拉纠所谓人凭意志可以无罪的主张，并指其来自哲学家与异端；随后写《驳佩拉纠派对话》。,414,415,circa,PO00090,,,LL0051,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S50
+ST00051,P_rufinus,P_jerome,TP_heresy,批判,direct,402 年哲罗姆写《驳鲁菲努斯辩护书》，针对鲁菲努斯所译《论首要原理》的译序与为奥利金辩护的文字，指其借翻译掩护奥利金异端，并自辩清白。,402,402,year,,,,LL0052,strand-A1,,文本依据,strand-A1:S51
+ST00052,P_jerome,P_rufinus,TP_heresy,批判,direct,鲁菲努斯写《驳哲罗姆辩护书》，指哲罗姆早年同样翻译、推崇奥利金，前后矛盾。,,,unknown,,,,LL0052,strand-A1,,文本依据,strand-A1:S52
+ST00053,P_jerome,P_augustine,TP_bibletext,批判,direct,奥古斯丁致信哲罗姆，质疑抛开七十士本、据希伯来文重译旧约的做法，担心造成东西方教会经文不一。,403,403,circa,PO00027,,,LL0053,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S53
+ST00054,P_jerome,P_augustine,TP_lying,批判,direct,奥古斯丁读到哲罗姆《加拉太书注》把保罗当面责备彼得解释为二人预先商定的“作假”，认为这等于承认圣经中有善意的谎言，致信反对。,394,397,circa,,PO00010,,LL0053,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S54
+ST00055,P_augustine,P_jerome,TP_lying,批判,direct,哲罗姆回信坚持自己对加拉太书 2 章的解释，并反驳奥古斯丁的质疑。,404,404,circa,PO00010,,,LL0053,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S55
+ST00056,P_ambrosiaster,P_augustine,TP_originalsin,援引,direct,奥古斯丁在《驳佩拉纠派二书》中引一部被他归于“圣希拉里”的罗马书注释（今认为是安布罗斯托名者所作），以“众人在亚当里犯了罪，如在一团之中”支持原罪论。,420,421,circa,,PO00003,,LL0055,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S56
+ST00057,P_augustine,P_orosius,TP_history,发展,direct,奥罗修斯奉奥古斯丁之命写《反异教史七卷》，用历代灾祸史料补充《上帝之城》驳“灾祸因弃神而来”的论证。,417,418,circa,PO00008,,,LL0056,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S57
+ST00058,P_augustine,P_prosper,TP_grace,继承,direct,普罗斯珀从高卢致信奥古斯丁，报告马赛等地修士反对其恩典与预定论，奥古斯丁写《论圣徒的预定》《论坚忍的恩赐》答复；普罗斯珀此后在高卢为奥古斯丁恩典论辩护。,428,429,circa,PO00002,,,LL0057,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S58
+ST00059,P_augustine,P_cassian,TP_grace,批判,inferred,卡西安《会谈录》第 13 篇主张善意的起初有时出于人的本性，再由神的恩典引导完成。全篇未点奥古斯丁之名，是否针对奥古斯丁，学界多数认为是，但有争议；普罗斯珀当时即把它读作反奥古斯丁之作。,,,unknown,PO00002,,有争议的影响说,LL0058,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S59
+ST00060,P_cassian,P_prosper,TP_grace,批判,direct,普罗斯珀写《驳会谈者》，逐条摘引卡西安《会谈录》第 13 篇的命题并加以驳斥。,,,unknown,,,,LL0059,strand-A1,,文本依据,strand-A1:S60
+ST00062,P_augustine,P_caesarius,TP_semipel,继承,direct,凯撒里乌斯主持 529 年奥朗日会议，会议条文多取自奥古斯丁（经普罗斯珀摘编），确认恩典先于人的向善意志。,529,529,year,,PO00069,,LL0061,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S62
+ST00063,P_augustine,P_caesarius,TP_pastoral,援引,direct,凯撒里乌斯大量改写、删节奥古斯丁讲道词，供高卢乡村神父宣讲。,,,unknown,,,,LL0061,strand-A1,,研究支持,strand-A1:S63
+ST00064,P_evagrius,P_cassian,TP_virtue,继承,inferred,卡西安《会规》第 5–12 卷讨论八种主要恶习，与埃瓦格里乌斯的八种恶念体系相合，但从不提其名；一般认为经埃及修道圈传入。,,,unknown,PO00194,PO00036,选择性接受,LL0062,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S64
+ST00065,P_cassian,P_benedict,TP_monasticrule,继承,direct,《本笃会规》规定晚饭后读《会谈录》，末章把卡西安的《会谈录》《会规》列为修士德行的工具。,,,unknown,PO00033,PO00076,,LL0063,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S65
+ST00066,P_basil,P_benedict,TP_monasticrule,援引,indirect,《本笃会规》末章称“我们的圣父巴西尔的会规”为修士德行的工具；本笃所读应是鲁菲努斯的拉丁译本。,,,unknown,,PO00076,,LL0064,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S66
+ST00067,P_diodore,P_theodoreM,TP_alexantioch,继承,direct,狄奥多尔在安提阿随狄奥多罗过修道生活并受教；狄奥多罗的解经只讲字面与历史意义，狄奥多尔继承并发展了这一方法。,,,unknown,,,,LL0070,strand-A1,,文本依据,strand-A1:S67
+ST00068,P_diodore,P_theodoreM,TP_christnatures,继承,direct,狄奥多尔继承狄奥多罗严格区分基督神人二性的基督论；二人后来一同被西里尔等人攻击。,,,unknown,,PO00088,,LL0070,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S68
+ST00069,P_theodoreM,P_nestorius,TP_christnatures,继承,inferred,聂斯托利区分基督二性的基督论常被视为出自狄奥多尔。6 世纪的埃瓦格里乌斯转述说，聂斯托利赴任途中在摩普绥提亚见狄奥多尔并受其教导；此说晚出且立场敌对，是否亲受其教不确定。,,,unknown,PO00088,PO00162,有争议的影响说,LL0072,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S69
+ST00071,P_apollinaris,P_cyril,TP_christnatures,援引,indirect,西里尔所用“圣言的一个本性成了肉身”的说法，出自阿波利纳里斯派伪托亚他那修的《致约维安书》；西里尔以为是亚他那修的话而引用。,,,unknown,,PO00024,重新诠释,LL0076,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S71
+ST00072,P_nestorius,P_cyril,TP_theotokos,批判,direct,西里尔在致聂斯托利第二、三封信中反驳其不愿称马利亚为“神之母”，主张教父放胆这样称呼，因为与圣言位格结合的身体由她而生。,430,430,year,PO00161,PO00025,,LL0077,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S72
+ST00073,P_cyril,P_nestorius,TP_theotokos,批判,direct,聂斯托利回复西里尔第二封信，坚持圣经讲出生与受苦指基督的人性，称童贞女为“基督之母”更准确。,430,430,year,PO00025,PO00161,,LL0077,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S73
+ST00074,P_cyril,P_eutyches,TP_christnatures,援引,direct,欧迪奇在 448 年受审时以西里尔和亚他那修为据，坚持基督在结合后只有一个本性；其文集收有西里尔所引的伪托亚他那修文本。是否歪曲了西里尔，后世与现代学界看法不一。,448,448,year,PO00024,,疑似误读|选择性接受,LL0078,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S74
+ST00075,P_eutyches,P_leo,TP_christnatures,批判,direct,449 年利奥致弗拉维安的《大卷》指欧迪奇因狂妄与无知陷入错误，阐明基督二性在一个位格中各保其特性。,449,449,year,,PO00053,,LL0079,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S75
+ST00076,P_cyril,P_theodoret,TP_christnatures,批判,direct,狄奥多勒代表东方派逐条反驳西里尔的十二绝罚，认为其混淆二性。,430,431,circa,PO00024,PO00163,,LL0080,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S76
+ST00077,P_theodoreM,P_theodoret,TP_christnatures,继承,direct,狄奥多勒推崇狄奥多尔为“全教会的博士”，其基督论与解经属安提阿传统，现代研究认为直接承袭狄奥多尔。,,,unknown,PO00088,PO00163,,LL0081,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S77
+ST00079,P_proclus,P_dionysius,TP_evil,继承,direct,托名狄奥尼修斯《论神名》4.18–35 论恶的部分大段依赖普罗克洛《论恶的存在》，1895 年 Koch 与 Stiglmayr 各自独立证明这一点。,,,unknown,,PO00082,,LL0084,strand-A1,同人同主题，按年代自动匹配,研究支持,strand-A1:S79
+ST00080,P_proclus,P_dionysius,TP_platonism,继承,direct,托名狄奥尼修斯的等级、流出与回归体系吸收普罗克洛的新柏拉图主义框架，并以基督教术语重述。,,,unknown,,,重新诠释,LL0084,strand-A1,,研究支持,strand-A1:S80
+ST00082,P_porphyry,P_boethius,TP_universals,发展,direct,波伊提乌两度注释波菲利《导论》，针对其中搁置的三个共相问题给出亚里士多德式回答，由此把共相问题带入拉丁中世纪。,,,unknown,PO00046,,,LL0086,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S82
+ST00083,P_augustine,P_boethius,TP_trinity,继承,direct,波伊提乌在《论三位一体》序中请读者检验“从圣奥古斯丁著作中落到我心里的论证种子”是否结出果子，自承承接奥古斯丁的三一论。,,,unknown,,PO00038,,LL0087,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S83
+ST00084,P_cassian,P_cassiodorus,TP_freewill,批判,direct,卡西奥多鲁斯在《教育要义》中推荐修士读卡西安，但提醒其论自由意志处曾受普罗斯珀批评，应谨慎阅读。,,,unknown,,,选择性接受,LL0089,strand-A1,,文本依据,strand-A1:S84
+ST00085,P_eusebiusC,P_jerome,TP_history,发展,direct,哲罗姆翻译优西比乌《编年史》，补入罗马史料，并自写从君士坦丁二十年到 378 年的续编，说自己“部分是译者、部分是作者”。,381,382,circa,PO00042,,,LL0091,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S85
+ST00086,P_eusebiusC,P_rufinus,TP_history,发展,direct,401 年鲁菲努斯受托翻译优西比乌《教会史》，并自写两卷，续到狄奥多西之死。,401,401,year,PO00042,,,LL0092,strand-A1,同人同主题，按年代自动匹配,文本依据,strand-A1:S86
+ST00087,P_ulfilas,P_auxentius,TP_sonorigin,继承,direct,奥克森提乌斯由乌尔菲拉抚养教育，在书信中记录乌尔菲拉临终信经，并自承其信仰。,,,unknown,,,,LL0094,strand-A1,,文本依据,strand-A1:S87
+ST00088,P_theodoreM,P_narsai,TP_alexantioch,继承,direct,纳尔塞在埃德萨与尼西比斯学校讲授狄奥多尔的解经，并作韵文讲道颂扬狄奥多罗、狄奥多尔、聂斯托利“三博士”。,,,unknown,,,,LL0100,strand-A1,,文本依据,strand-A1:S89
+ST00089,P_cyril,P_severus,TP_christnatures,继承,direct,塞维鲁以西里尔的“道成肉身的神言的一个本性”为判断基督论的标准，在主教任前致奥伊库梅尼乌斯伯爵的书信中逐段引用西里尔《致苏克森苏斯第二书》《致聂斯托利第二书》等，论证不可说“二性”各自行事。,508,512,circa,PO00024,PO00092,,LL0103,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S1
+ST00090,P_leo,P_severus,TP_christnatures,批判,direct,塞维鲁直接引用利奥《大卷》“二性各保其固有属性而无减损”一句，指其把唯一的基督分成两个本性，并以西里尔的话反驳；对《大卷》与卡尔西顿定义的攻击贯穿他的著作。,508,512,circa,PO00053,PO00092,,LL0104,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S2
+ST00091,P_dionysius,P_severus,TP_christnatures,援引,direct,塞维鲁在基督论书信中把“伟大的狄奥尼修斯”当作权威引用（尤其《书信》4 关于基督“新的神人活动”一语），用来支持一性论立场；他是现存最早引用该文集的作者之一。引用确凿，但他对文集整体思想接受到什么程度不易判断。,,,unknown,,PO00092,,LL0107,strand-A2,同人同主题，按年代自动匹配,研究支持,strand-A2:S3
+ST00092,P_macrina,P_basil,TP_asceticism,继承,direct,据尼撒的格列高利《玛克里娜传》，巴西尔从雅典学成返乡、以辞章自负，玛克里娜引导他转向“哲学”生活：放弃名声与财产，转入亲手劳作的苦修生活。巴西尔本人著作从未提及此事，故这一影响只有格列高利一方的叙述。,,,unknown,,,有争议的影响说,LL0109,strand-A2,,文本依据,strand-A2:S4
+ST00093,P_macrina,P_gregNy,TP_soul,继承,direct,格列高利在巴西尔死后作对话《论灵魂与复活》，以临终的姐姐玛克里娜为“老师”，由她论证灵魂在身体解体后仍存续、并给出灵魂的定义，格列高利自居受教者。这些观点是否真出自玛克里娜，还是格列高利借她之口立论，学界有分歧。,,,unknown,,PO00065,有争议的影响说,LL0110,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S5
+ST00094,P_macrina,P_gregNy,TP_resurrection,继承,direct,同一对话后半部分由“老师”玛克里娜为身体复活辩护：灵魂认得并守着原属身体的元素，复活即这些元素重新聚合成同一个人。格列高利表示接受并称之为对复活信仰的辩护。对话体的归属问题同上一条。,,,unknown,,,有争议的影响说,LL0110,strand-A2,,文本依据,strand-A2:S6
+ST00095,P_pelagius,P_palladius,TP_grace,批判,indirect,帕拉迪乌斯反对的是佩拉纠派教义在不列颠的传播：据普罗斯珀《编年史》，佩拉纠派主教之子阿格里科拉以其教义败坏不列颠教会，执事帕拉迪乌斯建议教宗切莱斯廷派热尔曼努斯前往。经由阿格里科拉一派间接接触佩拉纠思想；帕拉迪乌斯本人无著作，其恩典论细节不详。,429,,year,,,,LL0118,strand-A2,,文本依据,strand-A2:S7
+ST00096,P_pelagius,P_germanusAux,TP_grace,批判,indirect,热尔曼努斯受教宗委派于 429 年赴不列颠，驱逐佩拉纠派、使不列颠人回归公教信仰。他针对的是阿格里科拉等不列颠佩拉纠派，而非佩拉纠本人；热尔曼努斯无著作存世，对恩典问题的具体论证只能从后出的康斯坦提乌斯《热尔曼努斯传》得知。,429,,year,,,,LL0129,strand-A2,,文本依据,strand-A2:S8
+ST00097,P_priscillian,P_hydatius,TP_heresy,批判,indirect,许达提乌斯在《编年史》中把普里西利安定性为“堕入灵知派异端”，并记下 447 年教宗利奥经阿斯托加主教托里比乌斯的执事寄来反普里西利安派的书信，又抱怨部分加利西亚人阳奉阴违。他接触的是 5 世纪加利西亚仍存的普里西利安派，不是普里西利安本人。,,,unknown,,PO00200,,LL0139,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S9
+ST00098,P_jerome,P_hydatius,TP_history,继承,direct,许达提乌斯在《编年史》序言中说明自己沿用优西比乌—哲罗姆编年的体例与纪年，从哲罗姆止笔处续写；并自述幼年在圣地亲眼见过哲罗姆。这是对哲罗姆编年史学框架的直接继承，而非对其神学的接受。,,,unknown,,PO00201,,LL0140,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S10
+ST00099,P_hesychius,P_augustine,TP_eschatology,批判,direct,赫西基乌斯来信认为末日的日子与时辰虽不可求，却可从征兆判断主的再来是否临近。奥古斯丁在长信《论世界末日》（《书信》199）中逐条辨析他引用的经文，强调“这不是你们可以知道的”，连使徒也不知道时候，反对据征兆推算末日将近，主张只需时刻警醒。,419,420,circa,,,,LL0148,strand-A2,,文本依据,strand-A2:S11
+ST00100,P_origen,P_gregthaum,TP_classical,继承,direct,《致奥利金谢辞》第 13 章记奥利金要求学生通读一切哲学家与诗人的著作，只排除否认神与神意的无神论者，以此为认识万物之因作准备。作者对这一读书方法备加称颂，表明接受了奥利金对异教学问的利用方式。《谢辞》作者是否即行奇迹者格列高利，少数学者（Nautin）有异议。,,,unknown,,PO00158,,LL0152,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S12
+ST00101,P_gregthaum,P_basil,TP_trinity,援引,indirect,巴西尔说祖母玛克里娜把行奇迹者格列高利的话传给他，以此证明自己信仰正统（经家族口传间接接受）。面对新撒伯里乌派援引格列高利“父与子在思想上为二、在位格上为一”的说法，他辩称那是与异教徒埃利安论辩时的权宜措辞，并非教义表述，从而把格列高利重新解释为反撒伯里乌派的权威。,,,unknown,PO00160,PO00012,重新诠释,LL0154,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S13
+ST00102,P_eustathiusS,P_basil,TP_asceticism,继承,direct,巴西尔晚年追述：他在埃及、巴勒斯坦、叙利亚见过的苦修者令他仰慕，回到本乡看到一群人仿效那种生活，便以粗衣、腰带、生皮鞋为谦卑的标志，热心加入并为他们辩护，不理会有人指其教义有问题。这群人即以塞巴斯特的欧斯塔修斯为首的苦修者，巴西尔的苦修理想由此起步。,,,unknown,,,,LL0155,strand-A2,,文本依据,strand-A2:S14
+ST00103,P_eustathiusS,P_basil,TP_spirit,批判,direct,决裂后巴西尔把欧斯塔修斯称为“反圣灵派异端的首领”，指其签署与欧诺米乌斯同样亵渎圣灵的信式，前后信式反复无常，并请西方主教对他加以纠正。巴西尔在圣灵神性问题上明确反对欧斯塔修斯一派的立场。,,,unknown,,PO00011,,LL0156,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S15
+ST00104,P_cyril,P_dioscorus,TP_christnatures,继承,direct,迪奥斯科鲁斯曾在西里尔手下任执事长，继任后以西里尔的基督论（尤其“一个本性”的表述）为正统标准：449 年以弗所会议据此恢复欧迪奇、废黜弗拉维安；451 年卡尔西顿会议上他援引西里尔等教父，拒绝合一之后再说“二性”。,451,,year,PO00024,,,LL0179,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S16
+ST00105,P_augustine,P_fulgentius,TP_grace,继承,direct,富尔根提乌斯与流放撒丁岛的北非主教在联名答复中，就自由意志与神的恩典问题引教宗霍尔米斯达的话，指出罗马教会的立场“可在蒙福的奥古斯丁多部著作，尤其致普罗斯珀与希拉留的书中充分看到”，以奥古斯丁晚期恩典论为准绳，回应高卢浮士德一派。,,,unknown,PO00002,,,LL0191,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S17
+ST00106,P_augustine,P_fulgentius,TP_predest,继承,direct,富尔根提乌斯在《致莫尼穆斯》第一卷讨论义人与恶人的双重预定，主张神只预定施恩或审判，并不预定罪，称读者可从“圣奥古斯丁的书”与普罗斯珀的答辩中得到教导，并提到有高卢人曾指责奥古斯丁《论圣徒的预定》，由普罗斯珀为之辩护。,,,unknown,PO00004,PO00197,,LL0191,strand-A2,同人同主题，按年代自动匹配,文本依据,strand-A2:S18
+ST00107,P_augustine,P_gregory,TP_grace,修正,direct,格列高利推重奥古斯丁著作，曾劝非洲长官读奥古斯丁而不必求他自己的“糠秕”；他在恩典问题上以奥古斯丁为底，但更强调人在恩典中的合作、补赎与德行修炼，学界常称“温和的奥古斯丁主义”。,,,unknown,PO00002,,选择性接受,LL0201,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S1
+ST00108,P_cassian,P_gregory,TP_virtue,修正,inferred,格列高利在《约伯记道德论》XXXI.45 列出以骄傲为“众罪之后”和根源的七主罪，与卡西安八念表项目相合，但把骄傲移出列表置于根部、并入沮丧与怠惰、加入嫉妒。推断理由：两表结构对应，学界通说视为改造卡西安。,,,unknown,PO00036,,,LL0202,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S2
+ST00109,P_cassian,P_columbanus,TP_discernment,继承,direct,科伦巴努斯《修士会规》第 8 章“论分辨”沿用卡西安《会谈录》第 2 篇的分辨论：分辨是在过与不及之间取中道、辨别善恶的德性，缺了它苦修会走向过度。Walker 校勘本在此章逐处标出卡西安出处。,,,unknown,,,,LL0208,strand-B1,,文本依据,strand-B1:S3
+ST00110,P_isidore,P_bede,TP_natphil,援引,direct,比德《论万物本性》以伊西多尔的同名著作和《词源》为主要材料之一，同时大量取用老普林尼，对伊西多尔的说法有取舍。比德对伊西多尔总体态度本条未作判断，故记“援引”。,,,unknown,,,选择性接受,LL0213,strand-B1,,研究支持,strand-B1:S4
+ST00111,P_gregory,P_bede,TP_pastoral,继承,direct,比德 734 年致约克主教埃格伯特书中，要求主教首先研读保罗致提摩太、提多书和格列高利论“治理者生活与过失”的著作，即《牧职规章》与福音讲道集，把格列高利的牧职理想作为主教自我要求的范本。,734,734,year,PO00165,,,LL0214,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S5
+ST00112,P_augustine,P_bede,TP_history,继承,direct,比德在《论时间》与《论时间的计算》中以“世界六期”组织世界编年，沿用奥古斯丁把世界历史分为六个时代的框架，并在此框架内按希伯来本重算年代。,,,unknown,PO00008,PO00171,,LL0215,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S6
+ST00113,P_bede,P_boniface,TP_pastoral,接受未明,direct,卜尼法斯 746–751 年间三次写信回英格兰求抄比德著作，称比德为“教会之灯”，特别索要其全年福音讲道集，说是讲道时方便有用的手册，另求《箴言注》。可见他把比德著作用于传教讲道，但如何吸收其内容无记载。,746,751,circa,,,,LL0217,strand-B1,,文本依据,strand-B1:S7
+ST00114,P_dionysius,P_maximus,TP_christwill,修正,direct,狄奥尼修斯《书信》4 说基督有“一种新的神人能力”，一能论者据此立论。马克西姆《疑难·致托马斯》第 5 篇逐句注释这句话，把“神人能力”解释为神性与人性两种能力的结合，用以支持二能二志论。,,,unknown,,PO00214,重新诠释,LL0222,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S8
+ST00115,P_dionysius,P_maximus,TP_liturgy,发展,direct,马克西姆《教会秘义》序言称狄奥尼修斯已在《教会阶层论》中阐释礼仪象征，自己不重复其说，只补其未及之处；正文把教堂与礼仪各环节解作宇宙、人与灵魂上升的象征，在狄奥尼修斯框架上推进。,,,unknown,,,,LL0222,strand-B1,,文本依据,strand-B1:S9
+ST00116,P_sergius,P_maximus,TP_christwill,批判,direct,塞尔吉乌斯起草的《信仰宣示》（638）规定承认基督只有一个意志。马克西姆在 645 年与皮洛士的辩论及多篇神学短论中逐条驳斥一志说，主张意志属于本性，基督既有两性便有神、人两个意志。,,,unknown,PO00311,PO00214,,LL0224,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S10
+ST00117,P_honorius,P_sergius,TP_christwill,继承,direct,霍诺留在回信中认可“一个意志”的说法；塞尔吉乌斯随后起草、由皇帝颁布的《信仰宣示》按霍诺留的措辞，要求承认基督一个意志、禁谈一能或二能。霍诺留本意是否只是措辞问题，学界看法不一。,,,unknown,,PO00311,,LL0225,strand-B1,同人同主题，按年代自动匹配,研究线索,strand-B1:S11
+ST00118,P_maximus,P_martinI,TP_christwill,继承,direct,马丁一世主持的 649 年拉特兰会议谴责一志论与《模式》，确认基督有两个本性意志。会议文书据研究主要由马克西姆及其希腊修士圈子用希腊文起草，会议立场即马克西姆的二意志论。,649,649,year,PO00214,,,LL0226,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S12
+ST00119,P_maximus,P_johnD,TP_christnatures,继承,direct,大马士革的约翰在《正统信仰阐述》中论基督位格、二性结合与属性相通时大量采录马克西姆的表述与概念，把马克西姆的卡尔西顿派基督论整理为系统教本。,,,unknown,,,综合,LL0227,strand-B1,,研究支持,strand-B1:S13
+ST00120,P_maximus,P_johnD,TP_christwill,继承,direct,约翰在《正统信仰阐述》论基督的两个意志与两种能力的章节中沿用马克西姆的意志分析（如本性意志与意向意志之分），确认基督有神、人两个意志。,,,unknown,PO00214,PO00217,,LL0227,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S14
+ST00121,P_leoIII,P_johnD,TP_icons,批判,indirect,约翰在哈里发治下写三篇护像论，回应拜占庭帝国的禁像政策，论证圣像所受敬礼归于原型、道成肉身使描绘基督成为可能。他未点名皇帝，所知禁像措施应得自传闻与文书。,,,unknown,,PO00216,有争议的影响说,LL0228,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S15
+ST00122,P_leoIII,P_johnD,TP_twopowers,批判,indirect,约翰在护像论中否认君主有权为教会立法或改动教父传统：会议不属于君王，捆绑与释放之权给了使徒及其继承者；国家的治理属君王，教会的治理属牧者与教师。这是针对皇帝干预圣像问题而发。,,,unknown,,,有争议的影响说,LL0228,strand-B1,,文本依据,strand-B1:S16
+ST00123,P_tarasius,P_theodulf,TP_icons,批判,indirect,狄奥多尔夫为查理曼起草的《加洛林书》逐条驳斥 787 年会议（由塔拉修斯主持）的护像决议及与会者言论，既反对毁像也反对对圣像行崇敬礼。法兰克人所据的是会议文书拙劣的拉丁译本，译本把敬礼译作崇拜（adoratio）。,,,unknown,,PO00254,疑似误读,LL0232,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S17
+ST00124,P_felix,P_alcuin,TP_adoptionism,批判,direct,阿尔昆在《驳费利克斯七卷》中逐条驳斥费利克斯“基督按人性是神的义子”的说法，主张基督只有一个位格、按人性也是神的本子，并用费利克斯本人的回信作靶子。,,,unknown,,PO00174,,LL0233,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S18
+ST00125,P_elipandus,P_beatus,TP_adoptionism,批判,direct,贝亚图斯与奥斯马的埃特里乌斯在《驳埃利潘杜斯》两卷中回应埃利潘杜斯的嗣子论书信，坚持基督作为一个位格是神的本子，反对按人性称其为“义子”。,785,785,circa,,,,LL0234,strand-B1,,文本依据,strand-B1:S19
+ST00126,P_benedict,P_benedictA,TP_monasticrule,继承,direct,阿尼亚纳的本笃以努西亚的本笃会规为标准：在《会规协和》中把其他古代会规的相关段落逐章排列在本笃会规各章之下，并借 816–817 年亚琛改革推动其成为帝国修院通行的会规。,,,unknown,PO00076,PO00300,,LL0240,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S20
+ST00127,P_gottschalk,P_rabanus,TP_predest,批判,direct,拉巴努斯约 846–847 年致弗留利伯爵埃伯哈德书，批评戈特沙尔克宣讲“神的预定束缚每个人，未被预定得生者徒劳努力”，认为此说使人绝望，并引普罗斯佩尔等教父反驳，要求禁止其传道；848 年美因茨会议加以谴责。,846,848,circa,PO00243,PO00287,,LL0243,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S21
+ST00128,P_gottschalk,P_rabanus,TP_monasticrule,批判,direct,戈特沙尔克主张自己幼年被父母献入修院不能约束成年后的意愿，要求还俗；拉巴努斯写《论献童》反驳，认为父母献子入院与本人誓愿同样有效。,,,unknown,,,,LL0243,strand-B1,,文本依据,strand-B1:S22
+ST00129,P_augustine,P_gottschalk,TP_predest,发展,direct,戈特沙尔克在《长篇信仰告白》中大段引用奥古斯丁，主张神预知一切而只预定善，并以“双重预定”（选民得生、弃民受罚）概括奥古斯丁的预定论；“双重”一语他自称取自伊西多尔。同时代对手指其曲解奥古斯丁，现代学者多认为他较为忠实。,,,unknown,PO00004,PO00243,选择性接受,LL0244,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S23
+ST00130,P_gottschalk,P_hincmar,TP_predest,批判,direct,兴克马尔在《论预定·后篇》等著作中反驳戈特沙尔克的双重预定论，坚持神只预定得救者、对恶人只是预知并公义地惩罚，基督为所有人受死。,859,860,circa,PO00243,,,LL0245,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S24
+ST00131,P_gottschalk,P_hincmar,TP_trinity,批判,direct,戈特沙尔克为赞美诗中的“三重神性”（trina deitas）辩护；兴克马尔写《论一而非三重神性》加以驳斥，主张三位共有一个神性，不能称神性为三，并把戈特沙尔克与拉特兰努斯一并点名。,,,unknown,,PO00264,,LL0245,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S25
+ST00132,P_dionysius,P_eriugena,TP_divnames,继承,direct,爱留根纳在《自然区分论》卷一说神学分为肯定与否定两部分，“不是出于我们，而是依据圣狄奥尼修斯的权威”，并据此讨论“超本质”“超真理”等名称属哪一部分；他在狄奥尼修斯译本序中也概述了这一划分。,,,unknown,PO00080,PO00247,,LL0249,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S26
+ST00133,P_maximus,P_eriugena,TP_exitus,继承,direct,爱留根纳在《自然区分论》卷一引“可敬的马克西姆”《疑难》，论凡从无中获得存在者都在运动，神既是万物的原因也是万物的终点，以此支撑万物出于神、复归于神的总体框架。他本人翻译了马克西姆的《疑难》。,,,unknown,,,,LL0250,strand-B1,,文本依据,strand-B1:S27
+ST00134,P_augustine,P_paschasius,TP_eucharist,援引,direct,帕斯卡西乌斯《论主的体血》大量引用奥古斯丁论圣事的文字，但用以证明祝圣后的饼酒就是生于马利亚、受难的同一身体；奥古斯丁区分记号与实在的语言在他这里被纳入实在论解释。,,,unknown,,PO00238,重新诠释,LL0251,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S28
+ST00135,P_paschasius,P_ratramnus,TP_eucharist,批判,inferred,拉特兰努斯应秃头查理之问写《论主的体血》，认为圣餐中的身体是“在象征中”而非与历史身体同一，与帕斯卡西乌斯的同一论相反。推断理由：两人同院，帕斯卡西乌斯的书已呈献查理，但拉特兰努斯未点名回应。,,,unknown,PO00238,PO00240,,LL0252,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S29
+ST00136,P_ratramnus,P_berengar,TP_eucharist,继承,indirect,贝伦加尔在致兰弗朗克信中推崇“约翰·司各特”的圣餐论、指斥帕斯卡西乌斯；1050 年韦尔切利会议宣读并谴责的“约翰·司各特论圣餐书”多被认为即拉特兰努斯的著作。贝伦加尔经由这部误题作者的书接受了象征论。,1049,1050,circa,PO00240,PO00289,有争议的影响说,LL0253,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S30
+ST00137,P_berengar,P_lanfranc,TP_eucharist,批判,direct,兰弗朗克《论主的体血》逐段引出贝伦加尔的文字加以驳斥，主张饼酒在祝圣后转变为基督真实的肉与血，并以权威与论证两方面为“教会公信”辩护。,,,unknown,PO00289,PO00250,,LL0254,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S31
+ST00138,P_paschasius,P_lanfranc,TP_eucharist,继承,inferred,贝伦加尔把兰弗朗克与帕斯卡西乌斯同归“俗众之见”，兰弗朗克在《论主的体血》中不否认，宁愿与“俗众”同守公教信仰，即接受帕斯卡西乌斯所代表的实在论。推断理由即此同代人的归类；兰弗朗克是否直接读帕斯卡西乌斯未见证据。,,,unknown,PO00238,PO00250,,LL0255,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S32
+ST00139,P_cyrilS,P_methodius,TP_vernacular,发展,direct,据《美多德传》第 15 章，美多德先前与“哲学家”（西里尔）只译出诗篇、福音、使徒书信和部分礼仪书；晚年他带两名书手在半年内把除马加比书外的全部圣经译成斯拉夫语，又译法典与教父著作，扩展了兄弟俩的斯拉夫语译经事业。,,,unknown,,PO00275,,LL0259,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S33
+ST00140,P_gregory,P_alfred,TP_pastoral,继承,direct,阿尔弗雷德在古英语《牧职规章》序中说，鉴于拉丁学问衰落，他请普莱格蒙德、阿塞尔等人讲解后亲自把此书译成英语，给王国每个主教座送一部，并规定书不得离开教堂，以格列高利的牧职规范作为复兴主教学问与教导的基础。,890,899,decade,PO00165,,,LL0261,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S34
+ST00141,P_regino,P_burchard,TP_canonlaw,继承,direct,布尔夏德编《教令集》时把雷吉诺《教会会议审案二书》作为主要底本之一，大量采录其条文并重新分卷编排，部分条文改换出处标注。,,,unknown,PO00233,,选择性接受,LL0263,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S35
+ST00142,P_romuald,P_damian,TP_eremitic,继承,indirect,达米安在罗穆亚尔德系的丰特阿韦拉纳隐修院出家，并写《罗穆亚尔德传》把罗穆亚尔德树为隐修典范；传中第 16–27 章阐述的独修理论成为达米安本人提倡的隐修生活的蓝本。,,,unknown,,,,LL0272,strand-B1,,研究支持,strand-B1:S36
+ST00143,P_mohammed,P_johnD,TP_islam,批判,indirect,约翰《论异端》第 100 章把“以实玛利人的宗教”列为异端，说穆罕默德受一名阿里乌派修士影响而自造经典，并点名“妇女”“筵席”“黄牛”“神的母驼”等章加以驳斥。他对古兰经的了解来自生活在哈里发治下的见闻与部分文本。,,,unknown,,PO00218,,LL0278,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S37
+ST00144,P_isidore,P_rabanus,TP_senses,修正,direct,拉巴努斯《论万物》以伊西多尔《词源》为骨架，按自己的次序重排词条，并在字面释义之后给许多事物加上神秘或道德意义，把一部世俗百科改成服务于释经的工具书。,,,unknown,,,重新诠释,LL0280,strand-B1,,文本依据,strand-B1:S38
+ST00145,P_augustine,P_eriugena,TP_predest,修正,direct,爱留根纳奉命写《论预定》驳戈特沙尔克，以奥古斯丁为主要权威，却用辩证法论证神是单纯的，只能有一个预定，恶与惩罚不是神所预定，从而既否定“双重预定”，也改动了奥古斯丁的预定框架。,,,unknown,PO00004,PO00244,重新诠释,LL0282,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S39
+ST00146,P_boethius,P_gerbert,TP_logic,继承,direct,据里歇尔，热尔贝尔在兰斯讲辩证法时依次讲解维克托里努斯与波伊提乌所译波菲利《导论》、亚里士多德《范畴篇》《解释篇》、西塞罗《论题》及波伊提乌六卷注，再讲波伊提乌的论题、直言与假言三段论、定义、划分诸书。,,,unknown,,PO00315,,LL0285,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S40
+ST00147,P_theodoreT,P_burchard,TP_penance,援引,indirect,布尔夏德《教令集》补赎卷收录标作“出自西奥多补赎书”的条文，作为补赎量刑的权威之一。这些条文来自西奥多门人编集的裁决，经中间汇编传到布尔夏德，他对西奥多本人的态度无从判断。,,,unknown,,PO00235,,LL0287,strand-B1,同人同主题，按年代自动匹配,研究支持,strand-B1:S41
+ST00148,P_mohammed,P_timothyI,TP_islam,修正,direct,提摩太一世在哈里发马赫迪面前答问时说，穆罕默德教人信独一神、远离偶像与恶行，所以“走在先知的道上”；但在同一场对话里他不承认穆罕默德是圣经所预言的先知，也不接受其否认三一与道成肉身。,781,782,circa,,PO00231,选择性接受,LL0289,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S42
+ST00149,P_gildas,P_columbanus,TP_monasticrule,援引,indirect,科伦巴努斯致格列高利一世书第三问，问修士为求更完善的生活而违背初誓、不经院长同意离院者如何处置，并举芬尼安曾就此请教吉尔达斯、吉尔达斯答复“极为精当”为先例。他只间接知道这个答复。,,,unknown,,PO00219,,LL0298,strand-B1,同人同主题，按年代自动匹配,文本依据,strand-B1:S43
+ST00150,P_gildas,P_columbanus,TP_ordination,援引,direct,科伦巴努斯在同一封信中问能否与违反教规、以钱买得圣秩的主教共融，并援引吉尔达斯称这类买卖圣职者为“瘟疫”（《不列颠的毁灭》67）作为权威。,,,unknown,,,,LL0298,strand-B1,,文本依据,strand-B1:S44
+ST00151,P_adomnan,P_bede,TP_holyland,继承,direct,比德在《英吉利教会史》V.15–17 摘录阿多姆南据阿尔库尔夫口述写成的《论圣地》，介绍伯利恒、耶路撒冷等地，并说另有一部自己早先从该书节录的“简编”（即比德的《论圣地》）。比德接受该书的地志内容，作删节编排，未见异议。,702,731,circa,,,选择性接受,LL0320,strand-B2,,文本依据,strand-B2:S1
+ST00152,P_bede,P_egbertY,TP_episcopate,接受未明,direct,比德在致埃格伯特书中援引格列高利一世为英格兰设两个都主教区、各辖十二主教的计划，劝埃格伯特在国王支持下增设主教座，使约克依教廷法令获得都主教地位。次年埃格伯特从教廷领受披肩，成为保利努斯之后约克首位大主教；是否因比德之议，史料没有说明。,734,735,year,PO00173,,,LL0321,strand-B2,同人同主题，按年代自动匹配,文本依据,strand-B2:S2
+ST00153,P_aethelwold,P_aelfric,TP_monasticrule,继承,direct,埃尔弗里克任恩舍姆院长后，为本院修士节录其师埃塞尔沃尔德主持编订的《修道规约》（Regularis Concordia），写成《致恩舍姆修士书》，按本院情况删简修道院日常规程。,1005,,circa,,,选择性接受,LL0324,strand-B2,,研究支持,strand-B2:S3
+ST00154,P_bede,P_aelfric,TP_pastoral,继承,direct,埃尔弗里克在《天主教讲道集》第一辑拉丁序中列出他解经讲道所依从的作者：奥古斯丁、哲罗姆、比德、格列高利、斯马拉格都斯，偶尔用海莫。他把比德的福音讲道与解经材料改写成古英语讲道，供平信徒听讲；部分比德材料可能经保罗执事的讲道集转手。,990,,decade,,,选择性接受,LL0325,strand-B2,,文本依据,strand-B2:S4
+ST00155,P_columbanus,P_eligius,TP_monasticrule,继承,indirect,埃利吉乌斯为索利尼亚克修院所立特许状规定，修士须遵行“至福教父本笃与科伦巴努斯的会规”，首任院长雷马克卢斯及首批修士来自科伦巴努斯所建的吕克瑟伊。埃利吉乌斯经吕克瑟伊传统接受科伦巴努斯会规，并与本笃会规并行。,632,,circa,PO00219,,综合,LL0330,strand-B2,同人同主题，按年代自动匹配,文本依据,strand-B2:S5
+ST00156,P_columbanus,P_bathild,TP_monasticrule,接受未明,indirect,巴尔蒂尔德与其子克洛泰尔三世创建科尔比修院，首任院长特奥德弗里德及首批修士来自科伦巴努斯所建的吕克瑟伊，院规以本笃会规结合科伦巴努斯传统。她经吕克瑟伊接受这一修道模式，但对科伦巴努斯本人主张的态度无从判断。,657,661,circa,PO00219,,,LL0331,strand-B2,同人同主题，按年代自动匹配,研究线索,strand-B2:S6
+ST00157,P_romuald,P_brunoQ,TP_eremitic,继承,direct,布鲁诺 1001 年在佩雷乌姆随罗穆亚尔德过隐修生活，后在《五兄弟传》中记述罗穆亚尔德门下本笃与约翰等隐修士的生活与殉道，把这种结合隐修与传教的理想当作典范，自己也走上隐修后传教的道路。,1001,1008,circa,,,,LL0362,strand-B2,,文本依据,strand-B2:S7
+ST00158,P_methodius,P_procopius,TP_liturgy,继承,indirect,普罗科普约 1032 年创建的萨扎瓦修院以斯拉夫语举行礼仪，直到 1096 年修士被逐。这一礼仪最终出自西里尔与美多德在摩拉维亚开创的传统，但它是在波希米亚持续传下来的，还是经克罗地亚或保加利亚重新传入，学界有争议。,1032,1096,circa,,,有争议的影响说,LL0367,strand-B2,,研究支持,strand-B2:S8
+ST00159,P_cyrilS,P_clementO,TP_liturgy,继承,direct,克利门特在摩拉维亚随西里尔学习斯拉夫文字与斯拉夫语礼仪经文，886 年后在保加利亚库特米切维察以斯拉夫语教授门徒、讲道和举行礼仪，延续西里尔开创的斯拉夫语礼仪与书面语传统。,886,916,circa,,,,LL0369,strand-B2,,研究支持,strand-B2:S9
+ST00160,P_methodius,P_clementO,TP_liturgy,继承,direct,美多德 885 年去世、其门徒被逐出摩拉维亚后，克利门特把美多德主持的斯拉夫语礼仪与译经传统带到保加利亚，在鲍里斯一世支持下培养斯拉夫语神职。,886,916,circa,,,,LL0370,strand-B2,,研究支持,strand-B2:S10
+ST00161,P_basil,P_johnExarch,TP_creation,继承,direct,约翰·埃克萨赫的古斯拉夫语《六日》是汇编，主体取材于巴西尔《创世六日讲道》，兼采其他希腊作者，并加入作者自己关于保加利亚的段落。他借此把巴西尔对创世六日的解释引入斯拉夫语文献。,,,unknown,,,综合｜选择性接受,LL0377,strand-B2,,文本依据,strand-B2:S11
+ST00162,P_theodoreS,P_theodosiusP,TP_monasticrule,继承,indirect,据《往年纪事》，狄奥多西任洞窟修院院长后，向来自斯图迪奥修院的修士米哈伊尔求得该院规章，抄录后在本院施行，涵盖唱经、礼仪、餐食等，此后罗斯各修院相继采用。规章出自狄奥多尔所改革的斯图迪奥修院传统，但所传具体文本未必是狄奥多尔本人所写。,,,unknown,,PO00409,,LL0383,strand-B2,同人同主题，按年代自动匹配,文本依据,strand-B2:S12
+ST00163,P_abrahamK,P_babaiG,TP_monasticrule,继承,inferred,巴拜在亚伯拉罕创建的伊兹拉大修院修道，604 年任该院第三任院长，整顿纪律、驱逐违规修士，并为本院制定规章。推断理由：亚伯拉罕的规章（571 年）与其继任者达迪绍及巴拜的规章作为同一修院的立法一起流传；巴拜规章本身仅存阿拉伯文译本，与亚伯拉罕规章的文本关系本轮未核。,,,unknown,,,,LL0389,strand-B2,,研究支持,strand-B2:S13
+ST00164,P_theodulf,P_radulfB,TP_pastoral,继承,direct,布尔日的拉乌尔为本教区神父所颁的主教法令，大量采用奥尔良的狄奥多尔夫的第一部主教法令，内容涉及神父的学习、祈祷、讲道与对平信徒的教导。拉乌尔在序言中说要以正统著作取代混乱的补赎书。,,,unknown,PO00256,,,LL0397,strand-B2,同人同主题，按年代自动匹配,文本依据,strand-B2:S14
+ST00165,P_theodulf,P_attoV,TP_pastoral,继承,direct,韦尔切利的阿托所编约百条的《法令集》专论神职纪律，来源除教会会议法规与教宗教令（含伪作）外，还有奥尔良的狄奥多尔夫的第一部主教法令，阿托将其条文编入并用于本教区神职人员。,924,961,circa,PO00256,,,LL0400,strand-B2,同人同主题，按年代自动匹配,文本依据,strand-B2:S15
+ST00166,P_hildebrand,P_henryIV,TP_twopowers,批判,direct,亨利四世1076年致书“非教宗、乃伪修士”的伊尔德布兰多，否认教宗可废黜受膏君王，主张君王除背弃信仰外只受神审判，直接回应格列高利对王权的处置权主张。,1076,1076,year,,,,LL0404,strand-C1,,文本依据,strand-C1:S1
+ST00167,P_gregory,P_hildebrand,TP_pastoral,援引,direct,格列高利七世在致梅斯主教赫尔曼书中明引格列高利一世《牧职规章》“有德者受迫而就任，无德者虽受迫亦不可就任”，用来论证君王与神职者应以敬畏之心承担治理之职。,1081,1081,year,PO00165,,,LL0405,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S2
+ST00168,P_hildebrand,P_urbanII,TP_reform,继承,direct,乌尔班二世1088年即位通函要求各方像信任格列高利一样信任他，声明愿完全追随格列高利的足迹，“他所弃者我弃，他所定罪者我定罪”，公开承接格列高利改革路线。,1088,1088,year,,,,LL0406,strand-C1,,文本依据,strand-C1:S3
+ST00169,P_hildebrand,P_urbanII,TP_investiture,发展,direct,乌尔班二世在梅尔菲、克莱蒙等会议上重申格列高利七世的禁止平信徒叙任，并把禁令扩及神职者向平信徒行效忠礼。,1095,1095,year,PO00336,,,LL0406,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S4
+ST00170,P_burchard,P_ivo,TP_canonlaw,发展,direct,伊沃的《教令集》以布尔夏德《教令集》为主要底本之一，大量整段收入其条目，同时补入罗马法与格列高利改革时期的材料，扩展了布尔夏德的汇编。,,,unknown,,PO00419,,LL0407,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S5
+ST00171,P_ivo,P_gratian,TP_canonlaw,发展,direct,伊沃在其教令集序言中提出区分不变的规范与可因慈悲而豁免的规定，以调和相互冲突的法规；格拉提安在《教令集》中沿用并系统化了这种以区分调和矛盾法规的方法。,,,unknown,PO00419,PO00385,,LL0408,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S6
+ST00172,P_augustine,P_anselm,TP_trinity,继承,direct,安瑟伦在《独白》序言中说反复检查后找不到书中有不合教父、尤其是奥古斯丁著作之处，并请认为书中有新奇或错误之处的读者先细读奥古斯丁《论三位一体》。,1076,1076,circa,,,,LL0411,strand-C1,,文本依据,strand-C1:S7
+ST00173,P_roscelin,P_anselm,TP_trinity,批判,direct,安瑟伦听闻罗瑟林主张三位是彼此分离的“三物”、如三位天使，若习惯允许即可称“三神”，遂致书博韦主教并写《论圣言成肉身》加以驳斥。,1094,1094,circa,,,,LL0412,strand-C1,,文本依据,strand-C1:S8
+ST00174,P_roscelin,P_anselm,TP_universals,批判,direct,安瑟伦在驳罗瑟林的《论圣言成肉身》中斥责“本时代的辩证法异端”以普遍实体为“声音之气”，认为不明白多人在种上为一人的人，也无法理解三位为一神。,1094,1094,circa,,,,LL0412,strand-C1,,文本依据,strand-C1:S9
+ST00175,P_william,P_abelard,TP_universals,批判,direct,据阿伯拉尔《劫难史》，他在纪尧姆门下辩论时迫使老师放弃“同一事物在本质上整个存在于每个个体中”的共相说，改称“无差别地”存在。,,,unknown,,PO00346,,LL0414,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S10
+ST00176,P_abelard,P_bernard,TP_faithreason,批判,direct,贝尔纳第190封书信（致英诺森二世的论著）第4章驳斥阿伯拉尔《神学》把信仰界定为“估计”（aestimatio），认为这使信仰沦为可随意议论的意见。,1140,1140,circa,,,,LL0416,strand-C1,,文本依据,strand-C1:S11
+ST00177,P_abelard,P_bernard,TP_atonement,批判,direct,同一书信第5–9章反驳阿伯拉尔所谓基督道成肉身并非为把人从魔鬼权下解救出来之说，主张救赎同时彰显慈悲与公义，基督来世不只为教导也为解救。,1140,1140,circa,PO00347,,,LL0416,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S12
+ST00178,P_hughSV,P_richardSV,TP_contemplation,发展,direct,理查德在圣维克托修院承接于格的默观神学，在《小便雅悯》《大便雅悯》中把于格的默观思想发展为更系统的灵魂上升阶梯与默观分类。,,,unknown,,,,LL0419,strand-C1,,研究支持,strand-C1:S13
+ST00179,P_hughSV,P_lombard,TP_sacnumber,修正,direct,伦巴德《语录》第四卷大量取材于格《论圣事》，但在圣事定义上把重心由于格的“有形元素以相似表象恩典”转为“恩典的记号并且是其原因”，并据此划定七件圣事。,1157,1157,circa,PO00353,PO00352,选择性接受,LL0420,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S14
+ST00180,P_abelard,P_lombard,TP_tradition,修正,direct,伦巴德采用阿伯拉尔《是与否》并列冲突权威再加调和的做法来组织《语录》，但回避阿伯拉尔的争议结论，把方法用于整理而非质疑教父传统。,1157,1157,circa,PO00349,,选择性接受,LL0421,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S15
+ST00181,P_gilbert,P_bernard,TP_trinity,批判,direct,1148年兰斯会议上贝尔纳指控吉尔贝在注波伊提乌时区分“神”与“神性”等，使神的本质与位格分离；奥托《腓特烈行传》详记此事经过与双方论点。,1148,1148,year,PO00452,,,LL0423,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S16
+ST00182,P_bernard,P_peterV,TP_monreform,批判,direct,可敬者彼得第28封书信致贝尔纳，逐条回应熙笃会对克吕尼修道习惯（衣着、饮食、财产、劳动等）的指责，为克吕尼辩护，同时强调两种修道道路可同归一处。,,,unknown,,,,LL0424,strand-C1,,文本依据,strand-C1:S17
+ST00183,P_henryL,P_bernard,TP_baptism,批判,direct,贝尔纳第241封书信致图卢兹伯爵，列举洛桑的亨利一派造成“教堂无民、民无司铎”、圣事不被视为神圣，并特别指责其拒绝给基督徒婴儿施洗。,1145,1145,year,,,,LL0427,strand-C1,,文本依据,strand-C1:S18
+ST00184,P_peterB,P_peterV,TP_baptism,批判,indirect,可敬者彼得《驳布吕派》第一条反驳布吕的皮埃尔“未到理解年龄的婴儿不能借洗礼得救，他人的信仰无助于他们”之说。彼得据其追随者的传述与文字了解其主张。,,,unknown,,PO00383,,LL0428,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S19
+ST00185,P_peterB,P_peterV,TP_eucharist,批判,indirect,《驳布吕派》第四条反驳布吕派否认弥撒中基督身体与血的真实临在、并认为不应向神献祭的主张，彼得以经文与教父论证弥撒中基督身体与血的真实。,,,unknown,,,,LL0428,strand-C1,,文本依据,strand-C1:S20
+ST00186,P_peterB,P_peterV,TP_purgatory,批判,indirect,《驳布吕派》第五条反驳布吕派嘲笑为亡者所献的祭献、祈祷与施舍，认为这些对死者毫无帮助的主张，彼得为生者可以帮助亡者的教会惯例辩护。,,,unknown,,,,LL0428,strand-C1,,文本依据,strand-C1:S21
+ST00187,P_peterB,P_henryL,TP_baptism,修正,inferred,可敬者彼得称亨利为布吕的皮埃尔“邪恶的继承者”，说他对其学说“不是改正而是改变”，并提出更多条目；贝尔纳亦指亨利一派拒绝婴儿洗礼。二人是否构成同一传承，依据主要来自对手。,,,unknown,,,有争议的影响说,LL0429,strand-C1,,研究支持,strand-C1:S22
+ST00188,P_bernard,P_suger,TP_monreform,修正,direct,约1127年叙热整顿圣但尼的修院生活，贝尔纳致书称许；但叙热其后重建修院教堂时大举使用贵重装饰并著书说明其意义，被部分学者视为对熙笃式反装饰批评的回应。,1127,,circa,,,选择性接受｜有争议的影响说,LL0431,strand-C1,,文本依据,strand-C1:S23
+ST00189,P_augustine,P_ottoF,TP_history,继承,direct,奥托在《编年史》第一卷序言中说本书“主要追随奥古斯丁与奥罗修斯”，以奥古斯丁关于上帝之城兴起、发展与终局的论述为框架，叙述两城在世界历史中的消长。,1146,1146,circa,PO00008,PO00472,,LL0434,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S24
+ST00190,P_gratian,P_alexIII,TP_canonlaw,发展,direct,亚历山大三世在位期间发出大量教令答复各地诉讼，以格拉提安《教令集》为共同法律基础并补其不足，这些教令后来成为《五部古编》与《额外教令集》的重要来源。,1159,1181,year,PO00385,,,LL0440,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S25
+ST00191,P_valdes,P_alexIII,TP_lay,修正,direct,1179年第三次拉特兰会议期间，亚历山大三世接纳瓦勒度并批准其自愿贫穷之誓，但禁止他和同伴未经司铎邀请擅自讲道，即接受其贫穷生活而限制平信徒讲道。,1179,1179,year,PO00389,,选择性接受,LL0442,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S26
+ST00192,P_valdes,P_alanus,TP_lay,批判,indirect,里尔的阿兰《驳异端》第二卷专驳瓦勒度派，主张教会中位卑者若非由上级差派便不得讲道，讲道职分如同圣秩须经授予，擅自讲道即是篡夺。,,,unknown,PO00389,,,LL0443,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S27
+ST00193,P_lombard,P_joachim,TP_trinity,批判,direct,焦阿基诺著小书攻击伦巴德《语录》中“有一至高实在即父、子、圣灵”的说法，指其把共同本质当作第四者而成“四位一体”；1215年第四次拉特兰会议反而谴责焦阿基诺此书。,,,unknown,,PO00342,,LL0444,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S28
+ST00194,P_joachim,P_gerardB,TP_joachimism,修正,direct,杰拉尔多1254年在巴黎发表《永恒福音导论》，把焦阿基诺的主要著作当作圣灵时代的“永恒福音”，宣称将取代新约，超出焦阿基诺本人的论述，1255年阿纳尼委员会审查后被谴责。,1254,1255,year,PO00341,PO00427,重新诠释｜疑似误读,LL0445,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S29
+ST00195,P_joachim,P_olivi,TP_apocalypse,发展,direct,奥利维1297年的《启示录讲章》采用焦阿基诺把启示录读作教会历史分期的解经框架，并结合方济各会的处境推进其对当前末世危机的解释。,1297,1297,year,,,,LL0446,strand-C1,,研究支持,strand-C1:S30
+ST00196,P_joachim,P_olivi,TP_joachimism,修正,direct,奥利维在同书中接受焦阿基诺关于历史将进入第三时期的设想，但把它与方济各及其贫穷生活联系起来，同时避开“永恒福音”取代新约的说法。,1297,1297,year,PO00341,,选择性接受｜重新诠释,LL0446,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S31
+ST00197,P_joachim,P_bonaventure,TP_joachimism,修正,direct,波纳文图拉任总会长时压制会内焦阿基诺派，但在1273年《六日讲》中吸收焦阿基诺的历史对应与分期思路，把期待的新时期限定在教会与新约之内。,1273,1273,year,PO00341,,选择性接受,LL0447,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S32
+ST00198,P_lombard,P_innocentIII,TP_trinity,继承,direct,英诺森三世主持的第四次拉特兰会议第2条宣称“与彼得·伦巴德一同信并宣认”存在一至高实在即父、子、圣灵，神内只有三位一体而非四位，正式采纳伦巴德的表述。,1215,1215,year,,,,LL0448,strand-C1,,文本依据,strand-C1:S33
+ST00199,P_francis,P_clare,TP_poverty,继承,direct,克拉拉在会规第6章抄入方济各给她们的《生活方式》与临终“遗愿”，后者劝修女们永远持守基督与圣母的贫穷生活，克拉拉据此把严格贫穷写入自己的会规。,1253,1253,year,PO00338,PO00390,,LL0452,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S34
+ST00200,P_innocentIV,P_hostiensis,TP_property,批判,direct,英诺森四世在教令注释中承认异教徒依自然法可合法拥有统治权与财产；霍斯提恩西斯反驳此说，主张基督降临后异教徒的合法统治权已移归教会。,,,unknown,PO00404,PO00407,,LL0459,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S35
+ST00201,P_avicenna,P_averroes,TP_aristotle,批判,direct,伊本·路世德在亚里士多德注释中批评伊本·西那的哲学不够亚里士多德化，在逻辑、形而上学等问题上与其展开严厉争辩，力求恢复他所理解的亚里士多德原意。,,,unknown,,,,LL0460,strand-C1,,研究支持,strand-C1:S36
+ST00202,P_avicenna,P_averroes,TP_godexist,批判,direct,伊本·路世德拒绝伊本·西那先验的形而上学神存在论证，认为其既非证明也不足以说服，主张应由自然中的运动等经验特征出发推论第一推动者。,,,unknown,PO00374,,,LL0460,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S37
+ST00203,P_avicenna,P_albert,TP_natphil,援引,indirect,阿尔伯特注释亚里士多德自然哲学著作时，把伊本·西那归入广义的“逍遥学派”，常引其论述来解释、补充亚里士多德，并非全盘接受。经拉丁译本接触。,,,unknown,,,选择性接受,LL0461,strand-C1,,研究支持,strand-C1:S38
+ST00204,P_averroes,P_siger,TP_intellect,继承,indirect,西格尔在《论灵魂第三卷问题集》中依伊本·路世德的注释读亚里士多德，主张理智是与身体分离、为全人类所共有的单一实体。经拉丁译本《大注》接触。,,,unknown,PO00371,PO00444,,LL0462,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S39
+ST00205,P_averroes,P_aquinas,TP_intellect,批判,indirect,阿奎那在《论理智单一》开篇指出“源于阿威罗伊著作”的错误：可能理智是与身体分离、不作为其形式、且全人类唯一的实体，随后逐段解读亚里士多德以反驳之。,1270,1270,year,PO00371,PO00319,,LL0463,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S40
+ST00206,P_maimonides,P_aquinas,TP_divnames,批判,indirect,阿奎那在《神学大全》第一集第13题第2节记“拉比摩西”认为神名只表示排除（如说神是活的，只是说神不像无生物），随即举三条理由认为此说不能成立。经拉丁译本接触。,,,unknown,PO00377,,,LL0464,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S41
+ST00207,P_maimonides,P_aquinas,TP_creation,继承,indirect,阿奎那在《语录注》第二卷第1区分讨论世界永恒时援用拉比摩西的比喻（不能由成年人的状况推断胎儿的状况）及其“这类理由并非证明”的判断，赞同双方都不能被证明。,1252,1256,circa,PO00378,PO00318,选择性接受,LL0464,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S42
+ST00208,P_dionysius,P_aquinas,TP_divnames,发展,direct,阿奎那专门注释伪狄奥尼修斯《神名论》，并在全部著作中大量引用，把其肯定、否定与超越三重言说神的进路纳入自己以类比论神名的体系。,,,unknown,PO00080,,综合,LL0468,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S43
+ST00209,P_augustine,P_bonaventure,TP_illumination,发展,direct,波纳文图拉在《论基督的知识》辩论问题中发展奥古斯丁的光照论，认为确定的认识须有神作为心灵之光来保证，并尝试把它与亚里士多德式的抽象认识结合。,1254,1254,circa,,PO00329,综合,LL0469,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S44
+ST00210,P_williamSA,P_aquinas,TP_mendicant,批判,direct,阿奎那1256年作《驳攻击敬神者》，逐条反驳世俗教师一派关于修会士不得任教、讲道、听告解及不得靠乞讨为生的论点，也反驳把托钵修会与“永恒福音”和末世危机相联系的指控。,1256,1256,year,PO00455,,,LL0472,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S45
+ST00211,P_williamSA,P_bonaventure,TP_mendicant,批判,direct,波纳文图拉在巴黎以《论福音的完满》辩论问题回应世俗教师对托钵修会的攻击，论证自愿贫穷、乞讨与服从属于福音的完满。,1255,1256,circa,PO00455,,,LL0473,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S46
+ST00212,P_gerardB,P_williamSA,TP_joachimism,批判,direct,纪尧姆在《论末世的危险》中把杰拉尔多宣扬“永恒福音”视为末世危险已临的征兆，借此攻击托钵修会为假先知。,1256,1256,year,PO00427,,,LL0474,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S47
+ST00213,P_aquinas,P_siger,TP_intellect,批判,direct,西格尔在《论理智灵魂》中回应阿尔伯特与托马斯关于理智是身体形式的立场，指出其困难，但对自己原先的理智单一说也有所收敛。,,,unknown,PO00319,PO00444,选择性接受,LL0475,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S48
+ST00214,P_siger,P_tempier,TP_intellect,批判,inferred,唐皮耶1270年谴责的13条错误中，第1条即“所有人的理智在数目上是同一个”，学界一般认为针对以西格尔为代表的文学院教师；谴责令本身未点名。,1270,1270,year,PO00444,,,LL0476,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S49
+ST00215,P_siger,P_tempier,TP_faithreason,批判,inferred,1277年谴责令序言指责部分文学院教师称某些命题“依哲学为真而依公教信仰不为真”，仿佛有两种相反的真理。西格尔是否为主要目标，学界在 Hissette 研究后有所保留。,1277,1277,year,PO00443,,有争议的影响说,LL0476,strand-C1,同人同主题，按年代自动匹配,研究支持,strand-C1:S50
+ST00216,P_aquinas,P_tempier,TP_aristotle,批判,inferred,1277年219条中若干条被认为涉及阿奎那的学说（如个体化原则、独立实体与处所等）。Wippel 认为谴责确实指向阿奎那的部分立场，Hissette 则认为涉及有限。,1277,1277,year,,,有争议的影响说,LL0477,strand-C1,,研究支持,strand-C1:S51
+ST00217,P_grosseteste,P_bacon,TP_bibletext,继承,direct,培根在《第三著作》等书中称只有林肯主教罗伯特兼通学问以从事翻译，赞其延请通希腊文者、把狄奥尼修斯与大马士革的约翰译成拉丁文，据此主张拉丁学者必须学习原文语言。,1267,1272,circa,,,,LL0478,strand-C1,,文本依据,strand-C1:S52
+ST00218,P_albert,P_bacon,TP_education,批判,direct,培根在《哲学研究纲要》中点名阿尔伯特与托马斯，批评托钵修会青年未受充分的学艺训练便入会并成为权威；《小著作》中对一位“幼年入会”的在世名师的指责亦常被认为指阿尔伯特。,1272,1272,circa,,,,LL0480,strand-C1,,文本依据,strand-C1:S53
+ST00219,P_bonaventure,P_olivi,TP_apocalypse,继承,direct,奥利维在《启示录讲章》中沿用波纳文图拉把方济各视为启示录“第六印的天使”的解释，并在此基础上发展出与波纳文图拉有所不同的末世论推论。,1297,1297,year,,,选择性接受,LL0481,strand-C1,,研究支持,strand-C1:S54
+ST00220,P_francis,P_olivi,TP_poverty,发展,direct,奥利维在《会规注》等著作中以方济各会规所立的贫穷誓愿为依据，主张誓愿不仅放弃所有权，也要求实际使用上的“贫穷使用”，并对其约束方式作了“不确定地”包含的限定。,,,unknown,PO00338,PO00369,重新诠释,LL0482,strand-C1,同人同主题，按年代自动匹配,文本依据,strand-C1:S55
+ST00221,P_maimonides,P_nachmanides,TP_senses,批判,direct,纳赫曼尼德在《托拉注》创世记18:1处引迈蒙尼德《迷途指津》II.42 把三位访客一段读作先知异象的说法，逐层反驳，称“这些话与经文相抵触，听都不可听，何况相信”，坚持按经文叙事理解。,,,unknown,,,,LL0486,strand-C1,,文本依据,strand-C1:S56
+ST00222,P_robertM,P_stephenH,TP_monreform,继承,direct,斯蒂芬随罗贝尔离开莫莱姆，在新修院延续罗贝尔严格遵守本笃会规的改革计划；罗贝尔奉命返回莫莱姆后，斯蒂芬任院长时把这一计划制度化。,1098,,year,,,,LL0492,strand-C1,,文本依据,strand-C1:S57
+ST00223,P_celestine,P_bonifaceVIII,TP_papal,继承,direct,卜尼法斯八世在《第六书》1.7.1 中说切莱斯廷五世曾与枢机们商定颁令宣布罗马教宗可自由辞位，为免日久遗忘或再起争议，特将此令收入宪令集，确认其效力。,1298,1298,year,,,,LL0495,strand-C1,,文本依据,strand-C1:S58
+ST00224,P_anselm,P_aquinas,TP_godexist,批判,direct,阿奎那在《神学大全》I q.2 a.1 把“神是不能设想有比之更大者”的论证列为第二条反对意见，答复说即使理解了这个名称，也只能推出神存在于理智中，不能推出实存，因此“神存在”对我们并非自明。阿奎那没有点名安瑟伦，把此条认作针对《宣讲》是通行解读。,1266,1268,circa,PO00357,PO00316,,LL0500,strand-C2,同人同主题，按年代自动匹配,文本依据,strand-C2:S1
+ST00225,P_innocentIII,P_bonifaceVIII,TP_twopowers,继承,inferred,卜尼法斯八世 1303 年承认阿尔布雷希特为国王时称月亮的光全得自太阳，以此说明世俗权力来自教会权威。英诺森三世 1198 年信件已用“两大光体”比喻教宗权与王权。卜尼法斯未点名英诺森，推测理由：教廷文书传统中同一比喻的延续；具体传递途径未查明。,1303,1303,year,PO00324,PO00343,,LL0497,strand-C2,同人同主题，按年代自动匹配,研究支持,strand-C2:S2
+ST00226,P_photius,P_bekkos,TP_filioque,批判,direct,贝科斯转向支持合一后写《驳佛提乌论圣灵之书》，逐段摘录佛提乌反“和子”的论证（《圣灵奥秘论》）并逐条反驳。Pinakes 著录对该书所驳文本的归属有“托名佛提乌”的保留，归属问题待查。,,,unknown,PO00267,PO00504,,LL0514,strand-C2,同人同主题，按年代自动匹配,研究支持,strand-C2:S3
+ST00227,P_boethius,P_gilbert,TP_trinity,发展,direct,吉尔贝通过注释波伊提乌四篇《神学短论》，特别是《论三位一体》，阐发自己的三一论：三位彼此区分，又与刻画各位的关系属性相区分。这一解释在 1148 年兰斯审查中受到质疑，此后他为注释加写了表明正统的序言。,,1148,circa,PO00038,PO00452,重新诠释,LL0501,strand-C2,同人同主题，按年代自动匹配,文本依据,strand-C2:S4
+ST00228,P_boethius,P_gilbert,TP_simplicity,发展,direct,吉尔贝把源自波伊提乌《论七公理》的“所是者”（id quod est）与“所以是者”（id quo est）之分用到神身上，称神性是神之为神的“形式”。明谷的贝尔纳等对手认为这割裂了神与神性，主张神性就是神。据研究，吉尔贝本人无意破坏神的单纯。,,1148,circa,,,重新诠释,LL0501,strand-C2,,文本依据,strand-C2:S5
+ST00229,P_boethius,P_thierry,TP_trinity,发展,direct,蒂埃里留下三种波伊提乌《论三位一体》注释（Häring 辨认），内容部分重叠、部分各异；研究者认为他借注释阐发自己的见解，而不只是逐句解说。具体如何借数学讲三一，本轮未读到注释原文，description 不作展开。,,,unknown,PO00038,,,LL0519,strand-C2,同人同主题，按年代自动匹配,文本依据,strand-C2:S6
+ST00230,P_bernardS,P_alanus,TP_natphil,继承,direct,里尔的阿兰《自然的哀诉》以自然女神为主角。据《新天主教百科》，这一形象以波伊提乌的“哲学”和西尔维斯特里斯的贝尔纳《宇宙志》中的 Natura 为模型，把自然写成上帝在生成与延续之事上的代理者。,1160,1170,circa,,,重新诠释,LL0520,strand-C2,,研究线索,strand-C2:S7
+ST00231,P_hadewijch,P_ruusbroec,TP_mysticism,发展,direct,吕斯布鲁克读过并珍视哈德维希的抄本，晚年仍向同院修士推荐。早期作品《恋人之国》《精神的婚礼》采用她的宫廷之爱（Minne）语汇和“灵魂为自由的王子”等意象，《十二贝居安女》逐字引用她的诗。他把这些语汇放进三位一体的合一框架中加以发挥。,,,unknown,PO00408,PO00605,,LL0507,strand-C2,同人同主题，按年代自动匹配,研究支持,strand-C2:S8
+ST00232,P_clare,P_agnesP,TP_poverty,继承,direct,克拉拉在致阿妮日卡的四封信（1234、1235–1238、1238、1253）中称赞她舍弃王室婚姻、效法“至圣的贫穷”，支持她为布拉格修院争取不持产业的“贫穷特权”（1238 年格列高利九世颁授）。阿妮日卡接受并坚持这一贫穷理想。,1234,1253,year,PO00390,PO00466,,LL0555,strand-C2,同人同主题，按年代自动匹配,文本依据,strand-C2:S9
+ST00233,P_francis,P_angela,TP_poverty,继承,indirect,安杰拉在家人亡故后变卖产业、过补赎生活，约 1291 年加入方济第三会；据传她的皈依与一次见到方济各的神视有关。她对方济各清贫理想的接受是经由方济会团体与方济各崇拜，不是亲炙（方济各卒于 1226 年）。,1291,,circa,PO00338,PO00465,,LL0511,strand-C2,同人同主题，按年代自动匹配,研究线索,strand-C2:S10
+ST00234,P_euthymiusath,P_giorgiath,TP_bibletext,修正,direct,格奥尔吉在伊维龙修院继续尤西米乌斯的格鲁吉亚文译经事业，修订福音书译本，并更贴近希腊原文地重译诗篇。Metzger 称其工作是尤西米乌斯工作的延续，在一定程度上也是对它的校正。,,,unknown,,,,LL0563,strand-C2,,研究线索,strand-C2:S11
+ST00235,P_nersesshnorhali,P_nerseslambron,TP_schism,继承,direct,恩典者内尔谢斯任大公牧首期间与曼努埃尔一世皇帝通信，商谈亚美尼亚教会与希腊教会的合一。其侄兰布伦的内尔谢斯成为合一的热心倡导者，在 1178/1179 年由这次谈判引出的赫罗姆克拉会议上发表呼吁两教会和睦的著名演说。“延续叔父路线”属研究推断，所引材料未明说。,1179,1179,circa,,,,LL0565,strand-C2,,研究线索,strand-C2:S12
+ST00236,P_montecorvino,P_georgeOngut,TP_easternchurch,继承,direct,据孟高维诺 1305 年书信，原属东方教会（聂斯脱利派）的汪古部阔里吉思经他劝化归入罗马教会，受了小品，身着圣服辅祭他的弥撒，因此被其他聂斯脱利派信徒指为背教；阔里吉思死后，他带过来的部众又被其兄弟拉回原教会。,,1298,circa,,,,LL0573,strand-C2,,文本依据,strand-C2:S13
+ST00237,P_becket,P_foliot,TP_twopowers,批判,direct,1166 年 9 月福利奥写公开信 Multiplicem nobis 反驳贝克特。他主张教士与世俗两种权力各自独立而应互相配合，教会的使命依赖强有力的保护者国王；在他看来，贝克特新近坚持的教士优越会削弱国王的合法强制权，迫使国王与教会对立。,1166,1166,year,PO00502,,,LL0577,strand-C2,同人同主题，按年代自动匹配,研究支持,strand-C2:S14
+ST00238,P_aquinas,P_pecham,TP_soul,批判,direct,佩卡姆反对阿奎那“人身上只有一个实体形式”之说，认为由此推出圣徒遗体不再是同一身体；1285 年致枢机书承认这是“托马修士的意见”，并自称亲闻阿奎那在巴黎神学院师前将此类论点交付公断。任大主教后在牛津谴责托马斯派此说。,1270,1286,circa,,PO00368,,LL0591,strand-C3,同人同主题，按年代自动匹配,文本依据,strand-C3:S1
+ST00239,P_bonifaceVIII,P_winchelsey,TP_churchproperty,继承,direct,卜尼法斯八世 1296 年颁《教士与平信徒》，禁止世俗权力未经教宗许可向教士征税。坎特伯雷大主教温切尔西据此在 1297 年要求本省教士拒绝向爱德华一世纳税，把教宗诏书的原则用于英格兰的教士赋税之争。,1296,1297,year,PO00345,,,LL0594,strand-C3,同人同主题，按年代自动匹配,研究线索,strand-C3:S2
+ST00240,P_peterCh,P_jacquesV,TP_pastoral,援引,inferred,维特里在《西方史》第 8 章把勒尚特尔立为巴黎讲道改革的典范：称他“言行相符”，以德行为教导增重，并述讷伊的富尔克入其学堂记取道德训言、回乡讲道。维特里本人是否亲炙勒尚特尔不明。推断理由：维特里约 1190 年代在巴黎求学，所述圈子正是他自己所属的讲道改革群体。,1219,1225,circa,PO00394,,,LL0599,strand-C3,同人同主题，按年代自动匹配,研究支持,strand-C3:S3
+ST00241,P_valdes,P_stephenB,TP_lay,批判,indirect,艾蒂安记述瓦勒度请人把福音书与教父语录译成俗语，变卖家产后在街巷讲道并派男女平信徒四出讲道，斥为“僭取使徒职分”，并说其由擅自讲道而至不服从、被绝罚。消息得自见过早期领袖的人，以及为瓦勒度抄写译本的里昂司铎贝尔纳·伊德罗斯。,1250,1261,circa,PO00389,,,LL0603,strand-C3,同人同主题，按年代自动匹配,文本依据,strand-C3:S4
+ST00242,P_dominic,P_humbertR,TP_monasticrule,发展,indirect,安贝尔入会时多明我已去世。他任总会长（1254–1263）期间主持修会礼仪的统一，并整理新版章程；又注释修会采用的奥古斯丁会规，致力于发展多明我会草创时期确立的会规与章程体制。传播经由修会的会规与章程，不是本人交往。,1254,1263,year,,,,LL0605,strand-C3,,研究线索,strand-C3:S5
+ST00243,P_joachim,P_salimbene,TP_joachimism,继承,direct,萨林贝内 1240 年代受普罗万的杰拉尔迪诺等人劝说研读焦阿基诺著作（含今认为伪托的《耶利米书注》），1248 年在耶尔与迪涅的于格整日讨论其学说，信奉以 1260 年为界的时代预言，自认是“焦阿基诺派”。,1247,1260,circa,PO00341,PO00425,有争议的影响说,LL0621,strand-C3,同人同主题，按年代自动匹配,文本依据,strand-C3:S6
+ST00244,P_joachim,P_salimbene,TP_joachimism,修正,direct,腓特烈二世死后、1260 年平安过去，萨林贝内自称“完全放弃了这一学说，决意只信亲眼所见”。但他 1280 年代写《编年史》时仍援引焦阿基诺对经文的解释，把“两个修会”的预言用于方济会与多明我会。放弃的是按年代的预言，不是全部解经。,1260,1288,circa,PO00341,PO00425,选择性接受,LL0621,strand-C3,同人同主题，按年代自动匹配,文本依据,strand-C3:S7
+ST00245,P_hildebrand,P_bernold,TP_ordination,继承,direct,贝尔诺尔德在《辩护书》中为格列高利七世 1075 年致康斯坦茨主教奥托书中的法令辩护：法令反对买卖圣职者和不守独身的教士。他论证这些法令合乎教会法与圣经，与之相反的习惯应受谴责。,1076,,circa,PO00337,PO00512,,LL0626,strand-C3,同人同主题，按年代自动匹配,文本依据,strand-C3:S8
+ST00246,P_henryIV,P_bernold,TP_twopowers,批判,indirect,亨利一派指责拒绝向被废黜、被绝罚者（指亨利四世）守臣服誓的人为背誓者。贝尔诺尔德在《论解除誓约》中驳斥此说，为教宗解除臣民誓约的做法辩护。他针对的是亨利支持者的论点，没有直接回应亨利本人的文书。,,,unknown,,,,LL0627,strand-C3,,文本依据,strand-C3:S9
+ST00247,P_bernard,P_gerhoch,TP_sacvalidity,批判,direct,格尔霍赫主张分裂者与异端者所行的圣事无效。1135 年他在《论买卖圣职者》中针对贝尔纳的看法为自己的学说辩护，也就是反对承认分裂者所行圣事的效力。两人另有私交，此处只记这一议题上的分歧。,1135,,year,,,,LL0628,strand-C3,,研究支持,strand-C3:S10
+ST00248,P_abelard,P_gerhoch,TP_christnatures,批判,unknown,约 1141 年起，格尔霍赫攻击法国经院学者（阿伯拉尔、吉尔伯特等）论基督人性的学说，强调基督人性受荣耀，因此被指有一性论倾向。他接触的是阿伯拉尔本人著作还是其门人的说法，现有材料说不清，故传播方式记 unknown。,1141,,circa,,PO00515,,LL0629,strand-C3,同人同主题，按年代自动匹配,研究支持,strand-C3:S11
+ST00249,P_jacquesV,P_cantimpre,TP_lay,继承,direct,康坦普雷的托马续写维特里的《玛丽·德瓦尼传》，继承维特里为列日地区虔修女性（mulieres religiosae）作传、维护其宗教生活方式的做法，并自述少年时听过维特里讲道。,1230,,circa,,,,LL0637,strand-C3,,研究支持,strand-C3:S12
+ST00250,P_raymondP,P_albalatP,TP_heresy,继承,direct,塔拉戈纳大主教阿尔巴拉特继续巴塞罗那未竟的异端审查，向佩尼亚福特咨询。佩尼亚福特撰写指南，把涉案者分为嫌疑者、信从者、庇护者、窝藏者、辩护者与再犯者，并订定各类的判决与和解程式；阿尔巴拉特以此作为教省审查的依据。,1241,1242,year,,PO00471,,LL0643,strand-C3,同人同主题，按年代自动匹配,研究支持,strand-C3:S13
+ST00251,P_innocentIII,P_abbeville,TP_reform,继承,indirect,阿布维尔的约翰 1228 年作为第四次拉特兰会议后首位赴西班牙的教宗使节，以推行该会议的改革法令为任务，在莱里达等地召开使节会议。接受的是英诺森三世主持制定的会议法令，不是与其本人交往。,1228,1230,year,,,,LL0645,strand-C3,,研究支持,strand-C3:S14
+ST00252,P_abbeville,P_albalatP,TP_reform,继承,direct,阿尔巴拉特 1229 年作为莱里达圣器司铎结识阿布维尔的约翰，此后通信往来至约翰 1237 年去世；1238 年任塔拉戈纳大主教后延续这位使节的改革方向。Linehan 称他“在各方面都是约翰的精神继承人”。,1238,1251,circa,,,,LL0646,strand-C3,,研究支持,strand-C3:S15
+ST00253,P_jonRaude,P_arni,TP_canonlaw,继承,direct,阿德尼主教 1275 年在冰岛通过的基督教法主要依据尼达洛斯大主教约恩·勒伊迪的基督教法，另取古拉廷法与灰鹅法典的什一税条款，并采入《额外书》《教令集》的条文，用以取代灰鹅法典的教会法部分。,1275,,year,,,综合,LL0650,strand-C3,,研究支持,strand-C3:S16
+ST00254,P_nifont,P_kirik,TP_penance,继承,direct,基里克把向诺夫哥罗德主教尼丰特请教的牧灵问题连同主教的答复记成《问答》，涉及领圣体后呕吐的补赎日数、重罪者补赎期能否缩短、器皿洁净礼等，作为自己施行补赎与礼仪的依据。,1130,1156,circa,,,,LL0664,strand-C3,,文本依据,strand-C3:S17
+ST00255,P_johnP,P_giles,TP_twopowers,批判,inferred,按 Ubl 2004 的论证，埃吉迪奥约 1302 年的《论教会权力》是针对巴黎的让《论王权与教权》而写，系统主张世俗权力源于并从属于教会权力；传统看法则认为让在回应教宗派。方向本身有争议。,1302,1303,circa,,PO00564,有争议的影响说,LL0683,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S1
+ST00256,P_johnP,P_giles,TP_eucharist,批判,direct,约 1305–06 年，曾在腓力四世与卜尼法斯之争中与让对立的埃吉迪奥，参加审查巴黎的让的圣餐学说的委员会，该委员会谴责了让的说法。,1305,1306,circa,,,,LL0683,strand-D1,,研究支持,strand-D1:S2
+ST00258,P_dionysius,P_eckhart,TP_divnames,继承,direct,埃克哈特的思想是奥古斯丁与狄奥尼修斯式基督教新柏拉图主义与经院亚里士多德主义的综合；其讲道与拉丁著作中的灵修路径被视为典型的否定神学（尤其是狄奥尼修斯式）神秘主义。,,,unknown,PO00080,,综合,LL0692,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S4
+ST00259,P_aquinas,P_eckhart,TP_simplicity,修正,direct,埃克哈特在《三部集》序中似追随托马斯以“存在”为首，却把“神是存在本身”反转为“存在即神”；在《巴黎问题集》第一问中更主张神因理解而存在，理解先于存在。,,,unknown,,,重新诠释,LL0693,strand-D1,,研究支持,strand-D1:S5
+ST00260,P_eckhart,P_tauler,TP_contemplation,修正,direct,陶勒在科隆总学馆期间与埃克哈特相熟（在斯特拉斯堡听其讲道只是可能）。他沿用埃克哈特的“灵魂深处”等观念，但不如其思辨，更清楚、实用、面向平信徒。,,,unknown,PO00489,PO00601,选择性接受,LL0694,strand-D1,同人同主题，按年代自动匹配,研究线索,strand-D1:S6
+ST00261,P_eckhart,P_suso,TP_contemplation,继承,direct,苏索 1324–27 年在科隆从学于埃克哈特，写《真理小书》为其学说辩护，因此受到攻击；其后著作虽带埃克哈特影响，却避开受谴责的说法。《永恒智慧时辰书》称埃克哈特体现了“属灵哲学”。,,,unknown,PO00489,PO00587,选择性接受,LL0695,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S7
+ST00262,P_ruusbroec,P_groote,TP_contemplation,继承,direct,格罗特敬吕斯布鲁克如父如友，并经他把吕斯布鲁克的影响带入温德斯海姆一系；但他对吕斯布鲁克书中某些措辞感到不安，请求修改或缓和。,,,unknown,PO00604,,选择性接受,LL0697,strand-D1,同人同主题，按年代自动匹配,研究线索,strand-D1:S8
+ST00263,P_aquinas,P_scotus,TP_divnames,批判,direct,司各脱同意人对神的认识始于受造物，但主张某些谓词可以单义地同时用于神与受造物，反对托马斯只能类比述说的看法，并用托马斯“一切概念来自受造物”的前提反驳类比说（《牛津讲章》I d.3 p.1 q.1–2）。,,,unknown,,,,LL0699,strand-D1,,研究支持,strand-D1:S9
+ST00264,P_aquinas,P_scotus,TP_willintellect,批判,direct,司各脱有意把自己的意志自由学说作为托马斯学说的替代：托马斯以意志为理智欲求、自由源于理智，司各脱则另立意志的自由根据。,,,unknown,,,,LL0699,strand-D1,,研究支持,strand-D1:S10
+ST00265,P_scotus,P_ockham,TP_universals,批判,direct,奥卡姆否认存在共同本性与形式区分，只承认心中的普遍概念；他拒斥司各脱实在论所依赖的概念与实在同构的前提，认为当时的共相实在论自相矛盾。,,,unknown,PO00546,PO00480,,LL0700,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S11
+ST00266,P_ockham,P_buridan,TP_logic,修正,direct,布里丹接触过奥卡姆《逻辑大全》，其《辩证法概要》受奥卡姆唯名论“新路”启发，却从不提奥卡姆之名，并把教学内容放回西班牙的彼得《逻辑概要》的传统框架中。,,,unknown,,,选择性接受,LL0701,strand-D1,,研究支持,strand-D1:S12
+ST00267,P_ockham,P_buridan,TP_natphil,批判,direct,布里丹《物理学问题集》I q.8 明确反对奥卡姆派否认量的形式；SEP 提醒他同时针对的还有萨克森的阿尔伯特等同时代人，不只奥卡姆本人。,,,unknown,,,,LL0701,strand-D1,,研究支持,strand-D1:S13
+ST00268,P_ockham,P_nicholasA,TP_natphil,继承,direct,奥特雷库尔的尼古拉追随奥卡姆，否认运动是内在于运动物体的另一种实在之物，并借此为世界永恒的论题辩护。,,,unknown,,,,LL0702,strand-D1,,研究支持,strand-D1:S14
+ST00269,P_ockham,P_gregoryR,TP_predest,批判,direct,奥卡姆大体采纳奥里奥尔的“消极原因”预定说；格列高利在意大利接触到奥卡姆等牛津学者的著作，斥这类“消极原因”与“积极原因”说都是佩拉纠主义，回到无条件预定的传统立场。,,,unknown,,PO00629,,LL0703,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S15
+ST00270,P_ockham,P_bradwardine,TP_grace,批判,direct,布拉德沃丁《为神的理由，驳佩拉纠》视奥卡姆对自由意志的强调为当时最大的威胁，主张恩典先于意志。奥卡姆是否其主要或唯一目标，研究者看法不一。,,,unknown,,PO00606,,LL0704,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S16
+ST00271,P_augustine,P_bradwardine,TP_grace,继承,direct,布拉德沃丁以奥古斯丁的恩典论为本，在《为神的理由，驳佩拉纠》中反对当时的“新佩拉纠派”，被研究者（Oberman 1957）称为十四世纪的奥古斯丁派。,,,unknown,PO00002,PO00606,,LL0705,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S17
+ST00272,P_augustine,P_gregoryR,TP_predest,继承,direct,格列高利在预定问题上大量直接引用奥古斯丁原话（此处至少 43 次），并参与甄别奥古斯丁真伪著作；他据罗马书 9:13 主张无条件的拣选与弃绝。,,,unknown,PO00004,PO00629,,LL0706,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S18
+ST00273,P_olivi,P_ubertino,TP_poverty,继承,direct,乌贝蒂诺 1287 年在佛罗伦萨为奥利维的门徒，后成为托斯卡纳属灵派领袖，写过为奥利维辩护的《致使徒圣座》与论贫穷的著作；1325 年因为奥利维受谴责的观点辩护被控异端。,1287,1325,circa,PO00369,PO00624,,LL0707,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S19
+ST00274,P_olivi,P_angelo,TP_monasticrule,继承,direct,安杰洛《小兄弟会会规释义》使用了此前的会规注释，尤其是奥利维的《会规释义》；但两人在某些解读上有差别（Burr）。,,,unknown,,,选择性接受,LL0708,strand-D1,,研究支持,strand-D1:S20
+ST00275,P_johnXXII,P_michaelC,TP_christpoverty,批判,direct,约翰二十二世以一系列诏书否认基督与使徒一无所有、否认使用与所有之分；方济会总会长米迦勒 1328 年在阿维尼翁与教宗正面冲突，出逃后向公会议上诉，坚持方济会的贫穷学说。,1327,1328,year,PO00508,,,LL0710,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S21
+ST00276,P_johnXXII,P_ockham,TP_christpoverty,批判,direct,奥卡姆《九十日之作》逐句驳斥约翰二十二世诏书《因有罪之人》，坚持方济会对使用与所有的区分，并由此展开财产与权利的分析。,1332,1334,year,PO00508,PO00481,,LL0711,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S22
+ST00277,P_johnXXII,P_ockham,TP_papal,批判,direct,奥卡姆断定约翰二十二世在被指出错误后仍坚持，故不仅教导异端，本人即异端，已等于自行失去教宗之位；《致小兄弟会书》与《对话》进一步反对教宗“权力全能”。,1334,,circa,,,,LL0711,strand-D1,,研究支持,strand-D1:S23
+ST00279,P_ockham,P_marsilius,TP_conciliar,批判,inferred,Briguglia 2012 认为马西利奥晚年的《小保卫者》可能是在回应奥卡姆：奥卡姆否认公会议无误，马西利奥则坚持公会议无误，认为真理在同一信仰的信徒对话中显现。,,,unknown,,PO00537,有争议的影响说,LL0716,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S25
+ST00280,P_johnXXII,P_fournier,TP_beatific,批判,direct,约翰二十二世主张义人的灵魂到最后审判后才面见神；富尼耶即位为本笃十二世后听取各方意见、组织神学家考查教父文献，1336 年以《称颂神》定义无罪可补的义人灵魂死后即直观神。,1336,,year,PO00507,PO00547,,LL0718,strand-D1,同人同主题，按年代自动匹配,研究线索,strand-D1:S26
+ST00281,P_bonifaceVIII,P_dante,TP_reform,批判,direct,《地狱篇》第 19 歌买卖圣职者一层，尼古拉三世误把但丁当作提前到来的卜尼法斯，斥他以欺诈夺取“美丽的女士”（教会）而后糟践她，借此谴责卜尼法斯的买卖圣职与贪婪。但丁的流亡亦与卜尼法斯干预佛罗伦萨有关。,,,unknown,,,,LL0719,strand-D1,,文本依据,strand-D1:S27
+ST00282,P_aquinas,P_dante,TP_faithreason,继承,direct,《天堂篇》的但丁与托马斯一致，认为哲学的价值最终在于为信仰预备心智（Par. 4.118–32；29.13–45）；他对《伦理学》的熟悉大多来自托马斯注疏。但他也像大阿尔伯特那样看重自然理性，在胚胎与灵魂问题上与托马斯不同。,,,unknown,PO00317,,选择性接受,LL0721,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S28
+ST00283,P_bridget,P_gerson,TP_discernment,批判,direct,1415 年康斯坦茨会议重审比吉塔启示的权威，格尔森为此写《论辨别诸灵》，提出审查神视的六问。他承认批准或驳回都有困难，抱怨启示未正式提交会议审查，第十一条显然针对比吉塔，警告女性借频繁告解与告解神父长谈的危害。,1415,,year,,PO00498,,LL0730,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S29
+ST00284,P_augustine,P_wyclif,TP_churchdef,修正,direct,威克里夫以奥古斯丁《上帝之城》中天上与地上之城的区分为起点，但把奥古斯丁的比喻按字面理解：圣而公的教会是由预定之恩结合的得救者的神秘团体，弃绝者永远被排除在外。,,,unknown,,PO00479,重新诠释,LL0731,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S30
+ST00285,P_bradwardine,P_wyclif,TP_providence,继承,direct,早期威克里夫在《论神的知识》中论证受造物不能成为神之知识的原因，所用论据之一是布拉德沃丁所重的“神的共同因果”：受造物的一切因果作用都以神在先的因果为前提。,,,unknown,PO00607,,,LL0732,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S31
+ST00286,P_bradwardine,P_wyclif,TP_justification,批判,direct,布拉德沃丁在《为神的理由》中主张理性受造物可凭“相称功德”得救；威克里夫则主张受造物只能凭“合宜功德”从神得赏，Campi 认为这是有意与布拉德沃丁辩证对立。,,,unknown,,,,LL0732,strand-D1,,研究支持,strand-D1:S32
+ST00287,P_grosseteste,P_wyclif,TP_logic,继承,direct,威克里夫追随格罗斯泰斯特《论真理》，主张每个语言命题依“真”的两种意义（自然的与人为的）而有双重意指；又借用格罗斯泰斯特称“存在”为“含混的类”的说法。,,,unknown,,,,LL0733,strand-D1,,研究支持,strand-D1:S33
+ST00288,P_wyclif,P_hereford,TP_reform,继承,direct,赫里福德是牛津的主要威克里夫派之一，1382 年黑衣修士会议谴责威克里夫命题后被传至大主教面前；天主教百科称他在牛津比威克里夫更激进。后来他向教宗上诉，晚年回归正统，入加尔都西会。,1382,,year,,,,LL0734,strand-D1,,研究线索,strand-D1:S34
+ST00289,P_wyclif,P_hus,TP_churchdef,继承,direct,胡斯深受威克里夫著作影响，曾把《三人对话》译成捷克文；其《论教会》（1413）大段吸收威克里夫同名著作，但研究者（Herold 2001）指出两人教会论并非完全一致，胡斯没有接受威克里夫的全部激进结论。,1413,,year,PO00479,PO00474,选择性接受,LL0740,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S35
+ST00290,P_jakoubek,P_hus,TP_communion,继承,direct,雅库贝克 1414 年在布拉格推行平信徒饼酒同领；胡斯在康斯坦茨被捕前对他的看法在一定程度上表示接受。天主教百科则称胡斯本人从未宣讲饼酒同领，接受程度有分歧。,1414,1415,year,,,选择性接受,LL0742,strand-D1,,研究线索,strand-D1:S36
+ST00291,P_jakoubek,P_rokycana,TP_communion,继承,direct,罗基察纳在布拉格追随并协助雅库贝克，1429 年后接任饼酒同领派（圣杯派）温和一翼的组织者，延续以饼酒同领为核心的路线。,1429,,circa,,PO00638,,LL0743,strand-D1,同人同主题，按年代自动匹配,研究线索,strand-D1:S37
+ST00292,P_hus,P_gerson,TP_churchdef,批判,direct,1414 年格尔森从胡斯的《论六种错误》与《论教会》中摘出若干命题，送交布拉格大主教康拉德，警告其异端性质；在康斯坦茨主导对胡斯的谴责。,1414,1415,year,PO00474,,,LL0746,strand-D1,同人同主题，按年代自动匹配,研究线索,strand-D1:S38
+ST00293,P_ockham,P_ailly,TP_conciliar,继承,direct,阿伊编过奥卡姆《对话》的节本，其康斯坦茨时期的会议理论被研究者称为“奥卡姆式理论”（Roberts 1935），Oakley 把他的政治思想与奥卡姆派的唯意志论联系起来。他对《对话》的兴趣起初是否就在教会权力上，有不同看法（Murdoch 1981）。,,,unknown,,PO00609,,LL0748,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S39
+ST00294,P_ockham,P_ailly,TP_potentia,继承,indirect,阿伊属奥卡姆派唯名论传统，运用神的绝对能力与规定能力之分（Oakley 1963 专论）；接受途径包括奥卡姆著作与其后的唯名论学派，具体经由哪些文本待查。,,,unknown,,,,LL0748,strand-D1,,研究支持,strand-D1:S40
+ST00295,P_dionysius,P_cusa,TP_divnames,发展,direct,库萨在科隆经海默里希接触大阿尔伯特的狄奥尼修斯注疏；《论有学识的无知》以神为“对立面的一致”，既回到狄奥尼修斯的否定神学，又超出了它。,1440,,year,PO00080,PO00484,,LL0757,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S41
+ST00296,P_eckhart,P_cusa,TP_divnames,接受未明,inferred,文克《论无名之学》攻击《论有学识的无知》时引埃克哈特德语著作三段；Khorkov 认为库萨读过埃克哈特德语著作，文克也在反对重新评价埃克哈特的企图。库萨在《辩护》中如何为埃克哈特辩护，本轮未读到原文。,,,unknown,,PO00484,,LL0758,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S42
+ST00297,P_markE,P_bessarion,TP_filioque,批判,direct,费拉拉—佛罗伦萨会议后，贝萨里昂写《驳论》反驳马可·欧根尼科斯（及普拉努德斯）的著作，为圣灵也从子发出辩护。,,,unknown,,PO00572,,LL0759,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S43
+ST00298,P_julianN,P_kempe,TP_discernment,继承,direct,肯普把自己的启示讲给诺里奇隐修女朱利安，以辨其中有无欺骗；朱利安劝她顺从神放在她灵魂里的感动，但若违背神的荣耀与众人益处，便不是善灵而是恶灵的感动。,,,unknown,,PO00636,,LL0768,strand-D1,同人同主题，按年代自动匹配,文本依据,strand-D1:S44
+ST00299,P_bridget,P_kempe,TP_mysticism,援引,direct,肯普听神父诵读“圣比吉塔之书”，在书中记基督对她说“正如我对圣比吉塔说话，我也这样对你说”，并肯定比吉塔书中句句属实；在罗马她拜访比吉塔去世的房间，以比吉塔为自己神视的先例与权威。,,,unknown,,,,LL0769,strand-D1,,文本依据,strand-D1:S45
+ST00300,P_hostiensis,P_wlodkowic,TP_property,批判,direct,弗拉基米里在康斯坦茨的论著中驳斥霍斯提恩西斯：后者认为异教徒拒绝基督信仰即置身自然法与国法之外，其生命财产任由教宗处置；弗拉基米里主张异教徒并未因基督降生失去自然权利，教宗与皇帝都不能把他们久已合法占有的土地授予他人。,1415,1416,circa,PO00407,PO00640,,LL0777,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S46
+ST00301,P_hostiensis,P_wlodkowic,TP_justwar,批判,direct,弗拉基米里反对霍斯提恩西斯“对异教徒的一切攻击都合法”的看法，并据此批评条顿骑士团对普鲁士、立陶宛异教民族的征服战争。,1415,1416,circa,,PO00642,,LL0777,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S47
+ST00302,P_innocentIV,P_wlodkowic,TP_property,继承,direct,弗拉基米里以英诺森四世（与阿奎那）的权威为据，论证异教徒保有自然权利与合法统治；英诺森四世教令注疏认为异教徒可无罪地拥有统治权与司法权。,1415,1416,circa,PO00404,PO00640,,LL0778,strand-D1,同人同主题，按年代自动匹配,研究支持,strand-D1:S48
+ST00303,P_barlaam,P_palamas,TP_hesychasm,批判,direct,巴尔拉姆攻击阿索斯静修士的身体祷法与“见光”经验，斥为梅撒利安派。帕拉马斯在《为圣静修者辩护》（三组论）中逐条反驳，论证静修实践不排斥圣事、身体可参与祈祷。,1338,1341,circa,,PO00492,,LL0790,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S1
+ST00304,P_barlaam,P_palamas,TP_faithreason,批判,direct,在和子句论争中，巴尔拉姆主张关于神的命题不能作严格证明（只能作辩证推理），并据否定神学强调神不可知。帕拉马斯反对这种立场，主张神学中可以有证明性论证，并拒绝由极端否定神学推出的不可知论。,1330,1341,decade,,PO00494,,LL0790,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S2
+ST00305,P_barlaam,P_palamas,TP_essenergies,批判,direct,巴尔拉姆认为静修士所见的他泊山之光是受造之光。帕拉马斯在回应中区分不可认识的神的本质与可被分有的非受造能量，以此说明人如何真实地与神相交而不认识神的本质。,1338,1341,circa,,PO00493,,LL0790,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S3
+ST00306,P_akindynos,P_palamas,TP_essenergies,批判,direct,阿金迪诺斯从调停者转为帕拉马斯的主要反对者后，帕拉马斯写《驳阿金迪诺斯》（Antirrhetikoi）多卷，逐条反驳他对本质与能量之分的指责，为非受造能量之说辩护。,1340,1349,decade,,PO00493,,LL0791,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S4
+ST00307,P_palamas,P_akindynos,TP_essenergies,批判,direct,阿金迪诺斯写长篇驳论逐段反驳帕拉马斯的著作（包括致阿金迪诺斯的第三封信），攻击本质与能量之分，指其为“新说”（创新），认为它破坏神的单一。,1340,1349,decade,PO00493,,,LL0791,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S5
+ST00308,P_palamas,P_gregoras,TP_essenergies,批判,direct,1351年会议后，格里高拉斯写《驳论》（Antirrhetika）攻击帕拉马斯的本质与能量之分及非受造之光说，坚持反帕拉马斯立场。,1351,1359,circa,PO00493,PO00646,,LL0792,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S6
+ST00309,P_gregoras,P_palamas,TP_essenergies,批判,direct,帕拉马斯晚年写多篇《驳格里高拉斯》，回应格里高拉斯对其能量论的攻击；Rigo 据文献把这批著作定在约1356年初至1357年初。,1356,1357,circa,PO00646,PO00493,,LL0792,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S7
+ST00310,P_dionysius,P_palamas,TP_essenergies,援引,direct,帕拉马斯在《三组论》中引狄奥尼修斯所说“出自不可分有之神的眷顾之能：存在本身、生命本身、神性本身”，以及“神”“生命”等名指“出自神的神化之能”，用作区分神的本质与可分有之能的教父依据。这一读法是否合于狄奥尼修斯原意，学界有讨论。,1338,1341,circa,,PO00493,重新诠释,LL0797,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S8
+ST00311,P_maximus,P_palamas,TP_deification,继承,direct,帕拉马斯在《三组论》中援引马克西姆“神化是位格性的、直接的、无始的光照”“神化之恩的实在永远出自永恒的神”等语，接受其神化论，并用来论证神化之恩是非受造的。,1338,1341,circa,PO00215,,,LL0798,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S9
+ST00312,P_boccaccio,P_christine,TP_women,修正,direct,《妇女城》大量取材薄伽丘《名媛录》（可能经其法译本），克里斯蒂娜公开引薄伽丘为权威，但改写了他对许多女性的评价，用这些事例反驳贬低女性能力的传统；书末圣女部分不取自薄伽丘。,1404,1405,circa,,PO00650,选择性接受｜重新诠释,LL0801,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S10
+ST00313,P_clare,P_colette,TP_poverty,继承,direct,高莱特以恢复克拉拉会规原初的严格为改革目标，在她改革的修院中要求极端贫穷、赤足与长年守斋，把克拉拉坚持的绝对贫穷重新确立为修院生活的核心。,1406,1447,circa,PO00390,PO00654,,LL0804,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S11
+ST00314,P_clare,P_colette,TP_monasticrule,发展,direct,高莱特派修院遵守克拉拉会规，同时另订会宪（1434年由方济会总会长卡萨莱的威廉批准），在克拉拉会规框架上补充具体规定。,1434,1434,year,PO00391,,,LL0804,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S12
+ST00315,P_fitzralph,P_wyclif,TP_property,发展,direct,菲茨拉尔夫在《论救主的贫穷》中主张一切正当统治权都以恩典为根据、归根于神的统治权，原用于反对托钵修会。威克里夫在《论神的统治》等书中接过这一框架，进一步用来否定身处罪中的神职人员与教会的财产统治权。,1370,1379,decade,PO00659,PO00477,重新诠释,LL0807,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S13
+ST00316,P_bridget,P_katarina,TP_monasticrule,继承,direct,比吉塔死后，卡塔琳娜主持瓦斯泰纳团体，并在罗马为母亲所立的“救主会规”争取教宗确认（格列高利十一世1377年，乌尔班六世1378或1379年，资料年份不一），使其会规成为比吉塔修会的制度基础。,1375,1380,circa,PO00510,,,LL0813,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S14
+ST00317,P_groote,P_busch,TP_devotio,继承,indirect,布施生于格罗特死后，经温德斯海姆修会（格罗特门人拉德温斯等所创）接受新虔敬运动。他在《温德斯海姆编年史》中把整个运动追溯到格罗特及其追随者，并首先以“新虔敬”统称这一运动，同时把这一理想推行到北德意志修院改革中。,1417,1480,circa,,PO00666,,LL0814,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S15
+ST00318,P_milic,P_hus,TP_reform,接受未明,inferred,胡斯未见过米利奇。推断依据：伯利恒礼拜堂由米利奇的门人于1391年创立，胡斯1402年起在此讲道；扬诺夫的马蒂亚斯推崇米利奇并影响胡斯一代。米利奇作为布拉格改革“先声”的谱系部分出自后人构建，具体影响程度有争议。,1402,1415,circa,PO00653,,有争议的影响说,LL0820,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S16
+ST00319,P_gregorySin,P_theodosiusT,TP_hesychasm,继承,direct,特奥多西在帕罗里亚师从西奈的格列高利，接受其静修祈祷与修道理想，后在特尔诺沃附近创立基利法雷沃修院与学校，被视为把静修主义引入第二保加利亚帝国的人。,,1346,circa,,,,LL0825,strand-D2,,研究线索,strand-D2:S17
+ST00320,P_theodosiusT,P_euthymiusT,TP_hesychasm,继承,direct,叶夫蒂米在基利法雷沃师从特奥多西，承接其静修传统，后任特尔诺沃牧首。有资料称他也直接受教于西奈的格列高利，说法不一。,,,unknown,,,,LL0826,strand-D2,,研究线索,strand-D2:S18
+ST00321,P_ewostatewos,P_zarayaqob,TP_liturgy,继承,indirect,埃沃斯塔特沃斯主张同守星期六与星期日两个安息日，其门人坚持此说近百年。扎拉·雅各布经由埃沃斯塔特沃斯派接受这一主张，促成折中并于1450年德卜雷·米特马克会议上使埃及来的主教接受。,1442,1450,year,,PO00592,,LL0836,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S19
+ST00322,P_pecham,P_pagula,TP_pastoral,继承,direct,佩卡姆1281年《神父的无知》规定神父以俗语讲解信条、十诫、慈善事工、七罪宗、诸德、圣事等纲目。帕古拉《神父之眼》在讲道部分沿用了这一纲目，作为堂区神父教导信众的内容。,1320,1328,circa,PO00367,,,LL0842,strand-D2,同人同主题，按年代自动匹配,研究支持,strand-D2:S20
+ST00323,P_pecham,P_thoresby,TP_pastoral,继承,direct,1357年索尔斯比在约克教省重申佩卡姆的教理纲目，并让人译成英语韵文（即《平信徒教理》），讲六项基本教理，要求神父学会并教给堂区信众。,1357,1357,year,PO00367,,,LL0843,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S21
+ST00324,P_pagula,P_mirk,TP_pastoral,继承,direct,米尔克《堂区神父须知》以英语韵文改编帕古拉《神父之眼》第一部分（Pars oculi，讲听告解等），抄本跋语自称译自“Pars oculi”，供学识有限的副堂神父使用。,,,unknown,,,,LL0845,strand-D2,,文本依据,strand-D2:S22
+ST00325,P_wyclif,P_brinton,TP_eucharist,批判,indirect,布林顿作为罗切斯特主教出席1382年黑修士会议，赞同谴责从威克里夫著作中摘出的命题（其中前几条涉及圣餐中饼的实体存留与基督的临在）。他接触的是会议摘出的命题清单；他本人对这些命题的具体论述未见。,1382,1382,year,PO00478,,,LL0851,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S23
+ST00326,P_wyclif,P_repingdon,TP_eucharist,继承,direct,1382年雷平顿在牛津应校长里格之邀作基督圣体节讲道，为威克里夫的圣餐教义辩护，因而在黑修士会议后被停职并受绝罚。,1382,1382,year,PO00478,,,LL0852,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S24
+ST00327,P_wyclif,P_repingdon,TP_eucharist,批判,direct,同年秋（一说11月）雷平顿弃绝威克里夫派主张，恢复圣统共融，此后仕途显达（1404年林肯主教）。其弃绝是否出于真心，史家看法不一。,1382,1382,year,PO00478,,,LL0852,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S25
+ST00328,P_clergue,P_beatriceP,TP_marriage,接受未明,direct,据贝阿特丽丝1320年在富尼耶面前的供词，克莱格曾对她说：婚姻在双方相互许诺时即已成立，教会祝福只是世俗排场；与丈夫或与他人同房罪是一样的；神并未禁止近亲婚姻。供词未说明她当时在多大程度上接受了这些说法。,,,unknown,PO00663,,,LL0867,strand-D2,同人同主题，按年代自动匹配,文本依据,strand-D2:S26
+ST00329,P_raymondP,P_bartolomeoSC,TP_penance,发展,indirect,巴尔托洛梅奥1338年的《比萨大全》按字母编排良心案例，其基础是弗赖堡的约翰的《告解者大全》，而后者取材于拉蒙《补赎案例大全》。巴尔托洛梅奥经此间接承接拉蒙的告解案例体系，并改为字母排序、补充教会法材料。,1338,1338,year,PO00334,,,LL0875,strand-D2,同人同主题，按年代自动匹配,研究线索,strand-D2:S27
+ST00330,P_catherine,P_gdominici,TP_monreform,接受未明,indirect,多米尼奇是卡普阿的雷蒙（卡特琳娜的告解神父）推动的多明我会守规改革的主要推行者，早期守规派视卡特琳娜为改革之“母”。但这一谱系部分出自卡法里尼等人的事后构建，卡特琳娜本人对多米尼奇的直接影响缺少证据。,1380,1419,circa,,,有争议的影响说,LL0878,strand-D2,,研究支持,strand-D2:S28
+ST00331,P_ockham,P_megenberg,TP_twopowers,批判,direct,康拉德在 1350 年代写成驳奥卡姆的政论，题献查理四世，反驳奥卡姆对查理四世当选的质疑，站在教宗一方维护教权对帝位的主导，针对的是奥卡姆在帝国与教廷之争中的政治论述。,1350,1359,decade,PO00482,,,LL0897,strand-D3,同人同主题，按年代自动匹配,研究支持,strand-D3:S1
+ST00332,P_ockham,P_megenberg,TP_universals,批判,indirect,康拉德终身持实在论，在巴黎参与艺学院针对奥卡姆学说的章程，反对当时在巴黎学生中流行的奥卡姆主义。他攻击的主要是巴黎的奥卡姆派教学，故记为经由奥卡姆学派间接接触。,1342,,circa,PO00480,,,LL0897,strand-D3,同人同主题，按年代自动匹配,研究支持,strand-D3:S2
+ST00333,P_lull,P_eimeric,TP_heresy,批判,direct,艾梅里克在柳利著作中挑出大量“异端”与“谬误”，推动格列高利十一世 1376 年禁读并谴责其若干论题，此后在《驳柳利派对话》等多篇论著中持续攻击柳利及其追随者。这份谴责文书的真伪当时即受柳利派质疑。,1376,1397,year,,,,LL0908,strand-D3,,研究支持,strand-D3:S3
+ST00334,P_radewijns,P_zerbolt,TP_devotio,发展,direct,泽博尔特的两部灵修著作取材于拉德温斯的《小书》：相同之处在所用引文而非结构，泽博尔特扩充了材料，有时回到原著出处。他在拉德温斯的共同生活之家中，把这一传统的默想与灵魂上升的教导写成更系统的著作。,,1398,unknown,,PO00584,,LL0899,strand-D3,同人同主题，按年代自动匹配,研究支持,strand-D3:S4
+ST00335,P_mikulasP,P_rokycana,TP_eucharist,批判,direct,1443 年库特纳霍拉会议上，布拉格一方要求米库拉什给出圣餐教义的明确界定，他为塔博尔派主张辩护（基督的身体不像某些人所说那样就在圣事中）。1444 年议会认可罗基察纳的神学立场，判塔博尔派的教导为谬误。,1443,1444,year,PO00590,,,LL0932,strand-D3,同人同主题，按年代自动匹配,研究支持,strand-D3:S5
+ST00336,P_balsamon,P_blastares,TP_canonlaw,援引,direct,布拉斯塔雷斯 1335 年编成按字母排序的教会法与世俗法汇编《字母汇编》，除自注外收入前人注释，尤其是佐纳拉斯与巴尔萨蒙的注释。他以巴尔萨蒙的注释为权威材料，赞同到什么程度不能一概而论。,1335,,year,PO00439,PO00600,,LL0942,strand-D3,同人同主题，按年代自动匹配,文本依据,strand-D3:S6
+ST00337,P_zonaras,P_blastares,TP_canonlaw,援引,direct,《字母汇编》（1335）在汇集教规时收入佐纳拉斯的教规注释，与巴尔萨蒙注释并列为主要的前人注释。布拉斯塔雷斯把它们当作解释教规的权威材料来用。,1335,,year,,PO00600,,LL0943,strand-D3,同人同主题，按年代自动匹配,文本依据,strand-D3:S7
+ST00338,P_blastares,P_dusan,TP_canonlaw,继承,indirect,《字母汇编》在 1349 年前已译成塞尔维亚文并取得法律效力。杜尚法典的编纂者把它大幅删节（只留约三分之一），去掉纯教会条文，保留适用的民法部分，与《杜尚法典》合抄，部分条文还影响了法典正文。经由塞尔维亚译者与编纂者完成。,1349,,year,PO00600,,选择性接受,LL0944,strand-D3,同人同主题，按年代自动匹配,研究支持,strand-D3:S8
+ST00339,P_theoleptos,P_palamas,TP_hesychasm,继承,direct,据菲洛特奥斯《帕拉马斯颂》，帕拉马斯尚在俗时受特奥利普托斯指导，学习警醒与心祷，特奥利普托斯是他“最好的属灵父亲与向导”。Sinkewicz 认为接触只可能在 1307–1308 年，帕拉马斯当时约 11–12 岁，直接影响可忽略不计。,1307,1308,circa,,PO00492,有争议的影响说,LL0950,strand-D3,同人同主题，按年代自动匹配,文本依据,strand-D3:S9
+ST00340,P_palamas,P_philotheos,TP_essenergies,继承,direct,菲洛特奥斯是帕拉马斯的密友和帕拉马斯派主要作者：约 1339 年起草最重要的帕拉马斯派文献之一《圣山宣言》，为帕拉马斯作生平与日课，1368 年主持会议封他为圣人并宣布其为教会博士，在本质与能量的区分上维护帕拉马斯的神学。,1339,1368,circa,PO00493,PO00559,,LL0955,strand-D3,同人同主题，按年代自动匹配,研究线索,strand-D3:S10
+ST00341,P_gregoras,P_philotheos,TP_essenergies,批判,direct,菲洛特奥斯应约翰六世之请，写成多卷《驳格里高拉斯》（卷数有 12 和 15 两说），分批发表，反驳这位反帕拉马斯史家的论点；他的圣徒传与礼仪作品也意在阻止格里高拉斯的著作影响礼仪。,,,unknown,PO00646,PO00559,,LL0957,strand-D3,同人同主题，按年代自动匹配,研究支持,strand-D3:S11
+ST00342,P_palamas,P_symeonT,TP_hesychasm,继承,indirect,帖撒罗尼迦大主教西美昂（1416/17–1429 在任）在著作中维护静修传统，研究者称他为“论战型的静修者”，他论耶稣祷文的篇章收入《爱美集》。他接受的是帕拉马斯之后已经定型的静修派传统，故记为间接。,1416,1429,year,PO00492,,,LL0961,strand-D3,同人同主题，按年代自动匹配,研究线索,strand-D3:S12
+ST00343,P_hus,P_chelcicky,TP_churchdef,发展,direct,赫尔契茨基接受胡斯（及威克里夫）对教会财富与世俗权力的批判，并进一步主张真教会应与国家权力、刑罚和战争完全分开，比胡斯走得更远。,,,unknown,PO00474,,,LL0981,strand-E1,同人同主题，按年代自动匹配,研究支持,strand-E1:S1
+ST00344,P_plethon,P_ficino,TP_platonism,接受未明,indirect,费奇诺在 1492 年《普罗提诺》译本序中说，科西莫在 1439 年佛罗伦萨会议期间常听卜列东讲柏拉图，由此萌生复兴柏拉图学问的念头。影响经科西莫转述，学园是否真正建立有争议。,1492,,year,,,有争议的影响说,LL0986,strand-E1,,研究支持,strand-E1:S2
+ST00345,P_bessarion,P_ficino,TP_platonism,接受未明,direct,贝萨里昂《驳诽谤柏拉图者》约 1469 年在罗马印行后，费奇诺致信贝萨里昂称赞此书为柏拉图辩护，并把自己的柏拉图工作与之相连；他具体吸收了哪些论点尚未核实。,1469,,circa,PO00574,,,LL0987,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S3
+ST00346,P_pico,P_ficino,TP_platonism,批判,direct,皮科《论存在与一》（1491）主张柏拉图并未把“一”置于“存在”之上，矛头指向新柏拉图派的“学园”解释；费奇诺在随后的《巴门尼德》注中坚持“一”超越存在，被学者视为对皮科的回应。,1492,,circa,,,,LL0989,strand-E1,,研究支持,strand-E1:S4
+ST00347,P_pico,P_reuchlin,TP_jewish,发展,direct,罗伊希林 1490 年在意大利结识皮科及其圈子，接受皮科以卡巴拉印证基督教真理的设想，在《论奇妙之言》（1494）和《论卡巴拉技艺》（1517）中自己研读希伯来文献，把基督教卡巴拉发展成系统著作。,1494,1517,year,PO00117,PO00122,,LL0992,strand-E1,同人同主题，按年代自动匹配,研究支持,strand-E1:S5
+ST00348,P_nider,P_kramer,TP_magic,援引,direct,克雷默在《女巫之锤》中大量引用尼德《蚁丘》中的巫术案例与论述，作为女巫存在及其作恶方式的权威材料；女巫形象并非克雷默独创，而是在尼德等人基础上汇编。,1486,,circa,PO00578,PO00108,,LL1001,strand-E1,同人同主题，按年代自动匹配,研究支持,strand-E1:S6
+ST00349,P_joachim,P_columbus,TP_eschatology,援引,indirect,哥伦布在 1501 年致双王、为《预言书》作引的信末，引“卡拉布里亚的焦阿基诺院长”说重建锡安圣殿的人将出自西班牙，以此论证自己的使命。这句预言实出维拉诺瓦的阿瑙，是托名焦阿基诺的传统。,1501,,year,,,疑似误读,LL1005,strand-E1,,文本依据,strand-E1:S7
+ST00350,P_savonarola,P_machiavelli,TP_religionpolity,援引,direct,马基雅维利在《君主论》第 6 章以萨伏那洛拉为例，说明“武装的先知都胜利了，没有武装的都失败了”：民众不再相信他时，他没有办法维持新秩序。他把萨伏那洛拉当作政治上的反面例证，而非接受其宗教主张。,1513,,circa,,,,LL1009,strand-E1,,文本依据,strand-E1:S8
+ST00351,P_valla,P_erasmus,TP_bibletext,继承,direct,伊拉斯谟 1504 年在鲁汶附近帕克修院发现瓦拉的《新约校注》抄本，1505 年在巴黎刊行并作序，为用希腊文抄本校正拉丁通行本的做法辩护；这一方法后来用于他自己的希腊文新约。,1505,,year,PO00539,,,LL1011,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S9
+ST00352,P_valla,P_erasmus,TP_classical,继承,direct,青年伊拉斯谟在约 1489 年致科内利斯·赫拉德的信中为瓦拉辩护，称赞他驳斥“野蛮人”的谬误、使几乎埋没的文学复兴；他后来摘编瓦拉《拉丁语之优雅》，把瓦拉的古典拉丁标准当作学习范本。,1489,,circa,,,,LL1011,strand-E1,,文本依据,strand-E1:S10
+ST00353,P_colet,P_erasmus,TP_method,接受未明,direct,1499 年伊拉斯谟在牛津见科利特公开讲解保罗书信，致信称赞他恢复“古老而真正的神学”，但谢绝科利特请他讲旧约的邀请；1504 年他写信给科利特说自己急于投身“圣经研究”。科利特在多大程度上促成这一转向，学界有不同看法。,1499,1504,year,,,有争议的影响说,LL1012,strand-E1,,文本依据,strand-E1:S11
+ST00354,P_lefevre,P_erasmus,TP_bibletext,批判,direct,勒菲弗尔在 1516 年再版的保罗书信注中批评伊拉斯谟按七十士译本译《希伯来书》2:7（“比天使小一点”），主张应依希伯来文《诗篇》8 理解为“比神小一点”；伊拉斯谟 1517 年写《致法贝尔的辩护书》逐条反驳。,1516,1517,year,,,,LL1014,strand-E1,,文本依据,strand-E1:S12
+ST00355,P_groote,P_wessel,TP_devotio,继承,indirect,甘斯福特在兹沃勒受共同生活弟兄会教育并在当地任教，深受格罗特开创的新虔敬运动影响；他后来写的《默想阶梯》使他跻身新虔敬的灵修导师之列。传承经弟兄会而来，未见他直接读格罗特著作的证据。,1432,1449,circa,,,,LL1016,strand-E1,,研究线索,strand-E1:S13
+ST00356,P_wessel,P_luther,TP_indulgence,援引,direct,路德 1522 年为甘斯福特书信集作序，说自己在反对赎罪券、教宗法令和经院神学时以为孤军奋战，读到甘斯福特才发现“如果早读过他，敌人会以为路德的一切都取自韦塞尔”。这是事后认同，不是思想来源。,1522,,year,,PO00096,选择性接受,LL1017,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S14
+ST00357,P_ficino,P_colet,TP_platonism,接受未明,direct,科利特与费奇诺有书信往来，并在自藏的费奇诺《书信集》上作批注、抄录费奇诺书信；他吸收了费奇诺的柏拉图主义语汇，但具体接受范围以 Jayne 的研究为据，本轮未读原文。,,,unknown,,,选择性接受,LL1018,strand-E1,,研究支持,strand-E1:S15
+ST00358,P_reuchlin,P_pfefferkorn,TP_jewish,批判,direct,罗伊希林在 1510 年的鉴定和 1511 年《眼镜》中反对没收焚毁犹太书籍，普费弗科恩随即以《手镜》（1511）、《火镜》（1513）等小册子攻击罗伊希林的立场，坚持犹太书籍应予没收。,1511,1513,year,PO00122,,,LL1019,strand-E1,同人同主题，按年代自动匹配,研究支持,strand-E1:S16
+ST00359,P_brant,P_geiler,TP_pastoral,援引,direct,盖勒 1498–1499 年在斯特拉斯堡座堂以布兰特《愚人船》为纲作系列讲道，逐章借书中的愚人类型讲罪与悔改；讲稿后以《愚人船》拉丁本形式刊印（1510/1511）。,1498,1499,year,,,,LL1022,strand-E1,,研究支持,strand-E1:S17
+ST00360,P_ockham,P_biel,TP_potentia,继承,direct,比尔的《语录注集》以奥卡姆的《语录注》为底本系统整理，沿用奥卡姆区分神的绝对能力与规定能力的框架来讨论恩典、功德与圣事；Oberman 认为这一区分是比尔神学的枢纽。,,,unknown,,,,LL1023,strand-E1,,研究支持,strand-E1:S18
+ST00361,P_biel,P_luther,TP_freewill,批判,direct,路德 1517 年《驳经院神学论纲》第 6、10、13 条注明“驳司各脱、加布里埃尔”，否认意志能凭本性顺从正确理性、能凭本性爱神过于万有，认为没有恩典的意志必然作恶。,1517,,year,,PO00097,,LL1024,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S19
+ST00362,P_biel,P_luther,TP_grace,批判,direct,同一论纲第 20、23、54、55、57、61 条注明“驳加布里埃尔”，反对“友爱之行出于本性”、恩典只是与行为“并存”等说法，主张友爱之行本身出于先行的恩典；并否认“尽其所能”能为恩典作准备（第 33 条）。,1517,,year,,,,LL1024,strand-E1,,文本依据,strand-E1:S20
+ST00363,P_staupitz,P_luther,TP_penance,继承,direct,路德 1518 年把《九十五条论纲释义》献给施陶皮茨时回忆：施陶皮茨曾对他说，真正的悔改始于对公义和神的爱，而不是其终点；这句话“像勇士的利箭”留在他心里，使他重读圣经中论悔改的经文。,1518,,year,,PO00095,,LL1025,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S21
+ST00364,P_augustine,P_luther,TP_grace,继承,direct,路德 1516 年致斯帕拉丁信中以奥古斯丁反佩拉纠著作（《论圣灵与字句》《论罪的功过与赦免》等）为准绳，批评伊拉斯谟把保罗所说的“律法之义”限于礼仪；他在罗马书讲章中大量援用这些著作论恩典与原罪。,1516,,year,PO00002,,,LL1026,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S22
+ST00365,P_augustine,P_luther,TP_justification,修正,direct,路德 1545 年拉丁文集序回顾说，他在《论圣灵与字句》中发现奥古斯丁也把“神的义”解为神使人称义的义，但认为奥古斯丁对“算为义”讲得不完全清楚。路德接受其框架，而把称义讲成归算，是对奥古斯丁的修正。,,1545,unknown,,,重新诠释｜选择性接受,LL1026,strand-E1,,文本依据,strand-E1:S23
+ST00366,P_augustine,P_karlstadt,TP_grace,继承,direct,卡尔施塔特 1517 年起研读奥古斯丁原著后放弃经院立场，为《论圣灵与字句》作注（1517–1519），据奥古斯丁论恩典先于一切善功、律法字句叫人死，用来支持维滕堡反经院神学的主张。,1517,1519,circa,PO00002,,,LL1027,strand-E1,同人同主题，按年代自动匹配,研究支持,strand-E1:S24
+ST00367,P_tauler,P_luther,TP_mysticism,继承,direct,路德 1516 年在陶勒讲道集上写批注，同年致斯帕拉丁信称陶勒讲道是最纯正、最合福音的神学；1518 年又说在陶勒的德语讲道里找到比一切经院博士更扎实的神学。他主要吸收陶勒论受苦、舍己与内在的教导。,1516,1518,year,,,选择性接受｜重新诠释,LL1029,strand-E1,,文本依据,strand-E1:S25
+ST00368,P_bernard,P_luther,TP_grace,援引,direct,路德常引贝尔纳讲道，把他当作反对经院人论、强调白白恩典与个人信心的盟友；据梅兰希顿的路德传，爱尔福特一位老修士曾以贝尔纳讲道开导他相信罪得赦免。路德接受的程度和范围学界有争论。,,,unknown,PO00321,,选择性接受,LL1030,strand-E1,同人同主题，按年代自动匹配,研究支持,strand-E1:S26
+ST00369,P_luther,P_tetzel,TP_indulgence,批判,direct,特泽尔自认被九十五条论纲针对，请温皮纳起草反论纲在奥得河畔法兰克福答辩（1518 年 1 月），又于 1518 年发表德文《驳斥》，逐条反驳路德《论赎罪券与恩典讲道》，维护赎罪券效力。,1518,,year,PO00096,,,LL1036,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S27
+ST00370,P_tetzel,P_luther,TP_indulgence,批判,direct,路德 1518 年 6 月刊印《关于教宗赎罪券与恩典之讲道的自由》，专门回应特泽尔的《驳斥》，重申赎罪券不能免除神所要求的补赎。,1518,,year,,PO00096,,LL1036,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S28
+ST00371,P_erasmus,P_luther,TP_bibletext,援引,direct,伊拉斯谟 1516 年希腊文新约一出版，路德就在罗马书讲授中使用这一版本及其注释，借希腊原文校看拉丁通行本；他使用的是文本工具，不等于接受伊拉斯谟的神学。,1516,,year,,,选择性接受,LL1037,strand-E1,,研究支持,strand-E1:S29
+ST00372,P_erasmus,P_luther,TP_justification,批判,direct,路德 1516 年 10 月致斯帕拉丁信批评伊拉斯谟的保罗注释把“行为之义”“律法之义”只解作旧约礼仪，又不明说罗马书 5 章讲原罪，请斯帕拉丁转告伊拉斯谟。,1516,,year,,,,LL1037,strand-E1,,文本依据,strand-E1:S30
+ST00373,P_erasmus,P_luther,TP_freewill,批判,direct,伊拉斯谟 1524 年发表《论自由意志》，路德 1525 年以《论意志的捆绑》逐点反驳，否认人在得救之事上有自由抉择，两人由此公开决裂。,1525,,year,,PO00097,,LL1037,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S31
+ST00374,P_lefevre,P_luther,TP_senses,援引,direct,路德第一次讲诗篇（1513–1515）时使用勒菲弗尔的《五重诗篇》，在注释中把勒菲弗尔与奥古斯丁、利拉的尼古拉并列为把诗句一律解作指基督的权威。,1513,1515,circa,,,,LL1038,strand-E1,,文本依据,strand-E1:S32
+ST00375,P_hus,P_luther,TP_churchdef,继承,direct,莱比锡辩论后波希米亚人把胡斯《论教会》寄给路德（1519 年 10 月）。路德 1520 年 2 月致斯帕拉丁信说：“我一直在教导和持守胡斯的全部教训却不自知……我们都是胡斯派而不自知。”,1519,1520,year,PO00474,,,LL1044,strand-E1,同人同主题，按年代自动匹配,文本依据,strand-E1:S33
+ST00376,P_maimonides,P_abravanel,TP_faithreason,修正,direct,阿布拉瓦内尔在《信仰之首》（1494）等著作中为迈蒙尼德的十三信条辩护，同时在先知论、创世等问题上批评迈蒙尼德的哲学化解释，在理性主义与传统之间取舍。,1494,,year,,,选择性接受,LL1051,strand-E1,,研究支持,strand-E1:S34
+ST00377,P_weselJ,P_luther,TP_heresy,援引,direct,路德 1539 年《论公会议与教会》说，韦塞尔的约翰曾以著作主导爱尔福特的教学，自己就是读他的书得硕士的；又以他被多明我会宗教裁判官定罪为例，说明裁判官如何轻率地把人定为异端。,1539,,year,,,,LL1054,strand-E1,,文本依据,strand-E1:S35
+ST00378,P_aquinas,P_torquemadaJ,TP_papal,继承,direct,托尔克马达作为多明我会托马斯派，在《论教会大全》（约 1453）中依循托马斯的教会论与权力学说，为教宗的完全权力辩护、反驳公会议至上论。,1453,,circa,,,,LL1056,strand-E1,,研究支持,strand-E1:S36
+ST00379,P_averroes,P_pomponazzi,TP_intellect,批判,direct,蓬波纳齐在《论灵魂不朽》第 4 章逐条驳斥阿威罗伊“全人类共有一个可能理智”的解释，称其最为虚妄、不可理解，也背离亚里士多德原意；他据亚里士多德灵魂论主张理智属于个人的灵魂。,1516,1516,year,PO00371,PO00107,,LL1057,strand-E2,同人同主题，按年代自动匹配,研究支持,strand-E2:S1
+ST00380,P_aquinas,P_pomponazzi,TP_soul,批判,direct,蓬波纳齐在《论灵魂不朽》第 8 章检讨托马斯关于个人理智灵魂不朽、可分离的论证，认为按自然哲学和亚里士多德不能成立；他声明只是“以怀疑而非断言的方式”提出，并表示信仰上接受灵魂不朽。,1516,1516,year,,PO00105,,LL1058,strand-E2,同人同主题，按年代自动匹配,研究支持,strand-E2:S2
+ST00381,P_groote,P_standonck,TP_devotio,继承,indirect,斯坦东克少年时在共同生活弟兄会的学舍（据通行传记在豪达）受教，接受新虔敬的严格纪律；后在巴黎办蒙泰古学院，并请温德斯海姆律修会士到法国推行该派守规改革。传播经由格罗特身后的弟兄会与温德斯海姆团体。,,,unknown,,,,LL1059,strand-E2,,研究支持,strand-E2:S3
+ST00382,P_standonck,P_erasmus,TP_asceticism,批判,direct,伊拉斯谟 1495 年前后寄宿斯坦东克主持的蒙泰古学院，后来在《对话集》中讥讽从该院出来的学生饿得瘦骨嶙峋、满身虱子，矛头指向斯坦东克为该院定下的苛刻苦修与饮食制度。,,,unknown,,,,LL1060,strand-E2,,文本依据,strand-E2:S4
+ST00383,P_erasmus,P_zwingli,TP_bibletext,继承,direct,茨温利在艾因西德伦据伊拉斯谟 1516 年 3 月出版的第一版希腊文新约，亲手抄写保罗书信与希伯来书（1517 年 6 月抄毕），页边录伊拉斯谟的注释，接受其回到希腊原文读经的做法。,1516,1517,year,,,,LL1063,strand-E2,,研究支持,strand-E2:S5
+ST00384,P_erasmus,P_zwingli,TP_saints,发展,direct,茨温利自述八九年前读伊拉斯谟的诗《耶稣的诉怨》，从中得出“除基督外不需要别的中保”，进而否定向圣徒求代祷。他也指出伊拉斯谟本人另有诗作向圣安妮、圣米迦勒求代祷，可见他只取其一端并推得更远。,1514,1523,circa,,,重新诠释｜选择性接受,LL1063,strand-E2,,文本依据,strand-E2:S6
+ST00385,P_luther,P_eck,TP_indulgence,批判,direct,埃克 1518 年写《方尖标》，逐条评注并批驳路德《九十五条》中关于赎罪券的论点，由此引出卡尔施塔特与路德的回应和次年的莱比锡辩论。,1518,1518,year,PO00096,PO00128,,LL1064,strand-E2,同人同主题，按年代自动匹配,研究线索,strand-E2:S7
+ST00386,P_luther,P_eck,TP_papal,批判,direct,1519 年 7 月莱比锡辩论中，埃克与路德把论题扩展到教宗权威、炼狱、赎罪券与补赎；两人在教宗权威是否正当、从何而来的问题上当面交锋，埃克为教宗权威辩护，批驳路德的立场。,1519,1519,year,,PO00129,,LL1064,strand-E2,同人同主题，按年代自动匹配,研究线索,strand-E2:S8
+ST00387,P_karlstadt,P_eck,TP_freewill,批判,direct,卡尔施塔特为路德辩护而向埃克挑战，1519 年莱比锡辩论首先在两人之间就自由意志与恩典进行；埃克在辩论中批驳卡尔施塔特关于意志与恩典的论纲。,1519,1519,year,,,,LL1065,strand-E2,,研究线索,strand-E2:S9
+ST00388,P_charlesVII,P_pius,TP_nationalchurch,批判,direct,庇护二世力主废除查理七世 1438 年颁布的《布尔日国事诏书》，在《回忆录》中称法国主教因此沦为俗人的奴仆、圣职任免听凭国王与权贵，并在曼托瓦会议上向法国使节提出抗议，1461 年促成路易十一暂时废止该诏书。,1459,1461,year,,,,LL1068,strand-E2,,研究支持,strand-E2:S10
+ST00389,P_gregorySin,P_nilS,TP_hesychasm,继承,direct,尼尔·索尔斯基的《规章》（论心智的工作）把西奈的格列高利列为主要依据之一，引述约十六次，用于讲心祷、诸念的抵御与静修的方法，承接阿索斯—西奈一脉的静修传统。,,,unknown,,PO00152,,LL1083,strand-E2,同人同主题，按年代自动匹配,文本依据,strand-E2:S11
+ST00390,P_markE,P_scholarios,TP_schism,继承,direct,马可·欧根尼科斯 1444 年临终前劝斯科拉里奥斯接替自己领导反合一派。此后斯科拉里奥斯接过马可拒绝佛罗伦萨合一的立场，成为反合一派首领，后任君士坦丁堡宗主教。,1444,,year,,,,LL1084,strand-E2,,研究支持,strand-E2:S12
+ST00391,P_wyclif,P_pecock,TP_saints,批判,indirect,皮科克《抑制》开篇要为平信徒指责的十一项神职“做法”辩护，首两项即教堂中设圣像、往圣徒纪念地朝圣与奉献。他批驳的是罗拉德派的说法，传播经由罗拉德派著作与口头争论，书中仅一次点名“威克里夫及其同派的书”。,1449,1455,circa,,,,LL1088,strand-E2,,文本依据,strand-E2:S13
+ST00392,P_wyclif,P_pecock,TP_churchproperty,批判,indirect,《抑制》为神职占有地产辩护，反驳“君士坦丁捐赠时有天使宣告毒药注入教会”一类说法；编者巴宾顿指出这些说法见于威克里夫《对话》第 4 卷第 18 章和论神职占产的论著，皮科克所驳当经罗拉德派转述。,1449,1455,circa,,PO00101,,LL1088,strand-E2,同人同主题，按年代自动匹配,研究支持,strand-E2:S14
+ST00393,P_wyclif,P_pecock,TP_tradition,批判,indirect,针对罗拉德派凡事须以圣经为据的主张，皮科克在《抑制》第一部第 2 章提出：凡人凭本性理性能够认识的道德律与事奉，并不以圣经为根基，圣经也不负责为之立基，从而以理性限制唯圣经的论证。,1449,1455,circa,,,,LL1088,strand-E2,,文本依据,strand-E2:S15
+ST00394,P_acarletti,P_luther,TP_penance,批判,direct,1520 年 12 月 10 日路德在维滕贝格埃尔斯特门外，把卡莱蒂的告解手册《安杰洛大全》与教会法典籍、绝罚诏书一同焚毁，公开否定这部宗教改革前最通行的良心案例与告解指南。,1520,1520,year,PO00142,PO00095,,LL1107,strand-E2,同人同主题，按年代自动匹配,研究线索,strand-E2:S16
+ST00395,P_tauler,P_bake,TP_contemplation,接受未明,direct,根特加利利修院的一部对开本抄本由“院长修女阿莱特”手抄，收陶勒讲道并夹有她自撰的讲章，说明巴克直接阅读并抄录陶勒。有研究主张陶勒讲道塑造了她的内在十字架灵修，但她具体接受了哪些主张，本轮未能确定。,,,unknown,PO00601,,,LL1116,strand-E2,同人同主题，按年代自动匹配,研究支持,strand-E2:S17
+ST00396,P_geiler,P_zollernF,TP_reform,继承,direct,措伦在弗赖堡与埃尔富特结识盖勒，书信显示他视盖勒为导师、深受其影响；1486 年任奥格斯堡主教后推动对在俗神职与修院的全面改革，研究认为这一改革意图主要受盖勒启发。,1486,1505,circa,,,,LL1117,strand-E2,,研究支持,strand-E2:S18
+ST00397,P_osma,P_carrillo,TP_penance,批判,direct,卡里略在阿尔卡拉召集神学家审议奥斯马《论告解》，谴责其命题：按种类告罪出于教会法规而非神法、死罪凭内心痛悔即可赦免、须先完成补赎才得赦罪等；同年教宗诏书《Licet ea》予以确认。,1479,1479,year,,,,LL1121,strand-E2,,文本依据,strand-E2:S19
+ST00398,P_osma,P_carrillo,TP_indulgence,批判,direct,同一次阿尔卡拉审议还谴责奥斯马“罗马教宗不能免除炼狱之罚”“不能豁免普世教会所定之事”的命题，即否认教宗以大赦免除死后罪罚的权力。,1479,1479,year,,,,LL1121,strand-E2,,文本依据,strand-E2:S20
+ST00399,P_mikulasP,P_chelcicky,TP_eucharist,批判,direct,赫尔契茨基与塔博尔派主教米库拉什当面讨论过圣餐，并读过米库拉什交给他的拉丁著作；约 1424 年他写《驳塔博尔主教米库拉什》，反驳塔博尔派的圣餐论，与塔博尔派决裂。,1424,,circa,PO00590,,,LL1131,strand-E2,同人同主题，按年代自动匹配,研究支持,strand-E2:S21
+ST00400,P_origen,P_arius,TP_sonorigin,接受未明,inferred,伊皮法纽等反奥利金论者说阿里乌从奥利金的圣子从属说中“取得借口”；但阿里乌现存文字不引奥利金，亚他那修反而引奥利金论圣子永在以支持尼西亚。二者关系只是后世论战与现代研究的推断，阿里乌思想来源学界看法不一。,,,unknown,PO00020,PO00019,有争议的影响说,LL0002,后续-S1,同人同主题，按年代自动匹配,研究支持,后续-S1:S1
+ST00401,P_plotinus,P_victorinus,TP_trinity,接受未明,direct,维克托里努斯把普罗提诺《九章集》的若干篇译成拉丁文，并在反阿里乌著作中用新柏拉图主义的存在、生命、理智等框架讲三一。其框架直接取自普罗提诺，还是取自波菲利或一部作者未定的《巴门尼德篇》注，学界有争议。,,,unknown,,PO00192,有争议的影响说,LL0030,后续-S1,同人同主题，按年代自动匹配,文本依据,后续-S1:S2
+ST00402,P_augustine,P_vincent,TP_predest,批判,inferred,文森特《备忘录》第 26 章批评异端许诺其成员不须劳苦、不须祈求叩门就得到特别的恩典。传统上认为这是不点名地批评奥古斯丁派的预定论；也有学者认为文森特并不反奥古斯丁，所批未必指他。推测依据是该章措辞与高卢修士对预定论的反驳相合。,434,434,circa,PO00004,,有争议的影响说,LL0060,后续-S1,同人同主题，按年代自动匹配,研究支持,后续-S1:S3
+ST00403,P_athanasius,P_cyril,TP_theotokos,援引,direct,西里尔在《致埃及修士书》中称亚他那修为亚历山大教会的“我们的父”、其教义为普世所证，并逐字引用其《驳阿里乌派》第三篇中称马利亚为“生神者”的句子，以此支持“生神者”的称号。,429,429,circa,,PO00025,,LL0075,后续-S1,同人同主题，按年代自动匹配,文本依据,后续-S1:S4
+ST00404,P_leo,P_gelasius,TP_papal,援引,direct,格拉修在致达尔达尼亚主教书中反驳君士坦丁堡主教凭帝都地位争权，援引利奥一世不容教规被违、不接受马尔基安为君士坦丁堡所求的先例，并说阿纳托利乌斯承认一切取决于宗座，以此主张罗马宗座的权威。,496,496,year,PO00054,,,LL0083,后续-S1,同人同主题，按年代自动匹配,文本依据,后续-S1:S5
+ST00405,P_leo,P_gelasius,TP_twopowers,援引,direct,在同一封信中，格拉修列举先知拿单、米兰的安布罗斯等规正君主的先例，其中有利奥一世谴责狄奥多西二世支持以弗所“强盗会议”，用来说明主教可以凭职权指责越界的皇帝。,496,496,year,,,,LL0083,后续-S1,,文本依据,后续-S1:S6
+ST00406,P_gregNy,P_dionysius,TP_contemplation,接受未明,inferred,托名狄奥尼修斯《神秘神学》以摩西登西奈、进入神所在的幽暗喻灵魂超越认知的上升；研究者指出尼撒的格列高利《摩西传》已预示其中许多主题。推测依据是同一经文的同类解读，未见托名者直接读过《摩西传》的证据。,,,unknown,,PO00081,,LL0085,后续-S1,同人同主题，按年代自动匹配,研究支持,后续-S1:S7
+ST00407,P_jerome,P_cassiodorus,TP_bibletext,援引,direct,卡西奥多鲁斯在《教育要义》第一卷为维瓦留姆修士开列释经书目时，高度推荐哲罗姆的《希伯来问题》与《希伯来人名》，并列出哲罗姆等人的圣经书目对照；其《诗篇解》也大量使用哲罗姆。,,,unknown,PO00027,,,LL0090,后续-S1,同人同主题，按年代自动匹配,研究支持,后续-S1:S8
+ST00408,P_sulpicius,P_gregTours,TP_saints,援引,direct,图尔的格列高利《圣马丁奇迹》开篇第一章就以苏尔皮基乌斯为第一位记述马丁奇迹的人，提到其《马丁传》与《对话》，并引其把马丁与使徒相比的话，再接着记述马丁身后在图尔的奇迹。,573,576,circa,,,,LL0097,后续-S1,,文本依据,后续-S1:S9
+ST00409,P_benedictA,P_odo,TP_monreform,继承,indirect,奥多入博姆修院时，该院奉行一位称为“Euticus”的父老所定的规矩，研究者认为即阿尼亚纳的本笃；加长的日课诗篇、静默时辰与院长权威等做法随后被克吕尼沿用。传播经博姆修院与院长伯尔诺，不是奥多直接读本笃的著作。,,,unknown,PO00301,,,LL0265,后续-S1,同人同主题，按年代自动匹配,研究支持,后续-S1:S10
+ST00410,P_boniface,P_liudger,TP_mission,继承,indirect,柳德格师从卜尼法斯的门徒乌得勒支的格列高利，后被派到卜尼法斯殉道的多克姆一带任教导者，在弗里斯兰继续传教，并撰文记述卜尼法斯来到与受祝圣的经过。对卜尼法斯传教事业的接受主要经由格列高利的学校。,776,,circa,PO00228,,,LL0343,后续-S1,同人同主题，按年代自动匹配,文本依据,后续-S1:S11
+ST00411,P_dionysius,P_suger,TP_sacredspace,接受未明,inferred,一种影响很大的解释认为，叙热在关于圣但尼新建筑的著作中有意借用托名狄奥尼修斯的光与等级的形而上学，为彩窗与华美陈设辩护；批评者认为叙热著作中缺乏系统使用狄奥尼修斯文集的直接依据，其思路更接近既有的礼仪与默想传统。,,,unknown,,,有争议的影响说,LL0432,后续-S1,,研究支持,后续-S1:S12
+ST00412,P_zonaras,P_balsamon,TP_canonlaw,援引,direct,巴尔萨蒙在为《十四题教规集》及拜占庭教会法全集作注时，大量利用稍早的佐纳拉斯的教规注释。依赖的具体程度与方式尚待专门研究核实。,,,unknown,,PO00439,,LL0654,后续-S1,同人同主题，按年代自动匹配,研究线索,后续-S1:S13
+ST00413,P_psellos,P_attaleiates,TP_history,接受未明,direct,有研究专门讨论阿塔雷亚特斯作为普塞洛斯《编年史》读者的一面，认为其《历史》在若干政治问题上回应了普塞洛斯，有时立场不同。具体回应了哪些段落、态度如何，本轮未读到正文，暂记为接受未明。,,,unknown,,,,LL0659,后续-S1,,研究支持,后续-S1:S14
+ST00414,P_aquinas,P_johnP,TP_kingship,继承,direct,巴黎的让《论王权与教权》第 1–2 章论君王与祭司，紧随阿奎那《论君主政治》：人群若各求私利就会瓦解，须有一人照管公益，故需君王；人又有超自然的目的，故另需祭司。,1302,1302,circa,,,,LL0685,后续-S1,,研究支持,后续-S1:S15
+ST00415,P_aquinas,P_johnP,TP_twopowers,修正,direct,让承认祭司职位在尊位上高于王权，但否认由此推出王在一切事上从属于祭司；阿奎那用来论证“照管低目的者应从属于照管高目的者”的家庭教师与医生之喻，被让反过来用于说明两权各自直接出于神。,1302,1302,circa,,,,LL0685,后续-S1,,研究支持,后续-S1:S16
+ST00416,P_porete,P_eckhart,TP_contemplation,接受未明,inferred,埃克哈特 1311 年回巴黎后与审判波雷特的审判官巴黎的威廉同住；其讲道与《单纯灵魂之镜》在灵魂的消融、贫穷与精神自由、神为深渊等处高度相似。有学者认为他借用了此书，也有学者认为是否读过仍无定论。,,,unknown,,PO00489,有争议的影响说,LL0691,后续-S1,同人同主题，按年代自动匹配,研究支持,后续-S1:S17
+ST00417,P_averroes,P_marsilius,TP_aristotle,接受未明,unknown,马西利奥《和平的保卫者》的自然权利与集体审慎之说，与阿威罗伊《尼各马可伦理学》注疏有强烈相似；该注疏 13 世纪已有拉丁译本。是否直接读过、经冉丹还是别的途径，判断不了，因为马西利奥未点名引用；也有学者把同一学说归于亚里士多德或西塞罗。,1324,1324,year,,,有争议的影响说,LL0715,后续-S1,,研究支持,后续-S1:S18
+ST00418,P_ockham,P_gerson,TP_potentia,接受未明,inferred,格尔森常被归入奥卡姆以来的“温和唯名论”，其关于神的约定与救恩秩序的说法被一些研究视为对奥卡姆派绝对能力/规定能力之分的修订；另一些研究认为他并不效忠奥卡姆。推测依据是神学框架的相近，未见他直接援引奥卡姆的文本。,,,unknown,,,有争议的影响说,LL0750,后续-S1,,研究支持,后续-S1:S19
+ST00419,P_symeonNT,P_palamas,TP_hesychasm,援引,direct,帕拉马斯在为静修士辩护的论著中提醒对方：西门的生平“几乎全是奇迹”，他的著作可称为“生命之书”，把新神学家西门当作静修传统的权威来援引。这说明他读过西门的作品并奉为依据；他的神光论在多大程度上承接西门，这条线不作判断。,,,unknown,,PO00492,,LL0789,后续-S2,同人同主题，按年代自动匹配,文本依据,后续-S2:S1
+ST00420,P_waldhauser,P_milic,TP_reform,继承,inferred,瓦尔德豪泽 1363 年起在布拉格以德语、拉丁语讲道，抨击教士贪婪腐败；米利奇随后辞去帝国文书院职务、守贫讲道，矛头同样指向教会的物欲。研究者把二人与雅诺夫的马蒂亚斯视为前后相承的一线。推测理由：同时在布拉格，后者的转向紧随前者的讲道；未见米利奇自述受其影响。,1363,1369,circa,,PO00653,,LL0923,后续-S2,同人同主题，按年代自动匹配,研究支持,后续-S2:S2
+ST00421,P_joachim,P_savonarola,TP_apocalypse,批判,direct,萨伏那洛拉在《启示概要》（1495）中为自己的预言辩护时，贬斥了其他先知的权威，特别点名比尔吉塔与菲奥雷的焦阿基诺，表示自己的预言并非出自他们。这里记录的是他与焦阿基诺预言传统的划界，而不是接受。,1495,1495,year,,PO00125,,LL1006,后续-S2,同人同主题，按年代自动匹配,文本依据,后续-S2:S3
+ST00422,P_brant,P_erasmus,TP_virtue,接受未明,unknown,《愚人船》（1494）以群愚列举世人的恶习，《愚人颂》（1511）借愚夫人之口嘲讽各色人等。有研究认为两书形式与内容都相近、伊拉斯谟受其启发；也有研究认为两书渊源不同。伊拉斯谟是否读过《愚人船》（或洛赫尔拉丁译本）、读后如何取用，本轮未见直接证据，故传播方式记为不清楚。,,,unknown,,,有争议的影响说,LL1021,后续-S2,,研究支持,后续-S2:S4
+ST00423,P_nilS,P_josephV,TP_churchproperty,批判,unknown,传统叙述说：1503 年莫斯科会议上尼尔主张修院不应拥有村庄，约瑟夫一派为修院地产辩护，二人成为“非拥产派”与“拥产派”两方的代表。近来的文本研究认为这种二人对立的叙述是 16 世纪中叶以后的论战文献建构的。约瑟夫是否针对尼尔本人的主张写过反驳，本轮未找到文本，故传播方式记为不清楚。,1503,1503,year,,,有争议的影响说,LL1081,后续-S2,,研究支持,后续-S2:S5
+ST00424,P_bessarion,P_scholarios,TP_filioque,批判,direct,斯科拉里奥斯撰《驳贝萨里昂教义演说》，逐段反驳贝萨里昂为佛罗伦萨合一所作的《论合一的教义演说》，论题集中在圣灵是否从父与子发出，以及双方援引的教父文本是否可靠。斯科拉里奥斯直接以贝萨里昂的文本为驳斥对象。,,,unknown,PO00572,,,LL1085,后续-S2,同人同主题，按年代自动匹配,文本依据,后续-S2:S6

@@ -1,5 +1,15 @@
 # 更新记录 / Changelog
 
+## 1.2 · 2026-12-10
+
+- 证据分级：`evidence` 新增 `source_tier`（原典、学术研究、学术工具书、一般参考；一般参考只作研究线索）；`idea_strand` 新增 `evidence_strength`（文本依据、研究支持、研究线索）。思想网里只靠研究线索相连的人物画成淡色虚线，图例加“仅研究线索”。
+- 证据改成可展开的卡片：摘要行显示来源等级、证据用途、性质、解释状态、核验状态和出处；展开后有完整书目、原文摘录、中译、核验说明与日期。
+- 立场比较按分问题分表：`topic` 新增 `core_question`、`facets`、`boundary_note`，`position` 新增 `facet`、`also_topics`；主题面板列出“也属于本主题的立场”，相关主题的立场可展开查看。`position`、`idea_strand`、`evidence` 新增稳定引用键 `src_ref`。
+- 数据：思想传播 416 条（新增 25、删去 8）、人物交往 512、事件 845、书 1027、阅读记录 3311；证据 1073 条（AI辅助核对 852、仅完成出处定位 218、尚未独立核验 3，人工核对 0）。
+- 英文：新增的思想传播、人物交往、书名、事件标题、界面文字都已有英文（机器初译，标 MT）。
+
+Evidence is now graded by source tier and each line of transmission by strength of evidence; lines resting only on research leads are drawn dashed. Evidence opens as a card with the full citation, quoted original, translation and verification note. Position comparison can be split by sub-question (`core_question`, `facets`, `facet`, `also_topics`), and `src_ref` gives stable reference keys. New and changed entries have English (MT).
+
 ## 1.1 · 2026-12-10
 
 - 首页：第一次打开时显示入口页（从一个人、一个问题、时代和地方开始，或跟着导览走）；顶部加“导览”按钮。新增 `site/data/tours.json`（3 条导览）。

@@ -13,22 +13,22 @@ A searchable database of church history: it connects the **people, events, intel
 | | count |
 |---|---|
 | people | 858 (843 with a Wikidata QID) |
-| events | 834 |
-| personal connections | 500 |
+| events | 845 |
+| personal connections | 512 |
 | topics | 119 (10 domains) |
-| topic-based lines of intellectual transmission | 399 |
+| topic-based lines of intellectual transmission | 416 |
 | positions | 667 (278 people, 113 topics) |
-| evidence for transmission and positions | 1,018 (0 checked by a person) |
-| event-to-event links | 872 |
-| people in events | 988 |
+| evidence for transmission and positions | 1,073 (0 checked by a person) |
+| event-to-event links | 875 |
+| people in events | 1,011 |
 | life and thought stages | 3,588 |
 | itinerary points | 5,402 |
-| works | 1,000 |
-| group and institutional readers | 402 |
-| reading records | 3,309 |
+| works | 1,027 |
+| group and institutional readers | 403 |
+| reading records | 3,311 |
 | records left by persons | 247 |
 | scholarship entries | 3,018 |
-| places | 1,484 |
+| places | 1,486 |
 | portraits | 897 (471 people) |
 
 Five eras: Patristic (303–590) · Monastic (590–1050) · Reform and papal power (1050–1300) · Crisis (1300–1450) · Eve of the Reformation (1450–1517).
@@ -85,7 +85,7 @@ ORDER BY r.year;
 
 - Two inline markers in the text flag references not yet checked against the original: `〔出处待核〕` (source to be verified) and `〔章次存疑〕` (chapter number uncertain).
 - The intellectual network has three kinds of record: personal connections, topic-based lines of transmission (inherits, develops, revises, criticizes, cites) and each person’s positions. Similar positions do not imply influence; without evidence of reception, positions are only set side by side.
-- Each piece of evidence for transmission and positions carries a verification status. **No record has yet been checked by a person.** “AI辅助核对” (AI-assisted check, 816 records) means an AI read the relevant passage of the original or a reliable translation and matched the content; it is not human verification. “仅完成出处定位” (reference located, 200 records) means only that the reference was found. See [docs/method.md](docs/method.md).
+- Each piece of evidence for transmission and positions carries a verification status. **No record has yet been checked by a person.** “AI辅助核对” (AI-assisted check, 852 records) means an AI read the relevant passage of the original or a reliable translation and matched the content; it is not human verification. “仅完成出处定位” (reference located, 218 records) means only that the reference was found. See [docs/method.md](docs/method.md).
 - Links are directed: `src → dst` means how dst treated src (teacher → pupil, criticised → critic).
 - The data went through blind review and a three-round full review (about 2,500 rulings). Entries still lacking evidence after re-checking were deleted.
 

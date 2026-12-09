@@ -1,0 +1,3127 @@
+{
+ "package": "深化-主题G1",
+ "task": "按主题编纂",
+ "topics": [
+  {
+   "topic_id": "TP_grace",
+   "name_zh": "恩典",
+   "name_en": "grace",
+   "name_original": "gratia",
+   "domain_id": "D3",
+   "aliases": "先导恩典｜有效恩典",
+   "description": "人得救靠神的恩典到什么程度，恩典如何作用",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_freewill",
+   "name_zh": "自由意志",
+   "name_en": "free will",
+   "name_original": "liberum arbitrium",
+   "domain_id": "D3",
+   "aliases": "意志自由｜意志的奴役",
+   "description": "堕落后的人能否凭自己的意志向善",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_predest",
+   "name_zh": "预定",
+   "name_en": "predestination",
+   "name_original": "praedestinatio",
+   "domain_id": "D3",
+   "aliases": "双重预定｜拣选",
+   "description": "神是否、怎样预先拣选得救者，是否也预定沉沦",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_semipel",
+   "name_zh": "奥朗日会议与半佩拉纠之争",
+   "name_en": "Semi-Pelagian controversy",
+   "name_original": "initium fidei",
+   "domain_id": "D3",
+   "aliases": "马赛派｜信仰的开端",
+   "description": "信仰的开端出于人还是出于恩典",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_originalsin",
+   "name_zh": "原罪",
+   "name_en": "original sin",
+   "name_original": "peccatum originale",
+   "domain_id": "D3",
+   "aliases": "原罪遗传｜欲念",
+   "description": "亚当的罪是否、怎样传给后人",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_justification",
+   "name_zh": "称义与功德",
+   "name_en": "justification and merit",
+   "name_original": "iustificatio / meritum",
+   "domain_id": "D3",
+   "aliases": "成义｜功德｜因信称义",
+   "description": "人怎样在神面前成为义人，善功有无功德",
+   "scope_note": "“因信称义”是 16 世纪的提法；中世纪材料只记称义、成义与功德的原话，不要以宗教改革的标准判定“先驱”。"
+  }
+ ],
+ "topic_relations": [
+  {
+   "rel_id": "TR008",
+   "topic_a": "TP_grace",
+   "topic_b": "TP_semipel",
+   "rel_type": "上位",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR011",
+   "topic_a": "TP_grace",
+   "topic_b": "TP_freewill",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR012",
+   "topic_a": "TP_grace",
+   "topic_b": "TP_predest",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR013",
+   "topic_a": "TP_originalsin",
+   "topic_b": "TP_grace",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR014",
+   "topic_a": "TP_justification",
+   "topic_b": "TP_grace",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR039",
+   "topic_a": "TP_churchdef",
+   "topic_b": "TP_predest",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR042",
+   "topic_a": "TP_willintellect",
+   "topic_b": "TP_freewill",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  }
+ ],
+ "positions": [
+  {
+   "src_ref": "position-1:Q1",
+   "current_id": "PO00001",
+   "person": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_freewill",
+   "short_label": "早年：信仰之始出于人",
+   "statement": "奥古斯丁晚年自述：约 394–395 年注释《罗马书》时，他认为人借以信神的信仰不是神的恩赐，而是出于人自己，凭这信仰再求得神的其他恩赐；恩典之先只需真理的宣讲。他后来称这一看法为“错误”。",
+   "date_start": 394,
+   "date_end": 396,
+   "context": "写《罗马书若干命题解》等早期释经作品时期；晚年在《论圣徒的预定》第 3 章回顾并否定。",
+   "work": "W_antipel",
+   "also_topics": [
+    "TP_grace"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E1",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, A Treatise on the Predestination of the Saints, trans. P. Holmes & R. E. Wallis, rev. B. B. Warfield, in NPNF 1st ser., vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1887)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "De praedestinatione sanctorum 3.7; 4.8",
+     "quotation": "I myself also was convinced when I was in a similar error, thinking that faith whereby we believe in God is not God's gift, but that it is in us from ourselves … In the solution of this question I laboured indeed on behalf of the free choice of the human will, but God's grace overcame",
+     "url": "https://www.newadvent.org/fathers/15121.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 第 3、8 章读到上述译文原句（第 8 章引《订正录》卷二）；未对照拉丁原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q2",
+   "current_id": "PO00002",
+   "person": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_grace",
+   "short_label": "恩典先于信仰之始",
+   "statement": "自 396–397 年答辛普利齐亚努斯的第一卷第二问起，奥古斯丁认为连信仰的开端也是神白白赐予的恩典；他说自己当时“为人意志的自由选择而努力，但神的恩典胜了”，依据是“你有什么不是领受的呢”（林前 4:7）。此后在反佩拉纠著作中一贯坚持此说。",
+   "date_start": 396,
+   "date_end": 430,
+   "context": "任主教之初答辛普利齐亚努斯；428–429 年《论圣徒的预定》引《订正录》卷二自述此转变，以回应马赛修士。",
+   "work": "W_antipel",
+   "also_topics": [
+    "TP_freewill"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E1",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, A Treatise on the Predestination of the Saints, trans. P. Holmes & R. E. Wallis, rev. B. B. Warfield, in NPNF 1st ser., vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1887)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "De praedestinatione sanctorum 3.7; 4.8",
+     "quotation": "I myself also was convinced when I was in a similar error, thinking that faith whereby we believe in God is not God's gift, but that it is in us from ourselves … In the solution of this question I laboured indeed on behalf of the free choice of the human will, but God's grace overcame",
+     "url": "https://www.newadvent.org/fathers/15121.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 第 3、8 章读到上述译文原句（第 8 章引《订正录》卷二）；未对照拉丁原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q3",
+   "current_id": "PO00003",
+   "person": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_originalsin",
+   "short_label": "亚当之罪败坏全人类",
+   "statement": "奥古斯丁认为亚当犯罪后，以他为根的全人类都在他里面败坏，生来就处于他所招致的死亡刑罚之下；凡由他和妻子经肉欲所生的后代都背负原罪，被罚的整体只能靠恩典得救。",
+   "date_start": 421,
+   "date_end": 422,
+   "context": "《信望爱手册》第 26–27 章，为劳伦提乌斯所写的信仰纲要，写于佩拉纠争论后期。",
+   "work": "W_enchir",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E2",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, The Enchiridion, trans. J. F. Shaw, in NPNF 1st ser., vol. 3 (Buffalo, NY: Christian Literature Publishing Co., 1887)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "Enchiridion 26",
+     "quotation": "by his sin the whole race of which he was the root was corrupted in him, and thereby subjected to the penalty of death",
+     "url": "https://www.newadvent.org/fathers/1302.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 第 26 章读到译文原句；未对照拉丁原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q4",
+   "current_id": "PO00004",
+   "person": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_predest",
+   "short_label": "得救者数目已定",
+   "statement": "奥古斯丁认为神预定进入天国的人数是确定的，不能增减；神使被预定者坚忍到底，凡最终跌倒灭亡的人从来不在被预定者之列。坚忍本身也是神的恩赐。",
+   "date_start": 426,
+   "date_end": 427,
+   "context": "《论谴责与恩典》，回应哈德鲁梅图姆修士的疑问：既然一切出于恩典，为何还要责备人。",
+   "work": "W_antipel",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E3",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, A Treatise on Rebuke and Grace, trans. P. Holmes & R. E. Wallis, rev. B. B. Warfield, in NPNF 1st ser., vol. 5 (Buffalo, NY: Christian Literature Publishing Co., 1887)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "De correptione et gratia 36; 39",
+     "quotation": "they who fall and perish have never been in the number of the predestinated … whose number is so certain that one can neither be added to them nor taken from them",
+     "url": "https://www.newadvent.org/fathers/1513.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 读到两处译文原句（第 39 章标题“The Number of the Predestinated is Certain and Defined”）；前一句的节号据网页上下文推定，未对照拉丁原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q35",
+   "current_id": "PO00035",
+   "person": {
+    "id": "P_cassian",
+    "name": "约翰·卡西安（若望·加西央）",
+    "life": "约360–435",
+    "works": "《会规》《会谈录》"
+   },
+   "topic": "TP_semipel",
+   "short_label": "善意之始或出于人，或出于神",
+   "statement": "卡西安认为神一见到人里面有善意的开端，就立即光照、坚固并推动它走向救恩，使之增长——这开端或是神亲自栽种的，或是神看到出于人自己努力而生的。他承认恩典常常先行，又坚持自由意志有时能自发萌生善意，后来被普罗斯珀等人指为与奥古斯丁相悖。",
+   "date_start": 426,
+   "date_end": 429,
+   "context": "《会谈录》第 13 篇（谢雷蒙长老论神的保护）第 8–9 章，在马赛与奥古斯丁派争论恩典期间写成。",
+   "work": "W_conl",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E30",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "John Cassian, The Conferences, trans. E. C. S. Gibson, in NPNF 2nd ser., vol. 11 (New York: Christian Literature Publishing Co., 1894)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "Collationes 13.8",
+     "quotation": "when He sees in us some beginnings of a good will, He at once enlightens it and strengthens it and urges it on towards salvation, increasing that which He Himself implanted or which He sees to have arisen from our own efforts",
+     "url": "https://www.newadvent.org/fathers/350813.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 第 13 篇第 8 章读到译文原句。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q67",
+   "current_id": "PO00067",
+   "person": {
+    "id": "P_prosper",
+    "name": "阿基坦的普罗斯珀",
+    "life": "约390–455",
+    "works": "《驳会谈者》、编年史"
+   },
+   "topic": "TP_semipel",
+   "short_label": "驳“许多人不借恩典而得恩典”",
+   "statement": "普罗斯珀逐条批驳卡西安《会谈录》第 13 篇，认为卡西安在承认恩典先行之后，又引入“许多人不借恩典而来到恩典”的说法，把祈求、寻找、叩门的意愿归于自由意志的警醒；普罗斯珀坚持连向善的意愿与信仰的开端也出于恩典，指卡西安的立场既不合大公教会也不合佩拉纠派。",
+   "date_start": 432,
+   "date_end": 434,
+   "context": "《驳会谈者》（Contra Collatorem），奥古斯丁死后普罗斯珀在罗马为其恩典论辩护时所作，针对卡西安《会谈录》第 13 篇。",
+   "work": "《驳会谈者》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E58",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Prosper of Aquitaine, Liber contra Collatorem, in Sancti Prosperi Aquitani … Opera omnia (Venetiis: apud S. Occhi, 1744), pp. 180–181; archive.org sanctiprosperiaq00prosuoft",
+     "locator": "Contra Collatorem 2（含卡西安《会谈录》13.9 的引文）",
+     "quotation": "Jam hic quasi per inscrutabilem diversitatem introducitur definitio, qua docetur multos ad gratiam venire sine gratia, et hunc affectum petendi, quaerendi, pulsandi, habere quosdam de vigilantia liberae voluntatis",
+     "url": "https://archive.org/details/sanctiprosperiaq00prosuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该本 OCR 全文中读到这段拉丁文（页眉“LIBER CONTRA COLLATOREM 181”附近），引文已把 OCR 的长 s 等字形规范化；出版信息据 archive.org 题录（Venetiis: apud S. Occhi, 1744）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q68",
+   "current_id": "PO00068",
+   "person": {
+    "id": "P_prosper",
+    "name": "阿基坦的普罗斯珀",
+    "life": "约390–455",
+    "works": "《驳会谈者》、编年史"
+   },
+   "topic": "TP_predest",
+   "short_label": "神愿万人得救，不问何以未全救",
+   "statement": "《论万民蒙召》提出三点必须坚持：神愿意万人得救、认识真理；凡得救者都不是凭自己的功德，而是凭神恩典的有效帮助；人的理解不能测透神的判断，不应追问愿意万人得救的神为何没有使万人得救。书中又区分赐给万人的普遍恩典与赐给选民的特别恩典，被认为缓和了奥古斯丁晚期的预定论。",
+   "date_start": 440,
+   "date_end": 455,
+   "context": "《论万民蒙召》（De vocatione omnium gentium）。作者归属历来有争议（曾被归于利奥一世），20 世纪卡皮恩等人论证属普罗斯珀，现多数学者接受。",
+   "work": "《论万民蒙召》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E59",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Prosper of Aquitaine, The Call of All Nations, trans. P. De Letter, Ancient Christian Writers 14 (Westminster, MD: Newman Press, 1952)",
+     "locator": "De vocatione omnium gentium 2.1, p. 89; introduction pp. 7–8",
+     "quotation": "First, we must confess that God wills all men to be saved … Secondly … all who actually come to the knowledge of the truth and to salvation, do so not in virtue of their own merits but of the efficacious help of divine grace. Thirdly … human understanding is unable to fathom the depths of God's judgments",
+     "url": "https://archive.org/details/stprosperofaquit027573mbp",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该书 OCR 全文中读到卷二第 1 章原句（第 89 页）及导言第 7–8 页关于作者归属争议与卡皮恩论证的叙述。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q69",
+   "current_id": "PO00069",
+   "person": {
+    "id": "P_caesarius",
+    "name": "阿尔勒的凯撒里乌斯",
+    "life": "约470–542",
+    "works": "讲道集、修女会规"
+   },
+   "topic": "TP_semipel",
+   "short_label": "信仰之始出于恩典",
+   "statement": "凯撒里乌斯主持的 529 年奥朗日会议决议宣告：第一个人的罪大大削弱了自由意志，此后若没有神的怜悯之恩先行，没有人能如所当行地爱神、信神或为神行善；信仰的增长和开端、连对信仰的渴望，都不是出于本性，而是出于圣灵的恩赐。决议同时咒逐“有人被神预定作恶”之说。",
+   "date_start": 529,
+   "date_end": 529,
+   "context": "第二次奥朗日会议（529 年 7 月）第 5 条与结论部分；凯撒里乌斯召集并主持会议，决议多取材于普罗斯珀所辑奥古斯丁语录，531 年经教宗博尼法斯二世认可。凯撒里乌斯起草、取材普罗斯珀与教宗认可等背景据一般研究，本条未另核。",
+   "work": "《奥朗日会议决议》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E60",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "The Canons of the Council of Orange (529), English translation (translator not stated), Internet Medieval Sourcebook (Fordham University)",
+     "locator": "Canon 5; Conclusion",
+     "quotation": "The sin of the first man has so impaired and weakened free will that no one thereafter can either love God as he ought or believe in God or do good for God's sake, unless the grace of divine mercy has preceded him.",
+     "url": "https://sourcebooks.fordham.edu/basis/orange.txt",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 Fordham 网页读到第 5 条与结论原句；网页未注明译者（转自 CHRISTIA 文件库），未对照拉丁原文；“咒逐预定作恶之说”在结论段，结论段亦读到“We not only do not believe that any are foreordained to evil by the power of God … they are anathema”。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q90",
+   "current_id": "PO00090",
+   "person": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "topic": "TP_freewill",
+   "short_label": "能力出于神，意愿与行为出于人",
+   "statement": "据奥古斯丁所引，佩拉纠区分人遵行诫命的三种能力：能力（posse）、意愿（velle）、行为（esse）。能力是造物主所赐，不由人掌握；意愿与行为则属于人自己，严格地出于人。奥古斯丁据此批评他把恩典只限于本性的能力。",
+   "date_start": 416,
+   "date_end": 418,
+   "context": "奥古斯丁《论基督的恩典与原罪》卷一第 4–5 章引佩拉纠《论自由意志》（已佚）；属论敌转引，但为直接引文。",
+   "work": "《论自由意志》（佩拉纠，已佚）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E73",
+     "purpose": "立场",
+     "nature": "间接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, On the Grace of Christ, and on Original Sin; On the Merits and Remission of Sins, trans. P. Holmes & R. E. Wallis, rev. B. B. Warfield, in NPNF 1st ser., vol. 5 (1887)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "De gratia Christi 1.4–5; De peccatorum meritis 3.2–3",
+     "quotation": "three faculties … capacity, volition, and action … the capacity, he allows to have been bestowed on us by the Creator … the volition and the action, he asserts to be our own … If Adam's sin injures even those who do not sin, then Christ's righteousness also profits even those who do not believe",
+     "url": "https://www.newadvent.org/fathers/15061.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent《论基督的恩典》卷一第 4 章与《论罪的功过》卷三（https://www.newadvent.org/fathers/15013.htm）读到译文原句；均为奥古斯丁转引。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-1:Q91",
+   "current_id": "PO00091",
+   "person": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "topic": "TP_originalsin",
+   "short_label": "亚当之罪不能伤及未犯罪者",
+   "statement": "佩拉纠在保罗书信注释中记下反对原罪遗传的论证：若亚当的罪能伤害未犯罪的人，基督的义也就能使不信的人得益；两者都不合理，所以亚当之罪不经本性传给后人。奥古斯丁指出佩拉纠是以“他们说”的方式引出这些论证，但视之为佩拉纠的主张。",
+   "date_start": 405,
+   "date_end": 410,
+   "context": "奥古斯丁《论罪的功过与赦免》卷三第 2–3 章评佩拉纠的保罗书信注释；佩拉纠本人是否认同所引论证，学界有讨论。",
+   "work": "《保罗书信注释》（佩拉纠）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-1:E73",
+     "purpose": "立场",
+     "nature": "间接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, On the Grace of Christ, and on Original Sin; On the Merits and Remission of Sins, trans. P. Holmes & R. E. Wallis, rev. B. B. Warfield, in NPNF 1st ser., vol. 5 (1887)（New Advent 网络版，Kevin Knight 校订）",
+     "locator": "De gratia Christi 1.4–5; De peccatorum meritis 3.2–3",
+     "quotation": "three faculties … capacity, volition, and action … the capacity, he allows to have been bestowed on us by the Creator … the volition and the action, he asserts to be our own … If Adam's sin injures even those who do not sin, then Christ's righteousness also profits even those who do not believe",
+     "url": "https://www.newadvent.org/fathers/15061.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent《论基督的恩典》卷一第 4 章与《论罪的功过》卷三（https://www.newadvent.org/fathers/15013.htm）读到译文原句；均为奥古斯丁转引。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-10:Q3",
+   "current_id": "PO00097",
+   "person": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_freewill",
+   "short_label": "无恩典时意志只能作恶",
+   "statement": "路德在 1517 年 9 月的《驳经院神学论纲》中说，人这棵坏树只能愿意和做坏事；说欲求是自由的、能趋向两个相反方向，是错的，它其实是被俘的。意志不能凭本性顺从正确的判断，没有上帝的恩典必然发出不合规范的恶行。他把这些命题明确标为反对司各脱与加布里埃尔·比尔。",
+   "date_start": 1517,
+   "date_end": null,
+   "context": "1517 年 9 月 4 日弗朗茨·京特在维滕堡答辩取学位时所用论纲，由路德拟定；矛头指向唯名论“新路”中的比尔。",
+   "work": "驳经院神学论纲",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-10:E3",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Martin Luther, Disputatio contra scholasticam theologiam (1517), WA 1 (Weimar 1883), 224–228.",
+     "locator": "WA 1, 224–225, 论纲 4–7、10",
+     "quotation": "Falsitas est quod appetitus liber potest in utrumque oppositorum, immo nec liber sed captivus est. Contra commune.",
+     "url": "https://archive.org/details/werkekritischege01luthuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 WA 1 djvu 全文第 224–225 页读到论纲 1–40；引文按上下文校正 OCR 拼写。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-2:Q35",
+   "current_id": "PO00188",
+   "person": {
+    "id": "P_tyconius",
+    "name": "提科尼乌斯",
+    "life": "活跃约 370–390",
+    "works": "《规则书》"
+   },
+   "topic": "TP_justification",
+   "short_label": "律法之功不能称义",
+   "statement": "第三条规则“应许与律法”开头提出看似相反的两点：神的权威表明从来没有人能因律法的行为称义；同样确定的是，从来不缺遵行律法而称义的人。他引《罗马书》《加拉太书》说明律法使人知罪，义是借着对基督的信赐给信者的应许，遵行律法本身也出于信与恩典。",
+   "date_start": 382,
+   "date_end": 382,
+   "context": "《规则书》第三条；奥古斯丁称赞这一条，但认为他对恩典的论述仍不充分（《论基督教教义》3.33.46）。这里的“称义”只记他本人用语，不按 16 世纪的标准判断。",
+   "work": "W_tycon",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-2:E35",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "F. C. Burkitt (ed.), The Book of Rules of Tyconius, Texts and Studies 3.1 (Cambridge: Cambridge University Press, 1894)",
+     "locator": "Regula III（Burkitt 本第 12 页）",
+     "quotation": "Auctoritas est diuina neminem aliquando ex operibus legis iustificari potuisse. eadem auctoritate firmissimum est numquam defuisse qui legem facerent et iustificarentur.",
+     "url": "https://archive.org/details/rulesoftyconius00tico",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 所载 Burkitt 本 OCR 全文第三条规则开头读到此段；奥古斯丁的评语凭一般认识，未核原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-2:Q40",
+   "current_id": "PO00193",
+   "person": {
+    "id": "P_victorinus",
+    "name": "马里乌斯·维克托里努斯",
+    "life": "约290–363后",
+    "works": "《驳阿里乌》"
+   },
+   "topic": "TP_justification",
+   "short_label": "唯有信使人称义成圣",
+   "statement": "维克托里努斯注释《加拉太书》2:15–16 时说：我们信基督，是为了因信称义，而不是因律法的行为；若回到犹太教就是错的，因为“唯有信本身给人称义和成圣”。这是拉丁注释家中较早明确使用“唯独信”说法的例子，但他的语境是外邦信徒是否须守律法，不应按 16 世纪的争论理解。",
+   "date_start": 363,
+   "date_end": 363,
+   "context": "晚年（约 363 年后）注释保罗书信，现存《加拉太书》《腓立比书》《以弗所书》注。",
+   "work": "《加拉太书注》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-2:E40",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Marius Victorinus, Opera, in J.-P. Migne (ed.), Patrologia Latina 8 (Paris, 1844)",
+     "locator": "In epistolam ad Galatas 2:15–16（PL 8, 1165 前后）",
+     "quotation": "ut non ex operibus justificemur sed ex fide, et fide in Christum : ipsa enim fides sola justificationem dat et sanctificationem.",
+     "url": "https://archive.org/details/patrologiae_cursus_completus_lat_vol_008",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 所载 PL 8 的 OCR 全文读到此句（同页 Migne 编者注另有反对“唯独信”的议论，那是 19 世纪编者注，不是维克托里努斯本人的话）；写作年代凭一般认识。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-2:Q44",
+   "current_id": "PO00197",
+   "person": {
+    "id": "P_fulgentius",
+    "name": "鲁斯佩的富尔根提乌斯",
+    "life": "约 467–533",
+    "works": "《致莫尼姆斯》《论信仰》《驳特拉萨蒙德》等"
+   },
+   "topic": "TP_predest",
+   "short_label": "预定受罚而非预定犯罪",
+   "statement": "富尔根提乌斯在《致莫尼姆斯》第一卷中主张：神不受任何必然强迫，能够照他的意愿预定一些人得荣耀，一些人受惩罚；他预定得荣耀的人，也预定他们成义；预定受惩罚的人，却不是预定他们犯罪，因为没有人能义地犯罪，人离弃神而被神公义地离弃。他以此维护奥古斯丁的预定论，同时否认神是罪的原因。",
+   "date_start": null,
+   "date_end": null,
+   "context": "主教任内（约 507/508–533）答莫尼姆斯的三卷书信体论著，具体年份不明；背景是高卢的“半佩拉纠”争论与非洲公教对奥古斯丁的承继。",
+   "work": "《致莫尼姆斯》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-2:E44",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Fulgentius Ruspensis, Opera, in J.-P. Migne (ed.), Patrologia Latina 65 (Paris, 1847)",
+     "locator": "Ad Monimum 1（PL 65, 159–160）",
+     "quotation": "Proinde potuit, sicut voluit, praedestinare quosdam ad gloriam, quosdam ad poenam. Sed quos praedestinavit ad gloriam, praedestinavit ad justitiam. Quos autem praedestinavit ad poenam, non praedestinavit ad culpam.",
+     "url": "https://archive.org/details/patrologiae_cursus_completus_lat_vol_065",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 所载 PL 65 的 OCR 全文第 159–160 栏读到此段；章号因 OCR 分栏混乱未能确定，只注栏号。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-2:Q46",
+   "current_id": "PO00199",
+   "person": {
+    "id": "P_fulgentius",
+    "name": "鲁斯佩的富尔根提乌斯",
+    "life": "约 467–533",
+    "works": "《致莫尼姆斯》《论信仰》《驳特拉萨蒙德》等"
+   },
+   "topic": "TP_originalsin",
+   "short_label": "未受洗而死的婴孩受永罚",
+   "statement": "同书另一条说：不仅能运用理性的人，就连在母腹中开始生命并死在那里的婴孩，或出生后未领圣洗就离世的婴孩，都要受永火的永罚；因为他们虽没有本身行为的罪，却因肉身的受孕与出生承受了原罪的定罪。",
+   "date_start": null,
+   "date_end": null,
+   "context": "同上，《论信仰致彼得》条目之一，承奥古斯丁晚年对婴孩洗礼的看法。",
+   "work": "《论信仰致彼得》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-2:E46",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Fulgentius Ruspensis, Opera, in J.-P. Migne (ed.), Patrologia Latina 65 (Paris, 1847)",
+     "locator": "De fide ad Petrum 27.68（PL 65, 701 前后）",
+     "quotation": "verum etiam parvulos, qui sive in uteris matrum vivere incipiunt, et ibi moriuntur, sive jam de matribus nati sine sacramento sancti baptismatis … de hoc saeculo transeant, ignis aeterni sempiterno supplicio puniendos",
+     "url": "https://archive.org/details/patrologiae_cursus_completus_lat_vol_065",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 所载 PL 65 的 OCR 全文读到第 27 章（Reg. 24）第 68 节；栏号按相邻页眉推定。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q10",
+   "current_id": "PO00223",
+   "person": {
+    "id": "P_isidore",
+    "name": "塞维利亚的伊西多尔（依西多禄）",
+    "life": "约560–636",
+    "works": "《词源》《教会职务》《格言集》"
+   },
+   "topic": "TP_predest",
+   "short_label": "双重预定",
+   "statement": "伊西多尔明言预定是双重的：选民被预定得安息，弃民被预定于死亡；两者都出于神的审判——神使选民总追随上天与内在之事，对弃民则是任其离弃，让他们喜爱低下外在之事。预定的秩序隐秘，人无法探究。",
+   "date_start": null,
+   "date_end": null,
+   "context": "《格言集》汇编奥古斯丁、大格列高利等教父学说，为西哥特神职写的手册；写作年代学界多定于 7 世纪前期，此处不填具体年份。",
+   "work": "W_isidsent",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E11",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Isidorus Hispalensis, Sententiae (Sententiarum libri tres), PL 83; online text The Latin Library (after PL)",
+     "locator": "Sententiae II.6.1–6",
+     "quotation": "Gemina est praedestinatio siue electorum ad requiem, siue reproborum ad mortem.",
+     "url": "https://www.thelatinlibrary.com/isidore/sententiae2.shtml",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 The Latin Library 读到卷二第 6 章全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q29",
+   "current_id": "PO00242",
+   "person": {
+    "id": "P_ratramnus",
+    "name": "科尔比的拉特兰努斯",
+    "life": "?–约870",
+    "works": "《论主的体血》《论预定》"
+   },
+   "topic": "TP_predest",
+   "short_label": "双重预定，神非恶的作者",
+   "statement": "拉特兰努斯在戈特沙尔克之争中写两卷《论神的预定》献给秃头查理，汇集奥古斯丁、富尔根提乌斯等教父文字，论证预定是双重的：既有被算入神、得永生者的预定，也有被预备受神忿怒、与魔鬼同受定罪者的预定；神预定恶人受罚，但不是恶的作者。",
+   "date_start": 849,
+   "date_end": 850,
+   "context": "约 849–850 年应秃头查理之命写成，处在戈特沙尔克被定罪后的预定论争中；年代按通说。",
+   "work": "论神的预定（De praedestinatione Dei）",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E30",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Ratramnus Corbeiensis, De praedestinatione Dei libri duo, PL 121, cols. 11–80",
+     "locator": "lib. II, PL 121, cols. 43–46（栏号按页面推定）",
+     "quotation": "monstratur esse gemina praedestinatio, id est et eorum qui numerati sunt Deo, et pertinent ad vitam aeternam, et eorum qui praeparati sunt ad iram Dei damnandi cum diabolo",
+     "url": "https://www.documentacatholicaomnia.eu/04z/z_0800-0868__Ratramnus_Corbeiensis__De_Praedestinatione_Dei_Libri_Duo__MLT.pdf.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 PL 扫描本卷二相关段落 OCR 文字（PL 扫描本经 documentacatholicaomnia.eu 下载，本线程用 tesseract 拉丁语模型 OCR 后阅读）（含“quemadmodum cum Deus malos praedestinatos habeat ad poenam, non tamen auctor sit malorum”）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q30",
+   "current_id": "PO00243",
+   "person": {
+    "id": "P_gottschalk",
+    "name": "奥尔拜的戈特沙尔克",
+    "life": "约808–约868",
+    "works": "《信仰告白》"
+   },
+   "topic": "TP_predest",
+   "short_label": "双重预定：安息与死亡",
+   "statement": "戈特沙尔克在信仰告白中宣称：预定是双重的，选民被预定得安息，弃民被预定于死亡；他引奥古斯丁、大格列高利、富尔根提乌斯、伊西多尔为证，主张弃民既因神的预知、也因神的预定而被定罪，二者都对，因为神的预定就是在不会错误的预知中安排他自己将做的事。",
+   "date_start": 849,
+   "date_end": 849,
+   "context": "849 年基耶尔济会议定他为异端、受鞭打并被囚于奥特维莱尔之后所写的《简明告白》与《详细告白》。",
+   "work": "W_gottconf",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E31",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Gottschalcus Orbacensis, Confessio brevior et Confessio prolixior, PL 121, cols. 347–366",
+     "locator": "Confessio prolixior, PL 121, cols. 349–356",
+     "quotation": "tam praescientia quam praedestinatione reprobos esse damnatos, quos omnino constat ad interitum jure praedestinatos",
+     "url": "https://www.documentacatholicaomnia.eu/04z/z_0807-0866__Gotteschalcus_Orbacensis__Confessio_Prolixior__MLT.pdf.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 PL 扫描本 cols. 349–356 OCR 文字（PL 扫描本经 documentacatholicaomnia.eu 下载，本线程用 tesseract 拉丁语模型 OCR 后阅读）；扫描本从 col. 349 开始，简明告白开头 cols. 347–348 未见。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-3:Q31",
+   "current_id": "PO00244",
+   "person": {
+    "id": "P_eriugena",
+    "name": "约翰·司各特·爱留根纳",
+    "life": "约815–877",
+    "works": "《自然区分论》、伪狄奥尼修斯译本"
+   },
+   "topic": "TP_predest",
+   "short_label": "预定只有一个，即神的意志本身",
+   "statement": "爱留根纳在《论预定》中反对戈特沙尔克的“双重预定”：预定与意志一样是按本体述说神的，神的意愿就是预定，而神的意志不受任何必然性强迫；神是单一的，故预定不能是二重或二分的，只能是一个。",
+   "date_start": 851,
+   "date_end": 851,
+   "context": "851 年受兰斯的兴克马尔与拉昂的帕尔杜鲁斯之托写作，驳戈特沙尔克；855 年瓦朗斯会议、859 年朗格勒会议谴责其论点。",
+   "work": "W_eriupraed",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-3:E32",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Iohannes Scottus Eriugena, De divina praedestinatione liber, PL 122, cols. 355–440",
+     "locator": "cc. 2–4（c. 3 标题 “De eo quod duas praedestinationes ratio non sinit esse”；c. 4 “De una, vera, solaque Dei praedestinatione”）",
+     "quotation": "Non enim Deo aliud est velle, aliud praedestinare, quoniam omne, quod fecit, praedestinando voluit, et volendo praedestinavit.",
+     "url": "https://www.documentacatholicaomnia.eu/04z/z_0815-0877__Joannes_Scotus_Erigena__De_Praedestinatione_Liber__MLT.pdf.html",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到 PL 扫描本第 2–4 章 OCR 文字（PL 扫描本经 documentacatholicaomnia.eu 下载，本线程用 tesseract 拉丁语模型 OCR 后阅读）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q9",
+   "current_id": "PO00287",
+   "person": {
+    "id": "P_rabanus",
+    "name": "拉巴努斯·毛鲁斯",
+    "life": "约780–856",
+    "works": "《论万物》《论神职人员的培养》"
+   },
+   "topic": "TP_predest",
+   "short_label": "神不预定任何人灭亡",
+   "statement": "拉巴努斯在致诺廷的书信与论著中反对他所说的“预定论异端”：即认为预定得生者不会堕入死亡、预定该死者无法回转。他主张神是许多人得救的来源，而不是任何人败坏和灭亡的原因。这一立场针对的是戈特沙尔克的双重预定说。",
+   "date_start": 840,
+   "date_end": 840,
+   "context": "应维罗纳当选主教诺廷之请而写；848 年美因茨会议上他以大主教身份主持谴责戈特沙尔克。",
+   "work": "书信 Ep. 22",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E8",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Hrabanus Maurus, Epistolae, ed. Ernst Dümmler, MGH Epistolae 5 (Epistolae Karolini aevi 3) (Berlin: Weidmann, 1899)",
+     "locator": "Ep. 22（致诺廷，840 年）",
+     "quotation": "ut dicunt eius predestinationem facere, quod nec homo ad vitam predestinatus possit in mortem incidere, nec ad mortem predestinatus ullo modo se possit ad vitam recuperare, cum auctor omnium rerum ... Deus nullius ruine atque interitus causa sit, sed multorum origo salutis.",
+     "url": "https://archive.org/details/epistolaemerowin5189unse",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该卷 djvu 全文读到 Ep. 22 的书信正文（序言部分）与编者题注（年代 840，Migne PL 112, 1530–1554 亦收）。随附论著正文未逐段阅读。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-4:Q43",
+   "current_id": "PO00321",
+   "person": {
+    "id": "P_bernard",
+    "name": "明谷的贝尔纳（伯尔纳铎）",
+    "life": "1090–1153",
+    "works": "《雅歌讲道》《论恩典与自由意志》"
+   },
+   "topic": "TP_grace",
+   "short_label": "救恩全出于恩典也全在意志",
+   "statement": "贝尔纳认为得救需要两个因素：恩典是成全救恩的，自由意志是接受救恩的；去掉自由意志就没有可救的对象，去掉恩典就没有得救的途径。他说善工不是一部分出于恩典、一部分出于意志，而是整个出于恩典，又整个在意志之中。",
+   "date_start": 1128,
+   "date_end": 1128,
+   "context": "应圣蒂埃里的威廉之请写成，回答“若神成就一切，人还有什么功劳”的质疑，大量依据奥古斯丁。书目年代一般定在约 1128 年。",
+   "work": "《论恩典与自由意志》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-4:E40",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "The Treatise of St. Bernard, Abbat of Clairvaux, Concerning Grace and Free Will, Addressed to William, Abbat of St. Thierry, tr. Watkin W. Williams (London: SPCK; New York: Macmillan, 1920)",
+     "locator": "c.1 §2（Williams 本第 4–5 页）",
+     "quotation": "Take away free will and there remaineth nothing to be saved; take away grace and there is no means whereby it can be saved.",
+     "url": "https://archive.org/details/treatiseofstber00bern",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该书 djvu 全文第 5 页读到此句，后文说“神是救恩的作者，自由意志只是接受者”；书末注又引拉丁原文“ut totum in illo, sic totum ex illa”（c.14 §47）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q1",
+   "current_id": "PO00350",
+   "person": {
+    "id": "P_lombard",
+    "name": "彼得·伦巴德（伯多禄·隆巴）",
+    "life": "约1100–1160",
+    "works": "《四部语录》"
+   },
+   "topic": "TP_grace",
+   "short_label": "爱德即圣灵本身",
+   "statement": "伦巴德主张：信徒借以爱天主与爱近人的爱德不是受造的习性，而就是圣灵本身；圣灵被“派遣”给人，就是这爱德在人心中使人去爱。他自知此说不为多数人接受，仍逐条回应反对意见。后世经院学者普遍不从此说，巴黎神学院把它列为“师傅不被遵从”的第一条。",
+   "date_start": 1155,
+   "date_end": 1158,
+   "context": "《四部语录》卷一论圣灵的派遣；中世纪评注者多就此与他辩论。",
+   "work": "W_sent",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E1",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Petrus Lombardus, Sententiarum libri quatuor, in J.-P. Migne (ed.), Patrologia Latina 192, Paris 1855",
+     "locator": "Sent. I d.17 c.1–2",
+     "quotation": "ipse idem Spiritus sanctus est amor sive charitas, qua nos diligimus Deum et proximum",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_1855_192",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该卷 OCR 全文中读到 I d.17 此句及后文“Horum alterum omnes Catholici concedunt…”；同卷卷末《师傅不为众人所从之条》第一条亦列此说（d.17）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q2",
+   "current_id": "PO00351",
+   "person": {
+    "id": "P_lombard",
+    "name": "彼得·伦巴德（伯多禄·隆巴）",
+    "life": "约1100–1160",
+    "works": "《四部语录》"
+   },
+   "topic": "TP_freewill",
+   "short_label": "自由意志须恩典先导",
+   "statement": "伦巴德在论恩典与自由意志时，先并列关于信德是否为德性等的不同意见，留待读者判断，随后明确表态：没有先导与辅助的恩典，自由意志不足以得救，以此针对佩拉纠派立场。他把恩典分为“先导”与“辅助”两层，作为讨论功德的前提。",
+   "date_start": 1155,
+   "date_end": 1158,
+   "context": "《四部语录》卷二 d.26–27，明言“驳佩拉纠派”。",
+   "work": "W_sent",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E2",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Petrus Lombardus, Sententiarum libri quatuor, in J.-P. Migne (ed.), Patrologia Latina 192, Paris 1855",
+     "locator": "Sent. II d.27 c.1（d.26 末尾起）",
+     "quotation": "Id vero inconcusse et incunctanter teneamus, liberum arbitrium sine gratia praeveniente et adjuvante non sufficere ad salutem",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_1855_192",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 OCR 全文中读到 d.26 末“Horum autem judicium diligentis lectoris relinquo examini”与 d.27 标题“De gratia et libero arbitrio contra Pelagianos”及此句。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q10",
+   "current_id": "PO00359",
+   "person": {
+    "id": "P_anselm",
+    "name": "坎特伯雷的安瑟伦（安瑟莫）",
+    "life": "1033–1109",
+    "works": "《独白》《宣讲》《神何以成人》"
+   },
+   "topic": "TP_freewill",
+   "short_label": "自由即保持意志正直",
+   "statement": "安瑟伦把选择的自由界定为“为了正直本身而保持意志之正直的能力”，而不是在善恶之间选择的能力；犯罪的能力不属于自由的定义。人堕落后失去了可保持的正直，需要恩典恢复。",
+   "date_start": 1080,
+   "date_end": 1086,
+   "context": "《论选择的自由》第 3 章及《论真理》；年代据 SEP。",
+   "work": "《论选择的自由》",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E9",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Thomas Williams, \"Saint Anselm\", Stanford Encyclopedia of Philosophy (substantive revision 16 July 2023)",
+     "locator": "§1, §4.1–4.3",
+     "quotation": "the power to preserve rectitude of will for its own sake",
+     "url": "https://plato.stanford.edu/entries/anselm/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 条目第 1 节（著作年代：De libertate arbitrii 1080–86，Cur Deus Homo 1095–98）与第 4 节论自由与救赎；拉丁原文未另核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-5:Q21",
+   "current_id": "PO00370",
+   "person": {
+    "id": "P_olivi",
+    "name": "皮埃尔·让·奥利维",
+    "life": "1248–1298",
+    "works": "《启示录注》"
+   },
+   "topic": "TP_freewill",
+   "short_label": "犯罪能力属于自由",
+   "statement": "奥利维批评安瑟伦只把顺从正义的意志视为自由的不对称定义，认为在包括恶在内的选项之间进行选择的能力，本身就属于自由的定义；他也反对把意志说成只是能向相反方向的被动能力，强调意志自我推动。",
+   "date_start": null,
+   "date_end": null,
+   "context": "《语录卷二问题集》q.41、q.57；写作年代未核。",
+   "work": "W_olivisent",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-5:E19",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Juhana Toivanen & Robert Pasnau, \"Peter John Olivi\", Stanford Encyclopedia of Philosophy (substantive revision 7 Nov 2025)",
+     "locator": "§3.2.1 Poverty; §2.1.4 Freedom of the will（引 Summa II q.57, ad 22, p.368; q.41, pp.696–702）",
+     "quotation": null,
+     "url": "https://plato.stanford.edu/entries/olivi/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了第 3.2.1 节（贫穷使用）与第 2.1.4 节（意志自由，批评安瑟伦的自由定义）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q6",
+   "current_id": "PO00606",
+   "person": {
+    "id": "P_bradwardine",
+    "name": "托马斯·布拉德沃丁",
+    "life": "约1300–1349",
+    "works": "《为神的理由》"
+   },
+   "topic": "TP_grace",
+   "short_label": "恩典白白赐予，先于一切功德",
+   "statement": "布拉德沃丁在《为神的理由驳佩拉纠》中主张恩典是神白白赐予的，不是凭先前的功德换来的：神先愿意某人得救，并在时间与本性上先于人在他里面造成功德。他自述早年专攻哲学时，觉得佩拉纠一方更有道理，后来才看见神的恩典在时间与本性上先于一切善功。",
+   "date_start": null,
+   "date_end": 1344,
+   "context": "约 1344 年在伦敦成书，针对他称为“佩拉纠派”的当代牛津神学家；书目库作 1344。",
+   "work": "W_causadei",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E6",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Thomas Bradwardine, De causa Dei contra Pelagium et de virtute causarum, ed. Henry Savile. London: John Bill, 1618（Minerva 1964 年影印）",
+     "locator": "lib. I, cap. 35",
+     "quotation": "Ego autem stultus a scientia Dei et vanus, quando philosophicis litteris intendebam, errore contrario seducebar ... pars Pelagii mihi verior videbatur ... videbar mihi videre ... gratiam Dei omnia bona merita praecedentem tempore et natura",
+     "url": "https://archive.org/details/decausadeicontra00braduoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 全文（OCR 甚差，长 s 误作 f）中读到第一卷第 35 章此段，引文已按常规拼写还原；页码未取。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q8",
+   "current_id": "PO00608",
+   "person": {
+    "id": "P_bradwardine",
+    "name": "托马斯·布拉德沃丁",
+    "life": "约1300–1349",
+    "works": "《为神的理由》"
+   },
+   "topic": "TP_freewill",
+   "short_label": "无神特殊助佑，意志不能胜试探",
+   "statement": "布拉德沃丁主张，受试探的自由意志单凭本身的力量、没有神的帮助和恩典，不能胜过任何试探；即使有受造的恩典，若没有神另外的特殊帮助也不能胜过，也不能坚持到底。这特殊的帮助就是神的意志本身。",
+   "date_start": null,
+   "date_end": 1344,
+   "context": "同书第二卷第 4–8 章的章题。",
+   "work": "W_causadei",
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E7",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "同上 Savile 1618 本",
+     "locator": "卷首章目：lib. I, cap. 14, 27; lib. II, cap. 4–6, 8, 20",
+     "quotation": "Quod divina voluntas est causa cuiuslibet futuri atque praeteriti, quare ipsum est tale ... Quod liberum arbitrium quantacunque gratia creata suffultum sine alio Dei auxilio speciali non potest temptationem aliquam superare",
+     "url": "https://archive.org/details/decausadeicontra00braduoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "只读了章目与章题（OCR 已还原拼写），未读各章正文论证。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q29",
+   "current_id": "PO00629",
+   "person": {
+    "id": "P_gregoryR",
+    "name": "里米尼的格列高利",
+    "life": "约1300–1358",
+    "works": "《语录注》"
+   },
+   "topic": "TP_predest",
+   "short_label": "双重预定，唯出于神的意志",
+   "statement": "格列高利主张神从永恒拣选一些人得救、弃绝另一些人；不仅得救者对自己得救毫无因果作用，被弃者也不是自己被弃的原因，一切只出于神不可测的意志。他把奥里奥尔的“缺失性原因”说和以人身上某种积极原因解释预定的说法都斥为佩拉纠式。",
+   "date_start": 1343,
+   "date_end": 1344,
+   "context": "巴黎《四部语录》讲义第一卷第 40–41 区分，大量引用奥古斯丁。",
+   "work": null,
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E19",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Christopher Schabel and Charles Girard, “Gregory of Rimini”, The Stanford Encyclopedia of Philosophy, ed. Edward N. Zalta（2001 年初版，2022 年修订）",
+     "locator": "§3.2 Predestination; §4 Cognition; §6 Economic Thought",
+     "quotation": "From Romans 9.13 ... Gregory took his position that from eternity, God actively elects to damn some and to save others, a theory called Double Predestination",
+     "url": "https://plato.stanford.edu/entries/gregory-rimini/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 该条第 3–6 节全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q30",
+   "current_id": "PO00630",
+   "person": {
+    "id": "P_gregoryR",
+    "name": "里米尼的格列高利",
+    "life": "约1300–1358",
+    "works": "《语录注》"
+   },
+   "topic": "TP_originalsin",
+   "short_label": "未受洗婴孩受永罚",
+   "statement": "格列高利在原罪的惩罚问题上违反经院通说，坚持未受洗而死的婴孩要受严厉的永罚，因此被对手称为“婴孩的施刑者”；他也坚持堕落之人需要恩典，反对经院学者普遍较宽的看法。",
+   "date_start": 1343,
+   "date_end": 1344,
+   "context": "《四部语录》讲义第二卷。",
+   "work": null,
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E20",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "The Catholic Encyclopedia. New York: Robert Appleton Company, vol. 7 (1910), s.v. “Gregory of Rimini”",
+     "locator": "全文",
+     "quotation": null,
+     "url": "https://www.newadvent.org/cathen/07018a.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 New Advent 在线全文；该条生年等细节与 SEP 不一致，只取其关于婴孩与恩典的叙述。"
+    },
+    {
+     "evidence_src_ref": "position-9:E19",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Christopher Schabel and Charles Girard, “Gregory of Rimini”, The Stanford Encyclopedia of Philosophy, ed. Edward N. Zalta（2001 年初版，2022 年修订）",
+     "locator": "§3.2 Predestination; §4 Cognition; §6 Economic Thought",
+     "quotation": "From Romans 9.13 ... Gregory took his position that from eternity, God actively elects to damn some and to save others, a theory called Double Predestination",
+     "url": "https://plato.stanford.edu/entries/gregory-rimini/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 该条第 3–6 节全文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "position-9:Q62",
+   "current_id": "PO00662",
+   "person": {
+    "id": "P_fitzralph",
+    "name": "理查德·菲茨拉尔夫",
+    "life": "约 1300–1360",
+    "works": "《论救主的贫穷》《为堂区神父辩》《亚美尼亚人问题汇编》、讲道日记"
+   },
+   "topic": "TP_predest",
+   "short_label": "预定不排除自由选择",
+   "statement": "菲茨拉尔夫在《亚美尼亚人问题汇编》第 15–17 卷中激烈反对学校中流行的极端预定论（他称之为“魔鬼的知识”），主张被弃者受罚是公正的，因为从永恒起，他们的罪或其将来性就是神愿意惩罚恶人的理由；他捍卫人的自由选择，并以圣经为据。",
+   "date_start": null,
+   "date_end": null,
+   "context": "据研究，针对的是布拉德沃丁门人的预定论；成书年份未核。",
+   "work": null,
+   "also_topics": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "position-9:E36",
+     "purpose": "立场",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Michael W. Dunne, “Richard FitzRalph”, The Stanford Encyclopedia of Philosophy, ed. Edward N. Zalta & Uri Nodelman（2013 年初版，2024 年修订）",
+     "locator": "§6.4; §7; §8",
+     "quotation": "In his dialogue De pauperie Salvatoris (1356), FitzRalph argued that grace alone entitled a person to lordship over temporal things.",
+     "url": "https://plato.stanford.edu/entries/fitzralph/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了 SEP 该条第 6–8 节全文；其中《亚美尼亚人问题汇编》XVI.12 的引语为该条转引。"
+    }
+   ]
+  }
+ ],
+ "strands": [
+  {
+   "src_ref": "strand-A1:S44",
+   "current_id": "ST00044",
+   "source": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "target": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "415 年前后一部佩拉纠的书（《论本性》）到了奥古斯丁手中，奥古斯丁写《论本性与恩典》，反驳以人性能力对抗神恩之说。",
+   "date_start": 415,
+   "date_end": 415,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E38",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, De natura et gratia, trans. P. Holmes & R. E. Wallis, NPNF I/5 (1887); incl. Retractationes 2.42",
+     "locator": "卷首所附《订正录》2.42 摘录",
+     "quotation": "there came into my hands a certain book of Pelagius', in which he defends ... the nature of man, in opposition to the grace of God",
+     "url": "https://www.newadvent.org/fathers/1503.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：奥古斯丁说一部佩拉纠的书到他手中，书中以人性对抗神的恩典，他因此写此书。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S45",
+   "current_id": "ST00045",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "佩拉纠在罗马听人引《忏悔录》“赐你所命，命你所愿”，不能接受，几乎与引者争吵（奥古斯丁晚年追述）。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E39",
+     "purpose": "接受方式",
+     "nature": "间接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, De dono perseverantiae, NPNF I/5 (1887)",
+     "locator": "20.53",
+     "quotation": "Give what You command, and command what You will. Which words of mine, Pelagius at Rome ... could not bear",
+     "url": "https://www.newadvent.org/fathers/15122.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：佩拉纠在罗马听人引用《忏悔录》“赐你所命，命你所愿”，不能忍受，几乎与引者争吵。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S46",
+   "current_id": "ST00046",
+   "source": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "target": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_originalsin",
+   "topic_name": "原罪",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "奥古斯丁在《论基督的恩典与原罪》第 2 卷中论证佩拉纠与科勒斯提乌斯一样否认婴儿承受原罪，并加以驳斥。",
+   "date_start": 418,
+   "date_end": 418,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E40",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, De gratia Christi et de peccato originali II; De gestis Pelagii, NPNF I/5 (1887)",
+     "locator": "De pecc. orig. 2.2.2；De gestis 11.23",
+     "quotation": "",
+     "url": "https://www.newadvent.org/fathers/15062.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：奥古斯丁称科勒斯提乌斯为佩拉纠的“追随者/门徒”，在迦太基受审时拒绝谴责否认原罪的主张；《论佩拉纠事件》11.23 列出科勒斯提乌斯的命题（亚当之罪只害了他自己等）被拿来指控佩拉纠。这是论敌方的叙述。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S47",
+   "current_id": "ST00047",
+   "source": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "target": {
+    "id": "P_caelestius",
+    "name": "科勒斯提乌斯",
+    "life": "活跃约 400–431",
+    "works": ""
+   },
+   "topic": "TP_originalsin",
+   "topic_name": "原罪",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "据奥古斯丁，科勒斯提乌斯是佩拉纠的门徒，比老师说得更直白：否认婴儿承受原罪、说亚当之罪只害了自己，411 年在迦太基受审时拒绝收回。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E40",
+     "purpose": "接受方式",
+     "nature": "间接历史证据",
+     "interpretation": "暂定解释",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, De gratia Christi et de peccato originali II; De gestis Pelagii, NPNF I/5 (1887)",
+     "locator": "De pecc. orig. 2.2.2；De gestis 11.23",
+     "quotation": "",
+     "url": "https://www.newadvent.org/fathers/15062.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：奥古斯丁称科勒斯提乌斯为佩拉纠的“追随者/门徒”，在迦太基受审时拒绝谴责否认原罪的主张；《论佩拉纠事件》11.23 列出科勒斯提乌斯的命题（亚当之罪只害了他自己等）被拿来指控佩拉纠。这是论敌方的叙述。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S48",
+   "current_id": "ST00048",
+   "source": {
+    "id": "P_julianE",
+    "name": "埃克拉努姆的尤利安",
+    "life": "约386–455",
+    "works": "驳奥古斯丁诸书（残）"
+   },
+   "target": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_originalsin",
+   "topic_name": "原罪",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "奥古斯丁读到尤利安四卷书的摘录后写《论婚姻与情欲》第 2 卷，此后又写《驳尤利安》与未完成之作，坚持原罪经由生育中的情欲传递。",
+   "date_start": 420,
+   "date_end": 421,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E42",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, De nuptiis et concupiscentia II, NPNF I/5 (1887)",
+     "locator": "2.2",
+     "quotation": "a few sentences culled from a work of Julianus ... he has thought fit to extend to four books his answer to the before-mentioned treatise of mine",
+     "url": "https://www.newadvent.org/fathers/15072.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：瓦勒里乌斯寄来尤利安四卷书（答复《论婚姻与情欲》第一卷）的摘录，奥古斯丁随即写第二卷答复。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S50",
+   "current_id": "ST00050",
+   "source": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "target": {
+    "id": "P_jerome",
+    "name": "哲罗姆（热罗尼莫）",
+    "life": "约347–420",
+    "works": "拉丁通俗译本、书信、《名人传》"
+   },
+   "topic": "TP_freewill",
+   "topic_name": "自由意志",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "哲罗姆在致克特西丰书中驳斥佩拉纠所谓人凭意志可以无罪的主张，并指其来自哲学家与异端；随后写《驳佩拉纠派对话》。",
+   "date_start": 414,
+   "date_end": 415,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E43",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Jerome, Letter 133 (to Ctesiphon), NPNF II/6 (1893)",
+     "locator": "Ep. 133",
+     "quotation": "",
+     "url": "https://www.newadvent.org/fathers/3001133.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到题注与正文：哲罗姆驳斥佩拉纠所谓人可无罪（“无情”）之说及否认原罪。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S56",
+   "current_id": "ST00056",
+   "source": {
+    "id": "P_ambrosiaster",
+    "name": "“安布罗斯托名者”",
+    "life": "活跃约 366–384",
+    "works": "保罗书信注释"
+   },
+   "target": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "topic": "TP_originalsin",
+   "topic_name": "原罪",
+   "relation_type": "援引",
+   "transmission_type": "direct",
+   "description": "奥古斯丁在《驳佩拉纠派二书》中引一部被他归于“圣希拉里”的罗马书注释（今认为是安布罗斯托名者所作），以“众人在亚当里犯了罪，如在一团之中”支持原罪论。",
+   "date_start": 420,
+   "date_end": 421,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E47",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, Contra duas epistulas Pelagianorum IV, NPNF I/5 (1887)",
+     "locator": "4.4.7",
+     "quotation": "For thus also the sainted Hilary understood what is written, wherein all have sinned",
+     "url": "https://www.newadvent.org/fathers/15094.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：奥古斯丁引“圣希拉里”对罗 5:12“众人在他里面都犯了罪”的解释（“显然众人都在亚当里犯了罪，如在一团之中”）。学界一般认为这段话出自安布罗斯托名者的《保罗书信注》，奥古斯丁误归希拉里。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S58",
+   "current_id": "ST00058",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_prosper",
+    "name": "阿基坦的普罗斯珀",
+    "life": "约390–455",
+    "works": "《驳会谈者》、编年史"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "普罗斯珀从高卢致信奥古斯丁，报告马赛等地修士反对其恩典与预定论，奥古斯丁写《论圣徒的预定》《论坚忍的恩赐》答复；普罗斯珀此后在高卢为奥古斯丁恩典论辩护。",
+   "date_start": 428,
+   "date_end": 429,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E49",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Augustine, De praedestinatione sanctorum, NPNF I/5 (1887)",
+     "locator": "1.1",
+     "quotation": "",
+     "url": "https://www.newadvent.org/fathers/15121.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：此书写给普罗斯珀与希拉里，回应他们关于高卢有人反对其恩典论的来信。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S59",
+   "current_id": "ST00059",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_cassian",
+    "name": "约翰·卡西安（若望·加西央）",
+    "life": "约360–435",
+    "works": "《会规》《会谈录》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "inferred",
+   "description": "卡西安《会谈录》第 13 篇主张善意的起初有时出于人的本性，再由神的恩典引导完成。全篇未点奥古斯丁之名，是否针对奥古斯丁，学界多数认为是，但有争议；普罗斯珀当时即把它读作反奥古斯丁之作。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E50",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "John Cassian, Conlationes 13, trans. E. C. S. Gibson, NPNF II/11 (1894)",
+     "locator": "13.7；13.9",
+     "quotation": "sometimes first beginnings of a good will arise, which however cannot attain to the complete performance of what is good unless it is guided by the Lord",
+     "url": "https://www.newadvent.org/fathers/350813.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 读到：13.9 说善意的“起初”有时出于造物主所赐本性之善，但须主引导才能成就；13.7 说神看见人里面哪怕极小的善意火花就扇旺它。全篇未点奥古斯丁之名。"
+    },
+    {
+     "evidence_src_ref": "strand-A1:E51",
+     "purpose": "背景",
+     "nature": "直接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Prosper of Aquitaine, De gratia Dei et libero arbitrio contra Collatorem, PL 51",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只定位书目（PL 51），未读文本。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S60",
+   "current_id": "ST00060",
+   "source": {
+    "id": "P_cassian",
+    "name": "约翰·卡西安（若望·加西央）",
+    "life": "约360–435",
+    "works": "《会规》《会谈录》"
+   },
+   "target": {
+    "id": "P_prosper",
+    "name": "阿基坦的普罗斯珀",
+    "life": "约390–455",
+    "works": "《驳会谈者》、编年史"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "普罗斯珀写《驳会谈者》，逐条摘引卡西安《会谈录》第 13 篇的命题并加以驳斥。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E51",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Prosper of Aquitaine, De gratia Dei et libero arbitrio contra Collatorem, PL 51",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只定位书目（PL 51），未读文本。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S62",
+   "current_id": "ST00062",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_caesarius",
+    "name": "阿尔勒的凯撒里乌斯",
+    "life": "约470–542",
+    "works": "讲道集、修女会规"
+   },
+   "topic": "TP_semipel",
+   "topic_name": "奥朗日会议与半佩拉纠之争",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "凯撒里乌斯主持 529 年奥朗日会议，会议条文多取自奥古斯丁（经普罗斯珀摘编），确认恩典先于人的向善意志。",
+   "date_start": 529,
+   "date_end": 529,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "继承/发展缺少接触或接受方式证据"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E53",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "William E. Klingshirn, Caesarius of Arles: The Making of a Christian Community in Late Antique Gaul, Cambridge Studies in Medieval Life and Thought 4/22 (Cambridge: Cambridge University Press, 1994)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://sru.k10plus.de/opac-de-627",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "K10plus 查到 1995、1997 年书评，确认书存在；未读论奥朗日会议与讲道改写的章节。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A1:S84",
+   "current_id": "ST00084",
+   "source": {
+    "id": "P_cassian",
+    "name": "约翰·卡西安（若望·加西央）",
+    "life": "约360–435",
+    "works": "《会规》《会谈录》"
+   },
+   "target": {
+    "id": "P_cassiodorus",
+    "name": "卡西奥多鲁斯",
+    "life": "约485–585",
+    "works": "《教育要义》"
+   },
+   "topic": "TP_freewill",
+   "topic_name": "自由意志",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "卡西奥多鲁斯在《教育要义》中推荐修士读卡西安，但提醒其论自由意志处曾受普罗斯珀批评，应谨慎阅读。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "选择性接受",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A1:E75",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Cassiodorus, Institutiones 1.29, ed. R. A. B. Mynors (Oxford: Clarendon, 1937); cf. E. C. S. Gibson, introduction to Cassian, NPNF II/11 (1894)",
+     "locator": "1.29",
+     "quotation": "",
+     "url": "https://godrules.net/library/ecf/npnf211.iv.i.ii.htm",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "网络检索摘要显示 Gibson 导言说卡西奥多鲁斯提醒读者：卡西安论自由意志处曾被普罗斯珀正当地批评，应谨慎阅读。未读《教育要义》原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A2:S7",
+   "current_id": "ST00095",
+   "source": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "target": {
+    "id": "P_palladius",
+    "name": "帕拉迪乌斯",
+    "life": "?–约 460 前",
+    "works": "无存世著作"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "indirect",
+   "description": "帕拉迪乌斯反对的是佩拉纠派教义在不列颠的传播：据普罗斯珀《编年史》，佩拉纠派主教之子阿格里科拉以其教义败坏不列颠教会，执事帕拉迪乌斯建议教宗切莱斯廷派热尔曼努斯前往。经由阿格里科拉一派间接接触佩拉纠思想；帕拉迪乌斯本人无著作，其恩典论细节不详。",
+   "date_start": 429,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A2:E6",
+     "purpose": "接触发生",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Prosper Tiro, Epitoma chronicon, ed. Th. Mommsen, Chronica minora saec. IV. V. VI. VII., vol. 1, MGH Auctores antiquissimi 9 (Berlin: Weidmann, 1892).",
+     "locator": "§1301（a. 429），p.472；另见 §1307（a. 431）",
+     "quotation": "Agricola Pelagianus, Severiani episcopi Pelagiani filius, ecclesias Brittaniae dogmatis sui insinuatione corrumpit. sed ad insinuationem Palladii diaconi papa Caelestinus Germanum Autisidorensem episcopum vice sua mittit et deturbatis hereticis Britannos ad catholicam fidem dirigit.",
+     "url": "https://archive.org/details/chronicaminorasa09momm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该卷 djvu 全文中读到 §1301 原文（页眉 472 PROSPERI TIRONIS）；OCR 有零星错字，已按上下文校正 Brittaniae 等拼写。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A2:S8",
+   "current_id": "ST00096",
+   "source": {
+    "id": "P_pelagius",
+    "name": "佩拉纠（白拉奇）",
+    "life": "约354–418后",
+    "works": "《致德墨特里亚书》、保罗书信注"
+   },
+   "target": {
+    "id": "P_germanusAux",
+    "name": "欧塞尔的热尔曼努斯",
+    "life": "约 378–约 448",
+    "works": ""
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "indirect",
+   "description": "热尔曼努斯受教宗委派于 429 年赴不列颠，驱逐佩拉纠派、使不列颠人回归公教信仰。他针对的是阿格里科拉等不列颠佩拉纠派，而非佩拉纠本人；热尔曼努斯无著作存世，对恩典问题的具体论证只能从后出的康斯坦提乌斯《热尔曼努斯传》得知。",
+   "date_start": 429,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A2:E6",
+     "purpose": "接触发生",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Prosper Tiro, Epitoma chronicon, ed. Th. Mommsen, Chronica minora saec. IV. V. VI. VII., vol. 1, MGH Auctores antiquissimi 9 (Berlin: Weidmann, 1892).",
+     "locator": "§1301（a. 429），p.472；另见 §1307（a. 431）",
+     "quotation": "Agricola Pelagianus, Severiani episcopi Pelagiani filius, ecclesias Brittaniae dogmatis sui insinuatione corrumpit. sed ad insinuationem Palladii diaconi papa Caelestinus Germanum Autisidorensem episcopum vice sua mittit et deturbatis hereticis Britannos ad catholicam fidem dirigit.",
+     "url": "https://archive.org/details/chronicaminorasa09momm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 该卷 djvu 全文中读到 §1301 原文（页眉 472 PROSPERI TIRONIS）；OCR 有零星错字，已按上下文校正 Brittaniae 等拼写。"
+    },
+    {
+     "evidence_src_ref": "strand-A2:E7",
+     "purpose": "背景",
+     "nature": "间接历史证据",
+     "interpretation": "暂定解释",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Constantius of Lyon, Vita Germani episcopi Autissiodorensis, ed. W. Levison, MGH Scriptores rerum Merovingicarum 7 (Hannover, 1920).",
+     "locator": "第 12–18 章（第一次不列颠之行）",
+     "quotation": "",
+     "url": "",
+     "verification_status": "尚未独立核验",
+     "verification_note": "章次沿用通行说法，本轮未读原文，也未查到可用的在线全文。仅作背景。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A2:S17",
+   "current_id": "ST00105",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_fulgentius",
+    "name": "鲁斯佩的富尔根提乌斯",
+    "life": "约 467–533",
+    "works": "《致莫尼姆斯》《论信仰》《驳特拉萨蒙德》等"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "富尔根提乌斯与流放撒丁岛的北非主教在联名答复中，就自由意志与神的恩典问题引教宗霍尔米斯达的话，指出罗马教会的立场“可在蒙福的奥古斯丁多部著作，尤其致普罗斯珀与希拉留的书中充分看到”，以奥古斯丁晚期恩典论为准绳，回应高卢浮士德一派。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A2:E18",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Fulgentius Ruspensis et al., Epistula (synodica episcoporum Africanorum in Sardinia exulantium) ad Iohannem et Venerium, PL 65（Migne 本编为 Epistola XV；CCSL 91A 编为 Ep. 15）。",
+     "locator": "Ep. 15.18–19（PL 65 本）",
+     "quotation": "De arbitrio tamen libero et gratia Dei, quid Romana, hoc est catholica sequatur et servet Ecclesia, licet in variis libris beati Augustini, et maxime ad Prosperum et Hilarium abunde possit agnosci",
+     "url": "https://archive.org/details/patrologiaecursu0065mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 65 djvu 全文中读到该段（所在信件页眉为 EPISTOLA XV，内容为引教宗霍尔米斯达致波塞索尔书），OCR 错字已按上下文校正。CCSL 编号与 PL 一致性未另核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-A2:S18",
+   "current_id": "ST00106",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_fulgentius",
+    "name": "鲁斯佩的富尔根提乌斯",
+    "life": "约 467–533",
+    "works": "《致莫尼姆斯》《论信仰》《驳特拉萨蒙德》等"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "富尔根提乌斯在《致莫尼穆斯》第一卷讨论义人与恶人的双重预定，主张神只预定施恩或审判，并不预定罪，称读者可从“圣奥古斯丁的书”与普罗斯珀的答辩中得到教导，并提到有高卢人曾指责奥古斯丁《论圣徒的预定》，由普罗斯珀为之辩护。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-A2:E19",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Fulgentius Ruspensis, Ad Monimum libri tres, PL 65.",
+     "locator": "Ad Monimum I（论双重预定的末数章，含答普罗斯珀一节与结语）",
+     "quotation": "facile possint, et divinorum librorum testimoniis instrui et sancti Augustini libris, et Prosperi eruditissimi viri responsionibus informari",
+     "url": "https://archive.org/details/patrologiaecursu0065mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 65 全文《致莫尼穆斯》第一卷末读到：高卢人曾指责奥古斯丁《论圣徒的预定》，普罗斯珀为之辩护；神预定善工而只预知罪。栏号未核。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S1",
+   "current_id": "ST00107",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_gregory",
+    "name": "格列高利一世（额我略一世）",
+    "life": "约540–604",
+    "works": "《牧职规章》《约伯记道德论》《对话录》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "修正",
+   "transmission_type": "direct",
+   "description": "格列高利推重奥古斯丁著作，曾劝非洲长官读奥古斯丁而不必求他自己的“糠秕”；他在恩典问题上以奥古斯丁为底，但更强调人在恩典中的合作、补赎与德行修炼，学界常称“温和的奥古斯丁主义”。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "选择性接受",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E1",
+     "purpose": "接触发生",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Gregory the Great, Registrum epistularum X.16 (Norberg, CCSL 140A; NPNF 2nd ser. vol. 13 编为 Book X, Letter 37), trans. James Barmby, Nicene and Post-Nicene Fathers 2/13 (New York, 1898).",
+     "locator": "Ep. X.16（NPNF X.37），致非洲长官英诺森",
+     "quotation": "if you desire to be satiated with delicious food, read the works of the blessed Augustine, your countryman, and seek not our chaff in comparison with his fine wheat.",
+     "url": "https://www.newadvent.org/fathers/360210037.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 newadvent 的 Barmby 译本中读到此句。证明格列高利读过并推重奥古斯丁，不证明恩典论的具体接受方式。Norberg 编号未在原书核对。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E2",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Carole Straw, Gregory the Great: Perfection in Imperfection (Transformation of the Classical Heritage 14). Berkeley: University of California Press, 1988.",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 K10plus 查到本书及多篇书评，未读正文，页码未定位。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S21",
+   "current_id": "ST00127",
+   "source": {
+    "id": "P_gottschalk",
+    "name": "奥尔拜的戈特沙尔克",
+    "life": "约808–约868",
+    "works": "《信仰告白》"
+   },
+   "target": {
+    "id": "P_rabanus",
+    "name": "拉巴努斯·毛鲁斯",
+    "life": "约780–856",
+    "works": "《论万物》《论神职人员的培养》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "拉巴努斯约 846–847 年致弗留利伯爵埃伯哈德书，批评戈特沙尔克宣讲“神的预定束缚每个人，未被预定得生者徒劳努力”，认为此说使人绝望，并引普罗斯佩尔等教父反驳，要求禁止其传道；848 年美因茨会议加以谴责。",
+   "date_start": 846,
+   "date_end": 848,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E24",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Hrabanus Maurus, Epistola 42 ad Eberhardum comitem, ed. Ernst Dümmler, MGH Epistolae 5 (Epistolae Karolini aevi 3). Berlin: Weidmann, 1898–1899.",
+     "locator": "Hrabani epistolae no. 42（c. 846–847）",
+     "quotation": "quod predestinatio Dei omnem hominem ita constringat, ut etiam, si quis velit salvus fieri ... frustra et incassum laboret, si non est predestinatus ad vitam",
+     "url": "https://archive.org/details/epistolaemerowin5189unse",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org 本卷 OCR 全文读到第 42 号书信相关段落；页码因 OCR 缺页眉未确认。同卷另有拉巴努斯致兴克马尔、致诺廷的信，未逐一读。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E27",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Gottschalk and a Medieval Predestination Controversy: Texts Translated from the Latin, ed. and trans. Victor Genke and Francis X. Gumerlock (Mediaeval Philosophical Texts in Translation 47). Milwaukee: Marquette University Press, 2010.",
+     "locator": "导言",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 K10plus 查到书目，未读导言。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S23",
+   "current_id": "ST00129",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_gottschalk",
+    "name": "奥尔拜的戈特沙尔克",
+    "life": "约808–约868",
+    "works": "《信仰告白》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "发展",
+   "transmission_type": "direct",
+   "description": "戈特沙尔克在《长篇信仰告白》中大段引用奥古斯丁，主张神预知一切而只预定善，并以“双重预定”（选民得生、弃民受罚）概括奥古斯丁的预定论；“双重”一语他自称取自伊西多尔。同时代对手指其曲解奥古斯丁，现代学者多认为他较为忠实。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "选择性接受",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E26",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Gottschalk of Orbais, Confessio prolixior, PL 121, 349–366.",
+     "locator": "PL 121, 349–366",
+     "quotation": "Credo siquidem atque confiteor praescisse te ante saecula, quaecunque erant futura sive bona sive mala: praedestinasse vero tantummodo bona.",
+     "url": "https://archive.org/details/patrologiaecursu121mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 121 OCR 全文读到开头部分；该篇中可检得约 15 处奥古斯丁名，并有“Isidorus inde sic dicit: Gemina est praedestinatio”。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E27",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Gottschalk and a Medieval Predestination Controversy: Texts Translated from the Latin, ed. and trans. Victor Genke and Francis X. Gumerlock (Mediaeval Philosophical Texts in Translation 47). Milwaukee: Marquette University Press, 2010.",
+     "locator": "导言",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 K10plus 查到书目，未读导言。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S24",
+   "current_id": "ST00130",
+   "source": {
+    "id": "P_gottschalk",
+    "name": "奥尔拜的戈特沙尔克",
+    "life": "约808–约868",
+    "works": "《信仰告白》"
+   },
+   "target": {
+    "id": "P_hincmar",
+    "name": "兰斯的兴克马尔",
+    "life": "约806–882",
+    "works": "《论预定》《论宫廷秩序》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "兴克马尔在《论预定·后篇》等著作中反驳戈特沙尔克的双重预定论，坚持神只预定得救者、对恶人只是预知并公义地惩罚，基督为所有人受死。",
+   "date_start": 859,
+   "date_end": 860,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E28",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Hincmar of Reims, De praedestinatione Dei et libero arbitrio dissertatio posterior, PL 125, 65–474.",
+     "locator": "PL 125, 65–474；c. 31（约 col. 296–297）",
+     "quotation": "Sed nos nec credere nec confirmare volumus, quod documentis certioribus demonstrare non possumus.",
+     "url": "https://archive.org/details/patrologiaecursu125mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org PL 125 OCR 全文读到该书多处点名“Gothescalcus”的段落，以及第 31 章谈“十九章”作者传言是普鲁登提乌斯与约翰·司各特的一段（此段用于 LL0247 的处理说明）。栏号据 OCR 推定。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E27",
+     "purpose": "背景",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Gottschalk and a Medieval Predestination Controversy: Texts Translated from the Latin, ed. and trans. Victor Genke and Francis X. Gumerlock (Mediaeval Philosophical Texts in Translation 47). Milwaukee: Marquette University Press, 2010.",
+     "locator": "导言",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 K10plus 查到书目，未读导言。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-B1:S39",
+   "current_id": "ST00145",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_eriugena",
+    "name": "约翰·司各特·爱留根纳",
+    "life": "约815–877",
+    "works": "《自然区分论》、伪狄奥尼修斯译本"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "修正",
+   "transmission_type": "direct",
+   "description": "爱留根纳奉命写《论预定》驳戈特沙尔克，以奥古斯丁为主要权威，却用辩证法论证神是单纯的，只能有一个预定，恶与惩罚不是神所预定，从而既否定“双重预定”，也改动了奥古斯丁的预定框架。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "重新诠释",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-B1:E33",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "John Scottus Eriugena, De divina praedestinatione liber, PL 122, 355–440 (ed. G. Madec, CCCM 50, 1978).",
+     "locator": "PL 122, 355–440",
+     "quotation": "",
+     "url": "https://archive.org/details/patrologiaecursu122mign",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 PL 122 OCR 全文读到书前提要中“nec duplam praedestinationem nec geminam”一段与正文中“geminam, id est bipertitam Dei praedestinationem”的讨论；对奥古斯丁引文只做了检索计数（OCR 差），未逐条核读。"
+    },
+    {
+     "evidence_src_ref": "strand-B1:E32",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Dermot Moran, The Philosophy of John Scottus Eriugena: A Study of Idealism in the Middle Ages. Cambridge: Cambridge University Press, 1989.",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只在 K10plus 查到书目（2004 年重印），未读正文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S15",
+   "current_id": "ST00269",
+   "source": {
+    "id": "P_ockham",
+    "name": "奥卡姆的威廉",
+    "life": "约1287–1347",
+    "works": "《逻辑大全》《九十日之作》《对话》"
+   },
+   "target": {
+    "id": "P_gregoryR",
+    "name": "里米尼的格列高利",
+    "life": "约1300–1358",
+    "works": "《语录注》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "奥卡姆大体采纳奥里奥尔的“消极原因”预定说；格列高利在意大利接触到奥卡姆等牛津学者的著作，斥这类“消极原因”与“积极原因”说都是佩拉纠主义，回到无条件预定的传统立场。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E12",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Christopher Schabel & Charles Girard, \"Gregory of Rimini\", Stanford Encyclopedia of Philosophy (rev. 25 Feb 2022)",
+     "locator": "§1 生平；预定一节",
+     "quotation": "Ockham appears to have adopted the main elements of Auriol’s stance … Gregory reacted by charging that both the theory of the privative cause and the notion of the positive cause of predestination in those who are predestined are Pelagian. … Gregory quoted Augustine’s words no less than 43 times in this context",
+     "url": "https://plato.stanford.edu/entries/gregory-rimini/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句，以及“almost certainly while he was in Italy, Gregory came into contact with the works of … William of Ockham”和关于埃吉迪奥的一句（见 E1 说明）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S16",
+   "current_id": "ST00270",
+   "source": {
+    "id": "P_ockham",
+    "name": "奥卡姆的威廉",
+    "life": "约1287–1347",
+    "works": "《逻辑大全》《九十日之作》《对话》"
+   },
+   "target": {
+    "id": "P_bradwardine",
+    "name": "托马斯·布拉德沃丁",
+    "life": "约1300–1349",
+    "works": "《为神的理由》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "布拉德沃丁《为神的理由，驳佩拉纠》视奥卡姆对自由意志的强调为当时最大的威胁，主张恩典先于意志。奥卡姆是否其主要或唯一目标，研究者看法不一。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E13",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Gordon Leff, Bradwardine and the Pelagians: A Study of His \"De Causa Dei\" and Its Opponents (Cambridge: Cambridge University Press, 1957)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.cambridge.org/9780521081627",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只查到书目与出版社介绍；E. F. Jacob 1958 年书评（经检索摘要）概括布拉德沃丁视奥卡姆对自由意志的强调为当时最大威胁。另有 Elżbieta Jung 的波兰文论文《Wilhelm Ockham i Tomasz Bradwardine o wolnej woli Boga i człowieka》（CEEOL 582204）摘要称布拉德沃丁指奥卡姆为佩拉纠派，未读全文。Campi 2025 提醒 Leff 对布拉德沃丁功德说有误读。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S17",
+   "current_id": "ST00271",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_bradwardine",
+    "name": "托马斯·布拉德沃丁",
+    "life": "约1300–1349",
+    "works": "《为神的理由》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "布拉德沃丁以奥古斯丁的恩典论为本，在《为神的理由，驳佩拉纠》中反对当时的“新佩拉纠派”，被研究者（Oberman 1957）称为十四世纪的奥古斯丁派。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E13",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Gordon Leff, Bradwardine and the Pelagians: A Study of His \"De Causa Dei\" and Its Opponents (Cambridge: Cambridge University Press, 1957)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.cambridge.org/9780521081627",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只查到书目与出版社介绍；E. F. Jacob 1958 年书评（经检索摘要）概括布拉德沃丁视奥卡姆对自由意志的强调为当时最大威胁。另有 Elżbieta Jung 的波兰文论文《Wilhelm Ockham i Tomasz Bradwardine o wolnej woli Boga i człowieka》（CEEOL 582204）摘要称布拉德沃丁指奥卡姆为佩拉纠派，未读全文。Campi 2025 提醒 Leff 对布拉德沃丁功德说有误读。"
+    },
+    {
+     "evidence_src_ref": "strand-D1:E14",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "Heiko A. Oberman, Archbishop Thomas Bradwardine, a Fourteenth Century Augustinian: A Study of His Theology in Its Historical Perspective (Utrecht: Kemink & Zoon, 1957)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Bradwardine",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "书目见维基百科 Bradwardine 条“延伸阅读”；该条正文称其“was influenced by the Augustinian soteriology”（引 Sammons 2020 等），未读原书。书名《为神的理由，驳佩拉纠》本身亦表明立场。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S18",
+   "current_id": "ST00272",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_gregoryR",
+    "name": "里米尼的格列高利",
+    "life": "约1300–1358",
+    "works": "《语录注》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "格列高利在预定问题上大量直接引用奥古斯丁原话（此处至少 43 次），并参与甄别奥古斯丁真伪著作；他据罗马书 9:13 主张无条件的拣选与弃绝。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E12",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "学术工具书",
+     "bibliographic_reference": "Christopher Schabel & Charles Girard, \"Gregory of Rimini\", Stanford Encyclopedia of Philosophy (rev. 25 Feb 2022)",
+     "locator": "§1 生平；预定一节",
+     "quotation": "Ockham appears to have adopted the main elements of Auriol’s stance … Gregory reacted by charging that both the theory of the privative cause and the notion of the positive cause of predestination in those who are predestined are Pelagian. … Gregory quoted Augustine’s words no less than 43 times in this context",
+     "url": "https://plato.stanford.edu/entries/gregory-rimini/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到原句，以及“almost certainly while he was in Italy, Gregory came into contact with the works of … William of Ockham”和关于埃吉迪奥的一句（见 E1 说明）。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-D1:S32",
+   "current_id": "ST00286",
+   "source": {
+    "id": "P_bradwardine",
+    "name": "托马斯·布拉德沃丁",
+    "life": "约1300–1349",
+    "works": "《为神的理由》"
+   },
+   "target": {
+    "id": "P_wyclif",
+    "name": "约翰·威克里夫",
+    "life": "约1328–1384",
+    "works": "《论世俗统治》《论教会》《论圣餐》"
+   },
+   "topic": "TP_justification",
+   "topic_name": "称义与功德",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "布拉德沃丁在《为神的理由》中主张理性受造物可凭“相称功德”得救；威克里夫则主张受造物只能凭“合宜功德”从神得赏，Campi 认为这是有意与布拉德沃丁辩证对立。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-D1:E15b",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "暂定解释",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Luigi Campi, \"Grace and Predestination in the Early Wyclif: The Emergence of Soteriological Views in the De scientia Dei and Other Writings Composed around the Time of His Inceptio in Theology\", Lexicon Philosophicum, Thematic Issue n. 13 (2025)",
+     "locator": "论神的知识非受造物所致一节（注 21–22）；功德一节（约第 180–182 页，注 51–59）",
+     "quotation": "The first argument is connected with a theme, dear to Bradwardine, pertaining to the necessity of divine concausality … Wyclif undoubtedly presented his doctrine of meritum de congruo with the aim of dialectically opposing Bradwardine.",
+     "url": "https://lexicon.cnr.it/ojs/index.php/LP/article/download/914/825/5131",
+     "verification_status": "AI辅助核对",
+     "verification_note": "下载 PDF 用 pdftotext 读到原句；页码据 PDF 页眉“182”推定。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S19",
+   "current_id": "ST00361",
+   "source": {
+    "id": "P_biel",
+    "name": "加布里埃尔·比尔",
+    "life": "约 1410/1415–1495",
+    "works": "《弥撒正典解释》《语录注》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_freewill",
+   "topic_name": "自由意志",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "路德 1517 年《驳经院神学论纲》第 6、10、13 条注明“驳司各脱、加布里埃尔”，否认意志能凭本性顺从正确理性、能凭本性爱神过于万有，认为没有恩典的意志必然作恶。",
+   "date_start": 1517,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E9",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Luther, Disputatio contra scholasticam theologiam (1517), in WA 1 (Weimar, 1883)",
+     "locator": "WA 1, 224–227（论纲 6、10、13、20、23、33、54、55、57、61）",
+     "quotation": "6. Falsitas est quod voluntas possit se conformare dictamini recto naturaliter. contra Sco. Gab. … 20. Actus amicitiae non est naturae, sed gratiae praevenientis. Contra Gab.",
+     "url": "https://archive.org/details/werkekritischege01luthuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org WA 1 OCR 全文读到全部论纲及编者对缩写“Contra Gab. = Contra Gabrielem [Biel]”的说明。OCR 有错字，引文按上下文校正了拼写。"
+    },
+    {
+     "evidence_src_ref": "strand-E1:E10",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Leif Grane, Contra Gabrielem: Luthers Auseinandersetzung mit Gabriel Biel in der Disputatio Contra Scholasticam Theologiam 1517 (Acta Theologica Danica 4; Copenhagen: Gyldendal, 1962)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/contra-gabrielem-luthers-auseinandersetzung-mit-gabriel-biel-in-der-disputatio-contra-scholasticam-theologiam-1517-by-leif-grane-acta-theologica-danica-iv-pp-404-copenhagen-gyldendal-1962-danish-kr-4800/E088ED6620633B050CB3E72331E82EFA",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只从 K10plus 与 Cambridge 的书评著录（Rupp, JEH 17, 1966, 266–267）确认书目，未读原书。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S20",
+   "current_id": "ST00362",
+   "source": {
+    "id": "P_biel",
+    "name": "加布里埃尔·比尔",
+    "life": "约 1410/1415–1495",
+    "works": "《弥撒正典解释》《语录注》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "同一论纲第 20、23、54、55、57、61 条注明“驳加布里埃尔”，反对“友爱之行出于本性”、恩典只是与行为“并存”等说法，主张友爱之行本身出于先行的恩典；并否认“尽其所能”能为恩典作准备（第 33 条）。",
+   "date_start": 1517,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E9",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Luther, Disputatio contra scholasticam theologiam (1517), in WA 1 (Weimar, 1883)",
+     "locator": "WA 1, 224–227（论纲 6、10、13、20、23、33、54、55、57、61）",
+     "quotation": "6. Falsitas est quod voluntas possit se conformare dictamini recto naturaliter. contra Sco. Gab. … 20. Actus amicitiae non est naturae, sed gratiae praevenientis. Contra Gab.",
+     "url": "https://archive.org/details/werkekritischege01luthuoft",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org WA 1 OCR 全文读到全部论纲及编者对缩写“Contra Gab. = Contra Gabrielem [Biel]”的说明。OCR 有错字，引文按上下文校正了拼写。"
+    },
+    {
+     "evidence_src_ref": "strand-E1:E10",
+     "purpose": "现代解释",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Leif Grane, Contra Gabrielem: Luthers Auseinandersetzung mit Gabriel Biel in der Disputatio Contra Scholasticam Theologiam 1517 (Acta Theologica Danica 4; Copenhagen: Gyldendal, 1962)",
+     "locator": "",
+     "quotation": "",
+     "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/contra-gabrielem-luthers-auseinandersetzung-mit-gabriel-biel-in-der-disputatio-contra-scholasticam-theologiam-1517-by-leif-grane-acta-theologica-danica-iv-pp-404-copenhagen-gyldendal-1962-danish-kr-4800/E088ED6620633B050CB3E72331E82EFA",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只从 K10plus 与 Cambridge 的书评著录（Rupp, JEH 17, 1966, 266–267）确认书目，未读原书。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S22",
+   "current_id": "ST00364",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "路德 1516 年致斯帕拉丁信中以奥古斯丁反佩拉纠著作（《论圣灵与字句》《论罪的功过与赦免》等）为准绳，批评伊拉斯谟把保罗所说的“律法之义”限于礼仪；他在罗马书讲章中大量援用这些著作论恩典与原罪。",
+   "date_start": 1516,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E12",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Luther’s Works, vol. 48: Letters I, ed. G. G. Krodel (Philadelphia: Fortress, 1963), 致斯帕拉丁信（1516 年 10 月 19 日；拉丁原文 WA Br 1, 70–71）",
+     "locator": "LW 48, 22–24",
+     "quotation": "in explaining the Apostle [Paul], he understands the righteousness which originates in “works” or in “the Law” … as referring to those ceremonial and figurative observances（英译文）",
+     "url": "https://archive.org/details/in.ernet.dli.2015.178444",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org LW 48 OCR 全文读到英译正文与编者导言；导言说路德在罗马书讲授中一见伊拉斯谟希腊文新约出版就使用它。只读英译，未对拉丁原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S23",
+   "current_id": "ST00365",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_justification",
+   "topic_name": "称义与功德",
+   "relation_type": "修正",
+   "transmission_type": "direct",
+   "description": "路德 1545 年拉丁文集序回顾说，他在《论圣灵与字句》中发现奥古斯丁也把“神的义”解为神使人称义的义，但认为奥古斯丁对“算为义”讲得不完全清楚。路德接受其框架，而把称义讲成归算，是对奥古斯丁的修正。",
+   "date_start": null,
+   "date_end": 1545,
+   "date_precision": "unknown",
+   "tags": "重新诠释｜选择性接受",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E13",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Luther, Praefatio in primum tomum operum Latinorum (1545), WA 54",
+     "locator": "WA 54, 186",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "archive.org 上没找到 WA 54 全文；只确认此序回顾他读《论圣灵与字句》的经历（Library of Latin Texts 著录及二手介绍）。WA 页码凭通用引法，未亲见；“论归算讲得不清”一语也未读到原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S24",
+   "current_id": "ST00366",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_karlstadt",
+    "name": "卡尔施塔特",
+    "life": "1486–1541",
+    "works": "151 论题"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "继承",
+   "transmission_type": "direct",
+   "description": "卡尔施塔特 1517 年起研读奥古斯丁原著后放弃经院立场，为《论圣灵与字句》作注（1517–1519），据奥古斯丁论恩典先于一切善功、律法字句叫人死，用来支持维滕堡反经院神学的主张。",
+   "date_start": 1517,
+   "date_end": 1519,
+   "date_precision": "circa",
+   "tags": "",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E14",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "研究专著",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Ernst Kähler (ed.), Karlstadt und Augustin: Der Kommentar des Andreas Bodenstein von Karlstadt zu Augustins Schrift De spiritu et litera (Hallische Monographien 19; Halle: Niemeyer, 1952)",
+     "locator": "",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "只从 K10plus 书评著录（Ehrhardt, JEH 4, 1953, 233–234；van Bavel, Augustiniana 5, 1955, 192–193）确认书目，未读原书。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S26",
+   "current_id": "ST00368",
+   "source": {
+    "id": "P_bernard",
+    "name": "明谷的贝尔纳（伯尔纳铎）",
+    "life": "1090–1153",
+    "works": "《雅歌讲道》《论恩典与自由意志》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_grace",
+   "topic_name": "恩典",
+   "relation_type": "援引",
+   "transmission_type": "direct",
+   "description": "路德常引贝尔纳讲道，把他当作反对经院人论、强调白白恩典与个人信心的盟友；据梅兰希顿的路德传，爱尔福特一位老修士曾以贝尔纳讲道开导他相信罪得赦免。路德接受的程度和范围学界有争论。",
+   "date_start": null,
+   "date_end": null,
+   "date_precision": "unknown",
+   "tags": "选择性接受",
+   "evidence_strength": "研究支持",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E17",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Theo M. M. A. C. Bell, “Luther’s Reception of Bernard of Clairvaux”, Concordia Theological Quarterly 59, no. 4 (1995): 245–277",
+     "locator": "pp. 245–277",
+     "quotation": "",
+     "url": "https://media.ctsfw.edu/Item/GetFullText/80",
+     "verification_status": "AI辅助核对",
+     "verification_note": "用 WebFetch 读到全文页面：文中据梅兰希顿《路德传》说爱尔福特一位老修士以贝尔纳讲道教导他需有个人信心，并说路德视贝尔纳为反经院人论的盟友（引 WA 9, 137）。引文未逐字摘出。另据搜索摘要，Bell 对 Posset《Pater Bernhardus》（1999）的部分引证有质疑。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S30",
+   "current_id": "ST00372",
+   "source": {
+    "id": "P_erasmus",
+    "name": "伊拉斯谟",
+    "life": "约1466–1536",
+    "works": "《基督精兵手册》《愚人颂》《新约》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_justification",
+   "topic_name": "称义与功德",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "路德 1516 年 10 月致斯帕拉丁信批评伊拉斯谟的保罗注释把“行为之义”“律法之义”只解作旧约礼仪，又不明说罗马书 5 章讲原罪，请斯帕拉丁转告伊拉斯谟。",
+   "date_start": 1516,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E12",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Luther’s Works, vol. 48: Letters I, ed. G. G. Krodel (Philadelphia: Fortress, 1963), 致斯帕拉丁信（1516 年 10 月 19 日；拉丁原文 WA Br 1, 70–71）",
+     "locator": "LW 48, 22–24",
+     "quotation": "in explaining the Apostle [Paul], he understands the righteousness which originates in “works” or in “the Law” … as referring to those ceremonial and figurative observances（英译文）",
+     "url": "https://archive.org/details/in.ernet.dli.2015.178444",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 archive.org LW 48 OCR 全文读到英译正文与编者导言；导言说路德在罗马书讲授中一见伊拉斯谟希腊文新约出版就使用它。只读英译，未对拉丁原文。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E1:S31",
+   "current_id": "ST00373",
+   "source": {
+    "id": "P_erasmus",
+    "name": "伊拉斯谟",
+    "life": "约1466–1536",
+    "works": "《基督精兵手册》《愚人颂》《新约》"
+   },
+   "target": {
+    "id": "P_luther",
+    "name": "马丁·路德",
+    "life": "1483–1546",
+    "works": "《九十五条》《驳经院神学》"
+   },
+   "topic": "TP_freewill",
+   "topic_name": "自由意志",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "伊拉斯谟 1524 年发表《论自由意志》，路德 1525 年以《论意志的捆绑》逐点反驳，否认人在得救之事上有自由抉择，两人由此公开决裂。",
+   "date_start": 1525,
+   "date_end": null,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "文本依据",
+   "qa_flags": [],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E1:E19",
+     "purpose": "接受方式",
+     "nature": "直接历史证据",
+     "interpretation": "学界基本公认",
+     "source_type": "原典",
+     "source_tier": "原典",
+     "bibliographic_reference": "Luther, De servo arbitrio (1525), WA 18",
+     "locator": "WA 18, 600–787",
+     "quotation": "",
+     "url": "",
+     "verification_status": "仅完成出处定位",
+     "verification_note": "未在线读到 WA 18；页码凭通用引法，书名与年份为通行史实。"
+    }
+   ]
+  },
+  {
+   "src_ref": "strand-E2:S9",
+   "current_id": "ST00387",
+   "source": {
+    "id": "P_karlstadt",
+    "name": "卡尔施塔特",
+    "life": "1486–1541",
+    "works": "151 论题"
+   },
+   "target": {
+    "id": "P_eck",
+    "name": "约翰·埃克",
+    "life": "1486–1543",
+    "works": "《方尖标》《驳路德》"
+   },
+   "topic": "TP_freewill",
+   "topic_name": "自由意志",
+   "relation_type": "批判",
+   "transmission_type": "direct",
+   "description": "卡尔施塔特为路德辩护而向埃克挑战，1519 年莱比锡辩论首先在两人之间就自由意志与恩典进行；埃克在辩论中批驳卡尔施塔特关于意志与恩典的论纲。",
+   "date_start": 1519,
+   "date_end": 1519,
+   "date_precision": "year",
+   "tags": "",
+   "evidence_strength": "研究线索",
+   "qa_flags": [
+    "证据强度只到“研究线索”（只有一般参考或推断）",
+    "思想线只有一般参考资料（维基、旧版百科、展览说明等）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "strand-E2:E7",
+     "purpose": "接受方式",
+     "nature": "现代学术研究",
+     "interpretation": "学界基本公认",
+     "source_type": "工具书",
+     "source_tier": "一般参考",
+     "bibliographic_reference": "“Leipzig Disputation”, Wikipedia (English)",
+     "locator": "Background; Event",
+     "quotation": "Karlstadt ... challenged Johann Eck ... to a public debate concerning the doctrines of free will and grace ... he and Eck expanded the terms of the debate to include matters such as the existence of purgatory, the sale of indulgences, the need for and methods of penance and the legitimacy of papal authority.",
+     "url": "https://en.wikipedia.org/wiki/Leipzig_Disputation",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读到条目原文，并对上埃克批评《九十五条》引出卡尔施塔特挑战一句。未读辩论记录（WA 2 / WA 59）或《方尖标》原文；方尖标与九十五条的关系另见库中 W_obel 与阅读史记录。"
+    }
+   ]
+  },
+  {
+   "src_ref": "后续-S1:S3",
+   "current_id": "ST00402",
+   "source": {
+    "id": "P_augustine",
+    "name": "奥古斯丁（奥斯定）",
+    "life": "354–430",
+    "works": "《忏悔录》《上帝之城》《论三位一体》"
+   },
+   "target": {
+    "id": "P_vincent",
+    "name": "勒兰的文森特",
+    "life": "?–约445",
+    "works": "《备忘录》"
+   },
+   "topic": "TP_predest",
+   "topic_name": "预定",
+   "relation_type": "批判",
+   "transmission_type": "inferred",
+   "description": "文森特《备忘录》第 26 章批评异端许诺其成员不须劳苦、不须祈求叩门就得到特别的恩典。传统上认为这是不点名地批评奥古斯丁派的预定论；也有学者认为文森特并不反奥古斯丁，所批未必指他。推测依据是该章措辞与高卢修士对预定论的反驳相合。",
+   "date_start": 434,
+   "date_end": 434,
+   "date_precision": "circa",
+   "tags": "有争议的影响说",
+   "evidence_strength": "研究支持",
+   "qa_flags": [
+    "推测/不明传播没有挂“现代解释”的学术证据（理由须由研究支撑，人工逐条看）"
+   ],
+   "evidence": [
+    {
+     "evidence_src_ref": "后续-S1:E6",
+     "purpose": "立场",
+     "nature": "直接历史证据",
+     "interpretation": "存在学术争议",
+     "source_type": "原典译本",
+     "source_tier": "原典",
+     "bibliographic_reference": "Vincent of Lérins, Commonitorium. Trans. C. A. Heurtley. NPNF 2nd ser., vol. 11. Buffalo: Christian Literature Publishing, 1894.",
+     "locator": "Commonitorium 26 (§69)",
+     "quotation": "there is a certain great and special and altogether personal grace of God, so that whosoever pertain to their number, without any labour, without any effort, without any industry, even though they neither ask, nor seek, nor knock, have such a dispensation from God",
+     "url": "https://www.newadvent.org/fathers/3506.htm",
+     "verification_status": "AI辅助核对",
+     "verification_note": "在 New Advent 所载 NPNF 译文第 26 章末读到；全书检索未见奥古斯丁之名（与 Guarino 所说一致）。"
+    },
+    {
+     "evidence_src_ref": "后续-S1:E7",
+     "purpose": "反证",
+     "nature": "现代学术研究",
+     "interpretation": "存在学术争议",
+     "source_type": "研究论文",
+     "source_tier": "学术研究",
+     "bibliographic_reference": "Thomas G. Guarino, \"Was St. Vincent of Lérins Anti-Augustinian?\" First Things (online).",
+     "locator": "",
+     "quotation": "there has emerged a strengthening scholarly consensus that the Objectiones may not be the work of the Lerinian after all.",
+     "url": "https://firstthings.com/was-st-vincent-of-lerins-anti-augustinian/",
+     "verification_status": "AI辅助核对",
+     "verification_note": "读了网页全文：文中梳理 Vossius、Harnack 的暗批说及其依据，又举文森特编奥古斯丁摘录集为反证。此文是面向一般读者的文章，学术份量有限；网站标注日期 2025-07-22。"
+    }
+   ]
+  }
+ ],
+ "candidate_people": [
+  {
+   "id": "P_augustine",
+   "name": "奥古斯丁（奥斯定）",
+   "life": "354–430",
+   "works": "《忏悔录》《上帝之城》《论三位一体》",
+   "in_db": true,
+   "positions_here": 4
+  },
+  {
+   "id": "P_pelagius",
+   "name": "佩拉纠（白拉奇）",
+   "life": "约354–418后",
+   "works": "《致德墨特里亚书》、保罗书信注",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_caelestius",
+   "name": "科勒斯提乌斯",
+   "life": "活跃约 400–431",
+   "works": "",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_julianE",
+   "name": "埃克拉努姆的尤利安",
+   "life": "约386–455",
+   "works": "驳奥古斯丁诸书（残）",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_cassian",
+   "name": "约翰·卡西安（若望·加西央）",
+   "life": "约360–435",
+   "works": "《会规》《会谈录》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_prosper",
+   "name": "阿基坦的普罗斯珀",
+   "life": "约390–455",
+   "works": "《驳会谈者》、编年史",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_vincent",
+   "name": "勒兰的文森特",
+   "life": "?–约445",
+   "works": "《备忘录》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_caesarius",
+   "name": "阿尔勒的凯撒里乌斯",
+   "life": "约470–542",
+   "works": "讲道集、修女会规",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_fulgentius",
+   "name": "鲁斯佩的富尔根提乌斯",
+   "life": "约 467–533",
+   "works": "《致莫尼姆斯》《论信仰》《驳特拉萨蒙德》等",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_gottschalk",
+   "name": "奥尔拜的戈特沙尔克",
+   "life": "约808–约868",
+   "works": "《信仰告白》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_hincmar",
+   "name": "兰斯的兴克马尔",
+   "life": "约806–882",
+   "works": "《论预定》《论宫廷秩序》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_ratramnus",
+   "name": "科尔比的拉特兰努斯",
+   "life": "?–约870",
+   "works": "《论主的体血》《论预定》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_eriugena",
+   "name": "约翰·司各特·爱留根纳",
+   "life": "约815–877",
+   "works": "《自然区分论》、伪狄奥尼修斯译本",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_anselm",
+   "name": "坎特伯雷的安瑟伦（安瑟莫）",
+   "life": "1033–1109",
+   "works": "《独白》《宣讲》《神何以成人》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_bernard",
+   "name": "明谷的贝尔纳（伯尔纳铎）",
+   "life": "1090–1153",
+   "works": "《雅歌讲道》《论恩典与自由意志》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_abelard",
+   "name": "皮埃尔·阿伯拉尔",
+   "life": "1079–1142",
+   "works": "《是与否》《我的苦难史》《伦理学》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_lombard",
+   "name": "彼得·伦巴德（伯多禄·隆巴）",
+   "life": "约1100–1160",
+   "works": "《四部语录》",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_aquinas",
+   "name": "托马斯·阿奎那（多玛斯·阿奎那）",
+   "life": "1225–1274",
+   "works": "《神学大全》《驳异教大全》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_bonaventure",
+   "name": "波纳文图拉（文德）",
+   "life": "1221–1274",
+   "works": "《心向上帝的旅程》《方济各大传》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_scotus",
+   "name": "邓斯·司各脱（若望·董思高）",
+   "life": "约1266–1308",
+   "works": "《牛津论著》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_ockham",
+   "name": "奥卡姆的威廉",
+   "life": "约1287–1347",
+   "works": "《逻辑大全》《九十日之作》《对话》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_bradwardine",
+   "name": "托马斯·布拉德沃丁",
+   "life": "约1300–1349",
+   "works": "《为神的理由》",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_gregoryR",
+   "name": "里米尼的格列高利",
+   "life": "约1300–1358",
+   "works": "《语录注》",
+   "in_db": true,
+   "positions_here": 2
+  },
+  {
+   "id": "P_wyclif",
+   "name": "约翰·威克里夫",
+   "life": "约1328–1384",
+   "works": "《论世俗统治》《论教会》《论圣餐》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_hus",
+   "name": "扬·胡斯",
+   "life": "约1372–1415",
+   "works": "《论教会》、伯利恒堂讲道",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_biel",
+   "name": "加布里埃尔·比尔",
+   "life": "约 1410/1415–1495",
+   "works": "《弥撒正典解释》《语录注》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_staupitz",
+   "name": "约翰·冯·施陶皮茨",
+   "life": "约1460–1524",
+   "works": "《论预定的执行》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_erasmus",
+   "name": "伊拉斯谟",
+   "life": "约1466–1536",
+   "works": "《基督精兵手册》《愚人颂》《新约》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_luther",
+   "name": "马丁·路德",
+   "life": "1483–1546",
+   "works": "《九十五条》《驳经院神学》",
+   "in_db": true,
+   "positions_here": 1
+  },
+  {
+   "id": "P_gerson",
+   "name": "让·格尔森",
+   "life": "1363–1429",
+   "works": "《论辨别诸灵》《论教会权力》",
+   "in_db": true,
+   "positions_here": 0
+  },
+  {
+   "id": "P_kempis",
+   "name": "托马斯·肯皮斯（耿稗思）",
+   "life": "约1380–1471",
+   "works": "《效法基督》",
+   "in_db": true,
+   "positions_here": 0
+  }
+ ]
+}

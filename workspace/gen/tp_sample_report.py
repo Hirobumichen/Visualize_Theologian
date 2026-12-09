@@ -5,7 +5,7 @@ ws=openpyxl.load_workbook(B+f'抽样-{N}.xlsx',data_only=True).active
 rows=[dict(n=r[0],eid=r[1],claim=r[2],orig=r[8],hv=r[10],how=r[11],who=r[12]) for r in ws.iter_rows(min_row=2,values_only=True) if r[1]]
 ai={}
 if os.path.exists(B+f'AI复核结果-{N}.json'):
-    for x in json.load(open(B+f'AI复核结果-{N}.json')): ai[x['evidence_id']]=x
+    for x in json.load(open(B+f'AI复核结果-{N}.json')): ai[x['n']]=x
 def ci(k,n):
     if not n: return '—'
     p=k/n; z=1.96; d=1+z*z/n; c=(p+z*z/(2*n))/d; h=z*math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d
@@ -30,11 +30,11 @@ if ai:
     c=collections.Counter(x['verdict'] for x in ai.values()); n=sum(v for k,v in c.items() if k!='无法核对')
     out+=[f'- {k}：{v}' for k,v in c.most_common()]+[f"- 可核对的 {n} 条中，AI 复核认为有问题：{ci(c['不支持']+c['出处有误'],n)}"]
     for st in sorted({r['orig'] for r in rows}):
-        sub=[ai[r['eid']] for r in rows if r['orig']==st and r['eid'] in ai and ai[r['eid']]['verdict']!='无法核对']
+        sub=[ai[r['n']] for r in rows if r['orig']==st and r['n'] in ai and ai[r['n']]['verdict']!='无法核对']
         out.append(f"- 原状态“{st}”：AI 复核认为有问题 {ci(sum(x['verdict'] in('不支持','出处有误') for x in sub),len(sub))}")
     if hum:
-        both=[(r['hv'],ai[r['eid']]['verdict']) for r in hum if r['eid'] in ai]
+        both=[(r['hv'],ai[r['n']]['verdict']) for r in hum if r['n'] in ai]
         g=lambda v:'好' if v in('支持','部分支持') else '坏' if v in('不支持','出处有误') else '无'
         agree=sum(g(a)==g(b) for a,b in both); out.append(f'- 与人工结论一致：{ci(agree,len(both))}')
-    out+=['','### AI 复核认为有问题的条目','']+[f"- {r['n']}. {r['eid']} {r['claim']}｜{ai[r['eid']]['verdict']}：{ai[r['eid']].get('how','')[:120]}" for r in rows if r['eid'] in ai and ai[r['eid']]['verdict'] in('不支持','出处有误')]
+    out+=['','### AI 复核认为有问题的条目','']+[f"- {r['n']}. {r['eid']} {r['claim']}｜{ai[r['n']]['verdict']}：{ai[r['n']].get('how','')[:120]}" for r in rows if r['n'] in ai and ai[r['n']]['verdict'] in('不支持','出处有误')]
 open(B+f'抽样质量报告-{N}.md','w').write('\n'.join(out)); print('\n'.join(out[:12]))

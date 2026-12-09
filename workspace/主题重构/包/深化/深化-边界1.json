@@ -1,0 +1,2544 @@
+{
+ "package": "深化-边界1",
+ "task": "主题核心问题与立场归属",
+ "topics": [
+  {
+   "topic_id": "TP_trinity",
+   "name_zh": "三位一体",
+   "name_en": "Trinity",
+   "name_original": "trinitas / τριάς",
+   "domain_id": "D1",
+   "aliases": "三一论",
+   "description": "父、子、灵如何既为一神又为三位",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_sonorigin",
+   "name_zh": "圣子的地位与受生",
+   "name_en": "status and generation of the Son",
+   "name_original": "homoousios / ὁμοούσιος",
+   "domain_id": "D1",
+   "aliases": "圣子从属｜同质｜相似本质｜阿里乌之争",
+   "description": "圣子是受造还是永恒受生，与父同质、相似还是不同",
+   "scope_note": "“同质”“相似本质”等是 4 世纪才定型的用语；尼西亚以前的作者只记“如何理解圣子”，不要用后来的派别名称给他们归类。"
+  },
+  {
+   "topic_id": "TP_spirit",
+   "name_zh": "圣灵的神性",
+   "name_en": "divinity of the Holy Spirit",
+   "name_original": "",
+   "domain_id": "D1",
+   "aliases": "圣灵论｜反圣灵派",
+   "description": "圣灵是否与父、子同为神",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_filioque",
+   "name_zh": "和子句与圣灵发出",
+   "name_en": "procession of the Spirit (Filioque)",
+   "name_original": "filioque",
+   "domain_id": "D1",
+   "aliases": "和子说",
+   "description": "圣灵是从父发出，还是从父和子发出",
+   "scope_note": "9 世纪佛提乌之前，拉丁作者讲“从父和子”多不针对东方，不要倒推为东西对立。"
+  },
+  {
+   "topic_id": "TP_essenergies",
+   "name_zh": "神的本质与能量",
+   "name_en": "essence and energies of God",
+   "name_original": "οὐσία / ἐνέργεια",
+   "domain_id": "D1",
+   "aliases": "帕拉马斯神学｜非受造之光",
+   "description": "人能否认识、分有神；神的本质与能量是否有别",
+   "scope_note": "14 世纪帕拉马斯之争的用语；早期东方作者只可作“相关”，不作“立场”。"
+  },
+  {
+   "topic_id": "TP_divnames",
+   "name_zh": "神名与否定神学",
+   "name_en": "divine names and apophatic theology",
+   "name_original": "via negativa",
+   "domain_id": "D1",
+   "aliases": "否定神学｜神名",
+   "description": "人的语言能否、如何言说神",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_godexist",
+   "name_zh": "神存在的论证",
+   "name_en": "arguments for God’s existence",
+   "name_original": "",
+   "domain_id": "D1",
+   "aliases": "本体论证明｜五路",
+   "description": "能否用理性证明神存在，怎样证明",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_simplicity",
+   "name_zh": "神的单纯与属性",
+   "name_en": "divine simplicity and attributes",
+   "name_original": "",
+   "domain_id": "D1",
+   "aliases": "神的属性",
+   "description": "神的属性彼此是否有别，是否与神的本质为一",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_providence",
+   "name_zh": "神意与预知",
+   "name_en": "providence and foreknowledge",
+   "name_original": "providentia / praescientia",
+   "domain_id": "D1",
+   "aliases": "预知｜偶然性",
+   "description": "神的预知与掌管如何与世界的偶然、人的自由并存",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_creation",
+   "name_zh": "创造与世界永恒",
+   "name_en": "creation and the eternity of the world",
+   "name_original": "creatio ex nihilo",
+   "domain_id": "D1",
+   "aliases": "无中生有｜世界永恒｜六日创世",
+   "description": "世界是否有开始，神怎样创造",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_potentia",
+   "name_zh": "神的绝对能力与规定能力",
+   "name_en": "absolute and ordained power",
+   "name_original": "potentia absoluta / ordinata",
+   "domain_id": "D1",
+   "aliases": "绝对能力",
+   "description": "神能做的与神实际定下的秩序如何区分",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_evil",
+   "name_zh": "恶的本性",
+   "name_en": "nature of evil",
+   "name_original": "privatio boni",
+   "domain_id": "D1",
+   "aliases": "恶是善的缺乏",
+   "description": "恶是否实有，是否是善的缺乏，从何而来",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_exitus",
+   "name_zh": "出发与回归",
+   "name_en": "procession and return",
+   "name_original": "exitus–reditus",
+   "domain_id": "D1",
+   "aliases": "万物出于神复归于神",
+   "description": "万物如何出于神、又如何复归于神",
+   "scope_note": "“exitus–reditus”是现代学者概括托马斯《神学大全》结构的用语；早期用于新柏拉图式的流出与复归图式时写原话。"
+  },
+  {
+   "topic_id": "TP_papal",
+   "name_zh": "教宗权威",
+   "name_en": "papal authority",
+   "name_original": "plenitudo potestatis",
+   "domain_id": "D5",
+   "aliases": "教宗首席｜权力全能",
+   "description": "罗马主教在教会中有什么权力，从何而来",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_conciliar",
+   "name_zh": "公会议至上",
+   "name_en": "conciliarism",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "会议理论｜公会议权威",
+   "description": "公会议的权威是否高于教宗",
+   "scope_note": "14–15 世纪的理论；早期公会议的权威问题归 TP_tradition 或 TP_papal。"
+  },
+  {
+   "topic_id": "TP_churchdef",
+   "name_zh": "教会的本质",
+   "name_en": "nature of the Church",
+   "name_original": "ecclesia",
+   "domain_id": "D5",
+   "aliases": "预定者的教会｜真教会",
+   "description": "教会是可见的机构，还是预定者的团体",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_schism",
+   "name_zh": "分裂与合一",
+   "name_en": "schism and reunion",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "东西教会分裂｜合一会议｜大分裂｜教会合一",
+   "description": "分裂怎样产生，合一以什么为条件",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_heresy",
+   "name_zh": "异端的界定与处置",
+   "name_en": "definition and treatment of heresy",
+   "name_original": "haeresis",
+   "domain_id": "D5",
+   "aliases": "异端审判｜宗教裁判｜强制",
+   "description": "什么算异端，教会与世俗权力应怎样对待异端",
+   "scope_note": "记录的是“怎样界定和处置异端”的主张；被指为异端的教义本身归各自主题。"
+  },
+  {
+   "topic_id": "TP_episcopate",
+   "name_zh": "主教制与教省",
+   "name_en": "episcopacy and church provinces",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "都主教｜首席主教｜主教选举｜教省管辖",
+   "description": "主教怎样产生，主教之间、教省之间的等级与管辖",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_reform",
+   "name_zh": "教会改革",
+   "name_en": "church reform",
+   "name_original": "reformatio",
+   "domain_id": "D5",
+   "aliases": "格列高利改革｜头与肢的改革",
+   "description": "教会应改革什么，由谁来改",
+   "scope_note": "“格列高利改革”是现代史学名称；立场写当时的口号（教会自由、反买卖圣职等）。"
+  },
+  {
+   "topic_id": "TP_lay",
+   "name_zh": "平信徒的地位与宗教生活",
+   "name_en": "laity and lay religious life",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "平信徒讲道｜兄弟会｜贝居安会",
+   "description": "平信徒能否讲道、读经，能否过半修道的生活",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_women",
+   "name_zh": "女性与宗教权威",
+   "name_en": "women and religious authority",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "女性讲道｜女性神秘家",
+   "description": "女性能否讲道、写作神学、拥有灵性权威",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_saints",
+   "name_zh": "圣徒崇拜与封圣",
+   "name_en": "cult of saints and canonization",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "圣徒崇拜｜圣髑｜封圣｜奇迹",
+   "description": "怎样认定圣人，敬礼圣人与圣髑的界限",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_mission",
+   "name_zh": "传教与皈依",
+   "name_en": "mission and conversion",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "皈依｜传教｜强迫受洗",
+   "description": "怎样向异教民族传教，可否强迫皈依",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_tradition",
+   "name_zh": "传统与圣经的权威",
+   "name_en": "authority of Scripture and tradition",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "唯独圣经｜教父权威",
+   "description": "信仰的权威来自圣经、教父、会议还是教宗",
+   "scope_note": ""
+  },
+  {
+   "topic_id": "TP_easternchurch",
+   "name_zh": "东方诸教会的身份",
+   "name_en": "identity of the Eastern churches",
+   "name_original": "",
+   "domain_id": "D5",
+   "aliases": "叙利亚教会｜科普特教会｜亚美尼亚教会｜东方教会学统",
+   "description": "卡尔西顿之后各东方教会怎样界定自己的传统",
+   "scope_note": "用于各东方教会对自身传统的界定，不等于基督论立场本身（那归 TP_christnatures）。"
+  }
+ ],
+ "topic_relations": [
+  {
+   "rel_id": "TR001",
+   "topic_a": "TP_trinity",
+   "topic_b": "TP_sonorigin",
+   "rel_type": "上位",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR002",
+   "topic_a": "TP_trinity",
+   "topic_b": "TP_spirit",
+   "rel_type": "上位",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR003",
+   "topic_a": "TP_trinity",
+   "topic_b": "TP_filioque",
+   "rel_type": "上位",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR020",
+   "topic_a": "TP_essenergies",
+   "topic_b": "TP_hesychasm",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR022",
+   "topic_a": "TP_divnames",
+   "topic_b": "TP_platonism",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR025",
+   "topic_a": "TP_aristotle",
+   "topic_b": "TP_creation",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR027",
+   "topic_a": "TP_papal",
+   "topic_b": "TP_conciliar",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR028",
+   "topic_a": "TP_papal",
+   "topic_b": "TP_twopowers",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR037",
+   "topic_a": "TP_heresy",
+   "topic_b": "TP_tolerance",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR038",
+   "topic_a": "TP_mission",
+   "topic_b": "TP_tolerance",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR039",
+   "topic_a": "TP_churchdef",
+   "topic_b": "TP_predest",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR040",
+   "topic_a": "TP_godexist",
+   "topic_b": "TP_faithreason",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR043",
+   "topic_a": "TP_exitus",
+   "topic_b": "TP_apokatastasis",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR044",
+   "topic_a": "TP_exitus",
+   "topic_b": "TP_creation",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  },
+  {
+   "rel_id": "TR045",
+   "topic_a": "TP_evil",
+   "topic_b": "TP_creation",
+   "rel_type": "相关",
+   "evidence_id": "",
+   "status": "初稿"
+  }
+ ],
+ "positions": [
+  {
+   "current_id": "PO00009",
+   "src_ref": "position-1:Q9",
+   "person": "奥古斯丁（奥斯定）",
+   "topic": "TP_evil",
+   "short_label": "恶不是实体",
+   "statement": "奥古斯丁在《忏悔录》中说，凡存在的都是善的；他所追问来源的恶并不是实体，因为若是实体就会是善。恶是善的败坏与缺失。这一看法使他摆脱摩尼教的善恶二元论。",
+   "date": 397
+  },
+  {
+   "current_id": "PO00011",
+   "src_ref": "position-1:Q11",
+   "person": "凯撒利亚的巴西尔（巴西略）",
+   "topic": "TP_spirit",
+   "short_label": "圣灵与父子本性相通",
+   "statement": "巴西尔为礼仪中“与子并与圣灵同享荣耀”的颂词辩护，认为这与“借子在圣灵中”并不矛盾；圣灵出于神，但不是受生，而是如神口中的气息；圣灵与父、子同享名称与作为，与受造界相隔，与父、子有“本性上的相通”。他避免直接称圣灵为“神”，而以同受尊荣来论证其神性。",
+   "date": 374
+  },
+  {
+   "current_id": "PO00012",
+   "src_ref": "position-1:Q12",
+   "person": "凯撒利亚的巴西尔（巴西略）",
+   "topic": "TP_trinity",
+   "short_label": "一个本质，三个位格",
+   "statement": "巴西尔区分 ousia（本质）与 hypostasis（位格）：二者之别如同共性与个别，如“动物”与某一个人。对神应承认一个本质，以免对存在下不同定义；又应承认各自的位格，以父性、子性、成圣的特性分辨父、子、圣灵。把本质与位格等同，只说三个“位格面貌”，就落入撒伯里乌的错误。",
+   "date": 376
+  },
+  {
+   "current_id": "PO00013",
+   "src_ref": "position-1:Q13",
+   "person": "凯撒利亚的巴西尔（巴西略）",
+   "topic": "TP_divnames",
+   "short_label": "由作为认识神，不及本质",
+   "statement": "巴西尔认为人从神的作为认识神，知道神是可畏、公义、慈悲的，但不能接近神的本质；神的作为下达于人，本质则在人所能及之外。他以此反驳欧诺米乌斯派“不知本质就不认识神”的诘难。",
+   "date": 376
+  },
+  {
+   "current_id": "PO00015",
+   "src_ref": "position-1:Q15",
+   "person": "亚他那修（亚大纳削）",
+   "topic": "TP_sonorigin",
+   "short_label": "子是父本质所生的永恒后裔",
+   "statement": "亚他那修驳阿里乌《塔利亚》中“子不是一直存在”“曾有一时他不存在”的说法，认为子是出于父本质的、父所固有的永恒后裔；父的本质从不缺欠，因此子不是后来添加的，也不像人生人那样晚于父。否认子出于父的本质，就是只在名义上称他为子。",
+   "date": 339
+  },
+  {
+   "current_id": "PO00019",
+   "src_ref": "position-1:Q19",
+   "person": "阿里乌（亚略）",
+   "topic": "TP_sonorigin",
+   "short_label": "子有开端，出于无",
+   "statement": "阿里乌主张父无开端而子有开端：子在时间与世代之前凭父的旨意存在，是完全的神、独生而不变，但在受生之前他并不存在，因为他不是非受生的；子出于“不存在者”，既不是神的一部分，也不出于任何本质。",
+   "date": 318
+  },
+  {
+   "current_id": "PO00020",
+   "src_ref": "position-1:Q20",
+   "person": "奥利金（奥利振）",
+   "topic": "TP_sonorigin",
+   "short_label": "子出于父，没有开端",
+   "statement": "奥利金认为神永远有能力与意志，因此“神能力的气息”即智慧（子）始终存在，除神自己以外没有别的开端，是“出于能力的能力”。他以此主张子的受生不在时间之中。奥利金同时在别处把子置于父之下，后人对他是否“从属论”评价分歧。",
+   "date": 220
+  },
+  {
+   "current_id": "PO00032",
+   "src_ref": "position-1:Q32",
+   "person": "哲罗姆（热罗尼莫）",
+   "topic": "TP_saints",
+   "short_label": "为敬礼殉道者遗骨辩护",
+   "statement": "哲罗姆驳维吉兰提乌斯对敬礼圣髑、守夜和点烛的批评，认为恭敬殉道者遗骨不是偶像崇拜：皇帝迁移使徒遗骨、信徒进入使徒圣殿都不是亵渎；过去向偶像致敬应当憎恶，向殉道者致敬则另当别论。",
+   "date": 406
+  },
+  {
+   "current_id": "PO00038",
+   "src_ref": "position-1:Q38",
+   "person": "波伊提乌（波爱修）",
+   "topic": "TP_trinity",
+   "short_label": "父与子只以关系相区别",
+   "statement": "波伊提乌用亚里士多德的范畴分析三一：实体、性质等范畴用于神时都变了意义，唯有“关系”不涉及事物本身的本质。父与子是关系性的称谓，二者除关系外别无差异，因此不在本质上造成区别，只造成位格的区别；无形之物的区别在于差异而不在于空间分离。",
+   "date": 519
+  },
+  {
+   "current_id": "PO00040",
+   "src_ref": "position-1:Q40",
+   "person": "波伊提乌（波爱修）",
+   "topic": "TP_providence",
+   "short_label": "神的永恒使预知不强加必然",
+   "statement": "波伊提乌把永恒定义为“对无尽生命同时完整而完全的拥有”。神在永恒的现在中看见一切，好像人看见眼前正在发生的事，这种看见不会使事情成为必然；因此神的预知与人的自由选择并不冲突。",
+   "date": 523
+  },
+  {
+   "current_id": "PO00041",
+   "src_ref": "position-1:Q41",
+   "person": "波伊提乌（波爱修）",
+   "topic": "TP_evil",
+   "short_label": "恶是虚无",
+   "statement": "在《哲学的慰藉》中，哲学女神论证：神无所不能，却不能作恶；因此恶什么都不是。恶人追求善而不得，作恶反而失去存在的力量。",
+   "date": 523
+  },
+  {
+   "current_id": "PO00044",
+   "src_ref": "position-1:Q44",
+   "person": "凯撒利亚的优西比乌（欧瑟伯）",
+   "topic": "TP_sonorigin",
+   "short_label": "接受“同质”，解为非父之一部分",
+   "statement": "优西比乌向凯撒利亚教会解释他为何在尼西亚签署信经：经过讨论，“出于父的本质”被解释为子确实出于父，却不是父的一部分；他按此理解认可其意义，为和平计也不拒绝“同质”一词。这显示他对新用语有保留，并作限定性的诠释。",
+   "date": 325
+  },
+  {
+   "current_id": "PO00050",
+   "src_ref": "position-1:Q50",
+   "person": "安布罗斯（安博）",
+   "topic": "TP_saints",
+   "short_label": "殉道者遗骨安于祭坛下",
+   "statement": "安布罗斯发现殉道者格尔瓦修与普罗塔修的遗骸后，把它们迁入新建的大殿，安放在祭坛之下：基督在祭坛上作为为众人受苦的祭品，殉道者在祭坛下，因他的受难而蒙救赎。他原把那个位置留给自己，却让给殉道者。",
+   "date": 386
+  },
+  {
+   "current_id": "PO00052",
+   "src_ref": "position-1:Q52",
+   "person": "安布罗斯（安博）",
+   "topic": "TP_sonorigin",
+   "short_label": "子在万世之前由父所生",
+   "statement": "安布罗斯在《论信仰》中宣告：神是一，但不像异教徒那样把子与神分开，也不像犹太人那样否认子在万世之前由父所生；既不像撒伯里乌那样把父与圣言混为一个位格，也不像弗提努那样说子始于童贞女腹中，更不像阿里乌那样设立多个不同的能力而造成多神。",
+   "date": 378
+  },
+  {
+   "current_id": "PO00054",
+   "src_ref": "position-1:Q54",
+   "person": "利奥一世（良一世）",
+   "topic": "TP_papal",
+   "short_label": "彼得的职分在罗马主教中延续",
+   "statement": "利奥认为基督在彼得身上所设立的永远存留：彼得所认信的信仰坚固不变，基督透过彼得把祭司职分永久传下，罗马主教就是在彼得的座位上履行职分。他在给帖撒罗尼迦代理主教的信中说，各省有主教居首，大城主教负更大责任，而普世教会的照管要通过他们汇归“彼得的唯一座位”，任何地方都不可与元首分离。",
+   "date": 444
+  },
+  {
+   "current_id": "PO00055",
+   "src_ref": "position-1:Q55",
+   "person": "西普里安（西彼廉）",
+   "topic": "TP_schism",
+   "short_label": "不以教会为母，就不能以神为父",
+   "statement": "西普里安认为教会只有一个，脱离教会去与“淫妇”结合的人便与教会的应许隔绝，得不到基督的赏赐；“不以教会为母的人，就不能以神为父”。就像挪亚方舟外无人得救，破坏教会和平与和谐的人是在反对基督。",
+   "date": 251
+  },
+  {
+   "current_id": "PO00058",
+   "src_ref": "position-1:Q58",
+   "person": "西普里安（西彼廉）",
+   "topic": "TP_episcopate",
+   "short_label": "主教在教会中，教会在主教中",
+   "statement": "西普里安认为教会就是与祭司（主教）联合的百姓、跟随牧人的羊群；“主教在教会中，教会在主教中”，不与主教相通的人就不在教会中，暗中与某些人相通而不与神的祭司和好，是自欺。",
+   "date": 254
+  },
+  {
+   "current_id": "PO00060",
+   "src_ref": "position-1:Q60",
+   "person": "纳齐安的格列高利（纳齐盎的额我略）",
+   "topic": "TP_trinity",
+   "short_label": "三位同性的“单一统治”",
+   "statement": "纳齐安的格列高利认为基督徒所尊崇的是“单一统治”（monarchia），既非无政府，也非多头统治；但这单一统治不限于一个位格，而是由本性的平等、心意的合一、运动的同一以及出于一者又归于一者所构成。父是本原，子与圣灵出于父而与父同等。",
+   "date": 380
+  },
+  {
+   "current_id": "PO00061",
+   "src_ref": "position-1:Q61",
+   "person": "纳齐安的格列高利（纳齐盎的额我略）",
+   "topic": "TP_spirit",
+   "short_label": "圣灵是神，与父同质",
+   "statement": "格列高利明确回答：“圣灵是神吗？当然是。那么他与父同质吗？是的，既然他是神。”三者在神性上为一，一者在特性上为三；圣灵出于神，但不是子，因为独生子只有一位。他批评那些在圣灵问题上回避直说的人。",
+   "date": 380
+  },
+  {
+   "current_id": "PO00064",
+   "src_ref": "position-1:Q64",
+   "person": "尼撒的格列高利（额我略）",
+   "topic": "TP_trinity",
+   "short_label": "三位共一作为，故非三神",
+   "statement": "尼撒的格列高利答阿布拉比乌斯：不能像称三个人那样称三位为“三个神”。神的名称来自神的作为，而在神里面，父不单独做任何事，子不离开圣灵而有特别的作为；一切从神临到受造界的作为都出于父、经过子、在圣灵里完成，所以作为不按施行者的数目分开，神的名称也不应加以复数。",
+   "date": 375
+  },
+  {
+   "current_id": "PO00080",
+   "src_ref": "position-1:Q80",
+   "person": "伪狄奥尼修斯",
+   "topic": "TP_divnames",
+   "short_label": "神超乎一切肯定与否定",
+   "statement": "伪狄奥尼修斯认为万有的原因既不是任何可感之物，也不是任何可知之物：它不是灵魂、心智，不是一、神性、善，也不是我们所理解的灵、子性、父性；对它既无表达、名称，也无知识。我们对它所作的肯定与否定都只关乎在它之后的事物，因为它超乎一切肯定，也超乎一切否定。",
+   "date": 480
+  },
+  {
+   "current_id": "PO00082",
+   "src_ref": "position-1:Q82",
+   "person": "伪狄奥尼修斯",
+   "topic": "TP_evil",
+   "short_label": "恶不存在，是善的缺乏",
+   "statement": "伪狄奥尼修斯在《神名论》中论证恶既不存在，也不出于存在者，也不在存在者之中：分有善较少的事物因缺乏善而不完全、不纯净，恶本身完全不存在，既非善也不产生善；甚至与善相争的事物，其存在和争斗的能力也出于善。",
+   "date": 480
+  },
+  {
+   "current_id": "PO00085",
+   "src_ref": "position-1:Q85",
+   "person": "图尔的马丁（都尔的玛尔定）",
+   "topic": "TP_heresy",
+   "short_label": "异端只应逐出教会，不应处死",
+   "statement": "据苏尔皮基乌斯·塞维鲁记述，马丁在特里尔一再请求伊塔基乌斯撤回控告，并恳求皇帝马克西姆斯不要流普里西利安派的血；他主张被主教判为异端的人逐出教会就已足够，由世俗统治者审判教会案件是闻所未闻的耻辱。只要马丁还在，审判就被搁置。",
+   "date": 384
+  },
+  {
+   "current_id": "PO00093",
+   "src_ref": "position-1:Q93",
+   "person": "欧诺米乌斯",
+   "topic": "TP_sonorigin",
+   "short_label": "神是“非受生本质”，不能分给子",
+   "statement": "欧诺米乌斯论证神在万物之先，因此神就是“非受生者”，或者说就是“非受生本质”；既然非受生，神就不能通过生育把自己固有的本性传给任何被造者，必须远离与被造者的一切比较与共享。若说他与别者共享本质，只能是分割或合并，都很荒谬。",
+   "date": 360
+  },
+  {
+   "current_id": "PO00094",
+   "src_ref": "position-1:Q94",
+   "person": "欧诺米乌斯",
+   "topic": "TP_divnames",
+   "short_label": "“非受生”不是虚构的名称",
+   "statement": "欧诺米乌斯认为“非受生”这个称呼既不是单纯的想象，也不是表示缺乏的说法，也不只适用于神的某一部分，因为神单纯无部分；因此它直接表达神的本质。这一主张使他与巴西尔、尼撒的格列高利就人能否以名称认识神的本质发生争论。",
+   "date": 360
+  },
+  {
+   "current_id": "PO00104",
+   "src_ref": "position-10:Q10",
+   "person": "伊拉斯谟",
+   "topic": "TP_lay",
+   "short_label": "虔敬在心，不在会衣",
+   "statement": "伊拉斯谟在《基督精兵手册》1518 年版致福尔茨的序信中说，基督的完全在于心意而不在于生活方式，在于心灵而不在于衣着饮食；修士中也有很不完全的人。他把一座城市比作一座大修院：市民服从主教和本堂神父，以劳动所得周济穷人，已婚者守贞未必不如修士。在正文第五规则中，他要求从有形之物上升到无形之物，批评把虔敬放在外在仪式上的迷信。",
+   "date": 1518
+  },
+  {
+   "current_id": "PO00109",
+   "src_ref": "position-10:Q15",
+   "person": "海因里希·克雷默",
+   "topic": "TP_women",
+   "short_label": "女性因软弱与情欲更易成为女巫",
+   "statement": "《女巫之锤》第一部分第六问专论为什么女巫多出于女性。作者称这是经验与可信证人所证实的事实，并列举理由：女性轻信、易受影响、口舌不慎、在信仰上较弱，又说一切巫术出于肉欲，而这在女性身上不知餍足；因此宜称之为“女巫的异端”，并感谢上帝保全男性免于此罪。",
+   "date": 1486
+  },
+  {
+   "current_id": "PO00111",
+   "src_ref": "position-10:Q17",
+   "person": "英诺森八世（依诺增爵八世）",
+   "topic": "TP_heresy",
+   "short_label": "谴责皮科的论题",
+   "statement": "英诺森八世在 1487 年 8 月 4 日的诏书中谴责皮科的《九百论题》。他所设委员会挑出的命题之一是：没有人仅因愿意相信就相信某事为真，因此人不能随意相信信条为真或为假；这一命题被判为错误、带有异端气味，其余受质疑的论题被认为取自新柏拉图主义与卡巴拉。诏书随后禁止论题的传布。",
+   "date": 1487
+  },
+  {
+   "current_id": "PO00114",
+   "src_ref": "position-10:Q20",
+   "person": "庇护二世（埃内亚·西尔维奥·皮科洛米尼）",
+   "topic": "TP_conciliar",
+   "short_label": "早年拥护巴塞尔会议，后自认错误",
+   "statement": "埃内亚·西尔维奥在巴塞尔会议期间站在会议一边反对尤金四世，并任会议所立的菲利克斯五世的秘书。1445 年他奉腓特烈三世之命见尤金四世，当面承认在巴塞尔时说过、写过、做过许多反对教宗的事，说当时以为是在为教会效力，追随的是切萨里尼、帕诺米塔努斯等法学权威和巴黎大学；后来看出巴塞尔派的错误，先转向中立派，再归顺教宗。",
+   "date": 1432
+  },
+  {
+   "current_id": "PO00115",
+   "src_ref": "position-10:Q21",
+   "person": "庇护二世（埃内亚·西尔维奥·皮科洛米尼）",
+   "topic": "TP_papal",
+   "short_label": "禁止从教宗上诉于未来公会议",
+   "statement": "庇护二世在曼托瓦大会期间发布诏书《可憎的》，称从罗马教宗、基督的代表上诉于未来的公会议，是前所未闻的可憎恶习，被判罪的人借此逃避宗座的判决，等于给教宗设立一个世上并不存在的上级。他谴责这类上诉为错误可憎，凡如此上诉者以异端庇护者和大逆罪论处。",
+   "date": 1460
+  },
+  {
+   "current_id": "PO00129",
+   "src_ref": "position-10:Q35",
+   "person": "约翰·埃克",
+   "topic": "TP_papal",
+   "short_label": "罗马教宗的首席权出于神法",
+   "statement": "在 1519 年莱比锡辩论中，埃克针对路德“罗马教会在西尔维斯特之前并不高于其他教会”的说法，坚持自己的第十三条论纲，并明言教宗的首席权出于神法。他论证教会必须有一个普世的首领，否认罗马教会首席权的是威克里夫的错误，曾被巴黎大学等谴责；由此逼路德承认胡斯的某些主张是对的。",
+   "date": 1519
+  },
+  {
+   "current_id": "PO00130",
+   "src_ref": "position-10:Q36",
+   "person": "维泰博的埃吉迪奥",
+   "topic": "TP_reform",
+   "short_label": "人当被圣事改变，非反之",
+   "statement": "埃吉迪奥在第五次拉特兰会议开幕讲道中呼吁教会改革，提出“人应当被神圣之事改变，而不是神圣之事被人改变”。在他看来，改革不是按时势修改教义与圣事，而是让教士和信众回到神圣规范之下；他把会议看作纠正教会败坏的时机。",
+   "date": 1512
+  },
+  {
+   "current_id": "PO00132",
+   "src_ref": "position-10:Q38",
+   "person": "亚历山大六世",
+   "topic": "TP_mission",
+   "short_label": "王权负有使新地人民归信之责",
+   "statement": "亚历山大六世在《其间》诏书中说，在神所悦的一切事中，首要的是使天主教信仰在当代得到高举与传播，照顾灵魂的得救，使野蛮民族被降服并归于信仰。他称赞斐迪南与伊莎贝拉收复格拉纳达，并要求他们派遣正直、敬畏上帝、有学问的人到新发现的岛屿与陆地，教导当地居民天主教信仰与良好风俗。",
+   "date": 1493
+  },
+  {
+   "current_id": "PO00133",
+   "src_ref": "position-10:Q39",
+   "person": "亚历山大六世",
+   "topic": "TP_papal",
+   "short_label": "凭宗座全权把新发现土地赐予君主",
+   "statement": "同一诏书中，亚历山大六世自称出于自己的意愿、凭宗座权力的完满，以在圣彼得身上赋予的全能上帝的权柄和他在世上所持的基督代表身份，把亚速尔群岛以西一百里格以外已发现和将发现的岛屿与陆地，连同其统治权与一切权利，赐予、授予、指定给卡斯蒂利亚与莱昂的君主及其继承人。",
+   "date": 1493
+  },
+  {
+   "current_id": "PO00135",
+   "src_ref": "position-10:Q41",
+   "person": "天主教双王",
+   "topic": "TP_heresy",
+   "short_label": "由王室主导的审判所追查异端",
+   "statement": "双王请求教宗准许由王室任命审判官，1480 年起在塞维利亚开设宗教裁判所，主要追查暗中守犹太教礼仪的改宗者。1492 年驱逐令开头即援引这一机构：说他们在王国中设立审判所已有十二年，查出许多有罪的人，审判官报告犹太人的影响是改宗者“回头”的根源，以此作为驱逐的理由。",
+   "date": 1478
+  },
+  {
+   "current_id": "PO00137",
+   "src_ref": "position-10:Q43",
+   "person": "希门内斯·德·西斯内罗斯",
+   "topic": "TP_mission",
+   "short_label": "在格拉纳达改行强制集体施洗",
+   "statement": "1499 年西斯内罗斯到格拉纳达后，不再沿用大主教塔拉韦拉以说服和教导为主的劝化方式，而推行对穆斯林的集体施洗，并在广场焚毁阿拉伯文书籍（医书除外），激起阿尔拜辛起义。事后他认为起义者已失去投降条约的保护，可以要求其改宗或离开。",
+   "date": 1499
+  },
+  {
+   "current_id": "PO00138",
+   "src_ref": "position-10:Q44",
+   "person": "阿方索·卡里略·德·阿库尼亚",
+   "topic": "TP_heresy",
+   "short_label": "以审判程序裁断神学学说",
+   "statement": "卡里略在 1478 年取得教宗诏书，获准以司法程序处理萨拉曼卡神学教授佩德罗·德·奥斯马的《论告解》；他先委托托莱多咏祷司铎希门内斯·德·普雷哈诺写《驳斥》，1479 年 3 月 22 日至 6 月 30 日又在阿尔卡拉召集并主持对奥斯马的审判，判其命题谬误，迫使他公开弃绝。研究者指出，后人常把这次师傅与博士的集会误称为他召开的教省会议，其实它是一场审判程序。",
+   "date": 1478
+  },
+  {
+   "current_id": "PO00148",
+   "src_ref": "position-10:Q54",
+   "person": "伊琳妮·欧洛吉娅·霍姆奈娜",
+   "topic": "TP_essenergies",
+   "short_label": "在静修之争中站在反帕拉马斯一边",
+   "statement": "欧洛吉娅在 1340 年代静修之争中支持阿金迪诺斯，反对帕拉马斯关于神的本质与能量之分的教导，并以修院院长与皇族的身份资助、庇护反帕拉马斯一派。她的立场主要见于同时代论战文献和研究者对其书信的整理，她本人是否写过神学论述，本轮未能确认。",
+   "date": 1341
+  },
+  {
+   "current_id": "PO00149",
+   "src_ref": "position-10:Q55",
+   "person": "格里戈里·灿布拉克",
+   "topic": "TP_schism",
+   "short_label": "主张以公会议解决东西教会分歧",
+   "statement": "灿布拉克在 1418 年率团到康斯坦茨会议，发表讲话宣布促成教会合一的意愿，主张先由双方对争议问题作专门研究，再召开专门会议解决天主教与东正教之间的分歧。讲话有拉丁文与罗斯文两个版本，拉丁文本收入会议文献。",
+   "date": 1418
+  },
+  {
+   "current_id": "PO00154",
+   "src_ref": "position-2:Q1",
+   "person": "勒兰的文森特",
+   "topic": "TP_tradition",
+   "short_label": "处处时时人人所信为准",
+   "statement": "文森特主张，在大公教会内必须持守“处处、时时、人人所信”的信仰，并以普遍性（全世界教会所认信）、古老性（不背离先祖与教父明显持有的解释）、一致性（在古代之中依从全部或几乎全部司铎与博士的共同界定）三条辨别正统，用来应对异端对圣经的不同解释。",
+   "date": 434
+  },
+  {
+   "current_id": "PO00155",
+   "src_ref": "position-2:Q2",
+   "person": "勒兰的文森特",
+   "topic": "TP_tradition",
+   "short_label": "教义可增长而不改本义",
+   "statement": "文森特承认教会中可以有“进步”，但区分进步与改变：进步是事物在自身之内扩充，改变是变成别的东西。他以身体由幼到长、肢体数目不变作比，主张教义随时代巩固、扩展、精炼，但须保持同一教义、同一意义、同一理解。",
+   "date": 434
+  },
+  {
+   "current_id": "PO00157",
+   "src_ref": "position-2:Q4",
+   "person": "多纳图",
+   "topic": "TP_spirit",
+   "short_label": "论圣灵（被指近阿里乌）",
+   "statement": "哲罗姆记载多纳图写过多部与其派别主张有关的著作，其中《论圣灵》一书“合于阿里乌派教义”。书已失传，只能确定他写过论圣灵的著作并被拉丁论敌指为否认圣灵与父同等；他具体如何论述，现存材料无法复原。",
+   "date": null
+  },
+  {
+   "current_id": "PO00160",
+   "src_ref": "position-2:Q7",
+   "person": "行奇迹者格列高利（行奇迹者额我略）",
+   "topic": "TP_trinity",
+   "short_label": "一神一子一灵的三一信经",
+   "statement": "据尼撒的格列高利所录的信经，行奇迹者格列高利宣认一位神是活的道之父，一位主是独一者所生的独一者、神出于神，一位圣灵从神得其存在、借子显明于人；三位一体完全，在荣耀、永恒与主权上不分不离，其中没有受造的或从属的成分。",
+   "date": null
+  },
+  {
+   "current_id": "PO00169",
+   "src_ref": "position-2:Q16",
+   "person": "格列高利一世（额我略一世）",
+   "topic": "TP_mission",
+   "short_label": "保留神庙，改作教堂",
+   "statement": "格列高利致即将赴英格兰的梅利图斯，请他转告坎特伯雷的奥古斯丁：英格兰人的神庙不要毁掉，只毁其中的偶像，洒圣水、立祭坛、安放圣髑，使百姓到熟悉的地方敬拜真神；他们原来杀牛祭鬼的习俗，可改为在教堂奉献日或殉道者纪念日搭棚宴饮，逐步引导而非一次革除。",
+   "date": 601
+  },
+  {
+   "current_id": "PO00170",
+   "src_ref": "position-2:Q17",
+   "person": "格列高利一世（额我略一世）",
+   "topic": "TP_papal",
+   "short_label": "反对“普世主教”称号",
+   "statement": "格列高利写信给君士坦丁堡主教“斋戒者”约翰与皇帝莫里斯，反对约翰自称“普世主教”：他认为这一称号把其他主教踩在脚下，扰乱全教会的和平；彼得领受天国钥匙、受托照管全教会，也未被称为“普世宗徒”，罗马的前任教宗也从不接受这一称号。",
+   "date": 595
+  },
+  {
+   "current_id": "PO00173",
+   "src_ref": "position-2:Q20",
+   "person": "尊者比德（可敬者伯达）",
+   "topic": "TP_episcopate",
+   "short_label": "增设主教，完成十二主教之数",
+   "statement": "比德晚年致约克主教埃格伯特，认为要改善本民族的教会生活，最好的办法是为百姓祝圣更多主教，像摩西选立七十长老分担重担；他援引教宗格列高利致坎特伯雷的奥古斯丁的信，主张应按原计划设立十二位主教，以约克主教为都主教，并劝埃格伯特借国王切奥尔伍尔夫之力完成。",
+   "date": 734
+  },
+  {
+   "current_id": "PO00175",
+   "src_ref": "position-2:Q22",
+   "person": "约克的阿尔昆",
+   "topic": "TP_mission",
+   "short_label": "先教导后施洗，缓征什一税",
+   "statement": "阿尔昆不赞成查理曼对萨克森人和阿瓦尔人以武力与税负推行归信：他怀疑使徒是否曾向人征收什一税，认为生来就在信仰中的人尚且不愿交，新归信的蛮族更会怨恨，宁可暂缓公共需要，等信仰在心中扎根；他说若像征什一税那样用心去宣讲基督轻省的轭，他们就不会厌弃洗礼。",
+   "date": 796
+  },
+  {
+   "current_id": "PO00176",
+   "src_ref": "position-2:Q23",
+   "person": "帕特里克（巴特利爵）",
+   "topic": "TP_mission",
+   "short_label": "在世界尽头传福音，等候末日",
+   "statement": "帕特里克把自己在爱尔兰施洗、按立圣职看作先知所说“列国要从地极来”的应验：主吩咐门徒使万民作门徒，福音要传遍天下然后末期才来，所以应当殷勤撒网，使大批人归向神，并有圣职人员为新信徒施洗和劝勉。他认为自己是在“地极”、在末后的日子里传道。",
+   "date": null
+  },
+  {
+   "current_id": "PO00177",
+   "src_ref": "position-2:Q24",
+   "person": "帕特里克（巴特利爵）",
+   "topic": "TP_trinity",
+   "short_label": "唯一的神在神圣之名的三一中",
+   "statement": "帕特里克在《忏悔录》第 4 节写下一段信仰陈述：除父神外没有别的神，父无始、非受生，万有的起始出于他；子耶稣基督在万世以前就与父同在，难以言喻地受生，万物借他而造，成为人，胜过死亡，将来要审判活人死人；父把圣灵厚厚浇灌给人；“我们认信并敬拜的是在神圣之名的三一之中的一位神”。",
+   "date": null
+  },
+  {
+   "current_id": "PO00182",
+   "src_ref": "position-2:Q29",
+   "person": "普罗提诺",
+   "topic": "TP_evil",
+   "short_label": "质料是原初之恶",
+   "statement": "普罗提诺在《论恶的本性与来源》中主张：恶不是与善并立的实体，而是某种绝对的无规定、无形式，位于一切型式、形状、尺度与界限之下，本身毫无善的成分，只从外来原理获得秩序；理性在这种“质料”之中认出原初之恶、绝对之恶，形体因分有质料而为恶，阻碍灵魂的本有活动。",
+   "date": 268
+  },
+  {
+   "current_id": "PO00183",
+   "src_ref": "position-2:Q30",
+   "person": "普罗提诺",
+   "topic": "TP_creation",
+   "short_label": "宇宙无始，将永存",
+   "statement": "普罗提诺在论天体的一篇中主张：宇宙没有开端（他说在别处已证明其不可能有开端），这正保证它将继续存在；构成天界的元素不像梁木那样磨损，即使元素不断转化，作为整体的宇宙仍然长存，因为一切变化的根据本身不变。他在《驳诺斯替派》（II.9）中也反对宇宙由造物者在某一时刻造成并将毁灭的说法。",
+   "date": 263
+  },
+  {
+   "current_id": "PO00184",
+   "src_ref": "position-2:Q31",
+   "person": "普罗提诺",
+   "topic": "TP_divnames",
+   "short_label": "太一超越存在，无名可称",
+   "statement": "普罗提诺主张万物之上的“太一”不是一个存在者，否则它的单一性就要依附于别的东西；严格说没有任何名称适合它，称它为“一”只是勉强的指示，用来促使我们自己的心归于单一；它超出我们的知识，我们只能借它的产物——存在与理智——认识它是万有之因。",
+   "date": 254
+  },
+  {
+   "current_id": "PO00187",
+   "src_ref": "position-2:Q34",
+   "person": "提科尼乌斯",
+   "topic": "TP_churchdef",
+   "short_label": "主的身体是二分的",
+   "statement": "提科尼乌斯的第二条规则“主的二分身体”主张：经文对同一个“身体”说话时，有时指其右边，有时指其左边；教会本身是“黑而秀美”的，在左边的部分使神的名在列邦中受亵渎，而“基达的帐棚”也不能说在教会之外。由此，善人与恶人在末日审判前同处一个教会，不能靠人为分离求纯洁，这一点与他所在的多纳图派主张相反。",
+   "date": 382
+  },
+  {
+   "current_id": "PO00191",
+   "src_ref": "position-2:Q38",
+   "person": "马里乌斯·维克托里努斯",
+   "topic": "TP_sonorigin",
+   "short_label": "父是存在，子是行动，故同质",
+   "statement": "维克托里努斯在答阿里乌派坎迪杜斯的文中论证：基督是道，也是神的意志、运动和行动，都出于神；父就其为“存在”（esse）而言是父，子是“行动”（actio），而存在就是行动、行动就是存在，所以父与子是“同质的”（homoousion）。他承认这些名称取自后于神的事物，因为找不到配得上神的名称。",
+   "date": 358
+  },
+  {
+   "current_id": "PO00192",
+   "src_ref": "position-2:Q39",
+   "person": "马里乌斯·维克托里努斯",
+   "topic": "TP_trinity",
+   "short_label": "存在、生命、理解三而为一",
+   "statement": "在《驳阿里乌》第三卷中，维克托里努斯用“存在、生活、理解”三者说明三一：这三者是三，却始终是一，都在“存在”之中；在这存在里，生活与理解都按实体而言是一，子与父在潜能与行动上同为一神。学者普遍认为这一三元结构取自波菲利、普罗提诺一系的新柏拉图主义。",
+   "date": 359
+  },
+  {
+   "current_id": "PO00200",
+   "src_ref": "position-2:Q47",
+   "person": "许达提乌斯",
+   "topic": "TP_heresy",
+   "short_label": "由主教查办摩尼教徒并报上级",
+   "statement": "许达提乌斯在《编年史》中记述：普里西利安“倾向诺斯替派的异端”，后在特里尔被处死，其异端随即传入加利西亚；445 年前后在阿斯托加查出潜藏的摩尼教徒，由他本人与托里比乌斯两位主教审讯，审讯记录送交梅里达主教安东尼努斯，罗马主教利奥的反普里西利安派书信也经托里比乌斯的执事送到西班牙。他把查办异端看作主教的职责，并依靠教会上下级的文书往来处理。",
+   "date": 445
+  },
+  {
+   "current_id": "PO00203",
+   "src_ref": "position-2:Q50",
+   "person": "布拉加的马丁（玛尔定）",
+   "topic": "TP_mission",
+   "short_label": "异教神本是恶人与魔鬼",
+   "statement": "马丁向乡民讲述创世、天使堕落与洪水后的偶像崇拜，说魔鬼冒用曾经作恶的希腊人的名字（朱庇特、马尔斯、墨丘利、维纳斯、萨图恩）受人敬拜；乡民半信半疑，竟用这些魔鬼的名字称呼一周各日；他斥责受洗的人不守基督复活的主日，却说自己守朱庇特、墨丘利等人的日子。他用简单的叙事和问答给新近归信的乡村讲解信经与洗礼誓约。",
+   "date": 572
+  },
+  {
+   "current_id": "PO00206",
+   "src_ref": "position-2:Q53",
+   "person": "塞维利亚的利安德",
+   "topic": "TP_churchdef",
+   "short_label": "爱使因巴别分散的列族重归一教会",
+   "statement": "589 年第三次托莱多会议上，利安德的讲道称颂教会：教会所宣讲的只是列族的联结、民族的合一与和平之爱；骄傲曾以语言的分歧使列族与合一分离，如今爱把他们重新聚集在教会怀中，正如全世界只有一位主人，他的产业也应同心同意，应验“另外有羊，必领它们来，合成一群”。他把哥特人归信看作这一应许的实现。",
+   "date": 589
+  },
+  {
+   "current_id": "PO00207",
+   "src_ref": "position-2:Q54",
+   "person": "雷卡尔德一世",
+   "topic": "TP_trinity",
+   "short_label": "以国王手书公开弃绝阿里乌派",
+   "statement": "589 年第三次托莱多会议开幕时，雷卡尔德把事先准备的“神圣信仰手书”交给与会主教，由书记官当众宣读，表明他完全接受大公信仰，承认尼西亚、君士坦丁堡等大公会议，并号召阿里乌派主教与贵族一同弃绝旧信。会议文书中的信经与第 3 条绝罚都写有圣灵“从父和子”发出，这是否为后来插入，学界有争议；即使属原文，其针对的也是阿里乌派的三一观，而非东方教会。",
+   "date": 589
+  },
+  {
+   "current_id": "PO00222",
+   "src_ref": "position-3:Q9",
+   "person": "科伦巴努斯（高隆邦）",
+   "topic": "TP_papal",
+   "short_label": "教宗权柄以持守正信为条件",
+   "statement": "科伦巴努斯在致卜尼法斯四世的信中承认爱尔兰人“系于圣伯多禄的宗座”，罗马因此宗座才伟大；但又说教宗的权柄只在保持正确理性时才存在，劝教宗召开会议澄清在“三章”问题上的嫌疑。",
+   "date": 613
+  },
+  {
+   "current_id": "PO00226",
+   "src_ref": "position-3:Q13",
+   "person": "卜尼法斯（博义）",
+   "topic": "TP_papal",
+   "short_label": "宣誓效忠圣伯多禄及其代理人",
+   "statement": "卜尼法斯 722 年受祝圣时向圣伯多禄及教宗格列高利二世宣誓：持守大公信仰与合一，在一切事上忠于教宗与罗马教会（神赐其捆绑与释放之权），遇反对古制的主教不与往来并向教宗报告。747 年他主持的法兰克会议又决议终身服从罗马、都主教向罗马求取披带。",
+   "date": 722
+  },
+  {
+   "current_id": "PO00227",
+   "src_ref": "position-3:Q14",
+   "person": "卜尼法斯（博义）",
+   "topic": "TP_episcopate",
+   "short_label": "以年度会议与都主教监督整顿教会",
+   "statement": "卜尼法斯在法兰克会议中定下：每年开会宣读教规与会规；都主教督察属下主教；主教每年巡视教区、坚振、查禁异教习俗；司铎每年四旬期向主教述职；神职不得狩猎、佩武器、穿戎装。他把这些写信告知坎特伯雷大主教以供参照。",
+   "date": 747
+  },
+  {
+   "current_id": "PO00228",
+   "src_ref": "position-3:Q15",
+   "person": "卜尼法斯（博义）",
+   "topic": "TP_mission",
+   "short_label": "以同族之情呼吁撒克逊人归信",
+   "statement": "卜尼法斯约 738 年致全体英格兰人，请他们为异教的大陆撒克逊人归信大公信仰祈祷，理由是撒克逊人自己说“我们与你们同血同骨”；他强调此事得到两位教宗的认可。传教在他看来是同族之责，也是在罗马授权下进行的事业。",
+   "date": 738
+  },
+  {
+   "current_id": "PO00230",
+   "src_ref": "position-3:Q17",
+   "person": "约克的威尔弗里德",
+   "topic": "TP_papal",
+   "short_label": "伯多禄的权柄高于科伦巴",
+   "statement": "比德笔下的威尔弗里德在惠特比会议结尾说：即使科伦巴是圣人，也不能凌驾于主赐以天国钥匙的使徒之首伯多禄之上；以此把复活节问题归结为服从伯多禄传统。国王奥斯维据此裁决随从罗马。",
+   "date": 664
+  },
+  {
+   "current_id": "PO00237",
+   "src_ref": "position-3:Q24",
+   "person": "沃尔姆斯的布尔夏德",
+   "topic": "TP_episcopate",
+   "short_label": "强调主教与教省会议权威",
+   "statement": "布尔夏德为本教区神职编《教令集》，对所选教规处理很自由（有时改动出处）；据 Fournier 以来的研究，他对其来源之一《献给安塞姆的集》的强烈教宗倾向有所反拨，着重主教与教省主教会议的权威。",
+   "date": 1008
+  },
+  {
+   "current_id": "PO00245",
+   "src_ref": "position-3:Q32",
+   "person": "约翰·司各特·爱留根纳",
+   "topic": "TP_evil",
+   "short_label": "罪与刑罚都是“无”",
+   "statement": "爱留根纳论证：一切败坏意志的缺失、罪、离弃至善的致死运动，以至死亡与永罚的苦楚，本身都是“无”；凡无质料、形式、样式者就是无，而缺失正是如此；因此它们既不能被神预知，也不能被预定。此说遭普鲁登修斯、弗洛鲁斯猛烈攻击。",
+   "date": 851
+  },
+  {
+   "current_id": "PO00247",
+   "src_ref": "position-3:Q34",
+   "person": "约翰·司各特·爱留根纳",
+   "topic": "TP_divnames",
+   "short_label": "神是超本质的，名皆不当",
+   "statement": "爱留根纳在《自然区分论》中把自然分为四类（创造而不被造、被造又创造、被造而不创造、既不创造也不被造），并主张：圣经从受造物转用于神的名称都不恰当，神被称为本质，但严格说不是本质，因本质有对立面；他是“超本质的”“超善的”。肯定神学与否定神学由此结合。",
+   "date": 864
+  },
+  {
+   "current_id": "PO00248",
+   "src_ref": "position-3:Q35",
+   "person": "科尔比的拉特兰努斯",
+   "topic": "TP_filioque",
+   "short_label": "以圣经与教父为“和子”辩护",
+   "statement": "拉特兰努斯应秃头查理之命，回应佛提乌一方对拉丁教会的指控：针对“拉丁人说圣灵从父和子发出，而希腊人只说从父发出”，他引约翰福音“我要从父那里差来的保惠师”等经文，主张圣灵既是真理之灵即基督之灵，也从子发出，并把否认者比作阿里乌。",
+   "date": 868
+  },
+  {
+   "current_id": "PO00252",
+   "src_ref": "position-3:Q39",
+   "person": "皮耶尔·达米亚尼（伯多禄·达弥盎）",
+   "topic": "TP_potentia",
+   "short_label": "神能使罗马未曾建立",
+   "statement": "达米亚尼讨论神能否使失贞者复为童贞、能否使已发生的事未曾发生。他认为神的能力与知识一样是永恒的，神的“今天”不流入过去；所以就神的永恒而言，可以说“神能使已建立的罗马未曾建立”——对我们说“神曾能”，对神自己说“神能”。",
+   "date": 1065
+  },
+  {
+   "current_id": "PO00259",
+   "src_ref": "position-3:Q46",
+   "person": "安斯加尔（安斯加）",
+   "topic": "TP_saints",
+   "short_label": "最大的神迹是使自己成为好人",
+   "statement": "据林贝特所记，安斯加尔不愿人宣扬他借祈祷和傅油治愈病人的事；有人当面谈起这些神迹时，他说：若他配得神的恩宠，他只求一个神迹，就是凭神的恩典使他成为一个好人。他以德行而非神迹作为圣洁的标志。",
+   "date": null
+  },
+  {
+   "current_id": "PO00260",
+   "src_ref": "position-3:Q47",
+   "person": "林贝特",
+   "topic": "TP_saints",
+   "short_label": "平安时代亦有殉道",
+   "statement": "林贝特在《安斯加尔传》结尾论证安斯加尔虽未流血仍可算殉道者：殉道有两种，一种在教会平安时隐而不见，一种在迫害时显于众人；安斯加尔每日以眼泪、守夜、禁食、克制肉身献祭，得到了平安时代所能有的殉道，缺的只是行刑者而不是意愿，因而在意愿上得到了他在事实上未得到的。",
+   "date": 865
+  },
+  {
+   "current_id": "PO00263",
+   "src_ref": "position-3:Q50",
+   "person": "尼古拉一世（尼各老一世）",
+   "topic": "TP_papal",
+   "short_label": "只有使徒所建三座为宗主教座",
+   "statement": "尼古拉一世告诉保加利亚人：真正的宗主教只有使徒所建的罗马、亚历山大、安提阿三座；君士坦丁堡与耶路撒冷的主教虽称宗主教，权威不及前者——君士坦丁堡非使徒所建，尼西亚会议也未提及，只因称“新罗马”而凭君主恩宠得此称号；亚历山大位居罗马之后第二。",
+   "date": 866
+  },
+  {
+   "current_id": "PO00264",
+   "src_ref": "position-3:Q51",
+   "person": "兰斯的兴克马尔",
+   "topic": "TP_trinity",
+   "short_label": "神性是“一”而非“三”",
+   "statement": "兴克马尔反对戈特沙尔克“三重神性”（trina deitas）的说法：神性就是本质与本性，永远是一，不能是三；三位一体在本质与本性上是一，故不能说神性按位格是三，否则就像阿里乌那样在本质上分割；他援引亚他那修、安博、奥古斯丁说“神性就是三位一体的合一”。",
+   "date": 857
+  },
+  {
+   "current_id": "PO00265",
+   "src_ref": "position-3:Q52",
+   "person": "克吕尼的奥多",
+   "topic": "TP_lay",
+   "short_label": "有权势的俗人也可成圣",
+   "statement": "奥多为欧里亚克伯爵杰拉尔德作传，说明一个在俗世有权势的平信徒也能成圣：他相信神把杰拉尔德“赐给权贵作榜样”，让同阶层的人效法；俗世权势并不妨碍圣洁，有权骄傲而能谦卑地压抑，反而是更大的德行，如大卫、希西家、约西亚以及英格兰王奥斯瓦尔德。",
+   "date": 930
+  },
+  {
+   "current_id": "PO00267",
+   "src_ref": "position-3:Q54",
+   "person": "佛提乌",
+   "topic": "TP_filioque",
+   "short_label": "圣灵只从父发出，如子只从父受生",
+   "statement": "佛提乌主张：正如圣经说子只从父受生，圣灵也只从同一个唯一的原因即父发出；圣灵被称为“子的灵”，是因为与子同质并由子差遣，而不是因为从子发出。他把拉丁人加“和子”斥为违背圣经与公会议的新说。",
+   "date": 867
+  },
+  {
+   "current_id": "PO00279",
+   "src_ref": "position-4:Q1",
+   "person": "林迪斯法恩的艾丹",
+   "topic": "TP_mission",
+   "short_label": "先给新信徒温和教导",
+   "statement": "据比德记载，艾丹认为向未受教的诺森布里亚人传教不应过于严厉，应依使徒的教导先给“奶”，即较温和的教导，待他们逐步长进后再要求更高的诫命。艾丹本人没有著作传世，这一主张只见于比德的转述。",
+   "date": 635
+  },
+  {
+   "current_id": "PO00285",
+   "src_ref": "position-4:Q7",
+   "person": "塔尔苏斯的西奥多",
+   "topic": "TP_episcopate",
+   "short_label": "主教各守教区，按序位，常集会",
+   "statement": "西奥多主持赫特福德会议，从教规书中选出十条要求英格兰主教遵守：全体在同一主日守复活节；主教不得侵入他人教区、不得骚扰修院；神职人员不得擅离本主教；按祝圣先后论位次；每年在克洛夫斯霍集会；随信徒增加增设主教（此条暂缓）。",
+   "date": 672
+  },
+  {
+   "current_id": "PO00291",
+   "src_ref": "position-4:Q13",
+   "person": "景净",
+   "topic": "TP_trinity",
+   "short_label": "三一妙身，分身出代",
+   "statement": "景净在碑文中以汉语表述三一与道成肉身：称神为“三一妙身无元真主阿罗诃”，造化天地；称弥施诃（弥赛亚）为“三一分身”，隐藏真威、与人同形出世，由室女生于大秦。他借用佛道语汇如“妙身”“分身”“元风”来表达叙利亚教会的教义。",
+   "date": 781
+  },
+  {
+   "current_id": "PO00297",
+   "src_ref": "position-4:Q19",
+   "person": "奎尔富特的布鲁诺",
+   "topic": "TP_mission",
+   "short_label": "入异教之地，以和约促归信",
+   "statement": "布鲁诺在信中自述，他不带武力持十字架进入佩切涅格人地界，几度险被处死，在其中宣教五个月，使约三十人受洗，又促成他们与罗斯的和约，并为他们祝圣一位主教。佩切涅格人对他说，和约若稳固就都愿成为基督徒。他把向异教徒宣教乃至殉道视为自己的使命。",
+   "date": 1008
+  },
+  {
+   "current_id": "PO00303",
+   "src_ref": "position-4:Q25",
+   "person": "穆罕默德",
+   "topic": "TP_trinity",
+   "short_label": "否定“三”，神独一无子",
+   "statement": "穆罕默德所宣讲的《古兰经》经文反对“三”的说法，宣告“说真主是三者之一的人确已不信”，要求有经之人停止说“三”，因为真主是独一的神，超越于有子。第112章以“他是真主，是独一的”概括这一主张。",
+   "date": 610
+  },
+  {
+   "current_id": "PO00310",
+   "src_ref": "position-4:Q32",
+   "person": "韦尔切利的阿托",
+   "topic": "TP_episcopate",
+   "short_label": "主教选任应论德不论财亲",
+   "statement": "阿托认为主教选举应为公益寻求合适的教会管家，按功德而非血统；他抱怨无宗教心的君主只让自己的命令占上风，考察人选时只看财富、亲缘与对自己的服侍，而不看爱德、信德和望德，甚至让不称职的权贵之子居上位。",
+   "date": 924
+  },
+  {
+   "current_id": "PO00313",
+   "src_ref": "position-4:Q35",
+   "person": "热尔贝尔（西尔维斯特二世）",
+   "topic": "TP_papal",
+   "short_label": "罗马主教若犯罪也须听教会",
+   "statement": "热尔贝尔为兰斯大主教阿努尔夫被废一事辩护，反驳“须等罗马主教判决”的说法。他说神的判决大于任何人的判决，罗马主教若得罪弟兄、屡劝不听教会，按福音也应被看作外邦人和税吏；不能因与教宗意见不合就被逐出基督的共融。",
+   "date": 995
+  },
+  {
+   "current_id": "PO00316",
+   "src_ref": "position-4:Q38",
+   "person": "托马斯·阿奎那（多玛斯·阿奎那）",
+   "topic": "TP_godexist",
+   "short_label": "神存在可由五路证明",
+   "statement": "托马斯认为“神存在”对我们并非自明，但可以从可感的结果出发后验地证明。《神学大全》第一集第二题第三条列出五条道路：由运动推出第一推动者、由动力因序列推出第一因、由偶然存在推出必然存在、由完善的等级推出至高者、由自然物的合目的运作推出一位安排者。",
+   "date": 1266
+  },
+  {
+   "current_id": "PO00318",
+   "src_ref": "position-4:Q40",
+   "person": "托马斯·阿奎那（多玛斯·阿奎那）",
+   "topic": "TP_creation",
+   "short_label": "世界有始不可证明",
+   "statement": "托马斯主张世界有开端只凭信仰持守，不能证明；反之，亚里士多德派“世界永恒”的论证也不是必然证明。他由此与认为世界有始可以证明的同时代方济会神学家分开，也与主张世界永恒的人分开。",
+   "date": 1266
+  },
+  {
+   "current_id": "PO00325",
+   "src_ref": "position-4:Q47",
+   "person": "英诺森三世（依诺增爵三世）",
+   "topic": "TP_heresy",
+   "short_label": "异端须驱逐，必要时借刀剑",
+   "statement": "英诺森三世命欧什大主教用一切手段摧毁加斯科涅一带的异端，把染上异端和与之往来的嫌疑者逐出教区，不准上诉，必要时请君侯和民众以刀剑镇压。这是他把世俗武力纳入处置异端的早期表述。",
+   "date": 1198
+  },
+  {
+   "current_id": "PO00330",
+   "src_ref": "position-4:Q52",
+   "person": "波纳文图拉（文德）",
+   "topic": "TP_creation",
+   "short_label": "从无中造又说永恒自相矛盾",
+   "statement": "波纳文图拉认为，既承认万物从无中被造，又主张世界自永恒存在，含有明显矛盾，他甚至说不相信任何有一点头脑的哲学家会这样主张；但若预设物质永恒，世界永恒倒还可以理解。这与托马斯“世界有始不可证明”的立场不同。",
+   "date": 1250
+  },
+  {
+   "current_id": "PO00335",
+   "src_ref": "position-4:Q57",
+   "person": "格列高利七世（额我略七世；伊尔德布兰多）",
+   "topic": "TP_papal",
+   "short_label": "教宗可废皇帝，不受人审判",
+   "statement": "《教宗训令》列出 27 条原则：罗马教会只由神建立；唯有罗马教宗可称普世；他可以单独废立主教、召集公会议、制定新法；他可以废黜皇帝、解除臣民对恶君的效忠；他不受任何人审判，罗马教会从未也永不会错误。",
+   "date": 1075
+  },
+  {
+   "current_id": "PO00342",
+   "src_ref": "position-4:Q64",
+   "person": "菲奥雷的焦阿基诺",
+   "topic": "TP_trinity",
+   "short_label": "据会议转述：三位统一为集合",
+   "statement": "据第四次拉特兰公会议的转述，焦阿基诺批评彼得·伦巴第，认为说有一个“既不生也不被生”的至高实在，等于在三位之外加上第四者；他承认父、子、灵是一个本质，但认为这种统一是集合的、类比的，如同众人为一民。原书已佚，会议转述是否忠实有争议。",
+   "date": 1180
+  },
+  {
+   "current_id": "PO00349",
+   "src_ref": "position-4:Q71",
+   "person": "皮埃尔·阿伯拉尔",
+   "topic": "TP_tradition",
+   "short_label": "以怀疑探究教父异说",
+   "statement": "阿伯拉尔在《是与否》中把教父间看似相互抵触的言论按问题并列，认为这样能激发读者探究真理；他说“借着怀疑我们来到探究，借着探究我们领会真理”。序言又说，教父著作与圣经正典不同，读者应加以判断而不是一味遵从，还要留意作者是否后来收回了说法。",
+   "date": 1121
+  },
+  {
+   "current_id": "PO00357",
+   "src_ref": "position-5:Q8",
+   "person": "坎特伯雷的安瑟伦（安瑟莫）",
+   "topic": "TP_godexist",
+   "short_label": "不能设想更伟大者",
+   "statement": "安瑟伦论证：连否认神存在的“愚人”也能理解“不能设想有比之更伟大者”这一说法，故它至少存在于理智中；若它只在理智中，就能设想一个也在实在中存在的更伟大者，自相矛盾，因此它必实存，且不能被设想为不存在。论证只凭理性，不援引圣经权威。",
+   "date": 1077
+  },
+  {
+   "current_id": "PO00365",
+   "src_ref": "position-5:Q16",
+   "person": "罗伯特·格罗斯泰斯特",
+   "topic": "TP_papal",
+   "short_label": "教宗全权只为建立",
+   "statement": "格罗斯泰斯特在拒绝为教宗侄子在林肯座堂安排圣俸的信中说，宗座的神圣只能做有助于建立的事，这正是“全权”的含义；所谓“委任”圣俸使灵魂无人牧养，是毁坏而非建立，因此他以儿子的身份“不服从、反对、抗拒”，并称这不是叛逆而是对父母的孝敬。",
+   "date": 1253
+  },
+  {
+   "current_id": "PO00373",
+   "src_ref": "position-5:Q24",
+   "person": "伊本·路世德",
+   "topic": "TP_creation",
+   "short_label": "世界永恒而有第一因",
+   "statement": "伊本·路世德随亚里士多德主张世界无始永恒，同时认为这与有一第一因并不矛盾：他区分同时存在、维持结果之存在的“本质有序”因系列与可以无限上溯的“偶然有序”系列，前者必有第一因。他在回应安萨里时为此辩护。",
+   "date": null
+  },
+  {
+   "current_id": "PO00374",
+   "src_ref": "position-5:Q25",
+   "person": "伊本·西那",
+   "topic": "TP_godexist",
+   "short_label": "必然存在者论证",
+   "statement": "伊本·西那从存在的模态分析出发：一切存在者要么因自身而必然，要么因自身只是可能、靠他者而必然；可能者的存在需要原因，而原因链不能无限，必止于一个因自身而必然的存在者。此存在者没有在存在之外的本质，是纯粹的存在。",
+   "date": 1015
+  },
+  {
+   "current_id": "PO00375",
+   "src_ref": "position-5:Q26",
+   "person": "伊本·西那",
+   "topic": "TP_creation",
+   "short_label": "世界被造而永恒",
+   "statement": "伊本·西那一方面主张世界是由第一本原“绝对创造”（ibdāʿ）而有，形而上学要解释从无到有的过渡；另一方面认为这种过渡不在时间之中，世界因此是永恒且永恒运动的，与菲洛波努斯式的有始创造相对。",
+   "date": 1015
+  },
+  {
+   "current_id": "PO00377",
+   "src_ref": "position-5:Q28",
+   "person": "摩西·本·迈蒙",
+   "topic": "TP_divnames",
+   "short_label": "只有否定属性为真",
+   "statement": "迈蒙尼德主张，神的真正属性只有否定属性；肯定属性会引入多与缺陷，不足以描述造物主。“神有能力”应理解为否定其无能，借逐步否定，人对神的认识越来越确切，但始终不能把握其本质。",
+   "date": 1185
+  },
+  {
+   "current_id": "PO00378",
+   "src_ref": "position-5:Q29",
+   "person": "摩西·本·迈蒙",
+   "topic": "TP_creation",
+   "short_label": "永恒说未经证明",
+   "statement": "迈蒙尼德认为世界被造与世界永恒都不能凭逻辑证明。他之所以不像处理神的有形描述那样把创世经文寓意化，是因为神无形已有证明、而永恒说没有，且永恒说会动摇律法与奇迹的根基；因此他接受创造，同时承认只能使天平向此倾斜。",
+   "date": 1185
+  },
+  {
+   "current_id": "PO00379",
+   "src_ref": "position-5:Q30",
+   "person": "摩西·本·迈蒙",
+   "topic": "TP_providence",
+   "short_label": "神意随理智而及于人",
+   "statement": "迈蒙尼德在列举四种关于神意的旧说之后提出己见：在月下世界，神意只及于个别的人，程度取决于其从神的理智流溢中获得多少；动植物个体的遭遇如虫被鱼吞，则属于偶然，与亚里士多德之说相同。",
+   "date": 1185
+  },
+  {
+   "current_id": "PO00381",
+   "src_ref": "position-5:Q32",
+   "person": "马格德堡的梅希蒂尔德",
+   "topic": "TP_reform",
+   "short_label": "痛斥圣职腐败",
+   "statement": "梅希蒂尔德以异象形式哀叹“神圣基督教会的冠冕”被玷污：其宝石脱落、黄金在不洁中朽坏、贞洁被贪食之火烧毁、谦卑沉入肉欲泥沼，指向圣职人员的堕落；同章题目说恶劣的神职将被贬抑，并预言只靠讲道者来讲道、任主教。",
+   "date": 1250
+  },
+  {
+   "current_id": "PO00389",
+   "src_ref": "position-5:Q40",
+   "person": "瓦勒度",
+   "topic": "TP_lay",
+   "short_label": "平信徒可公开讲道劝罪",
+   "statement": "瓦勒度及其同伴开始以私下和公开的劝勉指责自己和他人的罪；1179 年教宗禁止他们未经司铎邀请讲道，编年史称他们只短暂遵守，此后不服从。由此可见他坚持平信徒守贫者有讲道的使命，即使未获圣职人员授权。",
+   "date": 1177
+  },
+  {
+   "current_id": "PO00396",
+   "src_ref": "position-5:Q47",
+   "person": "亚历山大三世",
+   "topic": "TP_papal",
+   "short_label": "三分之二枢机选出即教宗",
+   "statement": "亚历山大三世在第三次拉特兰会议规定：教宗选举中若枢机不能一致，凡获三分之二枢机一致选出并接受者，即应被普世教会无条件视为教宗；凭少数票自立者及其追随者受绝罚。此规定针对他本人经历的 1159 年双重选举所致分裂。",
+   "date": 1179
+  },
+  {
+   "current_id": "PO00397",
+   "src_ref": "position-5:Q48",
+   "person": "亚历山大三世",
+   "topic": "TP_schism",
+   "short_label": "分裂派所行祝圣无效",
+   "statement": "亚历山大三世在第三次拉特兰会议宣布，对立教宗屋大维（维克托四世）、圭多（帕斯卡三世）及其所祝圣者所行的祝圣无效，经他们取得的教会职位与圣俸也被剥夺，以此结束 1159 年以来的分裂。",
+   "date": 1179
+  },
+  {
+   "current_id": "PO00398",
+   "src_ref": "position-5:Q49",
+   "person": "亚历山大三世",
+   "topic": "TP_saints",
+   "short_label": "未经罗马授权不得敬为圣徒",
+   "statement": "亚历山大三世在一封教令中斥责某地民众把醉酒被杀的人当作圣徒敬礼，宣布即使此人身上有许多奇迹，未经罗马教会授权也不得公开敬礼。此条后来成为教宗保留封圣权的重要依据。",
+   "date": 1159
+  },
+  {
+   "current_id": "PO00401",
+   "src_ref": "position-5:Q52",
+   "person": "格列高利九世（额我略九世）",
+   "topic": "TP_heresy",
+   "short_label": "异端交世俗处罚",
+   "statement": "格列高利九世绝罚卡特里派、里昂穷人等各种异端，称他们“面目不同而尾巴相连”；规定经教会定罪者交世俗审判处以应得惩罚，神职者先褫夺圣秩；被捕后不愿悔改者终身监禁，信从其错误者同以异端论。",
+   "date": 1231
+  },
+  {
+   "current_id": "PO00405",
+   "src_ref": "position-5:Q56",
+   "person": "英诺森四世（依诺增爵四世）",
+   "topic": "TP_papal",
+   "short_label": "教宗对异教徒有法理管辖",
+   "statement": "英诺森四世同时主张，教宗作为基督的代表，在法理上（虽非事实上）对一切人都有管辖权，包括异教徒，因为众人都是基督按创造所得的羊；只有自然法的异教徒若违反自然法，教宗可以惩罚（他引所多玛为例）；异教徒不应被强迫信教，但可被要求接纳传教士。",
+   "date": 1245
+  },
+  {
+   "current_id": "PO00414",
+   "src_ref": "position-5:Q65",
+   "person": "雅巴拉哈三世（马可）",
+   "topic": "TP_papal",
+   "short_label": "承认罗马教宗首位",
+   "statement": "在致教宗本笃十一世的信（只存拉丁文本）中，雅巴拉哈三世承认罗马教宗是圣伯多禄的继承人、耶稣基督的普世代表，在东西方教会众子之上，表示对他的爱戴与服从，并向枢机、主教和忠于罗马信仰者致意。此信的真实性与译文是否忠实有疑问。",
+   "date": 1304
+  },
+  {
+   "current_id": "PO00424",
+   "src_ref": "position-6:Q8",
+   "person": "艾蒂安·德·波旁",
+   "topic": "TP_heresy",
+   "short_label": "瓦勒度派因僭越讲道成异端",
+   "statement": "艾蒂安认为瓦勒度派之所以成为异端，起因在于未受学问训练的平信徒男女僭取使徒讲道之职：瓦勒度请人把福音译成俗语，背诵后便带领男女在街头、屋内甚至教堂讲道，里昂大主教禁止后仍以“顺服神胜于顺服人”抗命，由此先陷于不顺服，再到顽梗，终被绝罚。他强调使徒也是在领受圣灵、充满知识之后才敢讲道。",
+   "date": 1250
+  },
+  {
+   "current_id": "PO00426",
+   "src_ref": "position-6:Q10",
+   "person": "萨林贝内·德·亚当",
+   "topic": "TP_lay",
+   "short_label": "无学平信徒不得自立修会",
+   "statement": "萨林贝内严厉批评帕尔马的塞加雷利及其“使徒派”：此人出身低微、目不识丁、是平信徒，被方济会拒收后自创修会，照壁画模仿使徒的衣着与言行，散财给赌徒而非穷人。他把这类团体视为违背第四次拉特兰会议禁立新修会的规定、靠盗用方济会外形招徕愚民的妄举，主张宗教生活应由教会认可的修会承担。",
+   "date": 1260
+  },
+  {
+   "current_id": "PO00429",
+   "src_ref": "position-6:Q13",
+   "person": "腓特烈二世",
+   "topic": "TP_heresy",
+   "short_label": "异端为公罪须处火刑",
+   "statement": "腓特烈二世在《梅尔菲宪章》第一条把异端定为公共罪行，称其比冒犯君主尊严罪更可怕，并比照叛逆罪没收财产、追夺死者名誉。他命令王国官员即使无人告发也要主动查访，嫌疑人交教会人士审查；经牧灵劝诫仍坚持错误的“帕塔林派”，依此法判处在民众面前活活烧死，任何人不得为其求情。",
+   "date": 1231
+  },
+  {
+   "current_id": "PO00432",
+   "src_ref": "position-6:Q16",
+   "person": "阿马的马伊尔·马多克",
+   "topic": "TP_papal",
+   "short_label": "改革须得宗座权威确认",
+   "statement": "贝尔纳记述，马拉奇认为没有宗座的权威，他的改革难以稳固，因而不顾弟兄和贵族反对前往罗马，请求为阿马和凯尔苏斯新设的另一都主教座授予披带、确认新教省。教宗英诺森二世确认了新教省并任他为爱尔兰教宗使节，但要他先召开全国会议再正式请求披带。",
+   "date": 1139
+  },
+  {
+   "current_id": "PO00436",
+   "src_ref": "position-6:Q20",
+   "person": "拉斯洛一世",
+   "topic": "TP_mission",
+   "short_label": "以罚则革除异教祭祀",
+   "statement": "萨博尔奇会议法令规定，凡依异教礼俗在井边献祭、向树木、泉水和石头奉献祭品的人，须以一头牛赎罪。法令同时整顿主日和节日的遵守，表明拉斯洛时代把清除残存的异教习俗、巩固基督教化当作王国和教会的共同任务，并以罚金而非死刑处理。",
+   "date": 1092
+  },
+  {
+   "current_id": "PO00437",
+   "src_ref": "position-6:Q21",
+   "person": "埃斯泰因·埃伦德松",
+   "topic": "TP_saints",
+   "short_label": "亲证奥拉夫神迹以昭圣德",
+   "statement": "埃斯泰因在他续写的奥拉夫神迹集中说，前人留下了奥拉夫的生平与神迹，而尼达洛斯教会如今仍天天蒙这位殉道者显迹，因此应把亲眼所见或经可靠证人证实的新神迹写下，传给后代；他以自己在修建大教堂时从脚手架坠落、肋骨折断后向“我的主保圣奥拉夫”祈求而得痊愈为例，把奥拉夫崇拜与尼达洛斯座堂和大主教职务紧密联系起来。",
+   "date": 1161
+  },
+  {
+   "current_id": "PO00445",
+   "src_ref": "position-6:Q29",
+   "person": "布拉班的西格尔",
+   "topic": "TP_creation",
+   "short_label": "依哲人说人类物种无始",
+   "statement": "西格尔在《论世界永恒》中讨论“人类物种是否在完全不存在之后才开始存在”，按哲学家的说法论证：人类物种只能通过生育而被造，并非由神直接产生；物种本身不是被“本然地”生成，只是随个体偶然生成，因此按亚里士多德的原理，人类物种以及世界与运动都无开端。",
+   "date": 1271
+  },
+  {
+   "current_id": "PO00452",
+   "src_ref": "position-6:Q36",
+   "person": "普瓦捷的吉尔贝",
+   "topic": "TP_trinity",
+   "short_label": "神性是神所以为神之形式",
+   "statement": "吉尔贝在注释波伊提乌《神学短论》时区分“所是者”与“所以是者”，被理解为把神性当作神“所以为神”的形式，正如人性是人所以为人的形式；他据此区分谈论神的本性与谈论位格的语言，认为三位格以各自的属性相区别。1148 年兰斯会议上，他解释说“神性是神”只在“神”指神性本质时成立，不可笼统地用在任一位格上，并表示服从教会的裁断。",
+   "date": 1137
+  },
+  {
+   "current_id": "PO00457",
+   "src_ref": "position-6:Q41",
+   "person": "康坦普雷的托马斯",
+   "topic": "TP_reform",
+   "short_label": "兼领数份圣俸危及灵魂",
+   "statement": "康坦普雷的托马斯在《论蜜蜂》中赞同 1238 年巴黎主教欧韦涅的纪尧姆召集神学教师所作的裁定：只要其中一份年值达十五巴黎镑，同时持有两份圣俸就不能保全灵魂得救。他记述坚持相反意见的巴黎文书长菲利普临终拒绝放弃多余圣俸、死后向主教显现自称受罚的故事，用例话告诫教士兼领圣俸之害。",
+   "date": 1256
+  },
+  {
+   "current_id": "PO00460",
+   "src_ref": "position-6:Q44",
+   "person": "多明我（道明）",
+   "topic": "TP_heresy",
+   "short_label": "以真清贫的榜样对异端讲道",
+   "statement": "据约尔丹记述，1206 年在蒙彼利埃，奥斯马主教迭戈指出教宗使节骑马带仆、排场奢华，无法说服以“福音式简朴”取信于民的异端，主张“以钉还钉”，用真实的宗教生活驱散假装的圣洁，徒步、清贫地讲道；多明我随迭戈留在朗格多克，此后约十年基本独自以这种方式讲道。多明我没有著作传世，这一立场来自同会传人的叙述，最初的建议出于迭戈。",
+   "date": 1206
+  },
+  {
+   "current_id": "PO00462",
+   "src_ref": "position-6:Q46",
+   "person": "马尔堡的康拉德",
+   "topic": "TP_heresy",
+   "short_label": "异端只能认罪或处死",
+   "statement": "马尔堡的康拉德 1231–1233 年在莱茵兰和黑森受教宗委托追查瓦勒度派和所谓“路西法派”时，采取不受常规程序约束的审讯：被告发者只有认罪悔改（剃发示辱、补赎）或否认而被焚两条路，几乎单凭告发定罪。同时代编年史还记有“宁可烧死百名无辜也不放过一个有罪者”之类的话归于他名下，这类说法的可靠性有疑问。",
+   "date": 1231
+  },
+  {
+   "current_id": "PO00471",
+   "src_ref": "position-6:Q55",
+   "person": "佩雷·达尔巴拉特",
+   "topic": "TP_heresy",
+   "short_label": "分等界定异端及其同情者",
+   "statement": "佩雷·达尔巴拉特在佩尼亚福特的雷蒙协助下拟定的审判官指南中，逐一界定“异端”“嫌疑者”“信从者”“包庇者”“窝藏者”“辩护者”“再犯者”：坚持错误者（如认为任何情况都不可起誓、不必服从教俗权力、不可施加肉刑的“穿木屐者”即瓦勒度派）为异端，信从其错误者亦算异端；对众多愿意弃绝的信从者，审判官可酌情减轻刑罚，但完全派、传布者与再犯者应终身监禁。",
+   "date": 1241
+  },
+  {
+   "current_id": "PO00474",
+   "src_ref": "position-7:Q3",
+   "person": "扬·胡斯",
+   "topic": "TP_churchdef",
+   "short_label": "教会是全体预定者",
+   "statement": "胡斯在《论教会》开篇把“圣而公的教会”定义为过去、现在、将来全体预定得救者的总体（omnium praedestinatorum universitas），并声称这一定义出自奥古斯丁。他据此区分：被预知要沉沦的人即使身居教会职位，也只是“在教会中”而不“属于教会”；教会可分为凯旋、战斗、安息三部分。",
+   "date": 1413
+  },
+  {
+   "current_id": "PO00475",
+   "src_ref": "position-7:Q4",
+   "person": "扬·胡斯",
+   "topic": "TP_papal",
+   "short_label": "教宗非教会元首，可能犯错",
+   "statement": "胡斯认为教会唯一的元首是基督；教宗至多是基督的代理人，而且只有在生活效法彼得、属于预定者时，才可算罗马教会的首领。教宗与枢机并不就是普世教会，教宗可能犯错乃至成为异端，其命令须以基督的律法检验；没有教宗与枢机，教会也能由基督的真门徒治理。",
+   "date": 1413
+  },
+  {
+   "current_id": "PO00479",
+   "src_ref": "position-7:Q8",
+   "person": "约翰·威克里夫",
+   "topic": "TP_churchdef",
+   "short_label": "教会只是预定者之数",
+   "statement": "《论教会》开篇把圣而公的教会界定为全体预定者的集合；由于没有特别启示谁也不能确知自己是否蒙预定，所以任何“基督的代理人”都不能自称是这个教会的元首，元首只能是基督。",
+   "date": 1378
+  },
+  {
+   "current_id": "PO00483",
+   "src_ref": "position-7:Q12",
+   "person": "库萨的尼古拉（尼各老）",
+   "topic": "TP_conciliar",
+   "short_label": "公会议高于教宗，治权出于同意",
+   "statement": "在巴塞尔会议期间写的《论公教协和》中，库萨站在康斯坦茨会议以来的会议派立场，主张公会议的权威高于教宗；他更进一步，从人“生来在权力上平等、同样自由”出发，论证一切合法的法律与统治都来自被治者的同意，并提出以选举委托为基础的代表制。1437 年巴塞尔会议分裂后，他转投教宗一方，此后不再持会议至上论。",
+   "date": 1433
+  },
+  {
+   "current_id": "PO00484",
+   "src_ref": "position-7:Q13",
+   "person": "库萨的尼古拉（尼各老）",
+   "topic": "TP_divnames",
+   "short_label": "神是对立面的相合",
+   "statement": "《论有学识的无知》认为人以比例和比较认识有限事物，而无限的神与有限者之间没有比例，所以神不可理解；承认这一点就是“有学识的无知”。他提出神是“对立面的相合”：在神的无限唯一中，最大与最小相合。这一说法既承接伪狄奥尼修斯的否定神学，又想越过它，以几何图形向无限外推作为隐喻。",
+   "date": 1440
+  },
+  {
+   "current_id": "PO00493",
+   "src_ref": "position-7:Q22",
+   "person": "格列高利·帕拉马斯",
+   "topic": "TP_essenergies",
+   "short_label": "神的本质不可分有，能量可分有",
+   "statement": "帕拉马斯区分神不可分有、不可见的本质，与神可分有、非受造的能量（荣光、光等）。他引伪狄奥尼修斯与纳齐安的格列高利，论证天使与圣人所见的永恒荣光不等于神的本质，却也不是受造物；反对把凡可分有者都算作受造之物。这一区分是他回应巴尔拉姆与后来阿金迪诺斯的核心论点，1351 年会议予以确认。",
+   "date": 1340
+  },
+  {
+   "current_id": "PO00497",
+   "src_ref": "position-7:Q26",
+   "person": "让·格尔森",
+   "topic": "TP_conciliar",
+   "short_label": "公会议代表教会，教宗亦须服从",
+   "statement": "1415 年 3 月 23 日格尔森在康斯坦茨会议上讲道（Ambulate dum lucem habetis），提出一系列命题：教会或代表它的公会议是由圣灵指引、由基督传下的准则，任何人，即使身居教宗之位，也必须听从、服从它，否则当视如外邦人和税吏；教会与教宗之间的结合不像与基督的结合那样不可解除，双方可以“互相休弃”。这次讲道为两周后《神圣会议》（Haec sancta）的宣告铺路。",
+   "date": 1415
+  },
+  {
+   "current_id": "PO00500",
+   "src_ref": "position-7:Q29",
+   "person": "宾根的希尔德加德",
+   "topic": "TP_women",
+   "short_label": "“这是女人的时代”",
+   "statement": "希尔德加德常以“软弱的女子”自称，却以异象为据向主教与修院长发言。1178 年鲁珀茨贝格因埋葬一名被认为受过绝罚的死者而遭美因茨教士团禁行礼仪，她在致美因茨主教座堂高层的信中坚持异象命令她不可交出遗体，并警告掌钥者不要该开的关、该关的开；信中说：“这是女人的时代，因为神的公义软弱了”，意思是男性神职失职，神才借女人发言。",
+   "date": 1178
+  },
+  {
+   "current_id": "PO00504",
+   "src_ref": "position-7:Q33",
+   "person": "约翰·贝科斯",
+   "topic": "TP_filioque",
+   "short_label": "“从子”不等于两个本原",
+   "statement": "贝科斯在《论新旧罗马教会的合一》中主张：罗马教会依据圣师们的教导说圣灵“也从子”而出，同时清楚承认三一中只有一个本原；因为子的一切都归于父这第一原因，所以说圣灵从父也从子，并不意味承认两个原因。他大量引用巴西尔、亚他那修等希腊教父的“从父通过子”，论证这与拉丁的说法可以相通。",
+   "date": 1275
+  },
+  {
+   "current_id": "PO00505",
+   "src_ref": "position-7:Q34",
+   "person": "约翰·贝科斯",
+   "topic": "TP_schism",
+   "short_label": "希腊与拉丁教会可以合一",
+   "statement": "贝科斯转向后成为里昂合一（1274）在拜占庭的主要辩护者：他认为分裂的主要理由即和子句之争出于误解，拉丁说法与希腊教父一致，因此新旧罗马两个教会应当和平合一；1282 年米海尔八世死后合一被废，他先退位、后被罢黜流放，仍坚持此立场。",
+   "date": 1275
+  },
+  {
+   "current_id": "PO00509",
+   "src_ref": "position-7:Q38",
+   "person": "瑞典的比吉塔（毕哲）",
+   "topic": "TP_papal",
+   "short_label": "教宗必须回到罗马",
+   "statement": "比吉塔在罗马居住期间不断以启示的名义斥责高级神职的腐败，并致信教宗，要求教廷离开阿维尼翁回到罗马；1370 年乌尔班五世决定离开罗马返回阿维尼翁，她借启示警告他，若离开将遭神严重的不悦与惩罚。乌尔班仍返回阿维尼翁，不到一个月后去世，此事后来被视为应验。",
+   "date": 1350
+  },
+  {
+   "current_id": "PO00514",
+   "src_ref": "position-7:Q43",
+   "person": "赖谢斯贝格的格尔霍赫",
+   "topic": "TP_reform",
+   "short_label": "神职人员应共同生活、放弃私产",
+   "statement": "格尔霍赫在《论上帝的建筑》中主张，神职人员应按使徒与奥古斯丁的规矩过共同生活，不得拥有私产；占据守规教士堂而保有私产的人，要么服从使徒与教规的诫命，要么应被逐出这些院舍。牧养百姓的牧者应从这种“使徒式的共同生活”中选出，像保罗和巴拿巴先被聚集、再被分派出去那样，而不应从宫廷神职或无所属的神职中选出。",
+   "date": null
+  },
+  {
+   "current_id": "PO00518",
+   "src_ref": "position-7:Q47",
+   "person": "列班·扫马",
+   "topic": "TP_filioque",
+   "short_label": "质疑子是圣灵的原因",
+   "statement": "枢机问扫马圣灵是从父还是从子发出，并答以“父是子的原因，子是圣灵的原因”。扫马反问：三位在本性、作为、权能上既然同等，一位怎能是另一位的原因？否则圣灵也必须是别的东西的原因；他以灵魂是理性与生命的原因、而理性不是生命的原因，太阳是光与热的原因、而热不是光的原因为喻，表示不接受由子而出的说法。",
+   "date": 1287
+  },
+  {
+   "current_id": "PO00519",
+   "src_ref": "position-7:Q48",
+   "person": "列班·扫马",
+   "topic": "TP_easternchurch",
+   "short_label": "东方教会的信仰来自使徒",
+   "statement": "枢机问他是否持“教宗今日所持的道路”，扫马答：从没有人从教宗那里来到东方人中间；是使徒多马、阿代、马里把福音传给“我们这一方”，我们至今持守他们传下的教规。他同时介绍东方教会在蒙古、突厥、汉人中的传教，以此说明本教会独立的使徒来源。",
+   "date": 1287
+  },
+  {
+   "current_id": "PO00520",
+   "src_ref": "position-7:Q49",
+   "person": "巴尔·赫卜烈思（格列高利·阿布法拉吉）",
+   "topic": "TP_easternchurch",
+   "short_label": "基督徒之争在名不在实",
+   "statement": "巴尔·赫卜烈思在《鸽书》自述中说，他二十岁被迫任主教后，不得不与其他教派的首领辩论；经过一段时间思考，他确信基督徒彼此的争执“不是事实之争，而是言辞与名称之争”：各派都承认基督完全是神、完全是人，本性不混合、不改变，只是有人把这种结合称为本性，有人称为位格，有人称为本体。他因此从心里拔除仇恨，完全放弃与任何人辩论信仰告白。",
+   "date": 1270
+  },
+  {
+   "current_id": "PO00523",
+   "src_ref": "position-7:Q52",
+   "person": "利默里克的吉勒",
+   "topic": "TP_episcopate",
+   "short_label": "堂区与修院都隶属主教",
+   "statement": "《论教会的状态》用金字塔图示说明教会秩序：堂区金字塔以司铎为顶，其下是执事至司门的各品；修院金字塔以修院长为顶，修士只专务祈祷，不为平信徒施洗、送圣体或执行其他圣职，除非奉主教之命；堂区与修院这两座金字塔都隶属于“主教教会”，主教之上依次是总主教、首席主教、教宗。他以此为爱尔兰从修院中心的结构转向固定教区的主教制提供理论框架。",
+   "date": 1106
+  },
+  {
+   "current_id": "PO00524",
+   "src_ref": "position-7:Q53",
+   "person": "奥赫里德的狄奥菲拉克特",
+   "topic": "TP_filioque",
+   "short_label": "加入信经的和子句是首要错误",
+   "statement": "狄奥菲拉克特在《论拉丁人被指责的事》中说，拉丁人“最大的错误”是在信经中加入圣灵“从父和子”发出，因为信经必须不受任何篡改；在这一点上不可让步，即使对方从崇高的宗座发言、引用彼得的认信、挥舞天国的钥匙也一样。",
+   "date": 1090
+  },
+  {
+   "current_id": "PO00525",
+   "src_ref": "position-7:Q54",
+   "person": "奥赫里德的狄奥菲拉克特",
+   "topic": "TP_schism",
+   "short_label": "礼俗差异可以宽容",
+   "statement": "他把拉丁人的“错误”分轻重：信经加入和子句必须纠正；至于用无酵饼、安息日禁食、神职婚姻等礼俗，他驳斥了希腊方面许多夸大的指责，并主张若拉丁人改正信经，而其司铎仍坚持无酵饼与自己的禁食，希腊人应效法保罗“向律法下的人就作律法下的人”，以温和态度相待，不必因此决裂。",
+   "date": 1090
+  },
+  {
+   "current_id": "PO00536",
+   "src_ref": "position-8:Q7",
+   "person": "帕多瓦的马西利奥",
+   "topic": "TP_papal",
+   "short_label": "主教彼此无神授从属",
+   "statement": "马西利奥认为，按基督的直接设立，没有一位主教或司铎在任何本质或非本质的祭司权上从属于另一位；罗马主教所称的至高权力并非出自基督的设立，而是后来人间安排的结果，须追问其来源。",
+   "date": 1324
+  },
+  {
+   "current_id": "PO00537",
+   "src_ref": "position-8:Q8",
+   "person": "帕多瓦的马西利奥",
+   "topic": "TP_conciliar",
+   "short_label": "公会议裁决信理、由立法者召集",
+   "statement": "马西利奥主张，圣经中有疑义的意义、尤其信条的界定，只能由信徒全体的公会议或其较强部分决定，任何个人或局部团体都无此权；召集公会议、必要时以强制力召集，属于没有上级的信徒人间立法者，而非教宗。",
+   "date": 1324
+  },
+  {
+   "current_id": "PO00541",
+   "src_ref": "position-8:Q12",
+   "person": "洛伦佐·瓦拉",
+   "topic": "TP_providence",
+   "short_label": "预知不致必然，神意不可测",
+   "statement": "在对话《论自由意志》中，代表作者的“洛伦佐”认为神的预知并不使未来成为必然，人仍有自由意志；至于神为何使一人心硬、怜悯另一人，其原因人与天使都不知道，追问是僭越而徒劳的。学者认为此说带有信仰主义色彩，未真正解决难题。",
+   "date": 1435
+  },
+  {
+   "current_id": "PO00549",
+   "src_ref": "position-8:Q20",
+   "person": "锡耶纳的卡特琳娜（加大利纳）",
+   "topic": "TP_reform",
+   "short_label": "拔除恶牧、回到贫穷教会",
+   "statement": "卡特琳娜致书格列高利十一世，要他在教会园中拔除骄傲、贪婪、不洁的恶牧者，栽种只求神的荣耀与灵魂得救、作穷人之父的牧者；她认为教会自从更重今世之物而非属灵之物以来每况愈下，应回到初期那样贫穷、谦卑、温和的状态，并以返回罗马和十字军为改革的前提。",
+   "date": 1375
+  },
+  {
+   "current_id": "PO00555",
+   "src_ref": "position-8:Q26",
+   "person": "马丁五世（玛尔定五世）",
+   "topic": "TP_heresy",
+   "short_label": "以问目审查威克里夫与胡斯派",
+   "statement": "马丁五世以诏书《在一切之中》规定对涉嫌威克里夫与胡斯学说者的审问条目：须问其是否相信康斯坦茨会议对威克里夫、胡斯、布拉格的哲罗姆及其书籍的谴责正当，是否承认三人是异端，是否接受会议对威克里夫45条、胡斯30条的判决；由此把接受会议判决作为审定正统的标准。",
+   "date": 1418
+  },
+  {
+   "current_id": "PO00556",
+   "src_ref": "position-8:Q27",
+   "person": "马丁五世（玛尔定五世）",
+   "topic": "TP_papal",
+   "short_label": "禁止从教宗上诉于会议",
+   "statement": "马丁五世在离开康斯坦茨前，于 1418 年 5 月 10 日的枢密会议上宣读宪章，禁止在信仰事务上就教宗的判决提出上诉，表明他反对会议高于教宗的主张；这与会议 1417 年规定定期召开大公会议的《常常》教令之间存在张力。",
+   "date": 1418
+  },
+  {
+   "current_id": "PO00557",
+   "src_ref": "position-8:Q28",
+   "person": "菲洛特奥斯·科基诺斯",
+   "topic": "TP_episcopate",
+   "short_label": "服从都主教即服从牧首",
+   "statement": "菲洛特奥斯 1370 年致书罗斯诸王公，要求他们尊敬并服从由他祝圣的基辅与全罗斯都主教阿列克西：都主教代表牧首的位格、座位与一切权利，对他的尊敬与服从即归于牧首，并经牧首直达神本身。他借此维护单一的全罗斯都主教区。",
+   "date": 1370
+  },
+  {
+   "current_id": "PO00559",
+   "src_ref": "position-8:Q30",
+   "person": "菲洛特奥斯·科基诺斯",
+   "topic": "TP_essenergies",
+   "short_label": "为本质与能量之分辩护",
+   "statement": "菲洛特奥斯撰有驳格里高拉斯的论著，为帕拉马斯所说神的本质不可分有、而非受造的能量可被分有之分辩护；1368 年他主持会议为帕拉马斯封圣，并谴责普罗霍罗斯·基多尼斯。（本轮只确认其教义著作的校勘本存在，未读正文。）",
+   "date": null
+  },
+  {
+   "current_id": "PO00560",
+   "src_ref": "position-8:Q31",
+   "person": "基辅的西普里安",
+   "topic": "TP_episcopate",
+   "short_label": "牧首所立都主教不容王公驱逐",
+   "statement": "西普里安 1378 年致书谢尔盖与费奥多尔，强调自己经大公会议选立、普世牧首祝福和按立为全罗斯都主教；德米特里大公拘押并驱逐他，支持米佳伊夺位，违背圣使徒与圣教父的法规。他据法规对参与侮辱、拘押他的人处以绝罚。",
+   "date": 1378
+  },
+  {
+   "current_id": "PO00562",
+   "src_ref": "position-8:Q33",
+   "person": "都主教福季",
+   "topic": "TP_heresy",
+   "short_label": "对斯特里戈尔尼克派施非死刑",
+   "statement": "福季致书普斯科夫，指斥斯特里戈尔尼克派轻视神品与修道；要求信众在饮食上远离他们，并以“非死刑的外在惩罚与监禁”迫使其认识错误、归向神，不可让他们像稗子一样留在麦子中间。",
+   "date": 1427
+  },
+  {
+   "current_id": "PO00563",
+   "src_ref": "position-8:Q34",
+   "person": "都主教福季",
+   "topic": "TP_episcopate",
+   "short_label": "斥灿布拉克之立为非法",
+   "statement": "福季发布通函，援引新旧约和圣使徒、圣教父的法规，指斥立陶宛诸主教违背圣法规另立格里戈里·灿布拉克为基辅都主教，称之为“教会的破坏与骚乱”，主张都主教的选立须守法规、不得由地方主教擅行。",
+   "date": 1415
+  },
+  {
+   "current_id": "PO00566",
+   "src_ref": "position-8:Q37",
+   "person": "罗马的埃吉迪奥",
+   "topic": "TP_papal",
+   "short_label": "教宗可以辞职",
+   "statement": "埃吉迪奥在《论教宗退位》中为塞莱斯廷五世的退位辩护：教宗权力虽出自神，却经枢机选举这一人的行为授予某人；凭人的同意所得的管辖权也可因同意而解除，所以教宗可以自行退位。但他不承认教宗可被他人（例如会议）罢黜，除非犯异端，因教宗在地上没有上级。",
+   "date": 1297
+  },
+  {
+   "current_id": "PO00570",
+   "src_ref": "position-8:Q41",
+   "person": "尤金四世",
+   "topic": "TP_schism",
+   "short_label": "以和子说与教宗首席为合一条件",
+   "statement": "尤金四世颁布的希腊合一诏书《诸天欢腾》界定：圣灵永远出于父和子，如出于一个本原；希腊教父“经由子而出”与拉丁“和子”同指一事；加入“和子”是为阐明真理而合法；无酵或有酵饼皆可成圣体；并界定罗马宗座在全世界有首席，教宗是基督的真代表、全教会之首。",
+   "date": 1439
+  },
+  {
+   "current_id": "PO00571",
+   "src_ref": "position-8:Q42",
+   "person": "尤金四世",
+   "topic": "TP_conciliar",
+   "short_label": "谴责巴塞尔会议的会议至上命题",
+   "statement": "尤金四世以佛罗伦萨会议名义发布《摩西，神的人》，谴责巴塞尔会议宣称为“信仰真理”的命题：公会议代表普世教会、权力高于教宗；教宗未经会议同意不能解散、延期或迁移公会议；反对者为异端。尤金称这些命题按巴塞尔派的理解违背圣经、教父及康斯坦茨会议本意，导致教会分裂。",
+   "date": 1439
+  },
+  {
+   "current_id": "PO00572",
+   "src_ref": "position-8:Q43",
+   "person": "贝萨里昂",
+   "topic": "TP_filioque",
+   "short_label": "经由子与和子只是表面分歧",
+   "statement": "贝萨里昂在合一会议上论证：教父是希腊与拉丁共同的老师，其著作应视为信仰准则；东方说圣灵“由父经子而出”、西方说“由父和子而出”，教父言辞之间只有表面的矛盾，与哲学家之间的矛盾不同，探明作者意图即可调和。他据此转而支持合一。",
+   "date": 1439
+  },
+  {
+   "current_id": "PO00585",
+   "src_ref": "position-8:Q56",
+   "person": "孟高维诺的乔瓦尼（若望·孟高维诺）",
+   "topic": "TP_mission",
+   "short_label": "建堂施洗、买童授拉丁礼仪",
+   "statement": "孟高维诺在汗八里来信中说：他建堂立钟、为约六千人施洗，若非受东方教会信徒诬告可达三万；又陆续买下一百五十名异教家庭的七至十一岁男童，为他们施洗，教以希腊文、拉丁文和礼仪，抄写诗篇与日课，组成唱诗班。",
+   "date": 1305
+  },
+  {
+   "current_id": "PO00589",
+   "src_ref": "position-8:Q60",
+   "person": "佩尔赫日莫夫的米库拉什",
+   "topic": "TP_tradition",
+   "short_label": "以圣经为塔博尔派信仰准则",
+   "statement": "米库拉什主持编成的《塔博尔派信纲》以圣经为信仰与教会实践的准则，用一组“预设”说明怎样解经，并据以为塔博尔派的教义与礼仪辩护。（本轮只确认以此为题的研究存在，未读正文。）",
+   "date": 1431
+  },
+  {
+   "current_id": "PO00593",
+   "src_ref": "position-8:Q64",
+   "person": "卡佩斯特拉诺的乔瓦尼",
+   "topic": "TP_papal",
+   "short_label": "主张教宗权威高于会议",
+   "statement": "卡佩斯特拉诺在巴塞尔会议与尤金四世冲突期间撰写论教宗与会议权威的论著，支持尤金四世，主张教宗的权威高于公会议。（本轮只确认传记研究存在，未读正文。）",
+   "date": null
+  },
+  {
+   "current_id": "PO00594",
+   "src_ref": "position-8:Q65",
+   "person": "卡佩斯特拉诺的乔瓦尼",
+   "topic": "TP_heresy",
+   "short_label": "以宗教裁判与讲道打击异端",
+   "statement": "卡佩斯特拉诺多次任宗教裁判官，追查弗拉蒂切利派；1451 年后在中欧巡回讲道，反对胡斯派饼酒同领者。他主张以宗教裁判和讲道积极清除异端。（本轮只确认传记研究存在，未读正文。）",
+   "date": 1426
+  },
+  {
+   "current_id": "PO00596",
+   "src_ref": "position-8:Q67",
+   "person": "腓力四世",
+   "topic": "TP_heresy",
+   "short_label": "以护教之名追诉圣殿骑士",
+   "statement": "腓力四世以国王有保卫信仰之责为由，于 1307 年下令逮捕圣殿骑士，以异端等罪名追诉，并向教宗施压要求解散骑士团。此为其行动所体现的立场，文书多出自诺加雷等大臣之手。（本轮只确认研究存在，未读正文。）",
+   "date": 1307
+  },
+  {
+   "current_id": "PO00599",
+   "src_ref": "position-8:Q70",
+   "person": "费拉德尔菲亚的特奥利普托斯",
+   "topic": "TP_schism",
+   "short_label": "反对阿尔塞尼奥斯派分裂",
+   "statement": "特奥利普托斯在费拉德尔菲亚撰写反阿尔塞尼奥斯派的讲话，坚持服从首都牧首，反对因牧首继承之争而另立团体的分裂者。他早年也因反对里昂合一政策而受囚。（本轮只确认校勘本与研究存在，未读正文。）",
+   "date": null
+  },
+  {
+   "current_id": "PO00603",
+   "src_ref": "position-9:Q3",
+   "person": "约翰内斯·陶勒",
+   "topic": "TP_lay",
+   "short_label": "各行职业都是圣神的恩赐",
+   "statement": "据转引的一篇讲道，陶勒说一人能纺线、另一人能做鞋，这些都是圣神的恩赐；他若不是神父，会把能做鞋视为大恩，并努力做得足为人表率。也就是说，衡量工作的是其中的服从与爱，而不是行为本身的高下。",
+   "date": null
+  },
+  {
+   "current_id": "PO00607",
+   "src_ref": "position-9:Q7",
+   "person": "托马斯·布拉德沃丁",
+   "topic": "TP_providence",
+   "short_label": "神的意志是一切事件之因",
+   "statement": "布拉德沃丁认为神的意志是一切已往与将来之事所以如此的原因，万事都出于神的护理；神是受造意志每一个行为必然的共同作用者，并以某种方式使受造意志必然地作出其自由行为，而这种必然性在他看来并不取消意志的自由。",
+   "date": null
+  },
+  {
+   "current_id": "PO00609",
+   "src_ref": "position-9:Q9",
+   "person": "皮埃尔·德·阿伊",
+   "topic": "TP_conciliar",
+   "short_label": "教会合一系于基督而非教宗",
+   "statement": "阿伊在大分裂中主张：教会的合一不依赖教宗的合一，而依赖基督；教会有维护自身合一与存续的自然与神圣权利，因此必要时不经教宗认可也可召开大公会议（1409 年艾克斯会议上的主张）。在康斯坦茨会议上他又主张合法召开的会议其权力直接来自基督，教宗不能解散，全体信徒包括教宗都须服从其决定。",
+   "date": 1409
+  },
+  {
+   "current_id": "PO00612",
+   "src_ref": "position-9:Q12",
+   "person": "塞哥维亚的约翰",
+   "topic": "TP_conciliar",
+   "short_label": "大公会议高于教宗",
+   "statement": "塞哥维亚是巴塞尔会议中最有力的会议至上论者之一，主张大公会议的权威高于教宗。他先试图缓和会议与尤金四世的冲突，后参与宣布尤金抗命（1437）与异端（1439），并在 1439 年参与选举菲利克斯五世。",
+   "date": 1433
+  },
+  {
+   "current_id": "PO00616",
+   "src_ref": "position-9:Q16",
+   "person": "贞德",
+   "topic": "TP_women",
+   "short_label": "男装是奉神命令而穿",
+   "statement": "贞德说她穿男装是奉神的命令，若神命她换别的衣服她便换；凡奉神命令所做的，她相信都做得对。在博勒韦尔有贵妇送她女装，她答复说没有得到我主的准许。",
+   "date": 1431
+  },
+  {
+   "current_id": "PO00619",
+   "src_ref": "position-9:Q19",
+   "person": "帕尔杜比采的阿尔诺什特",
+   "topic": "TP_reform",
+   "short_label": "以会议为整顿教会的根本途径",
+   "statement": "据 Höfler 的研究，阿尔诺什特不把会议视为对教会的威胁，而把教省与教区会议视为在头与肢之间建立一致、恢复纪律、清除弊端、以法代替私力救济的最有效手段；1349 年的会议意在为新大主教区立下长久的规范，而非一次性的立法。",
+   "date": 1349
+  },
+  {
+   "current_id": "PO00621",
+   "src_ref": "position-9:Q21",
+   "person": "小纪尧姆·杜兰",
+   "topic": "TP_episcopate",
+   "short_label": "撤销豁免，修院归主教管辖",
+   "statement": "小杜兰认为修院与修会享有的豁免若害处大于益处，教宗就应撤销；按自使徒、教父、大公会议与历代教宗以来的普遍秩序，一切修院、院长、修士修女和其他教会人员都直接隶属所在主教的治理。",
+   "date": 1308
+  },
+  {
+   "current_id": "PO00622",
+   "src_ref": "position-9:Q22",
+   "person": "小纪尧姆·杜兰",
+   "topic": "TP_reform",
+   "short_label": "骄奢之风遍及教会头与肢",
+   "statement": "小杜兰用“无论在头还是在肢”的说法指出，教会上下都有骄傲与排场的恶例，表现在衣饰、随从、马匹、宴饮等方面，要求定出随从人数和服饰的限度。这一“头与肢”的说法后来成为公会议时代改革口号的来源之一。",
+   "date": 1308
+  },
+  {
+   "current_id": "PO00627",
+   "src_ref": "position-9:Q27",
+   "person": "贝尔纳·居伊",
+   "topic": "TP_heresy",
+   "short_label": "审判官当如灵魂的医生",
+   "statement": "居伊在《宗教裁判实务》中认为，正如不同疾病需要不同药物，审判官应像明智的灵魂医生，对不同教派采用不同的讯问方法，以揭穿各派的伪装；判罚时应内守正义的严格，外示怜悯，避免残酷与贪财之嫌。对因异端嫌疑受绝罚而顽抗满一年者，应按异端定罪。",
+   "date": null
+  },
+  {
+   "current_id": "PO00637",
+   "src_ref": "position-9:Q37",
+   "person": "玛格丽·肯普",
+   "topic": "TP_women",
+   "short_label": "我不讲道，只是谈论神",
+   "statement": "在约克大主教前受审时，有教士引保罗不许女人讲道的话指责她；玛格丽答“我不讲道，我不上讲台，我只是交谈、说些好话”，并引福音“听神之言而遵守的人有福”，认为福音准许她谈论神。她把公开讲道与私下谈论信仰区分开来。",
+   "date": null
+  },
+  {
+   "current_id": "PO00639",
+   "src_ref": "position-9:Q39",
+   "person": "扬·罗基察纳",
+   "topic": "TP_churchdef",
+   "short_label": "真教会是圣徒的教会",
+   "statement": "罗基察纳在答拉古萨的约翰的《答辩》开头先问真教会在哪里，列出“教会”一词的六种含义，最后主张：按奥古斯丁，作为信仰必要中介的真教会只是圣徒的教会。研究者认为这一教会观是波希米亚改革的出发点。",
+   "date": 1433
+  },
+  {
+   "current_id": "PO00646",
+   "src_ref": "position-9:Q46",
+   "person": "尼基弗罗斯·格里高拉斯",
+   "topic": "TP_essenergies",
+   "short_label": "反对帕拉马斯的本质—能量之分",
+   "statement": "格里高拉斯反对帕拉马斯关于神的本质与能量的区分，在《罗马史》论教义的各卷中系统批驳；1351 年会议谴责他后，牧首斐洛提奥斯写十二篇驳论专门反驳他关于神的“本质”与“能量”的理论。",
+   "date": 1346
+  },
+  {
+   "current_id": "PO00647",
+   "src_ref": "position-9:Q47",
+   "person": "德米特里·基多尼斯",
+   "topic": "TP_schism",
+   "short_label": "借翻译拉丁神学促进教会合一",
+   "statement": "基多尼斯把阿奎那《驳异教大全》（1354 年译完）等拉丁神学著作译成希腊文，视之为促成教会合一、东西方学术接近的途径；他自述借这些翻译让希腊人中的智者更智慧，也让诋毁拉丁人的人无话可说。约 1357 年他本人加入罗马教会。",
+   "date": 1354
+  },
+  {
+   "current_id": "PO00648",
+   "src_ref": "position-9:Q48",
+   "person": "德米特里·基多尼斯",
+   "topic": "TP_essenergies",
+   "short_label": "反对帕拉马斯派",
+   "statement": "基多尼斯属反帕拉马斯一方。1351 年会议确认帕拉马斯神学之后，他约在 1354 年把一部被认为针对帕拉马斯的拉丁著作译出寄给友人，但身在康塔库泽努斯宫廷，须小心行事。",
+   "date": 1351
+  },
+  {
+   "current_id": "PO00650",
+   "src_ref": "position-9:Q50",
+   "person": "克里斯蒂娜·德·皮桑",
+   "topic": "TP_women",
+   "short_label": "女作者公开批评《玫瑰传奇》",
+   "statement": "在《玫瑰传奇》论战中，克里斯蒂娜以女作者身份与巴黎的人文学者通信辩论，认为该书是会伤风败俗、危及救恩的有害读物，把它与圣伯尔纳的灵修书和引人得救的圣徒传对立起来。",
+   "date": 1401
+  },
+  {
+   "current_id": "PO00653",
+   "src_ref": "position-9:Q53",
+   "person": "克罗梅日什的扬·米利奇",
+   "topic": "TP_reform",
+   "short_label": "抨击神职与平信徒的恶习",
+   "statement": "米利奇 1363 年辞去一切职位与俸禄，过极端苦修的生活，每天用拉丁语向神职、用捷克语和德语向平信徒讲道，毫无顾忌地抨击神职人员与平信徒的恶习。",
+   "date": 1363
+  },
+  {
+   "current_id": "PO00664",
+   "src_ref": "position-9:Q64",
+   "person": "皮埃尔·克莱格",
+   "topic": "TP_creation",
+   "short_label": "神只造灵，形体出于魔鬼",
+   "statement": "据贝阿特丽斯的供词，克莱格说神只创造了不朽坏的灵，人所见所感的天地万物与人的身体都是统治世界的魔鬼造的，所以会朽坏；人的灵来自神，身体来自魔鬼；堕落的天使之灵会进入人或牲畜的身体。",
+   "date": null
+  }
+ ],
+ "all_topics": [
+  {
+   "id": "TP_trinity",
+   "name": "三位一体",
+   "description": "父、子、灵如何既为一神又为三位"
+  },
+  {
+   "id": "TP_sonorigin",
+   "name": "圣子的地位与受生",
+   "description": "圣子是受造还是永恒受生，与父同质、相似还是不同"
+  },
+  {
+   "id": "TP_spirit",
+   "name": "圣灵的神性",
+   "description": "圣灵是否与父、子同为神"
+  },
+  {
+   "id": "TP_filioque",
+   "name": "和子句与圣灵发出",
+   "description": "圣灵是从父发出，还是从父和子发出"
+  },
+  {
+   "id": "TP_essenergies",
+   "name": "神的本质与能量",
+   "description": "人能否认识、分有神；神的本质与能量是否有别"
+  },
+  {
+   "id": "TP_divnames",
+   "name": "神名与否定神学",
+   "description": "人的语言能否、如何言说神"
+  },
+  {
+   "id": "TP_godexist",
+   "name": "神存在的论证",
+   "description": "能否用理性证明神存在，怎样证明"
+  },
+  {
+   "id": "TP_simplicity",
+   "name": "神的单纯与属性",
+   "description": "神的属性彼此是否有别，是否与神的本质为一"
+  },
+  {
+   "id": "TP_providence",
+   "name": "神意与预知",
+   "description": "神的预知与掌管如何与世界的偶然、人的自由并存"
+  },
+  {
+   "id": "TP_creation",
+   "name": "创造与世界永恒",
+   "description": "世界是否有开始，神怎样创造"
+  },
+  {
+   "id": "TP_potentia",
+   "name": "神的绝对能力与规定能力",
+   "description": "神能做的与神实际定下的秩序如何区分"
+  },
+  {
+   "id": "TP_christnatures",
+   "name": "基督的神人二性",
+   "description": "基督的神性与人性是一个本性还是两个，怎样结合"
+  },
+  {
+   "id": "TP_theotokos",
+   "name": "“生神者”之争",
+   "description": "马利亚可否称为“生神者”"
+  },
+  {
+   "id": "TP_christwill",
+   "name": "基督的意志",
+   "description": "基督有一个意志还是两个"
+  },
+  {
+   "id": "TP_christsoul",
+   "name": "基督的人魂与知识",
+   "description": "基督有无完整的人的灵魂与理智，知道什么"
+  },
+  {
+   "id": "TP_adoptionism",
+   "name": "嗣子论",
+   "description": "基督的人性是否为神所收养的“义子”"
+  },
+  {
+   "id": "TP_icons",
+   "name": "圣像",
+   "description": "能否为基督与圣人造像，怎样敬礼才不算偶像崇拜"
+  },
+  {
+   "id": "TP_incarnmotive",
+   "name": "道成肉身的理由",
+   "description": "神为何成为人；若人未犯罪，基督是否仍会降生"
+  },
+  {
+   "id": "TP_atonement",
+   "name": "救赎的方式",
+   "description": "基督的死怎样救人：赎价、补赎还是表率"
+  },
+  {
+   "id": "TP_mariology",
+   "name": "马利亚",
+   "description": "马利亚在救恩中的地位与敬礼"
+  },
+  {
+   "id": "TP_immaculate",
+   "name": "无染原罪",
+   "description": "马利亚是否在受孕之初免于原罪"
+  },
+  {
+   "id": "TP_christpoverty",
+   "name": "基督与使徒的贫穷",
+   "description": "基督与使徒是否个人与共同都一无所有（与 TP_poverty 相关）"
+  },
+  {
+   "id": "TP_grace",
+   "name": "恩典",
+   "description": "人得救靠神的恩典到什么程度，恩典如何作用"
+  },
+  {
+   "id": "TP_freewill",
+   "name": "自由意志",
+   "description": "堕落后的人能否凭自己的意志向善"
+  },
+  {
+   "id": "TP_originalsin",
+   "name": "原罪",
+   "description": "亚当的罪是否、怎样传给后人"
+  },
+  {
+   "id": "TP_predest",
+   "name": "预定",
+   "description": "神是否、怎样预先拣选得救者，是否也预定沉沦"
+  },
+  {
+   "id": "TP_justification",
+   "name": "称义与功德",
+   "description": "人怎样在神面前成为义人，善功有无功德"
+  },
+  {
+   "id": "TP_semipel",
+   "name": "奥朗日会议与半佩拉纠之争",
+   "description": "信仰的开端出于人还是出于恩典"
+  },
+  {
+   "id": "TP_deification",
+   "name": "神化",
+   "description": "人能否、怎样分有神的生命"
+  },
+  {
+   "id": "TP_apokatastasis",
+   "name": "万物复归",
+   "description": "万物（包括恶人与魔鬼）最终是否都复归于神"
+  },
+  {
+   "id": "TP_purgatory",
+   "name": "炼狱与为亡者祈祷",
+   "description": "死后有无涤罪之所，生者的祈祷能否帮助亡者"
+  },
+  {
+   "id": "TP_beatific",
+   "name": "荣福直观",
+   "description": "义人死后是否立即面见神"
+  },
+  {
+   "id": "TP_eschatology",
+   "name": "末世与千禧年",
+   "description": "历史将如何终结，敌基督与千年王国怎样理解"
+  },
+  {
+   "id": "TP_joachimism",
+   "name": "三个时代论",
+   "description": "历史是否分为父、子、圣灵三个时代"
+  },
+  {
+   "id": "TP_salvoutside",
+   "name": "教会外是否有救恩",
+   "description": "未受洗者、异教徒能否得救"
+  },
+  {
+   "id": "TP_soul",
+   "name": "灵魂的起源与本性",
+   "description": "灵魂从何而来，是否先存、是否不朽"
+  },
+  {
+   "id": "TP_resurrection",
+   "name": "身体复活",
+   "description": "复活的身体是什么样的身体"
+  },
+  {
+   "id": "TP_eucharist",
+   "name": "圣餐中的临在",
+   "description": "饼酒与基督身体是什么关系，基督怎样临在"
+  },
+  {
+   "id": "TP_communion",
+   "name": "圣餐领受方式",
+   "description": "平信徒是否应饼酒同领，多久领一次"
+  },
+  {
+   "id": "TP_baptism",
+   "name": "洗礼",
+   "description": "洗礼的效力，婴儿洗礼，异端施洗是否有效"
+  },
+  {
+   "id": "TP_sacvalidity",
+   "name": "圣事效力与施行者",
+   "description": "有罪或分裂的神职施行的圣事是否有效"
+  },
+  {
+   "id": "TP_penance",
+   "name": "补赎与告解",
+   "description": "罪怎样得赦：公开补赎、私人告解、补赎的轻重"
+  },
+  {
+   "id": "TP_indulgence",
+   "name": "赎罪券",
+   "description": "教会能否、怎样免除罪罚"
+  },
+  {
+   "id": "TP_ordination",
+   "name": "圣秩与神职独身",
+   "description": "神职怎样按立，是否必须独身，买卖圣职的按立是否有效"
+  },
+  {
+   "id": "TP_marriage",
+   "name": "婚姻",
+   "description": "婚姻怎样成立，能否解除，婚内性欲是否有罪"
+  },
+  {
+   "id": "TP_sacnumber",
+   "name": "圣事的定义与数目",
+   "description": "什么算圣事，共有几件"
+  },
+  {
+   "id": "TP_liturgy",
+   "name": "礼仪与历法",
+   "description": "礼仪用什么语言、什么仪式，复活节怎样推算"
+  },
+  {
+   "id": "TP_papal",
+   "name": "教宗权威",
+   "description": "罗马主教在教会中有什么权力，从何而来"
+  },
+  {
+   "id": "TP_conciliar",
+   "name": "公会议至上",
+   "description": "公会议的权威是否高于教宗"
+  },
+  {
+   "id": "TP_churchdef",
+   "name": "教会的本质",
+   "description": "教会是可见的机构，还是预定者的团体"
+  },
+  {
+   "id": "TP_schism",
+   "name": "分裂与合一",
+   "description": "分裂怎样产生，合一以什么为条件"
+  },
+  {
+   "id": "TP_heresy",
+   "name": "异端的界定与处置",
+   "description": "什么算异端，教会与世俗权力应怎样对待异端"
+  },
+  {
+   "id": "TP_episcopate",
+   "name": "主教制与教省",
+   "description": "主教怎样产生，主教之间、教省之间的等级与管辖"
+  },
+  {
+   "id": "TP_reform",
+   "name": "教会改革",
+   "description": "教会应改革什么，由谁来改"
+  },
+  {
+   "id": "TP_lay",
+   "name": "平信徒的地位与宗教生活",
+   "description": "平信徒能否讲道、读经，能否过半修道的生活"
+  },
+  {
+   "id": "TP_women",
+   "name": "女性与宗教权威",
+   "description": "女性能否讲道、写作神学、拥有灵性权威"
+  },
+  {
+   "id": "TP_saints",
+   "name": "圣徒崇拜与封圣",
+   "description": "怎样认定圣人，敬礼圣人与圣髑的界限"
+  },
+  {
+   "id": "TP_mission",
+   "name": "传教与皈依",
+   "description": "怎样向异教民族传教，可否强迫皈依"
+  },
+  {
+   "id": "TP_tradition",
+   "name": "传统与圣经的权威",
+   "description": "信仰的权威来自圣经、教父、会议还是教宗"
+  },
+  {
+   "id": "TP_easternchurch",
+   "name": "东方诸教会的身份",
+   "description": "卡尔西顿之后各东方教会怎样界定自己的传统"
+  },
+  {
+   "id": "TP_monasticrule",
+   "name": "修道会规与院规",
+   "description": "修道团体按什么规矩生活"
+  },
+  {
+   "id": "TP_eremitic",
+   "name": "独修与团体修道",
+   "description": "独居苦修与团体共修哪一种更好"
+  },
+  {
+   "id": "TP_monreform",
+   "name": "修院改革",
+   "description": "修院生活怎样偏离、怎样复兴"
+  },
+  {
+   "id": "TP_poverty",
+   "name": "使徒贫穷",
+   "description": "修会与神职应在多大程度上放弃财产"
+  },
+  {
+   "id": "TP_mendicant",
+   "name": "托钵修会",
+   "description": "托钵修会能否讲道、听告解、在大学任教"
+  },
+  {
+   "id": "TP_contemplation",
+   "name": "默观与灵魂上升",
+   "description": "灵魂怎样经阶梯上升到与神合一"
+  },
+  {
+   "id": "TP_hesychasm",
+   "name": "静修与耶稣祷文",
+   "description": "身体姿势与呼吸配合的祈祷能否见到神的光"
+  },
+  {
+   "id": "TP_mysticism",
+   "name": "神秘经验与神视",
+   "description": "个人的神视与启示有何权威，怎样辨别"
+  },
+  {
+   "id": "TP_discernment",
+   "name": "辨别诸灵",
+   "description": "怎样分辨神视来自神还是魔鬼"
+  },
+  {
+   "id": "TP_devotio",
+   "name": "新虔敬与效法基督",
+   "description": "不入修会能否过内在的修道生活"
+  },
+  {
+   "id": "TP_asceticism",
+   "name": "苦修与身体",
+   "description": "苦修的限度与目的，身体在灵修中的地位"
+  },
+  {
+   "id": "TP_pastoral",
+   "name": "牧灵与讲道",
+   "description": "神职应怎样牧养、讲道、教导平信徒"
+  },
+  {
+   "id": "TP_senses",
+   "name": "圣经的多重意义",
+   "description": "经文有字面与属灵的几重意义，以哪一种为本"
+  },
+  {
+   "id": "TP_alexantioch",
+   "name": "亚历山大与安提阿释经",
+   "description": "寓意解经与历史解经之争"
+  },
+  {
+   "id": "TP_bibletext",
+   "name": "圣经文本与校勘",
+   "description": "以哪一种文本为准，能否依原文校改通行本"
+  },
+  {
+   "id": "TP_vernacular",
+   "name": "俗语圣经",
+   "description": "能否、由谁把圣经译成俗语，平信徒能否自读"
+  },
+  {
+   "id": "TP_canon",
+   "name": "圣经正典",
+   "description": "哪些书属于圣经"
+  },
+  {
+   "id": "TP_rulesexeg",
+   "name": "释经规则",
+   "description": "解释经文应遵循哪些规则"
+  },
+  {
+   "id": "TP_apocalypse",
+   "name": "启示录与预言解释",
+   "description": "怎样解释启示录与先知书中的预言"
+  },
+  {
+   "id": "TP_jewish",
+   "name": "对犹太人与犹太经典的态度",
+   "description": "怎样看待犹太人、希伯来经卷与塔木德"
+  },
+  {
+   "id": "TP_islam",
+   "name": "对伊斯兰的认识",
+   "description": "怎样理解、回应伊斯兰与古兰经"
+  },
+  {
+   "id": "TP_universals",
+   "name": "共相",
+   "description": "类与种是实在的还是只是名称"
+  },
+  {
+   "id": "TP_faithreason",
+   "name": "信仰与理性",
+   "description": "理性在神学中的地位，哲学能否评判信仰"
+  },
+  {
+   "id": "TP_aristotle",
+   "name": "亚里士多德的接受",
+   "description": "基督教神学能否、怎样接纳亚里士多德"
+  },
+  {
+   "id": "TP_platonism",
+   "name": "柏拉图主义",
+   "description": "基督教怎样吸收柏拉图与新柏拉图主义"
+  },
+  {
+   "id": "TP_intellect",
+   "name": "理智与灵魂单一性",
+   "description": "理智是人人各有，还是全人类共有一个"
+  },
+  {
+   "id": "TP_illumination",
+   "name": "光照与认识",
+   "description": "人怎样认识真理，需要神的光照吗"
+  },
+  {
+   "id": "TP_willintellect",
+   "name": "意志与理智的优先",
+   "description": "在人与神那里，意志与理智哪一个在先"
+  },
+  {
+   "id": "TP_logic",
+   "name": "逻辑与语言",
+   "description": "逻辑与语法分析在神学中可以用到什么程度"
+  },
+  {
+   "id": "TP_natphil",
+   "name": "自然哲学与宇宙",
+   "description": "世界的结构，自然原因与神迹"
+  },
+  {
+   "id": "TP_classical",
+   "name": "异教古典学问",
+   "description": "基督徒能否、怎样读异教诗人与哲学家"
+  },
+  {
+   "id": "TP_magic",
+   "name": "魔法、占星与巫术",
+   "description": "魔法、占星是否可能、是否合法，巫术是否真实"
+  },
+  {
+   "id": "TP_education",
+   "name": "学校与大学",
+   "description": "教育由谁办、教什么、学术自由的界限"
+  },
+  {
+   "id": "TP_history",
+   "name": "史学与历史神学",
+   "description": "怎样书写教会与世界的历史，历史有何意义"
+  },
+  {
+   "id": "TP_canonlaw",
+   "name": "教会法的编纂与权威",
+   "description": "教会法从何而来，怎样编纂与解释"
+  },
+  {
+   "id": "TP_usury",
+   "name": "高利贷与经济伦理",
+   "description": "借贷收息是否有罪，财富与贸易的伦理"
+  },
+  {
+   "id": "TP_justwar",
+   "name": "正义战争与十字军",
+   "description": "战争何时合法，教会能否发动战争"
+  },
+  {
+   "id": "TP_property",
+   "name": "财产与统治权",
+   "description": "财产与统治权是否以恩典为前提"
+  },
+  {
+   "id": "TP_virtue",
+   "name": "德性与恶习",
+   "description": "德性的来源与分类，异教德性是否真德性"
+  },
+  {
+   "id": "TP_lying",
+   "name": "说谎与誓言",
+   "description": "可否为善意说谎，基督徒可否起誓"
+  },
+  {
+   "id": "TP_sexuality",
+   "name": "贞洁、婚姻与性",
+   "description": "童贞是否高于婚姻，性欲的道德地位"
+  },
+  {
+   "id": "TP_tolerance",
+   "name": "宗教宽容与强制",
+   "description": "能否用强力迫使人信教或回归"
+  },
+  {
+   "id": "TP_twopowers",
+   "name": "教权与王权",
+   "description": "教会与世俗权力谁高谁低，各管什么"
+  },
+  {
+   "id": "TP_investiture",
+   "name": "叙任权",
+   "description": "主教由谁授职，君主能否授予权戒"
+  },
+  {
+   "id": "TP_empire",
+   "name": "帝国与世界君主",
+   "description": "皇帝的权力从何而来，是否普世"
+  },
+  {
+   "id": "TP_kingship",
+   "name": "王权的神圣性",
+   "description": "君主是否神圣，涂油礼的意义"
+  },
+  {
+   "id": "TP_churchproperty",
+   "name": "教会财产",
+   "description": "教会能否拥有财产，世俗能否收回教产"
+  },
+  {
+   "id": "TP_constitutional",
+   "name": "同意与代表",
+   "description": "统治是否须经被统治者同意"
+  },
+  {
+   "id": "TP_poor",
+   "name": "贫穷与慈善",
+   "description": "社会应怎样对待穷人，施舍的意义"
+  },
+  {
+   "id": "TP_nationalchurch",
+   "name": "民族教会与地方教会",
+   "description": "地方教会与罗马的关系，君主对本国教会的控制"
+  },
+  {
+   "id": "TP_evil",
+   "name": "恶的本性",
+   "description": "恶是否实有，是否是善的缺乏，从何而来"
+  },
+  {
+   "id": "TP_exitus",
+   "name": "出发与回归",
+   "description": "万物如何出于神、又如何复归于神"
+  },
+  {
+   "id": "TP_sacredspace",
+   "name": "圣所与圣物的必要性",
+   "description": "基督徒敬拜是否需要教堂、祭坛、十字架等圣所与圣物"
+  },
+  {
+   "id": "TP_holyland",
+   "name": "圣地与圣经地理",
+   "description": "圣经所载地点在何处、是何面貌，朝圣记述与地志怎样服务于读经"
+  },
+  {
+   "id": "TP_apologetics",
+   "name": "护教与异教对基督教的批评",
+   "description": "异教知识人怎样批评基督教与圣经，基督徒怎样回应"
+  },
+  {
+   "id": "TP_method",
+   "name": "神学方法：经院辩证与回归经文",
+   "description": "神学应以经院问题辩证为主，还是以连贯讲解圣经与教父为主"
+  },
+  {
+   "id": "TP_religionpolity",
+   "name": "宗教在政治秩序中的作用",
+   "description": "宗教信念与先知权威在建立和维持政治秩序中起什么作用，宗教可否被当作统治工具"
+  },
+  {
+   "id": "TP_ordeal",
+   "name": "神判与司法证明",
+   "description": "教会人士可否参与、认可以神迹定案的审判方式，应以何种证明取代"
+  },
+  {
+   "id": "TP_translation",
+   "name": "神学文本的翻译原则",
+   "description": "神学与圣经文本应逐字直译还是按意翻译，译名怎样确定"
+  }
+ ]
+}

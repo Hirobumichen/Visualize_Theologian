@@ -60,11 +60,12 @@ svg text{font-family:"Noto Sans SC",system-ui,sans-serif}
 .edge{fill:none;stroke:var(--mut);stroke-width:1.1;opacity:.26;pointer-events:visibleStroke}
 .edge.foe{stroke-dasharray:5 3}
 .edge.mis{stroke-dasharray:1.5 3}
-.edge.guess{opacity:.14}
+.edge.guess{opacity:.2;stroke-dasharray:3 3}
 .edge.k-inh{stroke:var(--k-inh);opacity:.5}.edge.k-rev{stroke:var(--k-rev);opacity:.55}.edge.k-crit{stroke:var(--hot);opacity:.5}.edge.k-cit{stroke:var(--mut);opacity:.35}.edge.k-per{stroke:var(--mut);opacity:.22;stroke-width:.9}
 .edge.tpoff{opacity:.04}
 #tpsel{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);max-width:13em}
-.vs{font-size:12px;color:var(--mut)}.vs.ai{color:var(--accent)}.pos-tl{border-left:2px solid var(--rule);margin:6px 0 6px 4px;padding-left:10px}.pos-tl li{margin:6px 0}
+.spos{font-size:12.5px;margin:2px 0;color:var(--ink)}.spos b{color:var(--accent);font-weight:600}
+.vs{font-size:12px;color:var(--mut)}.vs.ai{color:var(--accent)}details.evc{font-size:12px;color:var(--mut);margin:3px 0;border-left:2px solid var(--rule);padding-left:6px}details.evc>summary{cursor:pointer;list-style:none}details.evc>summary::-webkit-details-marker{display:none}details.evc>summary::before{content:'▸ ';}details.evc[open]>summary::before{content:'▾ '}details.evc .evb{color:var(--ink);padding:4px 0 6px}details.evc blockquote{margin:4px 0;padding:2px 8px;border-left:2px solid var(--accent);font-style:italic}details.evc .tr{margin:2px 0 4px 10px}.tier{display:inline-block;font-size:11px;padding:0 4px;border-radius:3px;border:1px solid var(--rule);color:var(--ink)}.tier.t1{border-color:var(--k-inh)}.tier.t4{border-style:dashed;color:var(--mut)}.str{font-size:11px;padding:0 4px;border-radius:3px;border:1px solid var(--rule)}.str.s3{border-style:dashed;color:var(--mut)}.str.s1{border-color:var(--k-inh)}.cq{border-left:3px solid var(--accent);padding:4px 8px;background:var(--wash)}.pos-tl{border-left:2px solid var(--rule);margin:6px 0 6px 4px;padding-left:10px}.pos-tl li{margin:6px 0}
 .cmp{width:100%;border-collapse:collapse;font-size:13px}.cmp td,.cmp th{border-bottom:1px solid var(--rule);padding:4px;vertical-align:top;text-align:left}
 .faded{opacity:.07!important}
 .hot{opacity:.95!important;stroke-width:2!important;stroke:var(--ink)!important}
@@ -174,6 +175,13 @@ aside li button:hover{text-decoration:underline}
   .lanes{width:64px}.lanes div{font-size:10px}.card{width:140px}.card.center{width:170px}.mtx thead th{height:100px}.mtx td{width:26px;height:24px;font-size:11px}}
 #godetail{display:none;position:fixed;right:14px;bottom:16px;z-index:8;border:0;border-radius:999px;background:var(--accent);color:var(--paper);padding:9px 16px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}
 #godetail[hidden]{display:none!important}
+#tourbox{position:fixed;left:16px;bottom:16px;z-index:30;width:min(460px,calc(100vw - 32px));background:var(--paper);border:1px solid var(--accent);border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px;font-size:14px;line-height:1.65}
+#tourbox .th{display:flex;gap:8px;align-items:baseline}#tourbox .th b{flex:1}#tourbox .th span{color:var(--mut);font-size:12px}
+#tourbox button{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}#tourbox .ta{display:flex;justify-content:flex-end;gap:8px}
+#tourbox p{margin:6px 0}
+#welcome{max-width:min(860px,94vw);max-height:88vh;border:1px solid var(--rule);border-radius:10px;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.25)}#welcome::backdrop{background:rgba(0,0,0,.35)}#welcome .ab{padding:20px 26px 22px;overflow:auto;max-height:88vh;font-size:14.5px;line-height:1.7}
+.wlt{border:1px solid var(--rule);border-radius:8px;padding:10px 12px;margin-bottom:10px}.wlt h3{margin:0 0 4px;font-size:15px}.wlt button{font:inherit;font-size:13.5px;margin:4px 6px 0 0;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer}
+.wlg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:12px 0}.wlg section{border:1px solid var(--rule);border-radius:8px;padding:10px 12px}.wlg h3{margin:0 0 4px;font-size:15px}.wlg button{font:inherit;font-size:13.5px;margin:4px 6px 0 0;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer}.wlg button:hover{border-color:var(--accent);color:var(--accent)}@media(max-width:700px){.wlg{grid-template-columns:1fr}}
 #about{max-width:min(760px,94vw);max-height:88vh;border:1px solid var(--rule);border-radius:10px;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.25)}
 #about::backdrop{background:rgba(0,0,0,.35)}
 #about .ab{padding:20px 26px 22px;overflow:auto;max-height:88vh;font-size:14.5px;line-height:1.7}
@@ -328,14 +336,14 @@ html.en #about .ab-en{display:block}
 </div></dialog>
 <dialog id="about" aria-labelledby="abh"><div class="ab ab-zh"><button class="x" type="button" data-close>关闭</button>
 <h2 id="abh">教会史网络（约 200–1530）</h2>
-<p class="ver">GitHub 版 1.1 · 2026 年 12 月 10 日</p>
+<p class="ver">GitHub 版 1.2 · 2026 年 12 月 10 日</p>
 <p>这是一部可以检索的教会史资料库。它把约 200 年到 1530 年间的人物、事件、著作和阅读连成网络，每条记录都标出原典出处和学术研究。范围以拉丁西方为主，也收入拜占庭、叙利亚、亚美尼亚、格鲁吉亚、科普特、埃塞俄比亚和罗斯的教会，以及与教会史关系密切的哲学家、君主和犹太、伊斯兰学者。</p>
 <h3>收了什么</h3>
 <ul><li>858 位人物，其中不少是开创地方教会的主教、传教士和修院院长，以及留下巡视录、教规等日常档案的人。</li>
-<li>人物之间：500 条人物交往（师承、祝圣、通信等），399 条按主题记录的思想传播，278 位人物在 113 个主题上的 667 条立场。主题共 119 个，分 10 个领域。旧版的 1135 条思想关联已逐条拆分或核验，去向见 legacy_idea_link 表。</li>
-<li>834 个事件，事件之间有 872 条关联，人物参与事件的记录有 988 条。</li>
-<li>1000 部著作、402 个群体与机构读者和 3309 条阅读记录，记的是谁在哪一年读、抄、藏、教、禁过哪部书。</li>
-<li>3588 个生平与思想阶段，5402 个行迹点，涉及 1484 个地点。</li>
+<li>人物之间：512 条人物交往（师承、祝圣、通信等），416 条按主题记录的思想传播，278 位人物在 113 个主题上的 667 条立场。主题共 119 个，分 10 个领域。旧版的 1135 条思想关联已逐条拆分或核验，去向见 legacy_idea_link 表。</li>
+<li>845 个事件，事件之间有 875 条关联，人物参与事件的记录有 1011 条。</li>
+<li>1027 部著作、403 个群体与机构读者和 3311 条阅读记录，记的是谁在哪一年读、抄、藏、教、禁过哪部书。</li>
+<li>3588 个生平与思想阶段，5402 个行迹点，涉及 1486 个地点。</li>
 <li>471 位人物的 897 幅画像。</li></ul>
 <h3>怎么用</h3>
 <p>顶部三个按钮切换事件网、思想网、阅读史。看法有五种：全景是时间轴，谱系看一个人物或事件的前后关联，传统之间看各传统的往来，地图看地理分布，数据表可以排序检索。时代和地区可以筛选。点任意一个点，右侧会显示详情。地图可以用拖动、方向键或触控板左右滑动来平移，用滚轮或双指来缩放。顶部的“中文 / English / 中 / EN”可切换英文界面（试行）：专名、类别和事件标题有英文，正文仍是中文。</p>
@@ -347,6 +355,7 @@ html.en #about .ab-en{display:block}
 <li>人物之间分三类记录：人物交往（师承、祝圣、通信等）、思想传播（某人在某个主题上如何接受、修正或批判另一人的思想），以及各人在主题上的立场。立场相近不等于有影响，没有接受证据的只并列立场，不画传播线。</li>
 <li>思想传播有方向：从被接受或被批判的人指向接受者或批判者。连线颜色：绿色是继承与发展，黄色是修正，红色虚线是批判，灰色是援引或态度不明。</li>
 <li>每条思想传播和立场都附证据，并分开标明证据性质、学界解释状态和核验状态。“AI辅助核对”表示 AI 读到了原文或可靠译文的相应段落并核对了内容，不等于人工核对；“仅完成出处定位”表示只确认了出处存在。目前尚无人工核对的记录。</li>
+<li>证据按来源分为四级：原典（含译本）、学术研究、学术工具书、一般参考（维基百科、1907–14 年版《天主教百科全书》、展览说明等）。一般参考只作研究线索。思想传播据此分为“文本依据”“研究支持”“研究线索”三档，只有研究线索的连线在思想网中画成淡色虚线。点开每条证据可以看到原文摘录、译文和核验说明。</li>
 <li>画像都来自 Wikimedia Commons，每幅都注明了文件名、许可，需要署名的还注明了作者。古代和中世纪早期人物的画像大多是后世想象的，图注里会写明。</li></ul>
 <h3>局限</h3>
 <p>本库的文字由编者在 AI（Claude）协助下整理，经过文献核对和多轮审查，仍然可能有错漏。引用具体史实时，请回到所列的原典和研究去核对。译名以通行译名为主，没有通行译名的按原文音译。少数史料原文无法查到，相关章节号标为“未能核对”。</p>
@@ -358,22 +367,22 @@ html.en #about .ab-en{display:block}
 <h3>许可</h3>
 <p>数据和文字采用 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY 4.0</a>，转载或改编请注明出处；网页与生成脚本采用 MIT 许可。画像不在此列，每幅沿用 Commons 上的原许可，逐幅清单见仓库 docs/portraits.md。</p>
 <h3>引用</h3>
-<p class="cite" id="citetx">《教会史网络（约 200–1530）》，GitHub 版 1.1，2026 年 12 月 10 日。<span id="citeurl"></span></p>
+<p class="cite" id="citetx">《教会史网络（约 200–1530）》，GitHub 版 1.2，2026 年 12 月 10 日。<span id="citeurl"></span></p>
 </div><div class="ab ab-en" lang="en"><button class="x" type="button" data-close>Close</button>
 <h2>Church History Network, c. 200–1530</h2>
-<p class="ver">GitHub edition 1.1 · English interface (beta) · December 10, 2026</p>
+<p class="ver">GitHub edition 1.2 · English interface (beta) · December 10, 2026</p>
 <p>A searchable database of church history. It links people, events, works and readings from about 200 to 1530 into networks, and each record cites primary sources and scholarship. The focus is the Latin West, but it also covers the Byzantine, Syriac, Armenian, Georgian, Coptic, Ethiopian and Rus’ churches, together with philosophers, rulers, and Jewish and Muslim scholars closely tied to church history.</p>
 <h3>About the English version</h3>
-<ul><li>The database is written in Chinese. In the English interface, names, titles, places, categories, relations and event titles are in English, and so are the topic descriptions, the 399 lines of intellectual transmission, the 667 positions (label, statement and context) and the 500 personal connections. Biographies, event accounts, notes, source citations and the guided tours are not yet translated; they appear in Chinese in gray.</li>
+<ul><li>The database is written in Chinese. In the English interface, names, titles, places, categories, relations and event titles are in English, and so are the topic descriptions, the 416 lines of intellectual transmission, the 667 positions (label, statement and context) and the 512 personal connections. Biographies, event accounts, notes, source citations and the guided tours are not yet translated; they appear in Chinese in gray.</li>
 <li>Most English forms were drafted with AI assistance (Claude) and are being reviewed. Entries whose English has not yet been reviewed carry the mark <span class="tag mt">MT</span>. Personal and place names drawn from English Wikipedia or Wikidata labels are not marked.</li>
 <li>Personal names follow the forms usual in English-language scholarship (e.g. the <i>Oxford Dictionary of the Christian Church</i>), not the vernacular form; vernacular and Latin forms are listed under “Also known as.” Works are given an English title, with the original title where scholars normally cite it. Spelling is American; style follows the <i>Chicago Manual of Style</i>.</li>
 <li>Chinese names remain searchable, and “中 / EN” shows the Chinese name beside the English one.</li></ul>
 <h3>What it contains</h3>
 <ul><li>858 people, many of them bishops, missionaries and abbots who founded local churches, or who left everyday records such as visitations and statutes.</li>
-<li>Between people: 500 personal connections (teaching, consecration, correspondence and the like), 399 topic-based lines of intellectual transmission, and 667 positions held by 278 people on 113 topics. There are 119 topics in 10 domains. The 1,135 intellectual links of the earlier version were split or checked one by one; where each went is recorded in the legacy_idea_link table.</li>
-<li>834 events, 872 links between events and 988 records of people taking part in events.</li>
-<li>1,000 works, 402 group and institutional readers and 3,309 reading records: who read, copied, owned, taught or banned which book, and when.</li>
-<li>3,588 biographical and intellectual stages and 5,402 itinerary points across 1,484 places.</li>
+<li>Between people: 512 personal connections (teaching, consecration, correspondence and the like), 416 topic-based lines of intellectual transmission, and 667 positions held by 278 people on 113 topics. There are 119 topics in 10 domains. The 1,135 intellectual links of the earlier version were split or checked one by one; where each went is recorded in the legacy_idea_link table.</li>
+<li>845 events, 875 links between events and 1,011 records of people taking part in events.</li>
+<li>1,027 works, 403 group and institutional readers and 3,311 reading records: who read, copied, owned, taught or banned which book, and when.</li>
+<li>3,588 biographical and intellectual stages and 5,402 itinerary points across 1,486 places.</li>
 <li>897 portraits of 471 people.</li></ul>
 <h3>How to use it</h3>
 <p>A welcome page on first visit offers guided tours (in Chinese for now) and starting points; reopen it from “Tours.” The three buttons at the top switch between events, thinkers and reading. There are five views: “Timeline” arranges everything by date, “Lineage” shows what came before and after one person or event, “Between traditions” counts links between traditions, “Map” shows places, and “Table” can be sorted and searched. Eras and regions can be filtered. Click any node to see details on the right. On the map, pan by dragging, with the arrow keys or by swiping, and zoom with the wheel or a pinch.</p>
@@ -385,6 +394,7 @@ html.en #about .ab-en{display:block}
 <li>Relations between people come in three kinds: personal connections; intellectual transmission, meaning how one person received, revised or criticized another’s thought on a given topic; and each person’s positions on topics. Similar positions do not imply influence: without evidence of reception, positions are only set side by side and no line is drawn.</li>
 <li>Lines of transmission run from the person received or criticized to the one who received or criticized. Colors: green for inheritance and development, amber for revision, dashed red for criticism, gray for citation or unclear attitude.</li>
 <li>Every line of transmission and every position carries evidence, with separate marks for the nature of the evidence, the state of scholarly interpretation and the verification status. “AI-assisted check” means an AI read the relevant passage of the original or a reliable translation and checked the content; it is not a human check. “Source located only” means only that the reference was located. No record has yet been checked by a person.</li>
+<li>Evidence is graded by source in four tiers: primary sources (including translations), scholarship, reference works, and general references (Wikipedia, the 1907–14 <i>Catholic Encyclopedia</i>, exhibition texts and the like). General references serve only as research leads. On this basis each line of transmission is rated <i>text-based</i>, <i>scholarship-supported</i> or <i>research lead</i>; lines resting only on research leads are drawn as faint dashed lines in the thinker network. Open any piece of evidence to see the quoted original, a Chinese translation and the verification note.</li>
 <li>All portraits come from Wikimedia Commons, with file name, license and, where required, author. Most portraits of ancient and early medieval figures are later imaginings, as the captions note.</li></ul>
 <h3>Limitations</h3>
 <p>The texts were compiled by the editor with AI assistance (Claude) and have been checked against the literature and reviewed several times, but errors and gaps remain. When citing a specific fact, please go back to the primary sources and scholarship listed.</p>
@@ -395,7 +405,7 @@ html.en #about .ab-en{display:block}
 <h3>License</h3>
 <p>Data and texts: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Web page and scripts: MIT. Portraits keep their Commons licenses; see docs/portraits.md in the repository.</p>
 <h3>Cite</h3>
-<p class="cite">Hirobumichen. <i>Church History Network, c. 200–1530</i> (教会史网络). GitHub edition 1.1, December 10, 2026. https://hirobumichen.github.io/Visualize_Theologian/</p>
+<p class="cite">Hirobumichen. <i>Church History Network, c. 200–1530</i> (教会史网络). GitHub edition 1.2, December 10, 2026. https://hirobumichen.github.io/Visualize_Theologian/</p>
 </div>
 </dialog>
 <div id="tip" role="tooltip"></div>
@@ -408,6 +418,7 @@ const EN=LANG!='zh',BI=LANG=='bi';let I=null;
 if(EN){document.documentElement.lang='en';document.documentElement.classList.add('en');document.title='Church History Network, c. 200–1530';const fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Serif:wght@600;800&display=swap';document.head.appendChild(fl)}
 /* 界面文字：整段对照。键是网页上显示的中文原文（去掉首尾空格）。 */
 const UIX={
+'仅研究线索':'research leads only','也属于本主题的立场':'Positions from other topics that also belong here','核心问题：':'Core question: ',
 '教会史网络':'Church History Network','事件网':'Events','思想网':'Thinkers','阅读史':'Reading','全景':'Timeline','谱系':'Lineage','传统之间':'Between traditions','地图':'Map','数据表':'Table',
 '载入中…':'Loading…','全部主题':'All topics','主题':'Topic','按主题看':'By topic','只看主题':'Topic only','● 表示有立场记录':'● = position recorded','尚无主题数据':'No topic data yet','继承·发展':'inherits · develops','修正':'revises','批判':'criticizes','援引·未明':'cites · unclear','人物交往':'personal connections','主题与立场':'Topics & positions','在思想网中只看这个主题':'Show only this topic in the network','人物':'Person','年代':'Date','立场':'Position','尚未整理':'Not yet compiled','无证据':'no evidence','年代不明':'date unknown','并列只表示各自的立场，不表示彼此有影响；有证据的传播见下。':'Positions side by side do not imply influence; evidenced transmission is listed below.','链接':'link','设置':'Settings','关于与引用':'About & cite','时代':'Era','地区':'Region','全部地区':'All regions','只看地方教会新增':'Local-church additions only','读者':'Readers','全部读者':'All readers','个人':'individual','群体':'group','机构':'institution',
 '全部证据':'All evidence','引用与自述':'citation & self-report','书目与遗嘱':'catalogues & wills','法令课程巡视':'statutes, curricula, visitations','谴责令':'condemnations','印本与手稿':'printed copies & manuscripts',
@@ -561,7 +572,7 @@ const RTV=x=>V('strand.relation_type',x),TGV=s=>s?s.split(/[｜|]/).map(x=>V('st
 const LOC=s=>!EN||!s?s:String(s).replace(/第\s*([\dIVXLCivxlc.]+)\s*卷/g,'bk. $1').replace(/卷\s*([\dIVXLCivxlc.]+)/g,'bk. $1').replace(/第\s*([\d.]+)\s*章/g,'ch. $1').replace(/第\s*([\d.]+)\s*节/g,'§ $1').replace(/第\s*([\d.]+)\s*封?信/g,'letter $1').replace(/第\s*([\d.]+)\s*篇/g,'no. $1').replace(/第\s*([\d.]+)\s*题/g,'q. $1').replace(/第\s*([\d.]+)\s*条/g,'art. $1').replace(/第\s*([\d.]+)\s*问/g,'q. $1').replace(/([\d–-]+)\s*页/g,'p. $1').replace(/序言?/g,'preface').replace(/，/g,', ').replace(/；/g,'; ').replace(/、/g,', ').replace(/（/g,' (').replace(/）/g,')');
 /* 英文：主题、立场、思想传播、人物交往说明换成译文（data/en.json 的 tx）；原文存在 字段名+Z。 */
 function enTP(){const X=I.tx||{};const ap=(arr,tb,idk,fs)=>arr.forEach(o=>{const t=X[tb]&&X[tb][o[idk]];if(!t)return;fs.forEach(f=>{if(t[f]&&o[f]){o[f+'Z']=o[f];o[f]=t[f][0];if(t[f][1])o.mt=1}})});
-  ap(TP.topics,'topic','topic_id',['description','scope_note']);ap(TP.positions,'position','position_id',['short_label','statement','context_note']);ap(TP.strands,'strand','strand_id',['description']);
+  ap(TP.topics,'topic','topic_id',['description','scope_note','core_question','boundary_note']);ap(TP.positions,'position','position_id',['short_label','statement','context_note']);ap(TP.strands,'strand','strand_id',['description']);
   TP.legacy.forEach(l=>{const k=l.idea_link_keep;if(!k||k.descZ!=null)return;const rv=k.reverse;const t=X.idea_link&&X.idea_link[(rv?l.target:l.source)+'|'+(rv?l.source:l.target)+'|'+k.type];if(t&&t.topic&&k.desc){k.descZ=k.desc;k.desc=t.topic[0];k.mt=t.topic[1]}});
   TP.domains.forEach(d=>{d.nz=d.name_zh;if(d.name_en)d.name_zh=d.name_en})}
 function buildTP(){if(EN&&I)enTP();
@@ -575,17 +586,27 @@ function buildTP(){if(EN&&I)enTP();
     l.r=ts[0]||(l.pers[0]&&l.pers[0].type)||'关联';l.k=ts.length?RTK[ts[0]]:'k-per';
     l.topic=[...new Set(l.st.map(x=>(TPI.get(x.topic_id)||{n:x.topic_id}).n))].join('、');
     l.n=[...l.pers.map(p=>V('idea_link.relation',p.type)+(EN?': ':'：')+(p.desc||'')),...l.st.map(x=>RTV(x.relation_type)+'·'+(TPI.get(x.topic_id)||{n:''}).n+(EN?': ':'：')+(x.description||''))].join(EN?'; ':'；');
-    l.tps=new Set(l.st.map(x=>x.topic_id));return l});
-  TP.positions.forEach(p=>{const t=TPI.get(p.topic_id);if(t){(t.pos=t.pos||[]).push(p)}});
+    l.tps=new Set(l.st.map(x=>x.topic_id));l.c=!l.pers.length&&l.st.length&&l.st.every(x=>x.evidence_strength=='研究线索');return l});
+  TP.positions.forEach(p=>{const t=TPI.get(p.topic_id);if(t){(t.pos=t.pos||[]).push(p)}(p.also_topics||[]).forEach(a=>{const u=TPI.get(a);if(u)(u.pos2=u.pos2||[]).push(p)})});
   TP.strands.forEach(x=>{const t=TPI.get(x.topic_id);if(t){(t.st=t.st||[]).push(x)}});
 }
+const TIERN={原典:'t1',学术研究:'t2',学术工具书:'t3',一般参考:'t4'};
+const evCard=(l,e)=>{const sp=EN?' | ':'｜',c=EN?': ':'：',nz=EN?'not given':'未注';const head=[V('evidence_link.purpose',l.purpose),V('evidence_link.evidence_nature',l.evidence_nature),V('evidence_link.interpretation_status',l.interpretation_status),V('evidence.verification_status',e.verification_status)].filter(Boolean).join(sp);const bib=e.bibliographic_reference||'';
+  const tier=e.source_tier?V('evidence.source_tier',e.source_tier):V('evidence.source_type',e.source_type||'');
+  return`<details class="evc"><summary><span class="tier ${TIERN[e.source_tier]||''}" title="${EN?'Source tier':'来源等级'}">${esc(tier||'')}</span> <span class="${/AI/.test(e.verification_status)?'vs ai':'vs'}">${esc(head)}</span>${c}${ZH(bib.length>90?bib.slice(0,90)+'…':bib)}${e.locator?' '+ZH(LOC(e.locator)):''}</summary><div class="evb">
+  <div>${ZH(bib)}${e.locator?`${EN?', ':'，'}<b>${ZH(LOC(e.locator))}</b>`:''}</div>${e.quotation?`<blockquote>${esc(e.quotation)}</blockquote>`:''}${e.translation?`<div class="tr">${ZH(e.translation)}</div>`:''}
+  <div class="note">${EN?'Purpose':'证据用途'}${c}${esc(V('evidence_link.purpose',l.purpose)||nz)}${sp}${EN?'Nature of evidence':'证据性质'}${c}${esc(V('evidence_link.evidence_nature',l.evidence_nature)||nz)}${sp}${EN?'Interpretation':'解释状态'}${c}${esc(V('evidence_link.interpretation_status',l.interpretation_status)||nz)}${sp}${EN?'Source tier':'来源等级'}${c}${esc(e.source_tier?V('evidence.source_tier',e.source_tier):'')}</div>
+  <div class="note">${EN?'Verification':'核验'}${c}${esc(V('evidence.verification_status',e.verification_status)||'')}${e.checked_date?(EN?' ('+esc(e.checked_date)+')':'（'+esc(e.checked_date)+'）'):''}${EN?'. ':'。'}${ZH(e.verification_note||'')}</div>${e.source_tier=='一般参考'?`<div class="note">${EN?'General references serve only as research leads; on their own they do not prove that ideas were transmitted.':'一般参考资料只作研究线索，不单独证明思想传播。'}</div>`:''}
+  ${e.url&&/^https?:/.test(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${EN?'View source':'查看出处'}</a>`:''}</div></details>`};
 const evState=id=>{const ls=ELK.get(id)||[];if(!ls.length)return'<span class="vs">无证据</span>';
-  return ls.map(l=>{const e=EVI.get(l.evidence_id)||{};return`<div class="vs ${/AI/.test(e.verification_status)?'ai':''}">${esc([V('evidence_link.evidence_nature',l.evidence_nature),V('evidence_link.interpretation_status',l.interpretation_status),V('evidence.verification_status',e.verification_status)].filter(Boolean).join(EN?' | ':'｜'))}${EN?': ':'：'}${ZH(e.bibliographic_reference||'')}${e.locator?' '+ZH(LOC(e.locator)):''}${e.url&&/^https?:/.test(e.url)?` <a href="${esc(e.url)}" target="_blank" rel="noopener">${EN?'link':'链接'}</a>`:''}</div>`}).join('')};
+  return ls.map(l=>evCard(l,EVI.get(l.evidence_id)||{})).join('')};
+const STRN={文本依据:['s1','有原典中的接触或接受证据','Primary sources attest contact or reception'],研究支持:['s2','有学术研究或原典支持，但没有直接的接触证据','Supported by scholarship or primary sources, but no direct evidence of contact'],研究线索:['s3','只有一般参考资料或推断，作研究假说看待','Only general references or inference; treat as a research hypothesis']};
+const strBadge=x=>{const s=STRN[x.evidence_strength];return s?`<span class="str ${s[0]}" title="${esc(EN?s[2]:s[1])}">${esc(V('strand.evidence_strength',x.evidence_strength))}</span>`:''};
 const yrs=x=>{if(EN){if(!x.date_start)return'date unknown';const r=x.date_start+(x.date_end&&x.date_end!=x.date_start?'–'+x.date_end:'');const pr=x.date_precision;return pr=='circa'?'c. '+r:pr=='decade'?'around '+r:pr=='century'?r+' (century)':r}if(!x.date_start)return'年代不明';const r=x.date_start+(x.date_end&&x.date_end!=x.date_start?'–'+x.date_end:'');const pr=x.date_precision;return pr=='circa'?'约 '+r:pr=='decade'?r+' 前后':pr=='century'?r+'（世纪级）':r};
 const tpName=id=>(TPI.get(id)||{n:id}).n;
 const strandExtra=x=>{const a=POI.get(x.source_position_id),b=POI.get(x.target_position_id),rs=SRD.get(x.strand_id)||[];
   return`${a||b?`<div class="spos">${a?`<span>${esc(nm(x.source_person_id))}${EN?'’s position: ':'的立场：'}<b>${ZH(a.short_label)}</b></span>`:''}${a&&b?' → ':''}${b?`<span>${esc(nm(x.target_person_id))}${EN?'’s position: ':'的立场：'}<b>${ZH(b.short_label)}</b></span>`:''}</div>`:''}${rs.length?`<div class="note">${EN?'Contact in the reading record: ':'阅读史中的接触：'}${rs.map(r=>{const w=byId.get(r.work_id);return`${esc(r.year||'')} ${ZH(V('reading.mode',r.mode)||'')} <button data-go="${esc(r.work_id)}">${EN&&w?BK(esc(w.t)):'《'+esc(r.work_title)+'》'}</button>`}).join(EN?'; ':'；')}</div>`:''}`};
-function strandItem(x,who){return`<li><button data-go="${esc(who)}">${esc(nm(who))}</button> <span class="rel ${x.relation_type=='批判'?'foe':''}">${esc(RTV(x.relation_type))}</span> <button class="tag" data-go="${esc(x.topic_id)}">${esc(tpName(x.topic_id))}</button> <span class="tag">${esc(TT[x.transmission_type]||'')}</span>${x.interpretation_tags?`<span class="tag w">${esc(TGV(x.interpretation_tags))}</span>`:''}<div class="note">${ZH(x.description||'')}${MT(x)}${EN?' ('+esc(yrs(x))+')':'（'+esc(yrs(x))+'）'}</div>${strandExtra(x)}${evState(x.strand_id)}</li>`}
+function strandItem(x,who){return`<li><button data-go="${esc(who)}">${esc(nm(who))}</button> <span class="rel ${x.relation_type=='批判'?'foe':''}">${esc(RTV(x.relation_type))}</span> <button class="tag" data-go="${esc(x.topic_id)}">${esc(tpName(x.topic_id))}</button> <span class="tag">${esc(TT[x.transmission_type]||'')}</span> ${strBadge(x)}${x.interpretation_tags?`<span class="tag w">${esc(TGV(x.interpretation_tags))}</span>`:''}<div class="note">${ZH(x.description||'')}${MT(x)}${EN?' ('+esc(yrs(x))+')':'（'+esc(yrs(x))+'）'}</div>${strandExtra(x)}${evState(x.strand_id)}</li>`}
 function personTP(id){if(!TP)return'';
   const ps=TP.positions.filter(p=>p.person_id==id).sort((a,b)=>(a.topic_id>b.topic_id)-(a.topic_id<b.topic_id)||(a.date_start||0)-(b.date_start||0));
   const inn=TP.strands.filter(x=>x.target_person_id==id),out=TP.strands.filter(x=>x.source_person_id==id);
@@ -594,15 +615,27 @@ function personTP(id){if(!TP)return'';
   <h3 id="s-rel">思想传播：他接受了谁（${inn.length}）</h3><ul>${inn.map(x=>strandItem(x,x.source_person_id)).join('')||'<li class="note">无</li>'}</ul>
   <h3>思想传播：谁接受或回应了他（${out.length}）</h3><ul>${out.map(x=>strandItem(x,x.target_person_id)).join('')||'<li class="note">无</li>'}</ul>
   <h3>人物交往（${pl.length}）</h3><ul>${pl.map(l=>{const o=l.a==id?l.b:l.a;return l.pers.map(p=>`<li><button data-go="${esc(o)}">${esc(nm(o))}</button> <span class="rel">${esc(V('idea_link.relation',p.type))}</span>${l.a==id?' →':' ←'}<div class="note">${ZH(p.desc||'')}${MT(p)}</div>${evState(p.ll)}</li>`).join('')}).join('')||'<li class="note">无</li>'}</ul>`}
+const posRow=(p,extra)=>`<tr><td><button data-go="${esc(p.person_id)}">${esc(nm(p.person_id))}</button></td><td>${esc(yrs(p))}</td><td>${extra||''}<b>${ZH(p.short_label)}</b><div>${ZH(p.statement||'')}${MT(p)}</div>${evState(p.position_id)}</td></tr>`;
+const posTable=(ps,extra)=>`<table class="cmp"><tr><th>人物</th><th>年代</th><th>立场</th></tr>${ps.map(p=>posRow(p,extra&&extra(p))).join('')}</table>`;
+function cmpBlock(o,ps){const core=ps.filter(p=>!p.facet||p.facet=='核心问题'),side=ps.filter(p=>p.facet&&p.facet!='核心问题');
+  const fac=new Map();side.forEach(p=>fac.set(p.facet,[...(fac.get(p.facet)||[]),p]));
+  const p2=(o.pos2||[]).slice().sort((a,b)=>(a.date_start||9999)-(b.date_start||9999));
+  const relIds=TP.topic_relations.filter(r=>r.topic_a==o.id||r.topic_b==o.id).map(r=>r.topic_a==o.id?r.topic_b:r.topic_a);
+  const rp=relIds.flatMap(t=>(TPI.get(t)||{}).pos||[]).filter(p=>!(p.also_topics||[]).includes(o.id)).sort((a,b)=>(a.date_start||9999)-(b.date_start||9999));
+  const tg=p=>`<button class="tag" data-go="${esc(p.topic_id)}">${esc(tpName(p.topic_id))}</button> `;
+  return`<h3>立场比较（${core.length}，按年代）</h3>${core.length?posTable(core)+`<p class="note">${o.core_question?(EN?'Only positions that answer the core question above are set side by side here. ':'这里只并列回答上述核心问题的立场。'):''}${EN?'Listing positions side by side does not imply influence; documented transmission is listed below.':'并列只表示各自的立场，不表示彼此有影响；有证据的传播见下。'}</p>`:'<p class="note">尚未整理</p>'}
+  ${[...fac].map(([f,v])=>`<h4>${EN?'Another question within this topic: ':'同一主题下的其他问题：'}${ZH(f)}${EN?' ('+v.length+')':'（'+v.length+'）'}</h4>${posTable(v)}`).join('')}
+  ${p2.length?`<h4>${EN?'Positions from other topics that also belong here ('+p2.length+')':'也属于本主题的立场（'+p2.length+'）'}</h4>${posTable(p2,tg)}`:''}
+  ${rp.length?`<details><summary>${EN?'Positions in related topics ('+rp.length+')':'相关主题中的立场（'+rp.length+'）'}</summary>${posTable(rp,tg)}</details>`:''}`}
 function topicPanel(o){const dom=(TP.domains.find(d=>d.domain_id==o.domain_id)||{}).name_zh||'';
   const ps=(o.pos||[]).slice().sort((a,b)=>(a.date_start||9999)-(b.date_start||9999));const st=(o.st||[]).slice().sort((a,b)=>(a.date_start||9999)-(b.date_start||9999));
   const rel=TP.topic_relations.filter(r=>r.topic_a==o.id||r.topic_b==o.id).map(r=>{const x=r.topic_a==o.id?r.topic_b:r.topic_a;return`<button class="tag" data-go="${esc(x)}">${esc(EN?(r.rel_type=='上位'?(r.topic_a==o.id?'Narrower: ':'Broader: '):'Related: '):(r.rel_type=='上位'?(r.topic_a==o.id?'下位：':'上位：'):'相关：'))}${esc(tpName(x))}</button>`}).join('');
   const disp=st.filter(x=>(ELK.get(x.strand_id)||[]).some(l=>l.interpretation_status=='存在学术争议')||/争议/.test(x.interpretation_tags||''));
   return`<h2>${esc(o.n)}</h2><div class="meta">${esc(EN?(o.nz||''):o.name_en)}${o.name_original?' · '+esc(o.name_original):''} · ${esc(dom)}</div>
-  <p>${ZH(o.description)}${MT(o)}</p>${o.scope_note?`<p class="note">${EN?'Scope: ':'使用范围：'}${ZH(o.scope_note)}</p>`:''}${o.aliases?`<div class="meta">${EN?'Also called: ':'又称：'}${ZH(o.aliases.split('｜').join('、'))}</div>`:''}<div>${rel}</div>
+  ${o.core_question?`<p class="cq">${EN?'Core question: ':'核心问题：'}${ZH(o.core_question)}${MT(o)}</p>`:''}<p>${ZH(o.description)}${MT(o)}</p>${o.scope_note?`<p class="note">${EN?'Scope: ':'使用范围：'}${ZH(o.scope_note)}</p>`:''}${o.aliases?`<div class="meta">${EN?'Also called: ':'又称：'}${ZH(o.aliases.split('｜').join('、'))}</div>`:''}<div>${rel}</div>
   <div class="act"><button data-tpf="${esc(o.id)}">在思想网中只看这个主题</button></div>
-  <h3>立场比较（${ps.length}，按年代）</h3>${ps.length?`<table class="cmp"><tr><th>人物</th><th>年代</th><th>立场</th></tr>${ps.map(p=>`<tr><td><button data-go="${esc(p.person_id)}">${esc(nm(p.person_id))}</button></td><td>${esc(yrs(p))}</td><td><b>${ZH(p.short_label)}</b><div>${ZH(p.statement||'')}${MT(p)}</div>${evState(p.position_id)}</td></tr>`).join('')}</table><p class="note">并列只表示各自的立场，不表示彼此有影响；有证据的传播见下。</p>`:'<p class="note">尚未整理</p>'}
-  <h3>思想传播（${st.length}）</h3><ul>${st.map(x=>`<li><button data-go="${esc(x.source_person_id)}">${esc(nm(x.source_person_id))}</button> → <button data-go="${esc(x.target_person_id)}">${esc(nm(x.target_person_id))}</button> <span class="rel ${x.relation_type=='批判'?'foe':''}">${esc(RTV(x.relation_type))}</span> <span class="tag">${esc(TT[x.transmission_type]||'')}</span><div class="note">${ZH(x.description||'')}${MT(x)}${EN?' ('+esc(yrs(x))+')':'（'+esc(yrs(x))+'）'}</div>${strandExtra(x)}${evState(x.strand_id)}</li>`).join('')||'<li class="note">无</li>'}</ul>
+  ${cmpBlock(o,ps)}
+  <h3>思想传播（${st.length}）</h3><ul>${st.map(x=>`<li><button data-go="${esc(x.source_person_id)}">${esc(nm(x.source_person_id))}</button> → <button data-go="${esc(x.target_person_id)}">${esc(nm(x.target_person_id))}</button> <span class="rel ${x.relation_type=='批判'?'foe':''}">${esc(RTV(x.relation_type))}</span> <span class="tag">${esc(TT[x.transmission_type]||'')}</span> ${strBadge(x)}<div class="note">${ZH(x.description||'')}${MT(x)}${EN?' ('+esc(yrs(x))+')':'（'+esc(yrs(x))+'）'}</div>${strandExtra(x)}${evState(x.strand_id)}</li>`).join('')||'<li class="note">无</li>'}</ul>
   ${disp.length?`<h3>争议（${disp.length}）</h3><ul>${disp.map(x=>`<li>${esc(nm(x.source_person_id))} → ${esc(nm(x.target_person_id))}${EN?': ':'：'}${ZH(x.description||'')}</li>`).join('')}</ul>`:''}`}
 const links=()=>net=='ev'?D.eventLinks:net=='th'?D.ideaLinks:[];
 const nodesAll=()=>net=='ev'?D.events:net=='th'?D.thinkers:D.works;
@@ -626,7 +659,7 @@ function subbar(){
   const keys=[['line','传承·因果',''],['foe','对立','5 3'],['mis','误读','1.5 3']].map(([k,t,da])=>`<span class="key"><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="1.6" ${da?`stroke-dasharray="${da}"`:''}/></svg><button class="chip" data-r="${k}" aria-pressed="${relOn[k]}">${t}</button></span>`).join('')+`<button class="chip" data-r="other" aria-pressed="${relOn.other}">其他关联</button>`;
   const leg=net=='th'?FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${esc(T(f[0]))}</button>`).join(''):CATS.map(c=>`<button data-f="${c}" aria-pressed="${!hidF.has(c)}"><i style="background:var(--accent)"></i>${esc(V('event.category',c))}</button>`).join('');
   const tps=net=='th'&&TP?`<select id="tpsel" aria-label="主题"><option value="">全部主题</option>${TP.domains.map(d=>`<optgroup label="${esc(EN&&d.name_en?d.name_en:d.name_zh)}">${TP.topics.filter(t=>t.domain_id==d.domain_id).map(t=>`<option value="${t.topic_id}" ${t.topic_id==TPSEL?'selected':''}>${esc(tpName(t.topic_id))}</option>`).join('')}</optgroup>`).join('')}</select>`:'';
-  const ckey=net=='th'&&TP?`<span class="key">${[['k-inh','继承·发展'],['k-rev','修正'],['k-crit','批判'],['k-cit','援引·未明']].map(([c,t])=>`<svg width="18" height="8" aria-hidden="true"><line x1="0" y1="4" x2="18" y2="4" stroke="var(--${c=='k-crit'?'hot':c=='k-cit'?'mut':c})" stroke-width="2" ${c=='k-crit'?'stroke-dasharray="5 3"':''}/></svg>${t}`).join(' ')}</span><button class="chip" data-r="per" aria-pressed="${relOn.per}">人物交往</button>`:'';
+  const ckey=net=='th'&&TP?`<span class="key">${[['k-inh','继承·发展'],['k-rev','修正'],['k-crit','批判'],['k-cit','援引·未明']].map(([c,t])=>`<svg width="18" height="8" aria-hidden="true"><line x1="0" y1="4" x2="18" y2="4" stroke="var(--${c=='k-crit'?'hot':c=='k-cit'?'mut':c})" stroke-width="2" ${c=='k-crit'?'stroke-dasharray="5 3"':''}/></svg>${t}`).join(' ')} <svg width="18" height="8" aria-hidden="true"><line x1="0" y1="4" x2="18" y2="4" stroke="var(--mut)" stroke-width="2" stroke-dasharray="3 3" opacity=".5"/></svg>仅研究线索</span><button class="chip" data-r="per" aria-pressed="${relOn.per}">人物交往</button>`:'';
   S.innerHTML=`<div class="legend">${leg}</div><span style="flex:1"></span>${tps}${ckey}${keys}${mode=='pano'?zoomCtl():''}`;bindSub();
 }
 const zoomCtl=()=>net=='bk'?`<label>疏密 <input id="zoom" type="range" min="0.5" max="6" step="0.25" value="${pxB}" aria-label="每年宽度"></label>`:`<label>疏密 <input id="zoom" type="range" min="2" max="14" value="${px}" aria-label="每年宽度"></label>`;
@@ -747,7 +780,7 @@ function drawLine(){
       const pq=TPL&&TPSEL&&o.kind=='th'?TP.positions.filter(q=>q.person_id==o.id&&q.topic_id==TPSEL):[];
       html+=`<div class="card mm${dir<0?' l':''}" data-go="${esc(o.id)}" tabindex="0" style="left:${cx}px;top:${cy-22}px"><i style="background:${cc}"></i><b>${o.kind=='bk'?BK(esc(o.t)):esc(o.t||o.n)}</b><small>${sub}</small>${pq.length?`<small class="cpos" title="${esc(pq.map(q=>q.statement).join(' ／ '))}">${EN?'Position: ':'立场：'}${ZH(pq.map(q=>q.short_label).join(EN?'; ':'；'))}</small>`:''}${tog}</div>`;
       const ex=dir>0?cx:cx+CW,mx=(px+ex)/2;
-      const lk=TPL?n.l.k:null;const stc=lk?KC[lk]:fr=='foe'?'var(--hot)':col;const dash=fr=='foe'||lk=='k-crit'?'stroke-dasharray="5 3"':lk=='k-per'?'stroke-dasharray="2 3"':fr=='mis'?'stroke-dasharray="1.5 3"':'';
+      const lk=TPL?n.l.k:null;const stc=lk?KC[lk]:fr=='foe'?'var(--hot)':col;const dash=fr=='foe'||lk=='k-crit'?'stroke-dasharray="5 3"':lk=='k-per'?'stroke-dasharray="2 3"':fr=='mis'?'stroke-dasharray="1.5 3"':n.l.c?'stroke-dasharray="3 3"':'';
       paths+=`<path d="M${px},${py} C${mx},${py} ${mx},${cy} ${ex},${cy}" fill="none" stroke="${stc}" stroke-width="${lk=='k-per'?1.2:fr=='foe'?1.5:2}" ${dash} opacity="${n.l.c?.45:lk=='k-per'?.6:.85}"/>`;
       {const [lab,tt]=labOf(n.l);paths+=`<text class="rlab" x="${ex+(dir>0?-6:6)}" y="${cy-6}" text-anchor="${dir>0?'end':'start'}">${tt?`<title>${esc(tt)}</title>`:''}${esc(lab)}</text>`}
       minX=Math.min(minX,cx);maxX=Math.max(maxX,cx+CW);minY=Math.min(minY,cy-24);maxY=Math.max(maxY,cy+24);

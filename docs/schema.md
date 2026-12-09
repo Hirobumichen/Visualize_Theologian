@@ -60,8 +60,8 @@ All CSV files are UTF-8 (with BOM, so Excel opens them correctly) with English h
 
 ## idea_link 人物交往 / Personal connections
 
-> **1.0 起含义改变 / Changed in 1.0**：本表现在只收人物交往（师承、祝圣、庇护、委托、通信、合作、直接论争等，共 500 条）。思想上的接受与批判改由 `idea_strand`（按主题）和 `position` 记录；旧版 1135 条“思想关系”原样存档在 `legacy_idea_link`，并逐条注明去向。
-> This table now holds personal connections only (teaching, consecration, patronage, commission, correspondence, collaboration, direct controversy and the like; 500 rows). Intellectual reception and criticism are now recorded per topic in `idea_strand` and `position`; the 1,135 links of earlier versions are archived unchanged in `legacy_idea_link`, each with its outcome.
+> **1.0 起含义改变 / Changed in 1.0**：本表现在只收人物交往（师承、祝圣、庇护、委托、通信、合作、直接论争等，共 512 条）。思想上的接受与批判改由 `idea_strand`（按主题）和 `position` 记录；旧版 1135 条“思想关系”原样存档在 `legacy_idea_link`，并逐条注明去向。
+> This table now holds personal connections only (teaching, consecration, patronage, commission, correspondence, collaboration, direct controversy and the like; 512 rows). Intellectual reception and criticism are now recorded per topic in `idea_strand` and `position`; the 1,135 links of earlier versions are archived unchanged in `legacy_idea_link`, each with its outcome.
 
 | 字段 field | 中文说明 | English |
 |---|---|---|
@@ -94,6 +94,9 @@ These eight tables are built by `workspace/gen/topics.py`; the web page reads th
 | aliases | 别名，以“｜”分隔 | Aliases, separated by “｜” |
 | description | 用问题或中性语言说明主题 | Neutral description, often as a question |
 | scope_note | 使用范围；提示把后世术语用于早期人物的风险 | Scope; warns against applying later terms to earlier figures |
+| core_question | 核心问题（1.2 起，可空） | Core question (from 1.2; may be empty) |
+| facets | 同一主题下的分问题，以“｜”分隔 | Sub-questions within the topic, separated by “｜” |
+| boundary_note | 边界说明 | Boundary note |
 
 ### topic_relation 主题之间 / Relations between topics
 
@@ -119,6 +122,9 @@ These eight tables are built by `workspace/gen/topics.py`; the web page reads th
 | interpretation_tags | 综合、重新诠释、选择性接受、疑似误读、有争议的影响说 | Synthesis, reinterpretation, selective reception, possible misreading, disputed influence |
 | legacy_link_id | 来自哪条旧记录 | Source record in `legacy_idea_link` |
 | package | 产出的整理包 | Work package that produced it |
+| position_link_basis | 连接立场的依据 | Basis for the linked positions |
+| evidence_strength | 证据强度（1.2 起）：文本依据、研究支持、研究线索 | Strength of evidence (from 1.2): text-based, scholarship-supported, research lead |
+| src_ref | 稳定引用键 `包名:包内编号`（strand_id 重建后可能变） | Stable reference key `package:item`; strand_id may change on rebuild |
 
 ### position 立场 / Positions
 
@@ -132,6 +138,9 @@ These eight tables are built by `workspace/gen/topics.py`; the web page reads th
 | context_note | 背景说明 | Context |
 | work_id / work_title | 依据的著作（库内编号或库外书名） | Work the position is drawn from (ID, or title if not in the database) |
 | package | 产出的整理包 | Work package |
+| facet | 回答的是“核心问题”还是某个分问题（空 = 核心问题） | Whether it answers the core question or a sub-question (empty = core question) |
+| also_topics | 同时回答的其他主题，以“｜”分隔 | Other topics it also answers, separated by “｜” |
+| src_ref | 稳定引用键 | Stable reference key |
 
 立场相近不等于有影响：没有接受证据的，只并列立场，不建 `idea_strand`。
 Similar positions do not imply influence: without evidence of reception, positions are only set side by side and no `idea_strand` is created.
@@ -148,9 +157,11 @@ Similar positions do not imply influence: without evidence of reception, positio
 | verification_status | 核验状态（见下） | Verification status (see below) |
 | verification_note / checked_date | 核验说明与日期 | Note and date of check |
 | package | 产出的整理包 | Work package |
+| source_tier | 来源等级（1.2 起）：原典、学术研究、学术工具书、一般参考。一般参考只作研究线索 | Source tier (from 1.2): primary source, scholarship, reference work, general reference; general references are research leads only |
+| src_ref | 稳定引用键 | Stable reference key |
 
-**核验状态 / verification_status**：人工核对原典、人工核对研究文献、AI辅助核对、仅完成出处定位、尚未独立核验、核验发现问题。目前没有人工核对的记录（AI辅助核对 816 条、仅完成出处定位 200 条、尚未独立核验 2 条）。“AI辅助核对”表示 AI 读到了原文或可靠译文的相应段落并对上了内容，**不等于人工核验**。人工核对状态只能来自 `workspace/主题重构/人工核验/*.tsv` 中有审阅人署名的登记。
-Statuses: human-checked against the primary source, human-checked against scholarship, AI-assisted check, reference located only, not independently verified, problem found. No record has yet been checked by a person (816 AI-assisted, 200 reference located only, 2 not verified). “AI辅助核对” means an AI read the relevant passage of the original or a reliable translation and matched the content; **it is not a human check**. A human-checked status can only come from a signed entry in `workspace/主题重构/人工核验/*.tsv`.
+**核验状态 / verification_status**：人工核对原典、人工核对研究文献、AI辅助核对、仅完成出处定位、尚未独立核验、核验发现问题。目前没有人工核对的记录（AI辅助核对 852 条、仅完成出处定位 218 条、尚未独立核验 3 条）。“AI辅助核对”表示 AI 读到了原文或可靠译文的相应段落并对上了内容，**不等于人工核验**。人工核对状态只能来自 `workspace/主题重构/人工核验/*.tsv` 中有审阅人署名的登记。
+Statuses: human-checked against the primary source, human-checked against scholarship, AI-assisted check, reference located only, not independently verified, problem found. No record has yet been checked by a person (852 AI-assisted, 218 reference located only, 3 not verified). “AI辅助核对” means an AI read the relevant passage of the original or a reliable translation and matched the content; **it is not a human check**. A human-checked status can only come from a signed entry in `workspace/主题重构/人工核验/*.tsv`.
 
 ### evidence_link 证据连接 / Evidence links
 

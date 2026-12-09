@@ -168,6 +168,9 @@ P_arius,A153,被禁者
 P_nestorius,A154,被禁者
 P_leo,A155,下令
 P_origen,A157,被禁者
+P_radegund,A158,去世
+P_gregTours,A158,主持下葬并记述
+P_clovis,A159,主导
 P_gregory,B001,主导
 P_gregory,B002,作者
 P_gregory,B003,作者
@@ -348,6 +351,11 @@ P_herardT,B159,主导
 P_gottschalk,B160,被禁者
 P_hincmar,B160,主持
 P_eriugena,B161,被禁者
+P_oswald,B162,主导
+P_columba,B162,异象中出现（已故）
+P_adomnan,B162,记述
+P_olafT,B163,战死
+P_olofS,B163,参战
 P_hildebrand,C005,当事
 P_hildebrand,C006,作者
 P_hildebrand,C007,主导
@@ -611,6 +619,14 @@ P_raymondP,C310,审查
 P_nachmanides,C310,辩论
 P_aquinas,C311,被限制者
 P_olivi,C312,被禁者
+P_francis,C313,讲道
+P_tomaS,C313,目击并记述
+P_louisIX,C314,到会
+P_salimbene,C314,目击并记述
+P_innocentIV,C315,封圣
+P_stanislaus,C315,受封圣
+P_albertanoB,C316,被俘
+P_frederickII,C316,敌方君主
 P_bonifaceVIII,D001,主导
 P_bonifaceVIII,D002,作者
 P_giles,D059,作者
@@ -836,6 +852,11 @@ P_wyclif,D290,被禁者
 P_wyclif,D291,被禁者
 P_sigismund,D291,出席
 P_ailly,D291,审查
+P_clementVI,D293,封圣
+P_yves,D293,受封圣
+P_bridget,D294,主导
+P_hemming,D294,使者
+P_clementVI,D294,受书
 P_nicholasV,E001,主导
 P_cusa,E001,主导
 P_cusa,E003,作者
@@ -987,3 +1008,5 @@ P_scholarios,E142,下令
 P_plethon,E142,被禁者
 P_reuchlin,E144,被禁者
 P_pfefferkorn,E144,攻击者
+P_podebrady,E145,主导
+P_mikulasP,E145,被囚

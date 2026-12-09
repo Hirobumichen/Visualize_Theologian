@@ -216,7 +216,7 @@ W_praecept,修道规程,P_augustine,,397,修道规章,拉丁语,奥古斯丁为�
 W_augserm,讲道集,P_augustine,,420,讲道,拉丁语,奥古斯丁的大众讲道
 W_pomer,论默观生活,,尤利安努斯·波梅里乌斯,495,论著,拉丁语,论神职人员的生活与职责
 W_prospsent,奥古斯丁语录,P_prosper,,450,摘编,拉丁语,摘自奥古斯丁著作的 392 条语录
-W_vitmart,马丁传,,苏尔皮基乌斯·塞维鲁,397,圣徒传,拉丁语,图尔的马丁传记
+W_vitmart,马丁传,P_sulpicius,苏尔皮基乌斯·塞维鲁,397,圣徒传,拉丁语,图尔的马丁传记
 W_oros,反异教史七卷,P_orosius,,418,史书,拉丁语,从创世到 417 年的世界史
 W_7sleep,以弗所七眠者受难记,,佚名,450,圣徒传,叙利亚语/希腊语,七名青年在洞中沉睡两百年的传说
 W_pliny,书信集,,小普林尼,110,书信,拉丁语,九卷私人书信加一卷与图拉真的公文
@@ -364,7 +364,6 @@ W_jovin,驳约维尼安,,哲罗姆,393,论战文,拉丁文,论守贞高于婚姻
 W_abtheol,神学（学者神学等）,P_abelard,,1135,神学,拉丁文,阿伯拉尔论三一的系列著作，1141 年遭桑斯会议谴责。
 W_kindi,金迪护教书,,托名阿卜杜·马西赫·金迪,900,护教,阿拉伯文,基督徒与穆斯林往来书信形式的护教文，十二世纪译成拉丁文。
 W_hughsacr,论基督教信仰的圣事,P_hughSV,,1134,系统神学,拉丁文,以创造之工与救赎之工为纲的神学总论。
-W_fideorth,正统信仰阐详,,大马士革的约翰,743,神学,希腊文,希腊教父神学的总结，约 1153 年由勃艮第奥译成拉丁文。
 W_hilarytrin,论三位一体,,普瓦捷的希拉里,360,神学,拉丁文,反阿里乌派的三一论著作。
 W_panormia,全部法,P_ivo,,1095,教会法汇编,拉丁文,八卷教会法汇编，归于伊沃名下，十二世纪流传极广。
 W_athcreed,亚他那修信经,,佚名（托名亚他那修）,500,信经,拉丁文,以“凡人欲得救”开头的西方信经。
@@ -988,6 +987,34 @@ W_wicket,小门（The Wycket）,,佚名（托名威克里夫）,1400,论战,英�
 W_othea,奥忒亚致赫克托耳书（Epistre Othéa）,P_christine,,1400,寓意劝诫,法语,克里斯蒂娜·德皮桑以女神奥忒亚给少年赫克托耳一百封短信的形式讲骑士德行，每条附寓意与灵修解释；英格兰贵族家中有法语本，15 世纪有英译
 W_troilus,特洛伊罗斯与克丽西达（Troilus and Criseyde）,,杰弗里·乔叟,1385,叙事诗,英语,乔叟据薄伽丘《菲洛斯特拉托》改写的长篇爱情悲剧诗，存约 16 部抄本，卡克斯顿约 1483 年印行；15 世纪乡绅家中常见
 W_chesse,象棋道德书（Liber de moribus hominum et officiis nobilium ac popularium super ludo scachorum）,,切索莱的雅各布斯,1300,道德寓言,拉丁语,多明我会士以棋子比喻社会各等级的义务。现存数百部拉丁抄本，并有法、英、德、意、加泰罗尼亚等俗语译本；卡克斯顿 1474 年英译本《象棋之戏》是英格兰最早的印本之一
+W_gregvp,教父传（Liber vitae patrum）,P_gregTours,,594,圣徒传,拉丁,图尔的格列高利为 20 位高卢主教、修院长和隐士写的传记集，约 573–594 年陆续写成；第 17 篇为特里尔的尼克提乌斯传，多据尼克提乌斯弟子阿雷迪乌斯所述
+W_vitagthaum,行奇迹者格列高利传（De vita Gregorii Thaumaturgi）,P_gregNy,,,圣徒传,希腊,尼撒的格列高利为新凯撒利亚主教行奇迹者格列高利所作的颂词体传记，被视为希腊语“圣徒传记”体的早期范本；校勘本 GNO X.1（G. Heil 编），法译 SC 573（P. Maraval，2014）
+W_vitafulg,富尔根提乌斯传（Vita Fulgentii）,,佚名（传统归于迦太基的费兰杜斯，A. Isola 主张为特莱普特的修士雷登普图斯）,,圣徒传,拉丁,鲁斯佩主教富尔根提乌斯死后不久由其弟子写成；抄本不署作者，17 世纪 P.-F. Chifflet 提出费兰杜斯，学界多从之，Isola 校勘本（CCSL 91F，2016）改归雷登普图斯
+W_praeloquia,序言集（Praeloquia）,P_ratherius,,936,劝世论说,拉丁,维罗纳主教拉瑟里乌斯 934 年被休王囚于帕维亚期间所写的六卷劝诫书，按身份逐一训诫各阶层，兼述自身遭遇
+W_vitcuthanon,卡斯伯特传（林迪斯法恩佚名作者）,,佚名（林迪斯法恩修士）,,圣徒传,拉丁,卡斯伯特死后不久林迪斯法恩修院写成的最早的卡斯伯特传，比德的诗体与散文体传记都以它为底本
+W_gestafrid,腓特烈行传（Gesta Friderici I. imperatoris）,P_ottoF,,1158,史书,拉丁,弗赖辛的奥托为侄子腓特烈一世所写的事迹，卷一至二为奥托所撰，卷三至四由其秘书拉赫温续成（MGH SRG 46）。
+W_deigesta,神借法兰克人之事迹（Dei gesta per Francos）,P_guibert,,1108,史书,拉丁,诺让的吉贝尔改写佚名《法兰克人事迹》而成的第一次十字军史，卷二记克莱蒙会议与乌尔班二世讲道（Huygens 编 CCCM 127A；Levine 英译 1997）。
+W_cosmographia,宇宙志（Cosmographia）,P_bernardS,,1147,哲学诗,拉丁,韵散相间的创世寓言，分“大宇宙”“小宇宙”两部；多数抄本前有致沙特尔的蒂埃里的献词，请其审定（Dronke 编，Leiden 1978）。
+W_vitamaryeg,埃及的玛利亚传（希腊文，BHG 1042）,,传为索福罗尼乌斯所作（作者归属有争议）,,圣徒传,希腊,记修士佐西马在约旦河外荒野遇见悔罪女隐修者玛利亚；传统归于耶路撒冷牧首索福罗尼乌斯，学界多存疑。
+W_vitasimeon,圣西美昂传（斯特凡·奈马尼亚传）,P_sava,,1208,圣徒传,教会斯拉夫,萨瓦为父亲奈马尼亚（修士西美昂）所写传记，置于《斯图德尼察规章》之前，是现存最早的塞尔维亚圣徒传。
+W_vitaelisCH,伊丽莎白传（Vita sancte Elyzabeth lantgravie）,P_caesariusH,,1237,圣徒传,拉丁,海斯特巴赫的凯撒里乌斯据封圣调查中的侍女证词所写的图林根的伊丽莎白传（Huyskens 编，收入 Hilka 编《凯撒里乌斯奇迹集》第 3 卷 pp. 17–50）。
+W_histsalon,萨洛纳史（Historia Salonitana）,P_tomaS,,1266,史书,拉丁,斯普利特总执事托马所写萨洛纳—斯普利特教会与城市史，记有作者 1222 年在博洛尼亚亲见方济各讲道（Perić 等编译，CEU Press 2006）。
+W_albdeamore,论爱神爱人与生活规范（De amore et dilectione Dei et proximi）,P_albertanoB,,1238,伦理,拉丁,阿尔贝塔诺第一部著作，题记称写于 1238 年被腓特烈二世军俘后囚于克雷莫纳期间，写给长子文琴佐。
+W_bernperann,教会年度讲道集（Sermones per annum）,P_bernard,,1153,讲道,拉丁,贝尔纳按教会年历所作讲道的汇编，含主受割礼节讲道等；成书年取贝尔纳卒年，各篇作于 1130—1153 年间。
+W_gersonpuella,论少女之事及应否信之（Super facto puellae et credulitate sibi praestanda）,P_gerson,,1429,神学短论,拉丁,1429 年 5 月 14 日格尔森论贞德（P_joan）是否可信的短论；Hobbins 2005 论证此篇为真作，另一篇《论奇妙的胜利》归属有争议。
+W_vitapetrarca,彼特拉克先生生平与品行（De vita et moribus domini Francisci Petracchi）,P_boccaccio,,1342,传记,拉丁,薄伽丘为彼特拉克（P_petrarch）写的小传，作于二人相识之前；初稿一般定在 1341—1342 年，一说 1351 年前后改定。
+W_ditie,贞德颂（Ditié de Jehanne d’Arc）,P_christine,,1429,诗,法,克里斯蒂娜为贞德（P_joan）所作长诗，诗末自署 1429 年 7 月 31 日（此日期近年有学者质疑）。
+W_vitaRila,里拉的伊万传,P_euthymiusT,,1393,圣徒传,教会斯拉夫,特尔诺沃牧首叶夫蒂米为里拉的伊万（P_johnRila）改写的长篇传记；成书年取作者卒年，即不晚于 1393 年。
+W_vitaParaskeva,帕拉斯凯娃（佩特卡）传,P_euthymiusT,,1393,圣徒传,教会斯拉夫,叶夫蒂米为帕拉斯凯娃（P_paraskeva）所作颂赞体传记，奥斯曼时期在保加利亚广泛传抄；成书不晚于 1393 年。
+W_vitaPetriMosc,都主教彼得传（西普里安改写本）,P_cyprianK,,1406,圣徒传,教会斯拉夫,西普里安改写约 1327 年成书的《都主教彼得传》（P_peterM；旧本一般归罗斯托夫主教普罗霍尔）；成书不晚于 1406 年。
+W_lemaireavis,致维埃纳公会议意见书（Avis）,P_lemaire,,1312,意见书,拉丁,昂热主教纪尧姆·勒迈尔就圣殿骑士团案、东征与教会改革三事向维埃纳公会议提交的意见，收入其《纪尧姆·勒迈尔之书》。
+W_vitaColombini,乔瓦尼·科隆比尼传（拉丁文）,P_tavelli,,1426,圣徒传,拉丁,塔韦利所作科隆比尼（P_colombini）传，与 1426 年耶稣阿蒂会章程同行；其俗语译本由佚名译者完成，是贝尔卡里等后出传记的主要来源。
+W_laursaga,劳伦蒂乌斯主教萨迦（Lárentíus saga biskups）,P_einarH,,1360,主教萨迦,古诺尔斯,记霍拉尔主教劳伦蒂乌斯（P_laurentius）生平；作者未署名，学界通常归于其弟子埃纳尔，成书约在 14 世纪第三个二十五年。
+W_rosarorans,比吉塔日课（Rosa rorans bonitatem）,P_nilsH,,1391,日课,拉丁,林雪平主教尼尔斯·赫尔曼松为比吉塔（P_bridget）作的日课，因其中交替颂《Rosa rorans bonitatem》得名；成书不晚于 1391 年。
+W_gregorhist,罗马史（Ῥωμαϊκὴ ἱστορία）,P_gregoras,,1359,史书,希腊,格里高拉斯 37 卷史书，记 1204—1359 年事；卷 6 第 5 章记牧首阿塔纳修一世（P_athanasiosI）苦修出身、不学而严厉。
+W_vitaStanislai,至圣斯坦尼斯瓦夫传（Vita sanctissimi Stanislai）,P_dlugosz,,1465,圣徒传,拉丁,德乌戈什为克拉科夫主教斯坦尼斯瓦夫（P_stanislaus）作的长篇传记，作于 1460 年代，1511 年克拉科夫初印。
+W_caracBern,论圣贝尔纳迪诺讲道（Sermo de sancto Bernardino）,P_caracciolo,,1451,讲道,拉丁,卡拉乔洛纪念锡耶纳的贝尔纳迪诺（P_bernardino）的讲道，旧题误归米凯莱·卡尔卡诺；约作于 1450 年代初（Muzzarelli 称早于贾科莫·德拉马尔卡 1460 年讲道约十年）。
+W_curmis,论廷臣之苦（De curialium miseriis）,P_pius,,1444,书信体论著,拉丁,埃内亚·西尔维奥致皇帝顾问约翰·冯·艾希（P_eych）的书信体论著，1444 年 11 月 30 日署于穆尔河畔布鲁克。
 W_psjoach,托名焦阿基诺预言,,托名焦阿基诺,1300,预言,拉丁语,中世纪晚期归于菲奥雷的焦阿基诺名下的预言汇编
 W_augop,奥古斯丁著作,P_augustine,,420,神学,拉丁语,泛指奥古斯丁的著作，史料未指明篇名
 W_isvirill,名人传（伊西多尔）,P_isidore,,615,传记书目,拉丁语,伊西多尔续写哲罗姆的基督教作家名录

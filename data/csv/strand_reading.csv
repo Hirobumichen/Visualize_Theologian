@@ -21,7 +21,6 @@ ST00019,P_eunomius,W_basilce,378,驳,撰写《为辩护的辩护》回应巴西�
 ST00020,P_gregNy,W_apolapol,380,驳,逐卷引述欧诺米乌斯《为辩护的辩护》并反驳，写成《驳欧诺米乌斯》。,尼撒的格列高利《驳欧诺米乌斯》1–3,
 ST00021,P_gregNy,W_hexaem,379,续写,写《论人的造成》与《为创世六日辩》，补充巴西尔未讲完的创造人的部分。,尼撒的格列高利《论人的造成》献辞,
 ST00023,P_porphyry,W_enn,301,编订,按主题编为六组九篇,波菲利《普罗提诺传》,
-ST00024,P_victorinus,W_enn,355,译,拉丁译本失传,《忏悔录》8.2,
 ST00025,P_augustine,W_enn,386,读,“柏拉图派的书”，从中得知恶是善的缺乏,《忏悔录》7.9,
 ST00026,P_augustine,W_enn,386,读,“柏拉图派的书”，从中得知恶是善的缺乏,《忏悔录》7.9,
 ST00029,P_eusebiusC,W_contrachr,300,驳,写二十五卷书驳波菲利《驳基督徒》（佚）。,哲罗姆《名人传》81；书信70.3,
@@ -54,13 +53,11 @@ ST00065,P_benedict,W_conl,540,推荐,会规末章推荐晚间诵读,《本笃会
 ST00065,P_benedict,W_instit,540,推荐,末章与《会谈录》并列推荐卡西安《会规》,Regula Benedicti 73.5,
 ST00067,P_theodoreM,W_diodps,375,承袭,早年的《诗篇注》沿用老师狄奥多罗的历史解经方法。,苏格拉底《教会史》6.3；Devreesse 1948,
 ST00068,P_theodoreM,W_diodps,375,承袭,早年的《诗篇注》沿用老师狄奥多罗的历史解经方法。,苏格拉底《教会史》6.3；Devreesse 1948,
-ST00070,P_cyril,W_athar,420,吸收,《宝库》与《论三一对话》大量沿用亚他那修驳阿里乌派的论证,"Russell 2000, 导言",
 ST00072,P_cyril,W_nestserm,430,驳,《驳聂斯托利》五卷逐段反驳聂斯托利讲道,"Cyril, Adversus Nestorii blasphemias",
 ST00073,P_nestorius,W_cyr12,430,驳,收到西里尔第三封信与十二绝罚后写十二条反绝罚,ACO I.1.1；Loofs 1905,
 ST00074,P_eutyches,W_cyr12,448,引用,自称遵循西里尔与亚他那修的教导，拒绝“合一后两个本性”,"ACO II.1.1；Price & Gaddis 2005, I",
 ST00076,P_theodoret,W_cyr12,430,驳,逐条反驳西里尔十二条绝罚,"Theodoret, Reprehensio XII capitum（ACO I.1.6）",
 ST00077,P_theodoret,W_theodcomm,430,吸收,其《诗篇》与保罗书信注释承袭狄奥多尔一系的安提阿解经,"Clayton 2007, 第 2 章",推测
-ST00078,P_gelasius,W_tome,494,引用,把利奥大卷与卡尔西顿会议当作衡量东方主教的标准,"Gelasius, Ep. 12；Tractatus 3",
 ST00079,P_dionysius,W_malsub,500,改写,《神名论》第四章论恶几乎逐段改写普罗克洛《论恶的存在》,"Koch 1895；Ps.-Dionysius, De divinis nominibus 4.18–35",
 ST00079,P_dionysius,W_elem,500,吸收,流出与回归、三分结构等原则取自普罗克洛的体系,"Dodds, Proclus: The Elements of Theology, 导言",推测
 ST00080,P_dionysius,W_malsub,500,改写,《神名论》第四章论恶几乎逐段改写普罗克洛《论恶的存在》,"Koch 1895；Ps.-Dionysius, De divinis nominibus 4.18–35",
@@ -161,7 +158,6 @@ ST00228,P_gilbert,W_opsacr,1140,注释,其注释被贝尔纳指控,吉尔贝《�
 ST00229,P_thierry,W_opsacr,1140,注释,以算术与几何解三一,蒂埃里学派波伊提乌《论三位一体》注（Häring 1971）,
 ST00243,P_salimbene,W_conc,1248,读,萨林贝内早年研读焦阿基诺著作，后对其预言失望,萨林贝内《编年史》1248 年条,
 ST00244,P_salimbene,W_conc,1248,读,萨林贝内早年研读焦阿基诺著作，后对其预言失望,萨林贝内《编年史》1248 年条,
-ST00257,P_eckhart,W_mirror,1311,读,与波雷特的“无为”“消融”说法相近，可能在巴黎读到,McGinn 2001,推测
 ST00258,P_eckhart,W_dion,1314,吸收,引用伪狄奥尼修斯论神的“无名”与否定神学,McGinn，The Mystical Thought of Meister Eckhart（2001）,
 ST00259,P_eckhart,W_summa,1302,吸收,,埃克哈特《巴黎问题集》1（1302–03）；Flasch 2010,推测
 ST00260,P_tauler,W_eckpred,1330,吸收,在斯特拉斯堡讲道中化用，但更重实践,,推测
@@ -247,3 +243,13 @@ ST00384,P_zwingli,W_expost,1514,读,读伊拉斯谟的诗《耶稣的诉怨》�
 ST00385,P_eck,W_95,1518,驳,以《方尖标》逐条批评路德的论纲，在手稿中流传,"Obelisci (1518)；WA 1, 281–314",
 ST00386,P_eck,W_95,1518,驳,以《方尖标》逐条批评路德的论纲，在手稿中流传,"Obelisci (1518)；WA 1, 281–314",
 ST00394,P_luther,W_angelica,1520,禁止,路德在维滕贝格把《安杰洛大全》与教会法书一同焚毁,路德《为何焚毁教宗及其门徒的书》（1520）,
+ST00401,P_victorinus,W_enn,355,译,拉丁译本失传,《忏悔录》8.2,
+ST00403,P_cyril,W_athar,420,吸收,《宝库》与《论三一对话》大量沿用亚他那修驳阿里乌派的论证,"Russell 2000, 导言",
+ST00404,P_gelasius,W_tome,494,引用,把利奥大卷与卡尔西顿会议当作衡量东方主教的标准,"Gelasius, Ep. 12；Tractatus 3",
+ST00405,P_gelasius,W_tome,494,引用,把利奥大卷与卡尔西顿会议当作衡量东方主教的标准,"Gelasius, Ep. 12；Tractatus 3",
+ST00407,P_cassiodorus,W_vulg,560,校勘,在维瓦里乌姆校订哲罗姆译本，抄成多卷本圣经,"Cassiodorus, Institutiones 1.12–14",
+ST00408,P_gregTours,W_vitmart,580,引用,奇迹书开篇以苏尔皮基乌斯《马丁传》为前提，续记马丁死后的奇迹,"Gregory, De virtutibus sancti Martini 1, praef.",
+ST00411,P_suger,W_dion,1140,误读,把作者等同于圣但尼，以光之神学建唱诗堂,叙热《论祝圣》,有争议
+ST00414,P_johnP,W_summa,1283,辩护,为阿奎那《神学大全》中受攻击的论点辩护,Jones 编（2015）,
+ST00415,P_johnP,W_summa,1283,辩护,为阿奎那《神学大全》中受攻击的论点辩护,Jones 编（2015）,
+ST00416,P_eckhart,W_mirror,1311,读,与波雷特的“无为”“消融”说法相近，可能在巴黎读到,McGinn 2001,推测

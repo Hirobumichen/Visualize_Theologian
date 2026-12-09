@@ -5,7 +5,7 @@ if os.environ.get("NO_R3"):sys.exit(0)
 D='/mnt/project-files/史实网络/'
 ERA=[('A-教父','A'),('B-修道','B'),('C-改革与教权','C'),('D-危机','D'),('E-改革前夜','E')]
 ops=json.load(open(D+'三轮审查/裁定/第二轮-自动.json'))
-for n in['一致性','复核','人工','语言','统一','补核']:
+for n in['一致性','复核','人工','语言','统一','补核','后续']:
     f=D+'三轮审查/裁定/裁定-'+n+'.json'
     if os.path.exists(f):ops+=json.load(open(f))
 def key(r):return f"{r['p']}|{r['w']}|{r['y']}"
