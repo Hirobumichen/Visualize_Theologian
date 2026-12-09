@@ -214,6 +214,26 @@ body.pop #godetail{display:none!important}
 .popbar{position:sticky;top:0;z-index:2;display:flex;gap:8px;align-items:center;margin:0 -18px 8px;padding:7px 10px 7px 18px;background:var(--paper);border-bottom:1px solid var(--rule);cursor:move;user-select:none;font-size:13px;color:var(--mut)}
 .popbar span{flex:1}.popbar button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:2px 9px;font-size:13px;cursor:pointer}.popbar [data-pclose]{font-size:16px;line-height:1;padding:2px 8px}
 @media(max-width:900px){body.pop #panel{left:8px!important;right:8px;width:auto;top:auto!important;bottom:8px;max-height:60vh}}
+
+/* 谱系思维导图 */
+.mmsz{position:relative}.mmw{position:absolute;left:0;top:0;transform-origin:0 0}
+.card.mm{width:190px;height:44px;padding-right:30px}.card.mm.l{padding-left:12px}
+.mmt{position:absolute;right:4px;top:50%;transform:translateY(-50%);min-width:22px;height:22px;border-radius:11px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:11px;padding:0 5px;cursor:pointer}
+.mmt:hover{border-color:var(--accent);color:var(--accent)}
+.mmhub{position:absolute;height:30px;line-height:28px;text-align:center;border-radius:15px;border:2px solid var(--mut);background:var(--bg);font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap}
+.mmmore{position:absolute;height:28px;border:1px dashed var(--rule);border-radius:8px;background:transparent;color:var(--accent);font-size:12.5px;cursor:pointer}
+.mmc{position:absolute;transform:translateY(-50%);background:var(--paper);border:2px solid var(--accent);border-radius:12px;padding:14px 16px 12px 20px;box-shadow:0 8px 28px rgba(31,58,147,.16);z-index:2}
+.mmc>i{position:absolute;left:0;top:0;bottom:0;width:6px;border-radius:12px 0 0 12px}
+.mmc h3{margin:0 0 4px;font:800 19px/1.3 "Noto Serif SC",serif}.mmc .meta{font-size:12.5px;color:var(--mut)}.mmc p{margin:8px 0 0;font-size:13.5px;line-height:1.65}
+.mmbtn{display:flex;gap:8px;margin-top:10px}.mmbtn button{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:4px 10px;font-size:12.5px;cursor:pointer}.mmbtn button:hover{border-color:var(--accent);color:var(--accent)}
+.mmtools{position:absolute;right:14px;bottom:14px;display:flex;gap:4px;z-index:6}.mmtools[hidden]{display:none}
+.mmtools button{border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;min-width:32px;height:30px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+/* 沉浸阅读 */
+body.immersive header{display:none}
+body.immersive main{height:100vh;height:100dvh;margin-top:0}
+body.immersive .stage{border-right:0}
+body.immersive .board{background:var(--bg)}
+body.immersive .card.mm{font-size:14px}
 </style>
 </head>
 <body>
@@ -243,6 +263,7 @@ body.pop #godetail{display:none!important}
     <div class="subbar" id="subbar"></div>
     <div class="roll" id="roll"><div class="lanes" id="lanes"></div><div class="scroll" id="sc"><svg id="svg"></svg></div></div>
     <div class="board" id="board"></div>
+    <div class="mmtools" id="mmtools" hidden><button type="button" data-mmz="1.2" aria-label="放大">＋</button><button type="button" data-mmz="0.83" aria-label="缩小">－</button><button type="button" data-mmz="0" title="复位并回到中心">中心</button><button type="button" data-mmimm2 title="沉浸阅读">沉浸</button></div>
     <div class="mtx" id="mtx"></div>
     <div class="tbl" id="tbl"></div>
     <div class="geo" id="geo"><svg id="gsv" viewBox="0 0 907 810" preserveAspectRatio="xMidYMid meet" role="img" aria-label="地图"><g id="gw"><g id="gbase"></g><g id="glinks"></g><g id="gnodes"></g></g></svg>
@@ -366,7 +387,7 @@ function bindSub(){const S=$('subbar');
   const z=$('zoom');if(z)z.oninput=()=>{if(net=='bk'){pxB=+z.value;drawBooks()}else{px=+z.value;drawPano()}}}
 function render(){subbar();
   $('roll').style.display=mode=='pano'?'flex':'none';$('board').classList.toggle('on',mode=='line');$('mtx').classList.toggle('on',mode=='mtx');$('tbl').classList.toggle('on',mode=='tbl');$('geo').classList.toggle('on',mode=='map');if(mode!='map'&&playT){clearInterval(playT);playT=null}
-  if(mode=='pano')net=='bk'?drawBooks():drawPano();else if(mode=='line')net=='bk'?drawReception():drawLine();else if(mode=='mtx')drawMtx();else if(mode=='map')drawMap();else drawTbl();
+  $('mmtools').hidden=true;if(mode=='pano')net=='bk'?drawBooks():drawPano();else if(mode=='line')net=='bk'?drawReception():drawLine();else if(mode=='mtx')drawMtx();else if(mode=='map')drawMap();else drawTbl();
 }
 /* ---------- 全景 ---------- */
 let pos=new Map();
@@ -434,41 +455,64 @@ svg.addEventListener('pointermove',e=>{const n=e.target.closest('.node');if(!n){
 svg.addEventListener('pointerleave',()=>tip.style.display='none');
 function showTip(h,e){tip.innerHTML=h;tip.style.display='block';const r=tip.getBoundingClientRect();let x=e.clientX+14,y=e.clientY+14;if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;if(y+r.height>innerHeight-8)y=e.clientY-r.height-14;tip.style.left=x+'px';tip.style.top=y+'px'}
 /* ---------- 谱系 ---------- */
+/* 谱系：思维导图。中心卡片带简介；左边来源，右边影响与对立；分支可逐层展开。 */
+const MM={exp:new Set(),all:new Set(),z:1,center:null};
 function drawLine(){
   const B=$('board');const c=byId.get(sel);
-  if(!c||c.kind!=net){const pool=net=='ev'?D.events:net=='bk'?D.works:D.thinkers;const top=pool.filter(o=>on.has(o.era)).sort((a,b)=>b.deg-a.deg)[0];if(top&&top.id!==sel){select(top.id);return}B.innerHTML='<div class="empty">在全景里点一个节点，或在右边列表里选一个，这里会画出它前后两代的来龙去脉：左边是来源，右边是影响，下面是论敌。</div>';$('stat').textContent='';return}
-  const L=links().filter(linkOn);const isLine=l=>famR(l.r)!='foe';
-  const hop=(dir,depth)=>{const cols=[];let front=new Set([sel]);const seen=new Set([sel]);
-    for(let d=0;d<depth;d++){const nx=new Map();
-      for(const l of L){if(!isLine(l))continue;const from=dir<0?l.b:l.a,to=dir<0?l.a:l.b;if(front.has(from)&&!seen.has(to)&&visible(byId.get(to)))nx.set(to,{l})}
-      if(!nx.size)break;nx.forEach((v,k)=>seen.add(k));cols.push([...nx.entries()]);front=new Set(nx.keys());if(nx.size>12)break}
-    return cols};
-  const anc=hop(-1,2),des=hop(1,2);
-  const foes=[];const fs=new Set();L.forEach(l=>{if(famR(l.r)!='foe')return;const o=l.a==sel?l.b:l.b==sel?l.a:null;if(o&&!fs.has(o)&&visible(byId.get(o))){fs.add(o);foes.push([o,{l}])}});
-  const X=o=>o.kind=='ev'?o.y:o.fy;
-  const CW=180,GAP=70,top=44,RH=56;const cols=[...anc.slice().reverse(),[[sel,null]],...des];const ci=anc.length;
-  const colX=i=>20+i*(CW+GAP);const tallest=Math.max(...cols.map(c=>c.length));
-  const P=new Map();let html='';
-  const heads=[...anc.map((_,i)=>anc.length-i==1?'直接来源':'更早来源'),'',...des.map((_,i)=>i==0?'直接影响':'再传')].map(h=>net=='ev'?h.replace('来源','前因').replace('直接影响','直接后果').replace('再传','后续'):h);
-  cols.forEach((col,i)=>{col.sort((a,b)=>X(byId.get(a[0]))-X(byId.get(b[0])));const off=(tallest-col.length)*RH/2;
-    if(heads[i])html+=`<div class="colh" style="left:${colX(i)}px;top:14px">${heads[i]}（${col.length}）</div>`;
-    col.forEach(([id],j)=>{const o=byId.get(id);const isC=id==sel;const x=colX(i)-(isC?15:0),y=top+off+j*RH;P.set(id,{x,y,w:isC?210:170,h:46});html+=card(o,x,y,isC)})});
-  let fy=top+tallest*RH+40;
-  if(foes.length){const per=Math.max(3,cols.length);html+=`<div class="colh" style="left:20px;top:${fy-24}px">论敌与对立（${foes.length}）</div>`;
-    foes.sort((a,b)=>X(byId.get(a[0]))-X(byId.get(b[0]))).forEach(([id],j)=>{const x=20+(j%per)*(CW+GAP),y=fy+Math.floor(j/per)*RH;P.set(id,{x,y,w:170,h:46});html+=card(byId.get(id),x,y,false)});
-    fy+=Math.ceil(foes.length/per)*RH+20}
-  const W=Math.max(colX(cols.length),20+Math.max(3,cols.length)*(CW+GAP))+40,H=fy+30;
-  let paths='';
-  for(const [,info] of [...cols.flat(),...foes]){if(!info)continue;const l=info.l;const a=P.get(l.a),b=P.get(l.b);if(!a||!b)continue;const fr=famR(l.r);
-    let x1,y1,x2,y2,d;
-    if(fr=='foe'){const up=a.y>b.y;x1=a.x+a.w/2;y1=up?a.y:a.y+a.h;x2=b.x+b.w/2;y2=up?b.y+b.h:b.y;d=`M${x1},${y1} C${x1},${(y1+y2)/2} ${x2},${(y1+y2)/2} ${x2},${y2}`}
-    else{x1=a.x+a.w;y1=a.y+a.h/2;x2=b.x;y2=b.y+b.h/2;const mx=(x1+x2)/2;d=`M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`}
-    paths+=`<path d="${d}" fill="none" stroke="${fr=='foe'?'var(--hot)':'var(--mut)'}" stroke-width="1.4" ${fr=='foe'?'stroke-dasharray="5 3"':fr=='mis'?'stroke-dasharray="1.5 3"':''} opacity="${l.c?.4:.75}" marker-end="url(#ah)"/>`;
-    if(fr!='foe'){const lx=(x1+x2)/2,ly=(y1+y2)/2-4;paths+=`<text class="rlab" x="${lx}" y="${ly}" text-anchor="middle">${esc(l.r)}</text>`}}
-  B.innerHTML=`<svg width="${W}" height="${H}" style="position:absolute;left:0;top:0;pointer-events:none" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L8,4L0,8z" fill="var(--mut)"/></marker></defs>${paths}</svg>${html}`;
-  $('stat').textContent=`${label(c,true)}：来源 ${anc.flat().length} · 影响 ${des.flat().length} · 对立 ${foes.length}`;
-  const cc=P.get(sel);B.scrollTo({left:Math.max(0,cc.x-B.clientWidth/2+100),top:0});
+  if(!c||c.kind!=net){const pool=net=='ev'?D.events:net=='bk'?D.works:D.thinkers;const top=pool.filter(o=>on.has(o.era)).sort((a,b)=>b.deg-a.deg)[0];if(top&&top.id!==sel){select(top.id);return}B.innerHTML='<div class="empty">在全景里点一个节点，这里会以它为中心画出思维导图：左边是来源，右边是影响和对立。</div>';$('stat').textContent='';return}
+  if(MM.center!==sel){MM.exp.clear();MM.all.clear();MM.center=sel}
+  const L=links().filter(linkOn);const isLine=l=>famR(l.r)!='foe';const X=o=>o.kind=='ev'?o.y:o.fy;const CAP=12;
+  const kidsOf=(id,dir,seen)=>{const out=[];for(const l of L){if(!isLine(l))continue;const to=dir<0?(l.b==id?l.a:null):(l.a==id?l.b:null);if(to&&!seen.has(to)&&visible(byId.get(to))&&!out.some(k=>k.id==to))out.push({id:to,l})}return out.sort((a,b)=>X(byId.get(a.id))-X(byId.get(b.id)))};
+  const build=(id,dir,seen,path)=>{const ks=kidsOf(id,dir,seen);ks.forEach(k=>seen.add(k.id));const key=dir+':'+path;
+    let list=ks;let more=0;if(ks.length>CAP&&!MM.all.has(key)){list=[...ks].sort((a,b)=>(byId.get(b.id).deg||0)-(byId.get(a.id).deg||0)).slice(0,CAP).sort((a,b)=>X(byId.get(a.id))-X(byId.get(b.id)));more=ks.length-CAP}
+    return {list:list.map(k=>{const p2=path+'/'+k.id;const n2=kidsOf(k.id,dir,seen).length;return{id:k.id,l:k.l,dir,path:p2,can:n2,kids:MM.exp.has(dir+':'+p2)?build(k.id,dir,seen,p2):null}}),more,key}};
+  const seenL=new Set([sel]),seenR=new Set([sel]);
+  const left=build(sel,-1,seenL,sel),right=build(sel,1,seenR,sel);
+  const foes=[];L.forEach(l=>{if(isLine(l))return;const o=l.a==sel?l.b:l.b==sel?l.a:null;if(o&&visible(byId.get(o))&&!foes.some(f=>f.id==o))foes.push({id:o,l,dir:1,path:'f/'+o,can:0,kids:null})});
+  foes.sort((a,b)=>X(byId.get(a.id))-X(byId.get(b.id)));
+  const RH=56,CW=190,HUBW=86,G1=44,G2=56;
+  const hgt=t=>{if(!t)return 0;let h=0;t.list.forEach(n=>h+=Math.max(RH,hgt(n.kids)));if(t.more)h+=RH*.7;return h||0};
+  const nm1=net=='ev'?{src:'前因',inf:'后果',foe:'对立'}:{src:'来源',inf:'影响',foe:'论敌与对立'};
+  const hubs={L:[{k:'src',t:left}],R:[{k:'inf',t:right},{k:'foe',t:{list:foes,more:0,key:'foe'}}]};
+  let html='',paths='',minX=0,maxX=0,minY=0,maxY=0;const CWc=300;
+  const place=(t,dir,x,y0,px,py,col)=>{let y=y0;
+    t.list.forEach(n=>{const o=byId.get(n.id);const h=Math.max(RH,hgt(n.kids));const cy=y+h/2;const cx=dir>0?x:x-CW;
+      const fr=famR(n.l.r),cc=o.kind=='th'?colOf(o.trad):'var(--accent)';
+      const sub=o.kind=='th'?`${esc(o.d)} · ${esc(o.trad)}`:`${esc(o.y)} · ${esc(o.place)}`;
+      const tog=n.can?`<button class="mmt" data-mmx="${esc(n.dir+':'+n.path)}" title="${n.kids?'收起':'展开'}这一支（${n.can}）">${n.kids?'−':'+'+n.can}</button>`:'';
+      html+=`<div class="card mm${dir<0?' l':''}" data-go="${esc(o.id)}" tabindex="0" style="left:${cx}px;top:${cy-22}px"><i style="background:${cc}"></i><b>${o.kind=='bk'?'《'+esc(o.t)+'》':esc(o.t||o.n)}</b><small>${sub}</small>${tog}</div>`;
+      const ex=dir>0?cx:cx+CW,mx=(px+ex)/2;
+      paths+=`<path d="M${px},${py} C${mx},${py} ${mx},${cy} ${ex},${cy}" fill="none" stroke="${fr=='foe'?'var(--hot)':col}" stroke-width="${fr=='foe'?1.5:2}" ${fr=='foe'?'stroke-dasharray="5 3"':fr=='mis'?'stroke-dasharray="1.5 3"':''} opacity="${n.l.c?.45:.8}"/>`;
+      paths+=`<text class="rlab" x="${ex+(dir>0?-6:6)}" y="${cy-6}" text-anchor="${dir>0?'end':'start'}">${esc(n.l.r)}</text>`;
+      minX=Math.min(minX,cx);maxX=Math.max(maxX,cx+CW);minY=Math.min(minY,cy-24);maxY=Math.max(maxY,cy+24);
+      if(n.kids)place(n.kids,dir,dir>0?cx+CW+G2+40:cx-G2-40,y,dir>0?cx+CW:cx,cy,cc);
+      y+=h});
+    if(t.more){const cy=y+RH*.35,cx=dir>0?x:x-CW;html+=`<button class="mmmore" data-mmall="${esc(t.key)}" style="left:${cx}px;top:${cy-14}px;width:${CW}px">还有 ${t.more} 个，全部展开</button>`;maxY=Math.max(maxY,cy+16)}};
+  ['L','R'].forEach(side=>{const dir=side=='L'?-1:1;const hs=hubs[side].filter(h=>h.t.list.length);const tot=hs.reduce((s,h)=>s+Math.max(RH,hgt(h.t))+24,0);let y=-tot/2;
+    hs.forEach(h=>{const hh2=Math.max(RH,hgt(h.t));const cy=y+hh2/2;const hx=dir>0?CWc/2+G1:-CWc/2-G1-HUBW;
+      html+=`<div class="mmhub" style="left:${hx}px;top:${cy-15}px;width:${HUBW}px">${nm1[h.k]} ${h.k=='foe'?h.t.list.length:(h.k=='src'?seenL.size-1:seenR.size-1)}</div>`;
+      const sx=dir>0?CWc/2:-CWc/2,ex=dir>0?hx:hx+HUBW,mx=(sx+ex)/2;paths+=`<path d="M${sx},0 C${mx},0 ${mx},${cy} ${ex},${cy}" fill="none" stroke="var(--mut)" stroke-width="2.4" opacity=".55"/>`;
+      place(h.t,dir,dir>0?hx+HUBW+G2:hx-G2,y,dir>0?hx+HUBW:hx,cy,h.k=='foe'?'var(--hot)':'var(--mut)');
+      minX=Math.min(minX,hx);maxX=Math.max(maxX,hx+HUBW);minY=Math.min(minY,y);maxY=Math.max(maxY,y+hh2);y+=hh2+24})});
+  const summ=(c.kind=='ev'?(c.s||''):(c.bio||c.s||'')).replace(/\s+/g,' ');const sm=summ.length>150?summ.slice(0,150)+'…':summ;
+  const cc=c.kind=='th'?colOf(c.trad):'var(--accent)';const meta=c.kind=='th'?`${esc(c.d)} · ${esc(c.role||'')} · ${esc(c.trad)}`:`${esc(c.y)} 年 · ${esc(c.place)} · ${esc(c.cat||'')}`;
+  const imm=document.body.classList.contains('immersive');
+  html+=`<div class="mmc" style="left:${-CWc/2}px;top:0;width:${CWc}px"><i style="background:${cc}"></i><h3>${esc(c.t||c.n)}</h3><div class="meta">${meta}</div>${sm?`<p>${esc(sm)}</p>`:''}<div class="mmbtn"><button type="button" data-mmread>读详情</button><button type="button" data-mmimm>${imm?'退出沉浸':'沉浸阅读'}</button></div></div>`;
+  minY=Math.min(minY,-140);maxY=Math.max(maxY,140);minX=Math.min(minX,-CWc/2);maxX=Math.max(maxX,CWc/2);
+  const PAD=60,ox=-minX+PAD,oy=-minY+PAD,W=maxX-minX+PAD*2,H=maxY-minY+PAD*2,z=MM.z;
+  B.innerHTML=`<div class="mmsz" style="width:${W*z}px;height:${H*z}px"><div class="mmw" style="width:${W}px;height:${H}px;transform:scale(${z})"><svg width="${W}" height="${H}" style="position:absolute;left:0;top:0;pointer-events:none" aria-hidden="true"><g transform="translate(${ox},${oy})">${paths}</g></svg><div style="position:absolute;left:${ox}px;top:${oy}px">${html}</div></div></div>`;$("mmtools").hidden=false;
+  $('stat').textContent=`${label(c,true)}：来源 ${seenL.size-1} · 影响 ${seenR.size-1} · 对立 ${foes.length}`;
+  const cx=ox*z,cy=oy*z;const smooth=MM.smooth;MM.smooth=false;B.scrollTo({left:Math.max(0,cx-B.clientWidth/2),top:Math.max(0,cy-B.clientHeight/2),behavior:smooth?'smooth':'auto'});
 }
+$('board').addEventListener('click',e=>{if(mode!='line'||net=='bk')return;
+  const t=e.target.closest('[data-mmx]');if(t){e.stopPropagation();const k=t.dataset.mmx;MM.exp.has(k)?MM.exp.delete(k):MM.exp.add(k);const B=$('board'),l=B.scrollLeft,tp=B.scrollTop;drawLine();B.scrollTo(l,tp);return}
+  const a=e.target.closest('[data-mmall]');if(a){e.stopPropagation();MM.all.add(a.dataset.mmall);const B=$('board'),l=B.scrollLeft,tp=B.scrollTop;drawLine();B.scrollTo(l,tp);return}
+  const zb=e.target.closest('[data-mmz]');if(zb){e.stopPropagation();const f=+zb.dataset.mmz;MM.z=f?Math.max(.4,Math.min(2,MM.z*f)):1;MM.smooth=!f;drawLine();return}
+  if(e.target.closest('[data-mmread]')){e.stopPropagation();window.mmRead&&mmRead();return}
+  if(e.target.closest('[data-mmimm]')){e.stopPropagation();window.mmImm&&mmImm();return}
+  const g=e.target.closest('.card.mm');if(g){MM.smooth=true;window.mmNoPop=true}},true);
+$('mmtools').addEventListener('click',e=>{const zb=e.target.closest('[data-mmz]');if(zb){const f=+zb.dataset.mmz;MM.z=f?Math.max(.4,Math.min(2,MM.z*f)):1;MM.smooth=!f;drawLine();return}if(e.target.closest('[data-mmimm2]'))window.mmImm&&mmImm()});
+$('board').addEventListener('wheel',e=>{if(mode!='line'||net=='bk'||!(e.ctrlKey||e.metaKey))return;e.preventDefault();MM.z=Math.max(.4,Math.min(2,MM.z*(e.deltaY<0?1.1:.9)));drawLine()},{passive:false});
 /* 阅读史“谱系”：一本书的流传。按世纪分列，读者是卡片 */
 function drawReception(){
   const B=$('board');let w=byId.get(sel);
@@ -691,19 +735,19 @@ addEventListener('keydown',e=>{const t=document.activeElement;if(e.ctrlKey||e.me
   if(e.key=='/'){e.preventDefault();$('q').focus();return}
   const N={'1':'ev','2':'th','3':'bk'}[e.key],M={q:'pano',w:'line',e:'mtx',r:'map',t:'tbl'}[e.key.toLowerCase()];
   if(N){document.querySelector(`[data-n=${N}]`)?.click();e.preventDefault()}else if(M){document.querySelector(`[data-m=${M}]`)?.click();e.preventDefault()}});
-const hh=()=>document.documentElement.style.setProperty('--hh',(document.body.classList.contains('hdr-auto')?8:document.querySelector('header').offsetHeight)+'px');new ResizeObserver(hh).observe(document.querySelector('header'));hh();
+const hh=()=>document.documentElement.style.setProperty('--hh',(document.body.classList.contains('immersive')?0:document.body.classList.contains('hdr-auto')?8:document.querySelector('header').offsetHeight)+'px');new ResizeObserver(hh).observe(document.querySelector('header'));hh();
 /* 设置：页眉常驻/自动隐藏；详情用侧边栏/浮窗。存 localStorage。 */
 const SETK='chn-set';let SET={hdr:'fixed',det:'side'};try{Object.assign(SET,JSON.parse(localStorage.getItem(SETK)||'{}'))}catch(_){}
 const saveSet=()=>{try{localStorage.setItem(SETK,JSON.stringify(SET))}catch(_){}};
 let lastPt=null,popPos=null;
 document.addEventListener('pointerdown',e=>{lastPt={x:e.clientX,y:e.clientY,inPanel:!!e.target.closest('#panel')}},true);
-const isPop=()=>SET.det=='pop';
+const isPop=()=>SET.det=='pop'||document.body.classList.contains('immersive');
 const placePop=()=>{const w=panel.offsetWidth,h=panel.offsetHeight,W=innerWidth,H=innerHeight,top0=(parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hh'))||0)+8;let x,y;
   if(lastPt&&!lastPt.inPanel){x=lastPt.x+18;y=lastPt.y-40;if(x+w>W-10)x=lastPt.x-w-18;}else if(popPos){x=popPos.x;y=popPos.y}else{x=W-w-16;y=top0}
   x=Math.max(8,Math.min(x,W-w-8));y=Math.max(top0,Math.min(y,H-h-8));panel.style.left=x+'px';panel.style.top=y+'px';popPos={x,y}};
 const closePop=()=>{panel.classList.remove('open')};
 const _showPanel=showPanel;
-showPanel=function(id){_showPanel(id);if(!isPop())return;const o=byId.get(id);if(!o){closePop();return}
+showPanel=function(id){_showPanel(id);if(!isPop()){window.mmNoPop=false;return}const o=byId.get(id);if(!o||window.mmNoPop){window.mmNoPop=false;closePop();return}
   panel.insertAdjacentHTML('afterbegin','<div class="popbar" title="拖动这里可以移动浮窗"><span>详情</span><button type="button" data-pside>移到侧栏</button><button type="button" data-pclose aria-label="关闭">×</button></div>');
   panel.classList.add('open');requestAnimationFrame(placePop)};
 panel.addEventListener('click',e=>{if(e.target.closest('[data-pclose]')){closePop();sel=null;try{apply()}catch(_){}return}if(e.target.closest('[data-pside]')){SET.det='side';saveSet();applySet()}},true);
@@ -713,8 +757,14 @@ panel.addEventListener('pointerdown',e=>{const b=e.target.closest('.popbar');if(
 document.addEventListener('click',()=>{if(isPop()&&!sel)setTimeout(()=>{if(!sel)closePop()},0)});
 addEventListener('keydown',e=>{const t=document.activeElement;if(document.querySelector('dialog[open]'))return;
   if(e.key=='Escape'&&isPop()&&panel.classList.contains('open')&&!(t&&t.id=='q')){closePop();return}
+  if(e.key=='Escape'&&document.body.classList.contains('immersive')){mmImm();return}
   if(t&&/INPUT|SELECT|TEXTAREA/.test(t.tagName))return;if(e.ctrlKey||e.metaKey||e.altKey)return;
   if(e.key.toLowerCase()=='h'){SET.hdr=SET.hdr=='auto'?'fixed':'auto';saveSet();applySet();e.preventDefault()}});
+window.mmRead=()=>{if(!sel)return;if(isPop())showPanel(sel);else panel.scrollTo({top:0,behavior:'smooth'})};
+window.mmImm=()=>{const B=document.body,on2=!B.classList.contains('immersive');B.classList.toggle('immersive',on2);
+  try{if(on2&&!document.fullscreenElement)document.documentElement.requestFullscreen?.().catch(()=>{});else if(!on2&&document.fullscreenElement)document.exitFullscreen?.()}catch(_){}
+  window.mmNoPop=true;applySet();window.mmNoPop=false};
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&document.body.classList.contains('immersive')){document.body.classList.remove('immersive');applySet()}});
 function applySet(){const B=document.body,wasPop=B.classList.contains('pop');B.classList.toggle('hdr-auto',SET.hdr=='auto');B.classList.toggle('pop',isPop());
   hh();
   if(isPop()){panel.style.left=panel.style.top='';if(sel)showPanel(sel);else closePop()}else{panel.style.left=panel.style.top='';panel.classList.remove('open');showPanel(sel)}
