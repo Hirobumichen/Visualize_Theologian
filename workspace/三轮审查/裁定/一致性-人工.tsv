@@ -1,0 +1,6 @@
+P_fulgentius	阶段（约 467 生于迦太基）	约 467 生于迦太基	约 467 生于拜扎凯纳的特莱普特	同上	高	需人工
+全库	生卒	dates 栏写“X/Y–Z”或“X或Y–Z”时，born、died 被填成 X、Y（died 丢失真实卒年）；同类还有 P_honoratus、P_ferrandus、P_shemonBS、P_athanasiusA、P_aethelwold、P_celestine、P_stephenB、P_balsamon、P_stepanosorb、P_katherineS、P_gdominici、P_constanza、P_athanasiosI、P_biel、P_josephV（共 19 人，本包 4 人已单列）	生成脚本解析 dates 时，born 取“–”前第一个年份，died 取“–”后的年份；“?–X/Y”这类卒年两说的，born 留空，died 取前一说	用 person.csv 筛 died−born<15 得出；P_inesH（约 1488–1500）是真早夭，不算	高	编号不在库
+P_symmachus	（不改）	约 345 年生于罗马元老家族……（元老叙马库斯）	不改。独立核查写的是教宗叙马库斯（498–514），与本条不是同一人；本条维基数据 Q355720 即元老 Quintus Aurelius Symmachus，职务、关系、画像均与元老一致。裁定时勿把核查的教宗生卒、任职套进本条	Wikidata Q355720（Special:EntityData 查得：consul 391, orator, 340–402）；库中 role=元老/对手	高	需人工
+P_lioba	阶段（约 735 赴德意志）	约 735	约 748	同上	中	需人工
+P_abrahamK	阶段（570 订立修院规章）	570 订立修院规章	571 订立修院规章	伊兹拉山修院规章题署塞琉古纪年 882 年，即 571 年：J.-B. Chabot, Regulae monasticae…in monte Izla, Roma 1898；Wikipedia “Abraham the Great of Kashkar”	高	需人工
+P_jacobAbuna	阶段（约 1549 卒于科钦）	约 1549 卒于科钦	约 1552 卒于科钦	同上	中	需人工

@@ -1,0 +1,1798 @@
+[
+{
+"op": "pset",
+"id": "P_alnwick",
+"f": "qid",
+"v": "Q8004388"
+},
+{
+"op": "pset",
+"id": "P_brut",
+"f": "qid",
+"v": "Q7964407"
+},
+{
+"op": "pset",
+"id": "P_chobham",
+"f": "qid",
+"v": "Q7795514"
+},
+{
+"op": "pset",
+"id": "P_grandisson",
+"f": "qid",
+"v": "Q6236001"
+},
+{
+"op": "pset",
+"id": "P_ledrede",
+"f": "qid",
+"v": "Q18526791"
+},
+{
+"op": "pset",
+"id": "P_morton",
+"f": "qid",
+"v": "Q672779"
+},
+{
+"op": "pset",
+"id": "P_poore",
+"f": "qid",
+"v": "Q3934862"
+},
+{
+"op": "pset",
+"id": "P_winchelsey",
+"f": "qid",
+"v": "Q2077332"
+},
+{
+"op": "pset",
+"id": "P_jenstejn",
+"f": "qid",
+"v": "Q468193"
+},
+{
+"op": "pset",
+"id": "P_mateuszK",
+"f": "qid",
+"v": "Q553218"
+},
+{
+"op": "pset",
+"id": "P_pelbart",
+"f": "qid",
+"v": "Q302718"
+},
+{
+"op": "pset",
+"id": "P_traba",
+"f": "qid",
+"v": "Q4110403"
+},
+{
+"op": "pset",
+"id": "P_albornoz",
+"f": "qid",
+"v": "Q709181"
+},
+{
+"op": "pset",
+"id": "P_cartagenaA",
+"f": "qid",
+"v": "Q2623376"
+},
+{
+"op": "pset",
+"id": "P_diogoSousa",
+"f": "qid",
+"v": "Q10266634"
+},
+{
+"op": "pset",
+"id": "P_gualba",
+"f": "qid",
+"v": "Q9061705"
+},
+{
+"op": "pset",
+"id": "P_luisPires",
+"f": "qid",
+"v": "Q10321617"
+},
+{
+"op": "pset",
+"id": "P_pais",
+"f": "qid",
+"v": "Q448557"
+},
+{
+"op": "pset",
+"id": "P_estifanos",
+"f": "qid",
+"v": "Q4663634"
+},
+{
+"op": "pset",
+"id": "P_qilai",
+"f": "qid",
+"v": "Q17354630"
+},
+{
+"op": "pset",
+"id": "P_eulogia",
+"f": "qid",
+"v": "Q3154641"
+},
+{
+"op": "pset",
+"id": "P_smbatsparapet",
+"f": "qid",
+"v": "Q1382465"
+},
+{
+"op": "pset",
+"id": "P_abumakarim",
+"f": "qid",
+"v": "Q74095"
+},
+{
+"op": "pset",
+"id": "P_gabrielV",
+"f": "qid",
+"v": "Q4117907"
+},
+{
+"op": "pset",
+"id": "P_boril",
+"f": "qid",
+"v": "Q358921"
+},
+{
+"op": "pset",
+"id": "P_mchoniates",
+"f": "qid",
+"v": "Q443671"
+},
+{
+"op": "pset",
+"id": "P_bernold",
+"f": "qid",
+"v": "Q471069"
+},
+{
+"op": "pset",
+"id": "P_caesariusP",
+"f": "qid",
+"v": "Q1025455"
+},
+{
+"op": "pset",
+"id": "P_elisabethT",
+"f": "qid",
+"v": "Q159862"
+},
+{
+"op": "pset",
+"id": "P_herolt",
+"f": "qid",
+"v": "Q1697670"
+},
+{
+"op": "pset",
+"id": "P_lambertB",
+"f": "qid",
+"v": "Q3216644"
+},
+{
+"op": "pset",
+"id": "P_seyringer",
+"f": "qid",
+"v": "Q1991690"
+},
+{
+"op": "pset",
+"id": "P_utenheim",
+"f": "qid",
+"v": "Q1086255"
+},
+{
+"op": "pset",
+"id": "P_attoV",
+"f": "qid",
+"v": "Q512544"
+},
+{
+"op": "pset",
+"id": "P_caracciolo",
+"f": "qid",
+"v": "Q15430545"
+},
+{
+"op": "pset",
+"id": "P_francescaR",
+"f": "qid",
+"v": "Q239129"
+},
+{
+"op": "pset",
+"id": "P_gmarca",
+"f": "qid",
+"v": "Q2716620"
+},
+{
+"op": "pset",
+"id": "P_passavanti",
+"f": "qid",
+"v": "Q3805918"
+},
+{
+"op": "pset",
+"id": "P_tavelli",
+"f": "qid",
+"v": "Q3768209"
+},
+{
+"op": "pset",
+"id": "P_einarH",
+"f": "qid",
+"v": "Q5349725"
+},
+{
+"op": "pset",
+"id": "P_jonRaude",
+"f": "qid",
+"v": "Q5285421"
+},
+{
+"op": "pset",
+"id": "P_petrusD",
+"f": "qid",
+"v": "Q778729"
+},
+{
+"op": "pset",
+"id": "P_kirillB",
+"f": "qid",
+"v": "Q2631744"
+},
+{
+"op": "pset",
+"id": "P_serapion",
+"f": "qid",
+"v": "Q3918826"
+},
+{
+"op": "pset",
+"id": "P_marisul",
+"f": "qid",
+"v": "Q3290861"
+},
+{
+"op": "pset",
+"id": "P_kirakosg",
+"f": "qid",
+"v": "Q2626083"
+},
+{
+"op": "pset",
+"id": "P_ablis",
+"f": "qid",
+"v": "Q16206703"
+},
+{
+"op": "pset",
+"id": "P_clergue",
+"f": "qid",
+"v": "Q7192149"
+},
+{
+"op": "pset",
+"id": "P_durandJ",
+"f": "qid",
+"v": "Q3120208"
+},
+{
+"op": "pset",
+"id": "P_guyR",
+"f": "qid",
+"v": "Q3122293"
+},
+{
+"op": "pset",
+"id": "P_lemaire",
+"f": "qid",
+"v": "Q3119909"
+},
+{
+"op": "pset",
+"id": "P_muisis",
+"f": "qid",
+"v": "Q735826"
+},
+{
+"op": "pset",
+"id": "P_stephenB",
+"f": "qid",
+"v": "Q1229193"
+},
+{
+"op": "pset",
+"id": "P_bartholomewE",
+"f": "qid",
+"v": "Q4865261"
+},
+{
+"op": "pset",
+"id": "P_cantilupeT",
+"f": "qid",
+"v": "Q7795462"
+},
+{
+"op": "pset",
+"id": "P_colton",
+"f": "qid",
+"v": "Q6226767"
+},
+{
+"op": "pset",
+"id": "P_hughW",
+"f": "qid",
+"v": "Q5933271"
+},
+{
+"op": "pset",
+"id": "P_mannyng",
+"f": "qid",
+"v": "Q7347321"
+},
+{
+"op": "pset",
+"id": "P_pagula",
+"f": "qid",
+"v": "Q8020898"
+},
+{
+"op": "pset",
+"id": "P_repingdon",
+"f": "qid",
+"v": "Q674694"
+},
+{
+"op": "pset",
+"id": "P_wulfstanY",
+"f": "qid",
+"v": "Q1236490"
+},
+{
+"op": "pset",
+"id": "P_laskai",
+"f": "qid",
+"v": "Q1128156"
+},
+{
+"op": "pset",
+"id": "P_mikBlonie",
+"f": "qid",
+"v": "Q11780968"
+},
+{
+"op": "pset",
+"id": "P_stanSkarb",
+"f": "qid",
+"v": "Q328458"
+},
+{
+"op": "pset",
+"id": "P_waldhauser",
+"f": "qid",
+"v": "Q326787"
+},
+{
+"op": "pset",
+"id": "P_ariasD",
+"f": "qid",
+"v": "Q5947553"
+},
+{
+"op": "pset",
+"id": "P_codines",
+"f": "qid",
+"v": "Q16188959"
+},
+{
+"op": "pset",
+"id": "P_eimeric",
+"f": "qid",
+"v": "Q718567"
+},
+{
+"op": "pset",
+"id": "P_inesH",
+"f": "qid",
+"v": "Q5919692"
+},
+{
+"op": "pset",
+"id": "P_mariaSD",
+"f": "qid",
+"v": "Q3850637"
+},
+{
+"op": "pset",
+"id": "P_pmarin",
+"f": "qid",
+"v": "Q113795007"
+},
+{
+"op": "pset",
+"id": "P_giyorgissagla",
+"f": "qid",
+"v": "Q16262951"
+},
+{
+"op": "pset",
+"id": "P_athanasiosI",
+"f": "qid",
+"v": "Q606457"
+},
+{
+"op": "pset",
+"id": "P_ireneD",
+"f": "qid",
+"v": "Q232714"
+},
+{
+"op": "pset",
+"id": "P_synadene",
+"f": "qid",
+"v": "Q795174"
+},
+{
+"op": "pset",
+"id": "P_cyrilII",
+"f": "qid",
+"v": "Q3331311"
+},
+{
+"op": "pset",
+"id": "P_ibnkabar",
+"f": "qid",
+"v": "Q3603852"
+},
+{
+"op": "pset",
+"id": "P_apokaukos",
+"f": "qid",
+"v": "Q3766483"
+},
+{
+"op": "pset",
+"id": "P_chomatenos",
+"f": "qid",
+"v": "Q1283712"
+},
+{
+"op": "pset",
+"id": "P_pakourianos",
+"f": "qid",
+"v": "Q960002"
+},
+{
+"op": "pset",
+"id": "P_bertholdR",
+"f": "qid",
+"v": "Q452759"
+},
+{
+"op": "pset",
+"id": "P_cantimpre",
+"f": "qid",
+"v": "Q572799"
+},
+{
+"op": "pset",
+"id": "P_eych",
+"f": "qid",
+"v": "Q72193"
+},
+{
+"op": "pset",
+"id": "P_jeanF",
+"f": "qid",
+"v": "Q463174"
+},
+{
+"op": "pset",
+"id": "P_megenberg",
+"f": "qid",
+"v": "Q66631"
+},
+{
+"op": "pset",
+"id": "P_stagel",
+"f": "qid",
+"v": "Q117140"
+},
+{
+"op": "pset",
+"id": "P_zerbolt",
+"f": "qid",
+"v": "Q1510217"
+},
+{
+"op": "pset",
+"id": "P_albertanoB",
+"f": "qid",
+"v": "Q2831705"
+},
+{
+"op": "pset",
+"id": "P_barozzi",
+"f": "qid",
+"v": "Q3903680"
+},
+{
+"op": "pset",
+"id": "P_chiaraM",
+"f": "qid",
+"v": "Q271780"
+},
+{
+"op": "pset",
+"id": "P_gambacorta",
+"f": "qid",
+"v": "Q3667480"
+},
+{
+"op": "pset",
+"id": "P_lbarbo",
+"f": "qid",
+"v": "Q6698986"
+},
+{
+"op": "pset",
+"id": "P_sacconi",
+"f": "qid",
+"v": "Q7284845"
+},
+{
+"op": "pset",
+"id": "P_traversari",
+"f": "qid",
+"v": "Q458842"
+},
+{
+"op": "pset",
+"id": "P_eysteinA",
+"f": "qid",
+"v": "Q25427977"
+},
+{
+"op": "pset",
+"id": "P_laurentius",
+"f": "qid",
+"v": "Q6710621"
+},
+{
+"op": "pset",
+"id": "P_fotii",
+"f": "qid",
+"v": "Q117967"
+},
+{
+"op": "pset",
+"id": "P_kirillII",
+"f": "qid",
+"v": "Q3009149"
+},
+{
+"op": "pset",
+"id": "P_tsamblak",
+"f": "qid",
+"v": "Q723304"
+},
+{
+"op": "pset",
+"id": "P_slibayuh",
+"f": "qid",
+"v": "Q3486732"
+},
+{
+"op": "pset",
+"id": "P_mkhitargosh",
+"f": "qid",
+"v": "Q2622569"
+},
+{
+"op": "pset",
+"id": "P_autier",
+"f": "qid",
+"v": "Q7160952"
+},
+{
+"op": "pset",
+"id": "P_courson",
+"f": "qid",
+"v": "Q721833"
+},
+{
+"op": "pset",
+"id": "P_eudesR",
+"f": "qid",
+"v": "Q446752"
+},
+{
+"op": "pset",
+"id": "P_herardT",
+"f": "qid",
+"v": "Q16027384"
+},
+{
+"op": "pset",
+"id": "P_maillard",
+"f": "qid",
+"v": "Q3351180"
+},
+{
+"op": "pset",
+"id": "P_peterCh",
+"f": "qid",
+"v": "Q1231596"
+},
+{
+"op": "pset",
+"id": "P_walterO",
+"f": "qid",
+"v": "Q138545647"
+},
+{
+"op": "pset",
+"id": "P_bernham",
+"f": "qid",
+"v": "Q5241461"
+},
+{
+"op": "pset",
+"id": "P_cantilupeW",
+"f": "qid",
+"v": "Q7966500"
+},
+{
+"op": "pset",
+"id": "P_edmundA",
+"f": "qid",
+"v": "Q1235967"
+},
+{
+"op": "pset",
+"id": "P_katherineS",
+"f": "qid",
+"v": "Q18576617"
+},
+{
+"op": "pset",
+"id": "P_mirk",
+"f": "qid",
+"v": "Q18731976"
+},
+{
+"op": "pset",
+"id": "P_pecham",
+"f": "qid",
+"v": "Q1322939"
+},
+{
+"op": "pset",
+"id": "P_thoresby",
+"f": "qid",
+"v": "Q3809652"
+},
+{
+"op": "pset",
+"id": "P_gallusH",
+"f": "qid",
+"v": "Q55133026"
+},
+{
+"op": "pset",
+"id": "P_margitH",
+"f": "qid",
+"v": "Q232031"
+},
+{
+"op": "pset",
+"id": "P_mikulasP",
+"f": "qid",
+"v": "Q1745417"
+},
+{
+"op": "pset",
+"id": "P_swinka",
+"f": "qid",
+"v": "Q322448"
+},
+{
+"op": "pset",
+"id": "P_albalatA",
+"f": "qid",
+"v": "Q17297170"
+},
+{
+"op": "pset",
+"id": "P_barrientos",
+"f": "qid",
+"v": "Q333086"
+},
+{
+"op": "pset",
+"id": "P_constanza",
+"f": "qid",
+"v": "Q5784541"
+},
+{
+"op": "pset",
+"id": "P_escobar",
+"f": "qid",
+"v": "Q2849009"
+},
+{
+"op": "pset",
+"id": "P_joanArago",
+"f": "qid",
+"v": "Q2010109"
+},
+{
+"op": "pset",
+"id": "P_martinPerez",
+"f": "qid",
+"v": "Q6777824"
+},
+{
+"op": "pset",
+"id": "P_sanchezV",
+"f": "qid",
+"v": "Q5573882"
+},
+{
+"op": "pset",
+"id": "P_michaelsyr",
+"f": "qid",
+"v": "Q129020"
+},
+{
+"op": "pset",
+"id": "P_attaleiates",
+"f": "qid",
+"v": "Q181919"
+},
+{
+"op": "pset",
+"id": "P_neophytos",
+"f": "qid",
+"v": "Q6993672"
+},
+{
+"op": "pset",
+"id": "P_theoleptos",
+"f": "qid",
+"v": "Q3526591"
+},
+{
+"op": "pset",
+"id": "P_cyrilIII",
+"f": "qid",
+"v": "Q4120239"
+},
+{
+"op": "pset",
+"id": "P_ibnsabba",
+"f": "qid",
+"v": "Q98551707"
+},
+{
+"op": "pset",
+"id": "P_bakuriani",
+"f": "qid",
+"v": "Q960002"
+},
+{
+"op": "pset",
+"id": "P_eustathios",
+"f": "qid",
+"v": "Q453465"
+},
+{
+"op": "pset",
+"id": "P_symeonT",
+"f": "qid",
+"v": "Q246426"
+},
+{
+"op": "pset",
+"id": "P_brugman",
+"f": "qid",
+"v": "Q71437"
+},
+{
+"op": "pset",
+"id": "P_ebner",
+"f": "qid",
+"v": "Q68268"
+},
+{
+"op": "pset",
+"id": "P_gerhoch",
+"f": "qid",
+"v": "Q122059"
+},
+{
+"op": "pset",
+"id": "P_kolde",
+"f": "qid",
+"v": "Q1223714"
+},
+{
+"op": "pset",
+"id": "P_meyerJ",
+"f": "qid",
+"v": "Q52777643"
+},
+{
+"op": "pset",
+"id": "P_sticken",
+"f": "qid",
+"v": "Q2675954"
+},
+{
+"op": "pset",
+"id": "P_zollernF",
+"f": "qid",
+"v": "Q1459939"
+},
+{
+"op": "pset",
+"id": "P_antonino",
+"f": "qid",
+"v": "Q773822"
+},
+{
+"op": "pset",
+"id": "P_bartolomeoSC",
+"f": "qid",
+"v": "Q3635444"
+},
+{
+"op": "pset",
+"id": "P_colombini",
+"f": "qid",
+"v": "Q2326323"
+},
+{
+"op": "pset",
+"id": "P_gdominici",
+"f": "qid",
+"v": "Q640594"
+},
+{
+"op": "pset",
+"id": "P_lgiustiniani",
+"f": "qid",
+"v": "Q203814"
+},
+{
+"op": "pset",
+"id": "P_salimbene",
+"f": "qid",
+"v": "Q799960"
+},
+{
+"op": "pset",
+"id": "P_arni",
+"f": "qid",
+"v": "Q252282"
+},
+{
+"op": "pset",
+"id": "P_jakobE",
+"f": "qid",
+"v": "Q46577"
+},
+{
+"op": "pset",
+"id": "P_mathiasL",
+"f": "qid",
+"v": "Q16649933"
+},
+{
+"op": "pset",
+"id": "P_kirillT",
+"f": "qid",
+"v": "Q45087"
+},
+{
+"op": "pset",
+"id": "P_eliyanis",
+"f": "qid",
+"v": "Q651326"
+},
+{
+"op": "pset",
+"id": "P_arseniqalto",
+"f": "qid",
+"v": "Q4026982"
+},
+{
+"op": "pset",
+"id": "P_stepanosorb",
+"f": "qid",
+"v": "Q2362936"
+},
+{
+"op": "pset",
+"id": "P_beatriceP",
+"f": "qid",
+"v": "Q1019376"
+},
+{
+"op": "pset",
+"id": "P_delphine",
+"f": "qid",
+"v": "Q3021875"
+},
+{
+"op": "pset",
+"id": "P_eudesS",
+"f": "qid",
+"v": "Q1217684"
+},
+{
+"op": "pset",
+"id": "P_humbertR",
+"f": "qid",
+"v": "Q2623954"
+},
+{
+"op": "pset",
+"id": "P_mauriceS",
+"f": "qid",
+"v": "Q727818"
+},
+{
+"op": "pset",
+"id": "P_radulfB",
+"f": "qid",
+"v": "Q323955"
+},
+{
+"op": "pset",
+"id": "P_yves",
+"f": "qid",
+"v": "Q358325"
+},
+{
+"op": "pset",
+"id": "P_brinton",
+"f": "qid",
+"v": "Q7787902"
+},
+{
+"op": "pset",
+"id": "P_cecily",
+"f": "qid",
+"v": "Q238004"
+},
+{
+"op": "pset",
+"id": "P_foliot",
+"f": "qid",
+"v": "Q5560910"
+},
+{
+"op": "pset",
+"id": "P_kyteler",
+"f": "qid",
+"v": "Q388039"
+},
+{
+"op": "pset",
+"id": "P_pecock",
+"f": "qid",
+"v": "Q7308836"
+},
+{
+"op": "pset",
+"id": "P_trefnant",
+"f": "qid",
+"v": "Q7794561"
+},
+{
+"op": "pset",
+"id": "P_jakubPar",
+"f": "qid",
+"v": "Q11716660"
+},
+{
+"op": "pset",
+"id": "P_marienwerder",
+"f": "qid",
+"v": "Q104914"
+},
+{
+"op": "pset",
+"id": "P_tomaS",
+"f": "qid",
+"v": "Q1280353"
+},
+{
+"op": "pset",
+"id": "P_albalatP",
+"f": "qid",
+"v": "Q9057714"
+},
+{
+"op": "pset",
+"id": "P_carrillo",
+"f": "qid",
+"v": "Q2733842"
+},
+{
+"op": "pset",
+"id": "P_cuellar",
+"f": "qid",
+"v": "Q108451327"
+},
+{
+"op": "pset",
+"id": "P_ferranM",
+"f": "qid",
+"v": "Q5445232"
+},
+{
+"op": "pset",
+"id": "P_juanaC",
+"f": "qid",
+"v": "Q6301481"
+},
+{
+"op": "pset",
+"id": "P_osma",
+"f": "qid",
+"v": "Q1996629"
+},
+{
+"op": "pset",
+"id": "P_sapera",
+"f": "qid",
+"v": "Q68866337"
+},
+{
+"op": "pset",
+"id": "P_nikonbm",
+"f": "qid",
+"v": "Q1467989"
+},
+{
+"op": "pset",
+"id": "P_balsamon",
+"f": "qid",
+"v": "Q2060897"
+},
+{
+"op": "pset",
+"id": "P_philotheos",
+"f": "qid",
+"v": "Q152221"
+},
+{
+"op": "pset",
+"id": "P_zonaras",
+"f": "qid",
+"v": "Q32052"
+},
+{
+"op": "pset",
+"id": "P_gabrielII",
+"f": "qid",
+"v": "Q7229170"
+},
+{
+"op": "pset",
+"id": "P_mawhub",
+"f": "qid",
+"v": "Q10983437"
+},
+{
+"op": "pset",
+"id": "P_blastares",
+"f": "qid",
+"v": "Q2502956"
+},
+{
+"op": "pset",
+"id": "P_harmenop",
+"f": "qid",
+"v": "Q769438"
+},
+{
+"op": "pset",
+"id": "P_bake",
+"f": "qid",
+"v": "Q19680805"
+},
+{
+"op": "pset",
+"id": "P_caesariusH",
+"f": "qid",
+"v": "Q649722"
+},
+{
+"op": "pset",
+"id": "P_ekbert",
+"f": "qid",
+"v": "Q91741"
+},
+{
+"op": "pset",
+"id": "P_heinrichN",
+"f": "qid",
+"v": "Q476851"
+},
+{
+"op": "pset",
+"id": "P_konradM",
+"f": "qid",
+"v": "Q63393"
+},
+{
+"op": "pset",
+"id": "P_rode",
+"f": "qid",
+"v": "Q1652652"
+},
+{
+"op": "pset",
+"id": "P_surgant",
+"f": "qid",
+"v": "Q55133260"
+},
+{
+"op": "pset",
+"id": "P_acarletti",
+"f": "qid",
+"v": "Q3616927"
+},
+{
+"op": "pset",
+"id": "P_antoniodorso",
+"f": "qid",
+"v": "Q3620348"
+},
+{
+"op": "pset",
+"id": "P_bfeltre",
+"f": "qid",
+"v": "Q320878"
+},
+{
+"op": "pset",
+"id": "P_fedvisconti",
+"f": "qid",
+"v": "Q3741942"
+},
+{
+"op": "pset",
+"id": "P_giordanoP",
+"f": "qid",
+"v": "Q3765185"
+},
+{
+"op": "pset",
+"id": "P_maifreda",
+"f": "qid",
+"v": "Q3553137"
+},
+{
+"op": "pset",
+"id": "P_sicardo",
+"f": "qid",
+"v": "Q2280386"
+},
+{
+"op": "pset",
+"id": "P_brynolf",
+"f": "qid",
+"v": "Q332860"
+},
+{
+"op": "pset",
+"id": "P_jonH",
+"f": "qid",
+"v": "Q580825"
+},
+{
+"op": "pset",
+"id": "P_nilsH",
+"f": "qid",
+"v": "Q6008729"
+},
+{
+"op": "pset",
+"id": "P_kirik",
+"f": "qid",
+"v": "Q435083"
+},
+{
+"op": "pset",
+"id": "P_nifont",
+"f": "qid",
+"v": "Q2042953"
+},
+{
+"op": "pset",
+"id": "P_ibntayyib",
+"f": "qid",
+"v": "Q2820894"
+},
+{
+"op": "pset",
+"id": "P_davitgandzak",
+"f": "qid",
+"v": "Q3019042"
+},
+{
+"op": "pset",
+"id": "P_abbeville",
+"f": "qid",
+"v": "Q3129519"
+},
+{
+"op": "pset",
+"id": "P_bernardC",
+"f": "qid",
+"v": "Q17709185"
+},
+{
+"op": "pset",
+"id": "P_durandG",
+"f": "qid",
+"v": "Q2329414"
+},
+{
+"op": "pset",
+"id": "P_guiardL",
+"f": "qid",
+"v": "Q3119321"
+},
+{
+"op": "pset",
+"id": "P_isabelleF",
+"f": "qid",
+"v": "Q236952"
+},
+{
+"op": "pset",
+"id": "P_menot",
+"f": "qid",
+"v": "Q55771294"
+},
+{
+"op": "pset",
+"id": "P_estifanos",
+"f": "qid",
+"v": "Q4663634"
+},
+{
+"op": "pset",
+"id": "P_rode",
+"f": "d",
+"v": "约 1385–1439"
+},
+{
+"op": "pset",
+"id": "P_sanchezV",
+"f": "d",
+"v": "约 1370–约 1426（另说约 1438）"
+},
+{
+"op": "pset",
+"id": "P_constanza",
+"f": "d",
+"v": "约 1394（另说约 1405）–1478"
+},
+{
+"op": "pset",
+"id": "P_heinrichN",
+"f": "d",
+"v": "约 1310–1356 年后"
+},
+{
+"op": "pset",
+"id": "P_escobar",
+"f": "d",
+"v": "约 1348/1366–约 1440/1448〔有争议〕"
+},
+{
+"op": "eset",
+"id": "D251",
+"f": "y",
+"v": 1440
+},
+{
+"op": "eset",
+"id": "C295",
+"f": "place",
+"v": "亚历山大城"
+},
+{
+"op": "eset",
+"id": "D279",
+"f": "c",
+"v": "有争议"
+},
+{
+"op": "eset",
+"id": "E144",
+"f": "c",
+"v": "有争议"
+},
+{
+"op": "eset",
+"id": "D241",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "eset",
+"id": "E139",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "text",
+"old": "耶稣会士团",
+"new": "耶稣阿蒂会（Gesuati，非耶稣会）"
+},
+{
+"op": "pset",
+"id": "P_davitgandz",
+"f": "qid",
+"v": "Q3019042"
+},
+{
+"op": "rdel",
+"k": "P_traversari|W_hodoep|1432"
+},
+{
+"op": "rdel",
+"k": "P_bernardG|W_mikhlol|1319"
+},
+{
+"op": "rdel",
+"k": "G_margmale|W_proprietat|1405"
+},
+{
+"op": "rdel",
+"k": "G_bologna_canons|W_albvis|1437"
+},
+{
+"op": "rdel",
+"k": "I_pr_wendelinvonspeyer_venedig|W_vulg|1471"
+},
+{
+"op": "rset",
+"k": "P_jonH|W_aevent|1330",
+"f": "c",
+"v": "有争议"
+},
+{
+"op": "rset",
+"k": "I_ofm|W_lectap|1299",
+"f": "c",
+"v": "有争议"
+},
+{
+"op": "rset",
+"k": "I_nicaea2|W_peuseis|787",
+"f": "c",
+"v": "有争议"
+},
+{
+"op": "rset",
+"k": "G_lincoln_nuns|W_breviary|1442",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_coptic_priests|W_sabbajewel|1300",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "P_ferdIsa|W_cato|1503",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_margmale|W_proprietat|1405",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_york_testators|W_seyntzmed|1394",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "I_pr_anon_augsburg|W_josephus|1470",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_sardinia_clergy|W_viscvis|1263",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "I_pr_anon_kosinjodervenedig|W_breviary|1491",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_devout_laity|W_libteut|1398",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_datini|W_gospels|1394",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_frank_priests|W_hadrianum|802",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "I_sorbonne|W_shifa|1338",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_beguins_lang|W_legaurea|1320",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "P_pecock|W_wycbible|1449",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_elizabethburgh|W_legaurea|1355",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "P_ferdIsa|W_etym|1503",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_datini|W_hierep|1394",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_lincoln_canons|W_breviary|1440",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_venice_priests|W_synodgiust|1438",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "P_osma|W_pol|1465",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "I_corbie|W_amalar|1200",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_ely_priests|W_nicaea|1364",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_datini|W_paulep|1395",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_datini|W_cons|1395",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_gniezno_priests|W_bible|1285",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_lincoln_monks|W_liber6|1438",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_eng_nobles|W_breviary|1411",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "P_fedvisconti|W_lat4|1260",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_castile_confessors|W_mpConf|1316",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_york_testators|W_bible|1392",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_frank_priests|W_graduale|805",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_vercelli_priests|W_bible|940",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_margbav|W_prayers|1423",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_bologna_canons|W_albvis|1437",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_german_laity|W_dialRat|1420",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "rset",
+"k": "G_basel_curates|W_manualcur|1503",
+"f": "c",
+"v": "推测"
+},
+{
+"op": "wset",
+"id": "W_summangel",
+"f": "circ.inc",
+"v": [
+"28 版（27 部全书、1 部《订正》）；另一计数 35 版",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_lyra",
+"f": "circ.inc",
+"v": [
+"单行《全圣经注》10 版，附注拉丁圣经 9 版；分卷注本另有数十版（另一计数含分卷共 61 版）",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_dial",
+"f": "circ.inc",
+"v": [
+"约 21–26 版（拉丁 12–16、意大利语 6–7、德语 2、西班牙语 1，两次计数口径不同）",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_civ",
+"f": "circ.inc",
+"v": [
+"约 19–27 版（拉丁 17–22，含注本；两次计数口径不同）",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_praep",
+"f": "circ.inc",
+"v": [
+"6–10 版（特拉佩祖提奥斯拉丁译本）",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_cdh",
+"f": "circ.inc",
+"v": [
+"5 版（单行 2、收入《全集》3）",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_vulg",
+"f": "circ.inc",
+"v": [
+"拉丁全本约 88–94 版（含附吕拉注本）；俗语圣经另计",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_conl",
+"f": "circ.inc",
+"v": [
+"5 版（单行 1，与《修院制度》合印 4）",
+"GW 作品目录，2026-12 两次独立计数"
+]
+},
+{
+"op": "wset",
+"id": "W_secretum",
+"f": "circ.mss",
+"v": [
+"约 600 部拉丁抄本（全本 350 部以上，节译本约 150 部）",
+"Schmitt & Knox, Pseudo-Aristoteles Latinus (1985)"
+]
+},
+{
+"op": "text",
+"old": "是拉特兰会议在英格兰落地的第一份完整法规",
+"new": "是英格兰第一份全面落实拉特兰会议决议的法规"
+},
+{
+"op": "text",
+"old": "判定补赎",
+"new": "定下补赎"
+},
+{
+"op": "text",
+"old": "在地方教会层面的第一手记录",
+"new": "在地方教会留下的第一手记录"
+},
+{
+"op": "text",
+"old": "可见中亚基督徒的情况传到地中海的渠道",
+"new": "可见中亚基督徒的消息经什么途径传到地中海"
+},
+{
+"op": "text",
+"old": "讲道成了平信徒获得宗教知识的主要渠道",
+"new": "平信徒的宗教知识主要从听讲道得来"
+},
+{
+"op": "text",
+"old": "得到大公会议层面的认可",
+"new": "得到大公会议的认可"
+},
+{
+"op": "text",
+"old": "在卡斯蒂利亚落地的一个实例",
+"new": "在卡斯蒂利亚得到落实的一个实例"
+},
+{
+"op": "text",
+"old": "判定塔木德不得发还",
+"new": "裁定塔木德不得发还"
+},
+{
+"op": "text",
+"old": "道明会",
+"new": "多明我会"
+},
+{
+"op": "text",
+"old": "嘉勒会",
+"new": "克拉拉会"
+},
+{
+"op": "text",
+"old": "方济各会",
+"new": "方济会"
+},
+{
+"op": "text",
+"old": "《处理罪》是早期英语劝世例话的宝库，也让人看到拉特兰会议后的告解要求怎样传到平信徒中。",
+"new": "《处理罪》保存了大量早期英语例话，也让人看到拉特兰会议后的告解要求怎样传到平信徒中。"
+},
+{
+"op": "text",
+"old": "他在序言中提到自己在森普林厄姆住了十五年，又说英语是写给“平信徒”的语言，这是英语宗教文学开始取代法语的早期证据。",
+"new": "他在序言中说英语是写给平信徒的语言，这是英语宗教文学开始取代法语的早期证据。"
+},
+{
+"op": "text",
+"old": "他在教区会议讲道中劝神父驻堂、研读圣经与教会法、端正生活，对布拉格的改革讲道圈有影响。",
+"new": "这些讲道对布拉格的改革讲道圈有影响。"
+},
+{
+"op": "text",
+"old": "他的《对话》后来被改编成多种德语本，是平信徒领圣体虔信的重要读物。",
+"new": ""
+},
+{
+"op": "text",
+"old": "她的家规与遗嘱是 15 世纪英格兰贵族妇女阅读与虔修的珍贵记录。",
+"new": "她的家规与遗嘱记下了一位 15 世纪英格兰贵族妇女读什么、怎样虔修。"
+},
+{
+"op": "text",
+"old": "调查证词是研究13世纪末布列塔尼堂区与主教法庭的珍贵材料。",
+"new": "调查证词留下了13世纪末布列塔尼堂区与主教法庭的大量细节。"
+},
+{
+"op": "text",
+"old": "托钵修会控告他，他写《申辩书》自辩。",
+"new": ""
+},
+{
+"op": "text",
+"old": "他所编的编年记录了塔博尔派历次神父会议、信条和与布拉格派的争论。",
+"new": ""
+},
+{
+"op": "text",
+"old": "他办印刷是为了给塞哥维亚的学堂供应教士用书。",
+"new": ""
+}
+]

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. 如使用本数据，请按以下格式引用。"
+title: "Church History Network, c. 200–1530 (教会史网络，约 200–1530)"
+type: dataset
+authors:
+  - alias: Hirobumichen
+version: "0.9.0"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+repository-code: "https://github.com/Hirobumichen/Visualize_Theologian"
+keywords:
+  - church history
+  - medieval history
+  - late antiquity
+  - prosopography
+  - intellectual history
+  - history of reading
+  - network
+  - Chinese
+abstract: >-
+  A network of people, events, intellectual relations and reading history in the
+  Latin and Eastern churches, c. 200–1530 (core period 303–1517), with sources and certainty levels
+  for each record. Content in Chinese; structure, field descriptions and
+  controlled vocabularies in Chinese and English.

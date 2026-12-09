@@ -1,0 +1,656 @@
+[
+{
+"op": "sset",
+"id": "P_fulgentius",
+"i": 0,
+"f": 1,
+"chk": "生于迦太基",
+"v": "生于拜扎凯纳的特莱普特"
+},
+{
+"op": "sset",
+"id": "P_fulgentius",
+"i": 0,
+"f": 4,
+"chk": "生于迦太基",
+"v": "拜扎凯纳"
+},
+{
+"op": "sset",
+"id": "P_lioba",
+"i": 1,
+"f": 0,
+"chk": "赴德意志",
+"v": "约 748"
+},
+{
+"op": "sset",
+"id": "P_abrahamK",
+"i": 3,
+"f": 0,
+"chk": "订立修院规章",
+"v": "571"
+},
+{
+"op": "sset",
+"id": "P_jacobAbuna",
+"i": 4,
+"f": 0,
+"chk": "卒于科钦",
+"v": "约 1552"
+},
+{
+"op": "emerge",
+"from": "A024",
+"to": "A116"
+},
+{
+"op": "emerge",
+"from": "D093",
+"to": "D288"
+},
+{
+"op": "emerge",
+"from": "D210",
+"to": "D239"
+},
+{
+"op": "emerge",
+"from": "C287",
+"to": "C293"
+},
+{
+"op": "emerge",
+"from": "E141",
+"to": "E125"
+},
+{
+"op": "pset",
+"id": "P_bertha",
+"f": "d",
+"v": "约 565–601 后"
+},
+{
+"op": "pset",
+"id": "P_merkurios",
+"f": "d",
+"v": "在位约 697–710 后"
+},
+{
+"op": "pset",
+"id": "P_optatus",
+"f": "d",
+"v": "活跃约 364–385"
+},
+{
+"op": "pset",
+"id": "P_ezana",
+"f": "d",
+"v": "在位约 320s–约 360"
+},
+{
+"op": "pset",
+"id": "P_paulosF",
+"f": "d",
+"v": "?–707 后"
+},
+{
+"op": "pset",
+"id": "P_caelestius",
+"f": "d",
+"v": "活跃约 400–431"
+},
+{
+"op": "pset",
+"id": "P_gregorySin",
+"f": "d",
+"v": "约 1260s–1346"
+},
+{
+"op": "pset",
+"id": "P_einhard",
+"f": "d",
+"v": "约 775–840"
+},
+{
+"op": "pset",
+"id": "P_ilarion",
+"f": "d",
+"v": "?–约 1055"
+},
+{
+"op": "pset",
+"id": "P_frumentius",
+"f": "d",
+"v": "约 300s–约 383"
+},
+{
+"op": "pset",
+"id": "P_auxentius",
+"f": "d",
+"v": "活跃约 380–390"
+},
+{
+"op": "pset",
+"id": "P_johnExarch",
+"f": "d",
+"v": "活跃约 890–927"
+},
+{
+"op": "pset",
+"id": "P_hadewijch",
+"f": "d",
+"v": "活跃约 1220–1260"
+},
+{
+"op": "pset",
+"id": "P_servatius",
+"f": "d",
+"v": "活跃约 343–359"
+},
+{
+"op": "pset",
+"id": "P_bernardS",
+"f": "d",
+"v": "约 1085–约 1160"
+},
+{
+"op": "pset",
+"id": "P_nicholasI",
+"f": "d",
+"v": "约 800–867"
+},
+{
+"op": "pset",
+"id": "P_honoratus",
+"f": "d",
+"v": "约 350/365–429/430"
+},
+{
+"op": "pset",
+"id": "P_petronilla",
+"f": "d",
+"v": "约 1080–1149"
+},
+{
+"op": "pset",
+"id": "P_johnS",
+"f": "d",
+"v": "约 1110/1120–1180"
+},
+{
+"op": "pset",
+"id": "P_gilbert",
+"f": "d",
+"v": "约 1085–1154"
+},
+{
+"op": "pset",
+"id": "P_ambrosiaster",
+"f": "d",
+"v": "活跃约 366–384"
+},
+{
+"op": "pset",
+"id": "P_davidW",
+"f": "d",
+"v": "?–589/601"
+},
+{
+"op": "pmerge",
+"from": "P_bakuriani",
+"to": "P_pakourianos"
+},
+{
+"op": "tfix",
+"k": "P:P_gregoryIX:works",
+"old": "《教令集》",
+"new": "《额外教令集》"
+},
+{
+"op": "rdradd",
+"id": "G_kempe_priest",
+"v": {
+"n": "为玛格丽·肯普笔录其书的司铎",
+"kind": "个人",
+"place": "林恩",
+"y": "1436",
+"s": "《玛格丽·肯普之书》的第二位笔录者，书中第 62 章记他读瓦尼的玛丽传"
+}
+},
+{
+"op": "rset",
+"k": "P_kempe|W_mariaoign|1436",
+"v": {
+"p": "G_kempe_priest"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_psjoach",
+"t": "托名约阿希姆预言",
+"a": null,
+"au": "托名焦阿基诺",
+"y": 1300,
+"g": "预言",
+"lang": "拉丁语",
+"s": "中世纪晚期归于菲奥雷的焦阿基诺名下的预言汇编"
+}
+},
+{
+"op": "rset",
+"k": "P_columbus|W_conc|1501",
+"v": {
+"w": "W_psjoach"
+}
+},
+{
+"op": "rdedup",
+"k": "P_innocentVIII|W_900|1487"
+},
+{
+"op": "rset",
+"k": "P_innocentVIII|W_900|1487",
+"v": {
+"n": "先审出 13 条可疑，后以《虽受托付》全书禁止，并令持有者在三日内焚书",
+"src": "Et si iniuncto nobis（1487 年 8 月 4 日）；Farmer 1998"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_augop",
+"t": "奥古斯丁著作",
+"a": "P_augustine",
+"au": null,
+"y": 420,
+"g": "神学",
+"lang": "拉丁语",
+"s": "泛指奥古斯丁的著作，史料未指明篇名"
+}
+},
+{
+"op": "rset",
+"k": "P_juliana|W_civ|1210",
+"v": {
+"w": "W_augop"
+}
+},
+{
+"op": "rdedup",
+"k": "P_gutenberg|W_catholicon|1460"
+},
+{
+"op": "rset",
+"k": "P_gutenberg|W_catholicon|1460",
+"v": {
+"n": "首个印本（GW 03182）：Balbus, Johannes, Catholicon，美因茨，1460；印者归属有争议，常归于古腾堡",
+"src": "GW 03182"
+}
+},
+{
+"op": "rset",
+"k": "P_colet|W_ficplato|1499",
+"v": {
+"w": "W_ficep",
+"how": "批注",
+"n": "在自藏费奇诺《书信集》上作批注，并致信费奇诺",
+"src": "Jayne 1963"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_isvirill",
+"t": "名人传（伊西多尔）",
+"a": "P_isidore",
+"au": null,
+"y": 615,
+"g": "传记书目",
+"lang": "拉丁语",
+"s": "伊西多尔续写哲罗姆的基督教作家名录"
+}
+},
+{
+"op": "rset",
+"k": "P_ildefonsus|W_etym|660",
+"v": {
+"w": "W_isvirill"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_philotrin",
+"t": "论三位一体（菲洛波努斯）",
+"a": null,
+"au": "约翰·菲洛波努斯",
+"y": 567,
+"g": "论著",
+"lang": "希腊语",
+"s": "菲洛波努斯阐述“三神论”的论著，今存残篇"
+}
+},
+{
+"op": "rset",
+"k": "P_jacobB|W_philopd|570",
+"v": {
+"w": "W_philotrin"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_psquint",
+"t": "演说辞（托名昆体良）",
+"a": null,
+"au": "托名昆体良",
+"y": 150,
+"g": "修辞",
+"lang": "拉丁语",
+"s": "托名昆体良的《大演说辞》与《小演说辞》"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_quint|1160",
+"v": {
+"w": "W_psquint"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_florus",
+"t": "李维摘要",
+"a": null,
+"au": "弗洛鲁斯",
+"y": 130,
+"g": "历史",
+"lang": "拉丁语",
+"s": "弗洛鲁斯据李维编成的罗马史摘要"
+}
+},
+{
+"op": "rset",
+"k": "I_lorsch|W_livy|860",
+"v": {
+"w": "W_florus",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 93, pp. 83–84"
+}
+},
+{
+"op": "rset",
+"k": "G_eng_nobles|W_horae|1415",
+"v": {
+"n": "萨福克伯爵迈克尔·德拉波尔把一部原属约翰·德拉波尔（受赠之子的兄弟）的小初级祈祷书留给儿子"
+},
+"m": "原属其兄弟约翰"
+},
+{
+"op": "rset",
+"k": "G_chiltern_lollards|W_wycbible|1521",
+"v": {
+"n": "老约翰·斯克里文纳被控“把书从一家带到另一家”；伦敦金匠约翰·巴雷特之妻琼把《马太福音》《马可福音》借给他，他后来交给了史密斯主教",
+"src+": "，pp. 224–228"
+},
+"m": "琼·斯克里文纳"
+},
+{
+"op": "rset",
+"k": "G_chiltern_lollards|W_wycbible|1521",
+"v": {
+"n": "阿默舍姆的艾丽斯·桑德斯给托马斯·霍姆斯十二便士，托他给女儿买一部英语书；另一次她出六便士凑钱买一部值五马克的英语书",
+"src+": "，p. 231"
+},
+"m": "托马斯·霍姆斯出六便士"
+},
+{
+"op": "rset",
+"k": "G_chiltern_lollards|W_wycbible|1521",
+"v": {
+"src+": "，p. 236"
+},
+"m": "科林斯另被控"
+},
+{
+"op": "rset",
+"k": "G_chiltern_lollards|W_horae|1521",
+"v": {
+"src+": "，p. 236"
+},
+"m": "科林斯还有"
+},
+{
+"op": "rdrset",
+"id": "I_pr_anon_augsburg",
+"v": {
+"n": "约翰·许斯勒印坊（奥格斯堡）",
+"s": "GW 所记印者：Johann Schüssler"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_anon_rom",
+"v": {
+"n": "施魏因海姆与潘纳茨印坊（罗马）",
+"s": "GW 所记印者：Konrad Sweynheym 与 Arnold Pannartz"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_anon_florenz",
+"v": {
+"n": "圣雅各布·迪里波利修女院印坊（佛罗伦萨）",
+"s": "GW 所记印者：Apud S. Jacobum de Ripoli"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_anon_florenz|W_horae|1477",
+"v": {
+"n": "意大利语“鞭笞会兄弟会”（Compagnia dei Battuti）时辰书（GW 13391），不晚于 1477 年 8 月"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_anon_nurnberg",
+"v": {
+"n": "约翰·森森施密特印坊（纽伦堡）",
+"s": "GW 推定印者：Johann Sensenschmidt"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_anon_valencia",
+"v": {
+"n": "费尔南德斯与帕尔马特印坊（瓦伦西亚）",
+"s": "印者：Alfonso Fernández de Córdoba 与 Lambert Palmart，为菲利普·菲兹兰特印"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_bibcat",
+"t": "瓦伦西亚圣经（加泰罗尼亚语）",
+"a": null,
+"au": "博尼法西·费雷尔 译",
+"y": 1478,
+"g": "圣经",
+"lang": "加泰罗尼亚语",
+"s": "博尼法西·费雷尔译的加泰罗尼亚语圣经，1478 年印行，今仅存版记一叶"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_anon_valencia|W_vulg|1478",
+"v": {
+"w": "W_bibcat",
+"n": "首个加泰罗尼亚语圣经印本，今仅存版记一叶"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_druckerdesspeculum_utrecht",
+"v": {
+"n": "尼德兰“原型印刷”印坊",
+"s": "GW 订正为 Prototypographie（旧称 Drucker des Speculum）"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_claudedaynevielmeh_lyon",
+"v": {
+"n": "让·德万格勒印坊（里昂）",
+"y": "1494",
+"s": "GW 所记印者：Jean de Vingle（订正旧说 Claude Dayne）"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_claudedaynevielmeh_lyon|W_cicoff|1493",
+"v": {
+"y": 1494,
+"n+": "〔版记作 1493 年 2 月 11 日，旧历，即 1494 年；书为昂茹朗·布雷的法译本〕"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_anon_brugge|W_ovid|1484",
+"v": {
+"p": "I_pr_colardmansion_brugge"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_antoniomiscomini_florenz",
+"v": {
+"n": "威尼斯佚名印坊",
+"place": "威尼斯",
+"y": "约 1476/77",
+"s": "GW 改订为威尼斯印本，印者不详"
+}
+},
+{
+"op": "rdrset",
+"id": "I_pr_simonvostre_paris",
+"v": {
+"s": "GW：für Simon Vostre（沃斯特是出资者）"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_simonvostre_paris|W_lignumvitae|1500",
+"v": {
+"n+": "〔GW 作“1500 年后”〕"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_antoineverard_paris|W_eth|1488",
+"v": {
+"n+": "〔印者 GW 加问号，CIBN 作卡约与马尔尚为韦拉尔印；书为奥雷姆法译本〕"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_bibhist",
+"t": "历史圣经",
+"a": null,
+"au": "居亚尔·德穆兰 译编",
+"y": 1295,
+"g": "圣经",
+"lang": "法语",
+"s": "居亚尔·德穆兰把科梅斯托尔《经院史》与圣经经文译编而成的法语本"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_antoineverard_paris|W_vulg|1500",
+"v": {
+"w": "W_bibhist",
+"n+": "〔GW 作“1500 年后”〕"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_bibde",
+"t": "门特林圣经（德语）",
+"a": null,
+"au": "佚名 译",
+"y": 1466,
+"g": "圣经",
+"lang": "德语",
+"s": "第一部印行的德语全本圣经，斯特拉斯堡，1466 年 6 月 27 日前"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_johannmentelin_strassburg|W_vulg|1466",
+"v": {
+"w": "W_bibde"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_albrechtpfister_bamberg|W_bibpaup|1462",
+"v": {
+"n": "首个德语活字印本（GW 04325，班贝格，普菲斯特，约 1462）"
+},
+"m": "GW04325"
+},
+{
+"op": "rset",
+"k": "I_pr_albrechtpfister_bamberg|W_bibpaup|1462",
+"v": {
+"n": "首个拉丁文活字印本（GW 04326，约 1462/63），此前已有雕版本《穷人圣经》"
+},
+"m": "GW04326"
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_melos",
+"t": "爱之歌",
+"a": null,
+"au": "理查德·罗尔",
+"y": 1340,
+"g": "灵修",
+"lang": "拉丁语",
+"s": "理查德·罗尔的《爱之歌》（Melos amoris）"
+}
+},
+{
+"op": "rset",
+"k": "I_syon|W_incendium|1504",
+"v": {
+"w": "W_melos",
+"n": "罗尔《爱之歌》，目录注明“据说为其亲笔”，同册另有其所作圣母颂歌"
+}
+},
+{
+"op": "wadd",
+"v": {
+"id": "W_psychomachia",
+"t": "灵魂之战",
+"a": "P_prudentius",
+"au": null,
+"y": 405,
+"g": "诗歌",
+"lang": "拉丁语",
+"s": "普鲁登修斯的寓意长诗，写美德与恶习交战"
+}
+},
+{
+"op": "rset",
+"k": "I_bobbio|W_peristeph|950",
+"v": {
+"w": "W_psychomachia",
+"n": "普鲁登修斯著作至少 4 部：nº 397、612 未注篇名，nº 510 为《灵魂之战》，nº 586 与塞杜利乌斯、尤文库斯、普罗斯佩尔合订",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 32, nº 397, 510, 586, 612, pp. 64–73"
+}
+}
+]

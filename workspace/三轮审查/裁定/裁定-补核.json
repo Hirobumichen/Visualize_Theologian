@@ -1,0 +1,2617 @@
+[
+{
+"op": "compact"
+},
+{
+"op": "sset",
+"id": "P_joachim",
+"i": 3,
+"f": 3,
+"chk": "离熙笃会建菲奥雷修会",
+"v": "切莱斯廷三世 1196 年 8 月 25 日批准诏书；卢卡斯《焦阿基诺传》"
+},
+{
+"op": "sset",
+"id": "P_eckhart",
+"i": 2,
+"f": 3,
+"chk": "萨克森会省长",
+"v": "多明我会 1303 年贝桑松总会议录（MOPH 3, p. 319，确认分设萨克森会省）；Ruh 1985"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 1,
+"f": 3,
+"chk": "伯利恒堂讲道者",
+"v": "Spinka, John Hus: A Biography (Princeton 1968)"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 2,
+"f": 3,
+"chk": "大主教焚威克里夫书，胡斯被禁讲道",
+"v": "Palacký 编《Documenta Mag. Joannis Hus》（1869）；Spinka 1968（原为空）"
+},
+{
+"op": "sset",
+"id": "P_gerson",
+"i": 0,
+"f": 3,
+"chk": "继阿伊任巴黎大学校长",
+"v": "McGuire, Jean Gerson and the Last Medieval Reformation (University Park 2005)"
+},
+{
+"op": "sset",
+"id": "P_savonarola",
+"i": 0,
+"f": 3,
+"chk": "离家入多明我会",
+"v": "萨伏那洛拉 1475 年致父书；《论世界的毁灭》《论教会的毁灭》诗；Ridolfi 1952"
+},
+{
+"op": "sset",
+"id": "P_savonarola",
+"i": 1,
+"f": 3,
+"chk": "回佛罗伦萨讲启示录",
+"v": "Ridolfi 1952；《预言真理纲要》（Compendium revelationum，1495）"
+},
+{
+"op": "sset",
+"id": "P_savonarola",
+"i": 3,
+"f": 3,
+"chk": "拒教宗召唤，被绝罚",
+"v": "亚历山大六世 1497 年 5 月 13 日绝罚令；Ridolfi 1952"
+},
+{
+"op": "sset",
+"id": "P_savonarola",
+"i": 4,
+"f": 3,
+"chk": "火验失败，受刑处死",
+"v": "萨伏那洛拉《诗篇 51 默想》（Infelix ego）；审讯记录；Ridolfi 1952"
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 2,
+"f": 3,
+"chk": "耶路撒冷橄榄山",
+"v": "帕拉狄乌斯《劳苏斯史》46、54（老梅拉尼娅与鲁菲努斯）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_theodoreT",
+"i": 0,
+"f": 3,
+"chk": "塔尔苏斯出身，求学安提阿与君士坦丁堡",
+"v": "比德《英吉利教会史》4.1；Bischoff & Lapidge 1994，第 1–2 章（原为空）"
+},
+{
+"op": "sset",
+"id": "P_theodoreT",
+"i": 1,
+"f": 3,
+"chk": "罗马的希腊修士",
+"v": "Lapidge 1995（“The Career of Archbishop Theodore”）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_johnD",
+"i": 0,
+"f": 3,
+"chk": "哈里发宫廷财务官",
+"v": "耶路撒冷的约翰（10 世纪）《大马士革的约翰传》；Louth 2002 第 1 章（原为空）"
+},
+{
+"op": "sset",
+"id": "P_johnD",
+"i": 1,
+"f": 3,
+"chk": "入圣萨巴修院",
+"v": "《大马士革的约翰传》；Louth 2002 第 1 章；入修院年代学界有争议（Auzépy 认为可能晚至 720 年代以后）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_lanfranc",
+"i": 0,
+"f": 3,
+"chk": "帕维亚法学者出走诺曼底",
+"v": "米洛·克里斯平《兰弗朗克传》（PL 150, 29–58）；吉尔贝·克里斯平《埃卢安传》"
+},
+{
+"op": "sset",
+"id": "P_peterV",
+"i": 0,
+"f": 3,
+"chk": "克吕尼院长",
+"v": "里歇的拉道尔夫《可敬者彼得传》（PL 189, 15–28）；Constable, The Letters of Peter the Venerable II (1967)"
+},
+{
+"op": "sset",
+"id": "P_hughSV",
+"i": 0,
+"f": 3,
+"chk": "入圣维克托",
+"v": "Baron, Science et sagesse chez Hugues de Saint-Victor (Paris 1957)"
+},
+{
+"op": "sset",
+"id": "P_gratian",
+"i": 1,
+"f": 3,
+"chk": "第二稿扩充",
+"v": "Winroth 2000；“由他本人或学生扩充”应作“温罗斯认为扩充者另有其人，今多称格拉提安二”"
+},
+{
+"op": "sset",
+"id": "P_albert",
+"i": 0,
+"f": 3,
+"chk": "帕多瓦入多明我会",
+"v": "Tugwell, Albert and Thomas: Selected Writings (1988) 导言；Weisheipl 编 Albertus Magnus and the Sciences (1980)"
+},
+{
+"op": "sset",
+"id": "P_albert",
+"i": 1,
+"f": 3,
+"chk": "巴黎",
+"v": "Weisheipl 1980 年表；Tugwell 1988"
+},
+{
+"op": "sset",
+"id": "P_albert",
+"i": 2,
+"f": 3,
+"chk": "科隆学馆",
+"v": "多明我会 1248 年巴黎总会议录（MOPH 3, p. 41，确认四会省各设总学馆）；Weisheipl 1980"
+},
+{
+"op": "sset",
+"id": "P_albert",
+"i": 3,
+"f": 3,
+"chk": "雷根斯堡主教",
+"v": "亚历山大四世 1260 年任命书；Weisheipl 1980"
+},
+{
+"op": "sset",
+"id": "P_marsilius",
+"i": 0,
+"f": 3,
+"chk": "巴黎大学校长",
+"v": "Denifle–Chatelain《巴黎大学档案集》II, no. 698, p. 158（1313 年 3 月 12 日）；Gewirth 1951"
+},
+{
+"op": "sset",
+"id": "P_marsilius",
+"i": 1,
+"f": 3,
+"chk": "《和平保卫者》",
+"v": "《和平保卫者》（原为空）；“与让丹的约翰合著”宜改为“传统上说与让丹合著，今多认为马西利奥独著”"
+},
+{
+"op": "sset",
+"id": "P_marsilius",
+"i": 2,
+"f": 3,
+"chk": "身份暴露后投巴伐利亚的路德维希",
+"v": "约翰二十二世 1327 年 4 月 3 日诏书（CUP II, no. 864, pp. 301–302，点名马西利奥与让丹）、同年 10 月 23 日诏书《Licet iuxta doctrinam》；Gewirth 1951"
+},
+{
+"op": "sset",
+"id": "P_bessarion",
+"i": 0,
+"f": 3,
+"chk": "米斯特拉师从卜列东",
+"v": "Mohler, Kardinal Bessarion I (1923) pp. 41–47；贝萨里昂致卜列东之子书（Mohler III）"
+},
+{
+"op": "sset",
+"id": "P_bessarion",
+"i": 1,
+"f": 3,
+"chk": "尼西亚都主教",
+"v": "西尔维斯特·叙罗普洛斯《回忆录》3–4（Laurent 1971）"
+},
+{
+"op": "sset",
+"id": "P_bessarion",
+"i": 2,
+"f": 3,
+"chk": "佛罗伦萨支持合一",
+"v": "Gill, The Council of Florence (1959)；《Acta graeca》（Concilium Florentinum Documenta et Scriptores V）"
+},
+{
+"op": "sset",
+"id": "P_bessarion",
+"i": 3,
+"f": 3,
+"chk": "枢机",
+"v": "Eubel, Hierarchia catholica II (1914), pp. 7–8（1439 年 12 月 18 日第三次册封，第 11 号）"
+},
+{
+"op": "sset",
+"id": "P_bessarion",
+"i": 4,
+"f": 3,
+"chk": "捐书威尼斯",
+"v": "1468 年 5 月 31 日捐赠文书（马尔恰纳图书馆 cod. Lat. XIV, 14 (= 4235)；Omont 1894 刊）；Labowsky, Bessarion’s Library and the Biblioteca Marciana (1979)"
+},
+{
+"op": "sset",
+"id": "P_valla",
+"i": 0,
+"f": 3,
+"chk": "《论快乐》",
+"v": "瓦拉《论快乐》（De voluptate，1431；后改题《论真善》）"
+},
+{
+"op": "sset",
+"id": "P_valla",
+"i": 2,
+"f": 3,
+"chk": "那不勒斯受审",
+"v": "瓦拉《驳诽谤者，致尤金四世的辩护》（Apologia ad Eugenium IV）"
+},
+{
+"op": "sset",
+"id": "P_valla",
+"i": 3,
+"f": 3,
+"chk": "尼古拉五世召入罗马",
+"v": "教廷文书任命记录；Camporeale 1972"
+},
+{
+"op": "sset",
+"id": "P_theodoreM",
+"i": 2,
+"f": 3,
+"chk": "身后成为争议中心",
+"v": "补出处（如以弗所会议后西里尔与马里乌斯·墨卡托对狄奥多尔的攻击；Sullivan 1956）"
+},
+{
+"op": "sset",
+"id": "P_severus",
+"i": 1,
+"f": 3,
+"chk": "巴勒斯坦修士",
+"v": "撒迦利亚《塞维鲁传》（Brock & Fitzgerald 2013）"
+},
+{
+"op": "sset",
+"id": "P_severus",
+"i": 2,
+"f": 3,
+"chk": "在君士坦丁堡为合性论辩护",
+"v": "撒迦利亚《塞维鲁传》；贝特阿夫托尼亚的约翰《塞维鲁传》（均见 Brock & Fitzgerald 2013，TTH 59）"
+},
+{
+"op": "sset",
+"id": "P_severus",
+"i": 4,
+"f": 3,
+"chk": "流亡埃及",
+"v": "贝特阿夫托尼亚的约翰《塞维鲁传》（Brock & Fitzgerald 2013）；536 年君士坦丁堡会议文献（ACO III）"
+},
+{
+"op": "sset",
+"id": "P_donatus",
+"i": 2,
+"f": 3,
+"chk": "非洲教会实际首脑",
+"v": "奥普塔图斯《驳多纳图派》1–3；奥古斯丁《论洗礼》"
+},
+{
+"op": "sset",
+"id": "P_narsai",
+"i": 0,
+"f": 3,
+"chk": "埃德萨“波斯人学校”师生",
+"v": "巴尔哈德贝沙巴《学校创立记》（PO 4.4）；Vööbus 1965（原为空）"
+},
+{
+"op": "sset",
+"id": "P_narsai",
+"i": 1,
+"f": 3,
+"chk": "因派别冲突出走",
+"v": "巴尔哈德贝沙巴《学校创立记》（PO 4.4）；Vööbus, History of the School of Nisibis (CSCO 266, 1965)"
+},
+{
+"op": "sset",
+"id": "P_eusebiusN",
+"i": 4,
+"f": 3,
+"chk": "君士坦丁堡主教",
+"v": "阿塔纳修《论会议》22–25；苏格拉底《教会史》2.7、2.10（原为空）"
+},
+{
+"op": "sset",
+"id": "P_eunomius",
+"i": 0,
+"f": 3,
+"chk": "埃提乌斯的学生与秘书",
+"v": "斐洛斯托吉乌斯《教会史》3.20；Kopecek 1979（原为空）"
+},
+{
+"op": "sset",
+"id": "P_eunomius",
+"i": 3,
+"f": 3,
+"chk": "被定为异端、流放",
+"v": "《狄奥多西法典》16.5.6、16.5.11–13、16.5.34；索佐门《教会史》7.17；斐洛斯托吉乌斯《教会史》10.6"
+},
+{
+"op": "sset",
+"id": "P_theophilus",
+"i": 0,
+"f": 3,
+"chk": "任亚历山大主教",
+"v": "苏格拉底《教会史》5.12、6.7；索佐门《教会史》7.14、8.11"
+},
+{
+"op": "sset",
+"id": "P_dionysius",
+"i": 2,
+"f": 3,
+"chk": "首次在会议场合被援引",
+"v": "马罗尼亚的英诺森提乌斯《与塞维鲁派会谈记》（ACO IV.2, pp.169–184）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_dionysius",
+"i": 3,
+"f": 3,
+"chk": "被认作使徒门生而获极高权威",
+"v": "Rorem 1993；Suchla 1990 导言（马克西姆《注疏》、爱留根纳译本、瓦拉与伊拉斯谟的质疑）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_alexander",
+"i": 0,
+"f": 3,
+"chk": "任亚历山大主教",
+"v": "索佐门《教会史》1.15；亚他那修《驳阿里乌派护教书》"
+},
+{
+"op": "sset",
+"id": "P_alexander",
+"i": 2,
+"f": 3,
+"chk": "尼西亚会议",
+"v": "苏格拉底《教会史》1.8；亚他那修《驳阿里乌派护教书》6"
+},
+{
+"op": "sset",
+"id": "P_alexander",
+"i": 3,
+"f": 3,
+"chk": "去世，指定亚他那修继任",
+"v": "亚他那修《驳阿里乌派护教书》6；《亚他那修节期书信索引》序、第 3 年；索佐门《教会史》2.17"
+},
+{
+"op": "sset",
+"id": "P_ulfilas",
+"i": 1,
+"f": 3,
+"chk": "率信徒迁入默西亚",
+"v": "奥克森提乌斯《论乌尔菲拉的信仰、生平与死亡》（Scholia Arriana，Gryson 编 SC 267）；斐洛斯托吉乌斯《教会史》2.5"
+},
+{
+"op": "sset",
+"id": "P_diodore",
+"i": 1,
+"f": 3,
+"chk": "“学园”导师",
+"v": "苏格拉底《教会史》6.3；索佐门《教会史》8.2；另“字面—历史解经（theoria）”宜作“以历史为本的 theoria（洞见）解经”"
+},
+{
+"op": "sset",
+"id": "P_diodore",
+"i": 3,
+"f": 3,
+"chk": "身后被西里尔派攻击",
+"v": "亚历山大的西里尔《驳狄奥多罗与狄奥多尔》（约 438，残篇）；年代宜改“约 438 起”"
+},
+{
+"op": "sset",
+"id": "P_gelasius",
+"i": 0,
+"f": 3,
+"chk": "辅佐菲利克斯三世",
+"v": "Thiel 编《Epistolae Romanorum pontificum》1（1868）所收菲利克斯三世与格拉修书信；格拉修《阿卡修案纪要》（原为空）"
+},
+{
+"op": "sset",
+"id": "P_philoxenus",
+"i": 1,
+"f": 3,
+"chk": "马布格（希拉波利斯）主教",
+"v": "菲洛克塞努斯《约翰福音序言注》（de Halleux 编，CSCO 380–381, 1977）；哈克勒译本托马斯题记（616，记 508 年波利卡普为菲洛克塞努斯修订）"
+},
+{
+"op": "sset",
+"id": "P_philoxenus",
+"i": 2,
+"f": 3,
+"chk": "修道著作",
+"v": "《讲道十三篇》（Budge 1894）"
+},
+{
+"op": "sset",
+"id": "P_philoxenus",
+"i": 3,
+"f": 3,
+"chk": "被查士丁一世流放",
+"v": "叙利亚人米海尔《编年史》9.14（Chabot II, p. 171）；de Halleux 1963"
+},
+{
+"op": "sset",
+"id": "P_aetius",
+"i": 2,
+"f": 3,
+"chk": "被流放",
+"v": "斐洛斯托吉乌斯《教会史》4.12、5.1–2、6.7、9.4"
+},
+{
+"op": "sset",
+"id": "P_ambrosiaster",
+"i": 0,
+"f": 3,
+"chk": "罗马匿名作者",
+"v": "Souter 1905；Vogels，CSEL 81 导言（原为空）"
+},
+{
+"op": "sset",
+"id": "P_maximus",
+"i": 1,
+"f": 3,
+"chk": "克里索波利斯修道",
+"v": "希腊文《马克西姆传》；Jankowiak & Booth 2015 新年表（原为空）"
+},
+{
+"op": "sset",
+"id": "P_burchard",
+"i": 0,
+"f": 3,
+"chk": "沃尔姆斯主教",
+"v": "《沃尔姆斯主教布尔夏德传》（Vita Burchardi，MGH SS 4）"
+},
+{
+"op": "sset",
+"id": "P_burchard",
+"i": 2,
+"f": 3,
+"chk": "为沃尔姆斯庄园订《家规》",
+"v": "《沃尔姆斯教会家规》（Lex familiae Wormatiensis ecclesiae，MGH Const. 1, no. 438）"
+},
+{
+"op": "sset",
+"id": "P_timothyI",
+"i": 0,
+"f": 3,
+"chk": "当选东方教会宗主教",
+"v": "马里·伊本·苏莱曼《塔之书》提摩太传（Gismondi 编，Roma 1899）；巴尔·赫卜烈思《教会编年史》第 2 部"
+},
+{
+"op": "sset",
+"id": "P_benedictA",
+"i": 1,
+"f": 3,
+"chk": "阿尼亚纳立苦修院",
+"v": "阿尔多《阿尼亚纳的本笃传》2–4"
+},
+{
+"op": "sset",
+"id": "P_louis",
+"i": 0,
+"f": 3,
+"chk": "阿基坦王",
+"v": "“天文学家”《路易传》3–20；阿尼亚纳的本笃传（Ardo）"
+},
+{
+"op": "sset",
+"id": "P_louis",
+"i": 1,
+"f": 3,
+"chk": "皇帝，推“改正”",
+"v": "《帝国规划》（Ordinatio imperii 817，MGH Capit. I, no. 136）；“天文学家”《路易传》"
+},
+{
+"op": "sset",
+"id": "P_louis",
+"i": 2,
+"f": 3,
+"chk": "阿提尼公开忏悔",
+"v": "《法兰克王室编年史》822 年条；“天文学家”《路易传》35"
+},
+{
+"op": "sset",
+"id": "P_sergius",
+"i": 0,
+"f": 3,
+"chk": "君士坦丁堡牧首",
+"v": "《复活节编年》626 年条；Kaegi 2003（原为空）"
+},
+{
+"op": "sset",
+"id": "P_tarasius",
+"i": 2,
+"f": 3,
+"chk": "“通奸之争”中的妥协",
+"v": "斯图迪特的塞奥多尔书信；伊格纳提乌斯《塔拉修斯传》（原为空）"
+},
+{
+"op": "sset",
+"id": "P_elipandus",
+"i": 0,
+"f": 3,
+"chk": "托莱多大主教（伊斯兰统治下）",
+"v": "埃利潘杜斯《致米格提乌斯书》（Gil 编 Corpus scriptorum Muzarabicorum I）；Cavadini, The Last Christology of the West (Philadelphia 1993)"
+},
+{
+"op": "sset",
+"id": "P_felix",
+"i": 0,
+"f": 3,
+"chk": "乌赫尔主教，支持嗣子论",
+"v": "阿尔昆《驳费利克斯》；《法兰克王室年代记》792 年条；Cavadini 1993（原为空）"
+},
+{
+"op": "sset",
+"id": "P_ansgar",
+"i": 2,
+"f": 3,
+"chk": "汉堡（后汉堡—不来梅）大主教",
+"v": "林贝特《安斯加尔传》12–16（原为空）；年份→832–865（受立与领披带在 831/832）"
+},
+{
+"op": "sset",
+"id": "P_cerularius",
+"i": 0,
+"f": 3,
+"chk": "牧首",
+"v": "普塞洛斯《致克鲁拉里奥斯葬礼演说》；斯基里泽斯《历史概要》"
+},
+{
+"op": "sset",
+"id": "P_cerularius",
+"i": 1,
+"f": 3,
+"chk": "关闭拉丁礼教堂",
+"v": "奥赫里德的利奥致特拉尼的约翰书（1053）；洪贝尔《驳希腊人诽谤》"
+},
+{
+"op": "sset",
+"id": "P_cerularius",
+"i": 3,
+"f": 3,
+"chk": "被伊萨克一世罢黜",
+"v": "普塞洛斯《控诉书》（Kurtz–Drexl 编）；斯基里泽斯续编"
+},
+{
+"op": "sset",
+"id": "P_gilbert",
+"i": 0,
+"f": 3,
+"chk": "从沙特尔的贝尔纳、拉昂的安瑟伦学习",
+"v": "Häring 1966 导言；索尔兹伯里的约翰《教宗史》8（原为空）"
+},
+{
+"op": "sset",
+"id": "P_gilbert",
+"i": 1,
+"f": 3,
+"chk": "沙特尔学校教师、座堂文书长（1126）",
+"v": "Häring 1966 导言（沙特尔档案中的文书长署名）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_gilbert",
+"i": 3,
+"f": 3,
+"chk": "普瓦捷主教",
+"v": "索尔兹伯里的约翰《教宗史》8；弗赖辛的奥托《腓特烈行传》1.48（原为空）"
+},
+{
+"op": "sset",
+"id": "P_williamC",
+"i": 1,
+"f": 3,
+"chk": "《世界哲学》",
+"v": "孔什的纪尧姆《世界哲学》（Maurach 1980 本）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_williamC",
+"i": 3,
+"f": 3,
+"chk": "为安茹的亨利（后来的亨利二世）任师",
+"v": "《哲学对话》序（Ronca 1997 本）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_ivo",
+"i": 0,
+"f": 3,
+"chk": "贝克从兰弗朗克学",
+"v": "托里尼的罗贝尔《编年史》1117 年条（Howlett 编，RS 82/4, pp. 100–101）"
+},
+{
+"op": "sset",
+"id": "P_siger",
+"i": 0,
+"f": 3,
+"chk": "巴黎文学院教师",
+"v": "西格尔《论灵魂第三卷问题集》（Bazán 1972）；Van Steenberghen 1977"
+},
+{
+"op": "sset",
+"id": "P_siger",
+"i": 2,
+"f": 3,
+"chk": "修正立场",
+"v": "西格尔《论理智灵魂》、《原因之书问题》（Marlasca 1972）"
+},
+{
+"op": "sset",
+"id": "P_williamSA",
+"i": 0,
+"f": 3,
+"chk": "巴黎在俗教师领袖",
+"v": "Dufeil 1972；《巴黎大学文献集》（CUP I）"
+},
+{
+"op": "sset",
+"id": "P_nachmanides",
+"i": 2,
+"f": 3,
+"chk": "被迫出走，移居巴勒斯坦",
+"v": "《辩论记》跋；1265 年 4 月 12 日海梅一世判决（Denifle, “Quellen zur Disputation Pablos Christiani mit Mose Nachmani”, Historisches Jahrbuch 8, 1887, pp. 239–240）；纳赫曼尼德 1267 年自耶路撒冷致子书信"
+},
+{
+"op": "sset",
+"id": "P_nachmanides",
+"i": 3,
+"f": 3,
+"chk": "在阿卡完成《妥拉注》",
+"v": "纳赫曼尼德《妥拉注》（利未记 26:16 注自述到耶路撒冷后补写）；Caputo 2007（原为空）"
+},
+{
+"op": "sset",
+"id": "P_bonifaceVIII",
+"i": 0,
+"f": 3,
+"chk": "学法学〔是否在博洛尼亚有争议〕，任教廷官员",
+"v": "Paravicini Bagliani《Boniface VIII》2003；Boase 1933（原为空）"
+},
+{
+"op": "sset",
+"id": "P_bonifaceVIII",
+"i": 1,
+"f": 3,
+"chk": "切莱斯廷五世辞位后当选",
+"v": "斯特凡内斯基《切莱斯廷传》（Opus metricum）；Paravicini Bagliani 2003（原为空）"
+},
+{
+"op": "sset",
+"id": "P_bonifaceVIII",
+"i": 5,
+"f": 3,
+"chk": "阿纳尼事件",
+"v": "乔瓦尼·维拉尼《新编年史》9.63（Porta 本；旧本作 8.63）；Coste, Boniface VIII en procès (Roma 1995)"
+},
+{
+"op": "sset",
+"id": "P_marieO",
+"i": 1,
+"f": 3,
+"chk": "瓦尼附近隐居",
+"v": "雅克·德维特里《瓦尼的玛丽传》序及卷 2（Huygens 编，CCCM 252, 2012）"
+},
+{
+"op": "sset",
+"id": "P_roscelin",
+"i": 1,
+"f": 3,
+"chk": "苏瓦松会议被迫撤回三神论倾向",
+"v": "安瑟伦书信 136、《论道成肉身书》1（原为空）"
+},
+{
+"op": "sset",
+"id": "P_william",
+"i": 0,
+"f": 3,
+"chk": "巴黎主教座堂学校教师",
+"v": "阿伯拉尔《我的苦难史》（Monfrin 编）；Lottin 1959 所刊语录"
+},
+{
+"op": "sset",
+"id": "P_william",
+"i": 2,
+"f": 3,
+"chk": "沙隆主教",
+"v": "明谷的贝尔纳传（《第一传》I.7，圣蒂耶里的纪尧姆）"
+},
+{
+"op": "sset",
+"id": "P_suger",
+"i": 0,
+"f": 3,
+"chk": "圣但尼修院长",
+"v": "圣但尼的威廉《叙热传》；叙热《论其管理》"
+},
+{
+"op": "sset",
+"id": "P_suger",
+"i": 2,
+"f": 3,
+"chk": "摄政法国",
+"v": "圣但尼的威廉《叙热传》；叙热书信（摄政期间）；Grant 1998"
+},
+{
+"op": "sset",
+"id": "P_ottoF",
+"i": 0,
+"f": 3,
+"chk": "巴黎学习",
+"v": "《克洛斯特新堡编年》（Continuatio Claustroneoburgensis，MGH SS 9, pp. 610 f.）；Ehlers 2013"
+},
+{
+"op": "sset",
+"id": "P_ottoF",
+"i": 1,
+"f": 3,
+"chk": "入熙笃会",
+"v": "《克洛斯特新堡编年》（MGH SS 9, pp. 610 f.）；《双城编年史》A1 抄本卷 1 序旁注（Hofmeister 1912 本 p. 3 注）；Ehlers 2013"
+},
+{
+"op": "sset",
+"id": "P_ottoF",
+"i": 2,
+"f": 3,
+"chk": "弗赖辛主教",
+"v": "拉赫温《腓特烈行传》4.14"
+},
+{
+"op": "sset",
+"id": "P_becket",
+"i": 0,
+"f": 3,
+"chk": "坎特伯雷大主教西奥博尔德的文书",
+"v": "William FitzStephen《Vita S. Thomae》c.4–9（MTB III, pp. 15–17）；Edward Grim《Vita》c.11–13（MTB II）"
+},
+{
+"op": "sset",
+"id": "P_becket",
+"i": 1,
+"f": 3,
+"chk": "亨利二世的大法官",
+"v": "William FitzStephen《Vita》c.10–24（MTB III）"
+},
+{
+"op": "sset",
+"id": "P_becket",
+"i": 2,
+"f": 3,
+"chk": "任坎特伯雷大主教后转向",
+"v": "Edward Grim《Vita》c.15–21（MTB II）；Herbert of Bosham《Vita》3.1–6（MTB III）"
+},
+{
+"op": "sset",
+"id": "P_becket",
+"i": 3,
+"f": 3,
+"chk": "拒绝克拉伦登宪章，流亡",
+"v": "《克拉伦登宪章》（Stubbs, Select Charters）；William FitzStephen《Vita》c.35–69（MTB III）"
+},
+{
+"op": "sset",
+"id": "P_becket",
+"i": 4,
+"f": 3,
+"chk": "回国后被杀于主教座堂",
+"v": "Edward Grim《Vita》c.79–86（MTB II）；亚历山大三世封圣诏书 1173 年 3 月"
+},
+{
+"op": "sset",
+"id": "P_alanus",
+"i": 3,
+"f": 3,
+"chk": "入熙笃会",
+"v": "d’Alverny, Alain de Lille: textes inédits (Paris 1965) 导言"
+},
+{
+"op": "sset",
+"id": "P_donin",
+"i": 0,
+"f": 3,
+"chk": "被拉比绝罚",
+"v": "《拉比耶希尔辩论记》（Vikkuaḥ Rabbenu Yeḥiel mi-Pariz）开篇"
+},
+{
+"op": "sset",
+"id": "P_louisIX",
+"i": 0,
+"f": 3,
+"chk": "即位，母亲布兰卡摄政",
+"v": "南吉的纪尧姆《路易传》；茹安维尔《圣路易传》§§ 70–74（Wailly 本）"
+},
+{
+"op": "sset",
+"id": "P_louisIX",
+"i": 2,
+"f": 3,
+"chk": "焚塔木德",
+"v": "《塔木德审判》拉丁卷宗（Paris BnF lat. 16558）；拉罗谢尔的尼古拉·多宁控词；Le Goff, Saint Louis (1996)"
+},
+{
+"op": "sset",
+"id": "P_angela",
+"i": 1,
+"f": 3,
+"chk": "阿西西路上的狂喜",
+"v": "《书》（备忘录）第 3 章（Thier & Calufetti 1985）"
+},
+{
+"op": "sset",
+"id": "P_angela",
+"i": 2,
+"f": 3,
+"chk": "向告解神父阿诺尔德口述经历",
+"v": "《书》（备忘录）序与第 1 章"
+},
+{
+"op": "sset",
+"id": "P_bekkos",
+"i": 0,
+"f": 3,
+"chk": "入狱期间读希腊教父，转而支持合一",
+"v": "帕基梅雷斯《历史》V.15（Failler 本）"
+},
+{
+"op": "sset",
+"id": "P_bekkos",
+"i": 1,
+"f": 3,
+"chk": "牧首，支持里昂合一",
+"v": "帕基梅雷斯《历史》V.24；Riebe 2005"
+},
+{
+"op": "sset",
+"id": "P_philipIV",
+"i": 0,
+"f": 3,
+"chk": "即位",
+"v": "Strayer 1980 第 1 章；Favier 1978"
+},
+{
+"op": "sset",
+"id": "P_philipIV",
+"i": 1,
+"f": 3,
+"chk": "与卜尼法斯八世斗争",
+"v": "Dupuy《Histoire du différend》（1655）所收文书；Strayer 1980"
+},
+{
+"op": "sset",
+"id": "P_philipIV",
+"i": 2,
+"f": 3,
+"chk": "驱逐犹太人",
+"v": "Jordan《The French Monarchy and the Jews》（1989）第 12–13 章（pp. 200–）"
+},
+{
+"op": "sset",
+"id": "P_philipIV",
+"i": 3,
+"f": 3,
+"chk": "圣殿骑士团案",
+"v": "Barber 1978；1307 年 9 月 14 日逮捕令"
+},
+{
+"op": "sset",
+"id": "P_dante",
+"i": 2,
+"f": 3,
+"chk": "《帝制论》",
+"v": "《帝制论》1.12.6（“如我在《天堂篇》中所说”）；Shaw 2009 导言"
+},
+{
+"op": "sset",
+"id": "P_bridget",
+"i": 0,
+"f": 3,
+"chk": "十三岁出嫁",
+"v": "比吉塔封圣程序（Collijn 1924–1931）；两告解神父《比吉塔传》"
+},
+{
+"op": "sset",
+"id": "P_bridget",
+"i": 2,
+"f": 3,
+"chk": "建救主会",
+"v": "《救主会规》（Regula Salvatoris）；Morris 1999"
+},
+{
+"op": "sset",
+"id": "P_bridget",
+"i": 3,
+"f": 3,
+"chk": "罗马",
+"v": "比吉塔《天上启示录》4.136–144（Tractatus ad pontifices，致教宗诸书）；Morris 1999"
+},
+{
+"op": "sset",
+"id": "P_bridget",
+"i": 4,
+"f": 3,
+"chk": "封圣",
+"v": "卜尼法斯九世封圣谕《Ab origine mundi》（1391）；格尔森《论辨灵》（1415）"
+},
+{
+"op": "sset",
+"id": "P_ailly",
+"i": 0,
+"f": 3,
+"chk": "巴黎神学博士",
+"v": "Guenée, Between Church and State（1991）第 3 部；Oakley 1964"
+},
+{
+"op": "sset",
+"id": "P_ailly",
+"i": 1,
+"f": 3,
+"chk": "大学校长",
+"v": "Denifle–Chatelain《巴黎大学文献集》III–IV（蒙松案 1387–1389，早于任校长）"
+},
+{
+"op": "sset",
+"id": "P_ailly",
+"i": 2,
+"f": 3,
+"chk": "勒皮主教，后转康布雷",
+"v": "Salembier《Le cardinal Pierre d'Ailly》1932；Eubel《Hierarchia catholica》I（勒皮→康布雷）；Guenée 1991"
+},
+{
+"op": "sset",
+"id": "P_ailly",
+"i": 3,
+"f": 3,
+"chk": "枢机",
+"v": "Eubel《Hierarchia catholica》I 33（1411 年 6 月 6 日）"
+},
+{
+"op": "sset",
+"id": "P_ailly",
+"i": 4,
+"f": 3,
+"chk": "康斯坦茨会议",
+"v": "Finke《Acta concilii Constanciensis》II；Oakley 1964"
+},
+{
+"op": "sset",
+"id": "P_michaelC",
+"i": 0,
+"f": 3,
+"chk": "方济会总会长",
+"v": "《二十四任总会长编年史》（Analecta Franciscana 3）；Burr 2001"
+},
+{
+"op": "sset",
+"id": "P_michaelC",
+"i": 2,
+"f": 3,
+"chk": "逃离阿维尼翁投奔巴伐利亚的路德维希",
+"v": "Nicolaus Minorita《编年史》；约翰二十二世绝罚诏书（1328）"
+},
+{
+"op": "sset",
+"id": "P_ubertino",
+"i": 2,
+"f": 3,
+"chk": "维埃纳会议辩护属灵派",
+"v": "Ehrle 刊布的维埃纳会议前文书（ALKG 2–3）；Burr 2001（原为空）"
+},
+{
+"op": "sset",
+"id": "P_ubertino",
+"i": 3,
+"f": 3,
+"chk": "转入本笃会",
+"v": "Burr 2001；Callaey 1911（原为空）"
+},
+{
+"op": "sset",
+"id": "P_bernardG",
+"i": 2,
+"f": 3,
+"chk": "洛代沃主教",
+"v": "Guenée《Entre l'Église et l'État》1987；Eubel《Hierarchia catholica》I（洛代沃主教表）"
+},
+{
+"op": "sset",
+"id": "P_boccaccio",
+"i": 0,
+"f": 3,
+"chk": "《十日谈》",
+"v": "《十日谈》第一日引言；Branca 1977"
+},
+{
+"op": "sset",
+"id": "P_boccaccio",
+"i": 1,
+"f": 3,
+"chk": "结识彼特拉克",
+"v": "彼特拉克《家书》11.1–2；Branca 1977"
+},
+{
+"op": "sset",
+"id": "P_boccaccio",
+"i": 2,
+"f": 3,
+"chk": "转向宗教",
+"v": "彼特拉克《晚年书信》1.5（1362，劝薄伽丘勿焚书弃学）；薄伽丘《但丁颂》"
+},
+{
+"op": "sset",
+"id": "P_kempis",
+"i": 0,
+"f": 3,
+"chk": "入代芬特尔，在拉德温斯门下",
+"v": "肯皮斯《拉德温斯传》；《阿格涅滕山编年史》（原为空）"
+},
+{
+"op": "sset",
+"id": "P_kempis",
+"i": 1,
+"f": 3,
+"chk": "1399 年入阿格涅滕山修院，1406 年领会衣",
+"v": "肯皮斯《阿格涅滕山编年史》1399、1406 年条（原为空）"
+},
+{
+"op": "sset",
+"id": "P_kempis",
+"i": 2,
+"f": 3,
+"chk": "《效法基督》",
+"v": "Delaissé 1956（原为空）"
+},
+{
+"op": "sset",
+"id": "P_kempis",
+"i": 3,
+"f": 3,
+"chk": "去世",
+"v": "《阿格涅滕山编年史》续编 1471 年条（原为空）"
+},
+{
+"op": "sset",
+"id": "P_eugeneIV",
+"i": 0,
+"f": 3,
+"chk": "当选",
+"v": "《教宗名录》续编（Liber pontificalis, Duchesne II 556）；Eubel II"
+},
+{
+"op": "sset",
+"id": "P_eugeneIV",
+"i": 1,
+"f": 3,
+"chk": "与巴塞尔会议冲突",
+"v": "诏书《Quoniam alto》（1431）、《Dudum sacrum》（1433）；Stieber 1978"
+},
+{
+"op": "sset",
+"id": "P_bernardino",
+"i": 0,
+"f": 3,
+"chk": "入方济会",
+"v": "Origo 1962；Mormando 1999（原为空）"
+},
+{
+"op": "sset",
+"id": "P_bernardino",
+"i": 1,
+"f": 3,
+"chk": "意大利巡回讲道",
+"v": "贝尔纳迪诺《1427 年锡耶纳讲道集》；Mormando 1999（原为空）"
+},
+{
+"op": "sset",
+"id": "P_bernardino",
+"i": 2,
+"f": 3,
+"chk": "被控偶像崇拜",
+"v": "Mormando《The Preacher's Demons》（1999）；Origo 1962"
+},
+{
+"op": "sset",
+"id": "P_joan",
+"i": 1,
+"f": 3,
+"chk": "奥尔良解围",
+"v": "《平反审判记录》（Duparc 本）中奥尔良证人证词；《奥尔良之围日志》"
+},
+{
+"op": "sset",
+"id": "P_kydones",
+"i": 0,
+"f": 3,
+"chk": "宫廷官员，学拉丁文",
+"v": "基多尼斯《辩护》第一篇（Apologia I，Mercati 1931 刊布）；书信（Tinnefeld 译）"
+},
+{
+"op": "sset",
+"id": "P_kydones",
+"i": 1,
+"f": 3,
+"chk": "译阿奎那《驳异教大全》",
+"v": "《驳异教大全》希腊译本题记（1354 年 12 月 24 日完成）；基多尼斯《辩护》"
+},
+{
+"op": "sset",
+"id": "P_kydones",
+"i": 2,
+"f": 3,
+"chk": "皈依天主教",
+"v": "基多尼斯《辩护》第一篇；Ryder 2010"
+},
+{
+"op": "sset",
+"id": "P_kydones",
+"i": 3,
+"f": 3,
+"chk": "批判帕拉马斯",
+"v": "基多尼斯反帕拉马斯著作（如《论神的本质与能力》）；Ryder 2010"
+},
+{
+"op": "sset",
+"id": "P_christine",
+"i": 0,
+"f": 3,
+"chk": "嫁给宫廷秘书",
+"v": "克里斯蒂娜《克里斯蒂娜幻象》（L'Avision Christine）3；Willard 1984"
+},
+{
+"op": "sset",
+"id": "P_christine",
+"i": 1,
+"f": 3,
+"chk": "守寡，以写作养家",
+"v": "《克里斯蒂娜幻象》3；《命运变化之书》"
+},
+{
+"op": "sset",
+"id": "P_clementV",
+"i": 0,
+"f": 3,
+"chk": "当选，留在法国",
+"v": "《教宗名录》（Baluze 编《阿维尼翁教宗传》）；Menache 1998"
+},
+{
+"op": "sset",
+"id": "P_clementV",
+"i": 1,
+"f": 3,
+"chk": "定居阿维尼翁",
+"v": "Baluze 编《阿维尼翁教宗传》；Menache 1998"
+},
+{
+"op": "sset",
+"id": "P_clementV",
+"i": 2,
+"f": 3,
+"chk": "维埃纳会议，解散圣殿骑士团",
+"v": "维埃纳会议教令（Vox in excelso、Ad nostrum、Cum de quibusdam）；Müller 1934"
+},
+{
+"op": "sset",
+"id": "P_angelo",
+"i": 0,
+"f": 3,
+"chk": "马尔凯方济属灵派",
+"v": "克拉雷诺《七苦难编年史》第 5 苦难（Rossini 1999）"
+},
+{
+"op": "sset",
+"id": "P_angelo",
+"i": 1,
+"f": 3,
+"chk": "切莱斯廷五世准其成立贫穷隐修团",
+"v": "克拉雷诺《七苦难编年史》第 5–6 苦难；《致教宗的辩护书》（Epistola excusatoria）"
+},
+{
+"op": "sset",
+"id": "P_angelo",
+"i": 2,
+"f": 3,
+"chk": "被约翰二十二世镇压",
+"v": "约翰二十二世诏书《Sancta Romana》（1317 年 12 月 30 日）；Rossini 1999 导言（成书约 1323–1330）"
+},
+{
+"op": "sset",
+"id": "P_fournier",
+"i": 1,
+"f": 3,
+"chk": "枢机",
+"v": "Eubel《Hierarchia catholica》I p.16；Bueno《Defining Heresy》2015 第 1 章"
+},
+{
+"op": "sset",
+"id": "P_buridan",
+"i": 0,
+"f": 3,
+"chk": "巴黎文学院教师",
+"v": "Michael 1985；Zupko 2003，第 1 章（原为空）"
+},
+{
+"op": "sset",
+"id": "P_buridan",
+"i": 2,
+"f": 3,
+"chk": "意志自由",
+"v": "Zupko 2003（原为空）"
+},
+{
+"op": "sset",
+"id": "P_cola",
+"i": 0,
+"f": 3,
+"chk": "赴阿维尼翁",
+"v": "《罗马无名氏编年史》第 18 章（Porta 1979）；Burdach–Piur 书信集（原为空）"
+},
+{
+"op": "sset",
+"id": "P_cola",
+"i": 2,
+"f": 3,
+"chk": "投奔波希米亚查理四世",
+"v": "Burdach–Piur 书信集（致查理四世书信）；Musto 2003（原为空）"
+},
+{
+"op": "sset",
+"id": "P_cola",
+"i": 3,
+"f": 3,
+"chk": "被杀",
+"v": "《罗马无名氏编年史》第 27 章（Porta 1979）"
+},
+{
+"op": "sset",
+"id": "P_oldcastle",
+"i": 0,
+"f": 3,
+"chk": "贵族、罗拉德派保护人",
+"v": "Waugh, “Sir John Oldcastle”, EHR 20 (1905) 434–456, 637–658；McFarlane 1972"
+},
+{
+"op": "sset",
+"id": "P_oldcastle",
+"i": 1,
+"f": 3,
+"chk": "被判异端，越狱",
+"v": "阿伦德尔登记簿所录审判记录（Fasciculi Zizaniorum, RS 5, pp. 433–450）；沃尔辛厄姆《圣奥尔本斯编年史》"
+},
+{
+"op": "sset",
+"id": "P_oldcastle",
+"i": 2,
+"f": 3,
+"chk": "起事失败",
+"v": "沃尔辛厄姆《圣奥尔本斯编年史》1414年条；《Gesta Henrici Quinti》"
+},
+{
+"op": "sset",
+"id": "P_oldcastle",
+"i": 3,
+"f": 3,
+"chk": "被处死",
+"v": "《议会卷宗》1417；沃尔辛厄姆"
+},
+{
+"op": "sset",
+"id": "P_kempe",
+"i": 0,
+"f": 3,
+"chk": "产后危机与异象",
+"v": "《玛格丽·肯普之书》I.1–2（哭泣之恩始于耶路撒冷，见 I.28）"
+},
+{
+"op": "sset",
+"id": "P_kempe",
+"i": 1,
+"f": 3,
+"chk": "与丈夫约定守贞",
+"v": "《玛格丽·肯普之书》I.11（守贞约定）、I.15（穿白衣之命）"
+},
+{
+"op": "sset",
+"id": "P_kempe",
+"i": 2,
+"f": 3,
+"chk": "耶路撒冷朝圣",
+"v": "《玛格丽·肯普之书》I.26–42"
+},
+{
+"op": "sset",
+"id": "P_kempe",
+"i": 3,
+"f": 3,
+"chk": "口述《玛格丽·肯普之书》",
+"v": "《玛格丽·肯普之书》序（Proem）、II.1"
+},
+{
+"op": "sset",
+"id": "P_zabarella",
+"i": 0,
+"f": 3,
+"chk": "帕多瓦教会法学者",
+"v": "Zonta 1915"
+},
+{
+"op": "sset",
+"id": "P_zabarella",
+"i": 1,
+"f": 3,
+"chk": "《论分裂》",
+"v": "扎巴雷拉《论分裂》（De schismate，收入 Schardius《De iurisdictione》1566）；Tierney 1955"
+},
+{
+"op": "sset",
+"id": "P_zabarella",
+"i": 2,
+"f": 3,
+"chk": "康斯坦茨会议",
+"v": "Zonta 1915；《康斯坦茨会议文献》（Finke, Acta concilii Constanciensis）"
+},
+{
+"op": "sset",
+"id": "P_jakoubek",
+"i": 0,
+"f": 3,
+"chk": "恢复饼酒同领",
+"v": "Kaminsky《A History of the Hussite Revolution》（1967）pp. 97–108；胡斯 1415 年 6 月 21 日自康斯坦茨致哈夫利克书（Novotný《M. Jana Husi korespondence a dokumenty》1920）"
+},
+{
+"op": "sset",
+"id": "P_jakoubek",
+"i": 1,
+"f": 3,
+"chk": "圣杯派主要神学家",
+"v": "Kaminsky 1967 第4–7章；De Vooght 1972"
+},
+{
+"op": "sset",
+"id": "P_martinV",
+"i": 1,
+"f": 3,
+"chk": "禁止从教宗向大公会议上诉",
+"v": "马丁五世 1418 年 5 月 10 日在枢机会议宣读禁止上诉宪令（格尔森《An liceat in causis fidei a summo pontifice appellare》驳之）；Stump 1994"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 0,
+"f": 3,
+"chk": "游学意大利",
+"v": "伊拉斯谟致约斯特·约纳斯书（1521，Allen Ep. 1211）；Gleason 1989, ch. 2"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 1,
+"f": 3,
+"chk": "牛津讲保罗书信",
+"v": "伊拉斯谟致约纳斯书（Allen Ep. 1211）；Gleason 1989"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 3,
+"f": 3,
+"chk": "教区会议讲道",
+"v": "科利特《1512 年教省会议讲道》（Oratio ad clerum, 1512）；伊拉斯谟致约纳斯书"
+},
+{
+"op": "sset",
+"id": "P_nicholasV",
+"i": 0,
+"f": 3,
+"chk": "人文主义学者",
+"v": "维斯帕西亚诺·达·比斯蒂奇《名人传》“尼古拉五世”"
+},
+{
+"op": "sset",
+"id": "P_nicholasV",
+"i": 1,
+"f": 3,
+"chk": "当选",
+"v": "《天主教圣统》第 2 卷；Stinger 1985"
+},
+{
+"op": "sset",
+"id": "P_nicholasV",
+"i": 2,
+"f": 3,
+"chk": "大赦年",
+"v": "尼古拉五世 1449 年大赦年诏书 Immensa et innumerabilia；Stinger 1985"
+},
+{
+"op": "sset",
+"id": "P_nicholasV",
+"i": 3,
+"f": 3,
+"chk": "梵蒂冈图书馆",
+"v": "Manfredi 1994；维斯帕西亚诺《名人传》"
+},
+{
+"op": "sset",
+"id": "P_abravanel",
+"i": 0,
+"f": 3,
+"chk": "葡萄牙宫廷",
+"v": "阿布拉瓦内尔《前先知书注》序（1483–84）"
+},
+{
+"op": "sset",
+"id": "P_abravanel",
+"i": 1,
+"f": 3,
+"chk": "投奔卡斯蒂利亚",
+"v": "阿布拉瓦内尔《前先知书注》序"
+},
+{
+"op": "sset",
+"id": "P_abravanel",
+"i": 2,
+"f": 3,
+"chk": "驱逐后流亡意大利",
+"v": "阿布拉瓦内尔《列王纪注》跋、《逾越节的献祭》序"
+},
+{
+"op": "sset",
+"id": "P_alexVI",
+"i": 0,
+"f": 3,
+"chk": "枢机",
+"v": "Pastor《教宗史》第 5 卷；Mallett 1969"
+},
+{
+"op": "sset",
+"id": "P_alexVI",
+"i": 1,
+"f": 3,
+"chk": "当选",
+"v": "布尔夏德《日记》（Diarium）1492 年 8 月；因费苏拉《罗马日记》"
+},
+{
+"op": "sset",
+"id": "P_alexVI",
+"i": 3,
+"f": 3,
+"chk": "萨伏那洛拉被处死",
+"v": "亚历山大六世致佛罗伦萨领主团诸简（1495–1498）；Weinstein 2011"
+},
+{
+"op": "sset",
+"id": "P_giles2",
+"i": 0,
+"f": 3,
+"chk": "奥斯定会总会长",
+"v": "《Aegidii Viterbiensis Registrum generalatus》（de Meijer 编，Fontes historiae OSA，1984–88）；F. X. Martin《Friar, Reformer, and Renaissance Scholar》1992"
+},
+{
+"op": "sset",
+"id": "P_brant",
+"i": 0,
+"f": 3,
+"chk": "巴塞尔法学博士",
+"v": "Knape 1992"
+},
+{
+"op": "sset",
+"id": "P_biel",
+"i": 0,
+"f": 3,
+"chk": "共同生活弟兄会",
+"v": "Faix《Gabriel Biel und die Brüder vom Gemeinsamen Leben》1999；Landeen, Church History 20 (1951) 23–36"
+},
+{
+"op": "sset",
+"id": "P_biel",
+"i": 1,
+"f": 3,
+"chk": "图宾根神学教授",
+"v": "图宾根大学录取与任职档案（Hermelink, Die Matrikeln der Universität Tübingen, 1906）；比尔《四部语录汇集》II d.27"
+},
+{
+"op": "sset",
+"id": "P_biel",
+"i": 2,
+"f": 3,
+"chk": "《弥撒正典解释》",
+"v": "比尔《弥撒正典解释》（Oberman & Courtenay 1963–76）序"
+},
+{
+"op": "sset",
+"id": "P_frederick",
+"i": 0,
+"f": 3,
+"chk": "萨克森选帝侯",
+"v": "Ludolphy 1984（原为空）"
+},
+{
+"op": "sset",
+"id": "P_frederick",
+"i": 1,
+"f": 3,
+"chk": "建维滕堡大学",
+"v": "Ludolphy 1984；《维滕堡大学档案》（Urkundenbuch der Universität Wittenberg I, 1926）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_frederick",
+"i": 2,
+"f": 3,
+"chk": "圣髑收藏",
+"v": "《维滕堡圣髑书》（1509）；Cárdenas 2002（原为空）"
+},
+{
+"op": "sset",
+"id": "P_tetzel",
+"i": 0,
+"f": 3,
+"chk": "赎罪券推销员",
+"v": "Paulus 1899（原为空）"
+},
+{
+"op": "sset",
+"id": "P_tetzel",
+"i": 1,
+"f": 3,
+"chk": "圣彼得赎罪券",
+"v": "阿尔布雷希特《总指示》（1517）；Paulus 1899（原为空）"
+},
+{
+"op": "sset",
+"id": "P_wessel",
+"i": 0,
+"f": 3,
+"chk": "科隆读书",
+"v": "Hardenberg《韦塞尔传》（刊于 1614 年格罗宁根版韦塞尔《Opera》卷首）；Miller–Scudder《Wessel Gansfort: Life and Writings》1917 导言"
+},
+{
+"op": "sset",
+"id": "P_wessel",
+"i": 1,
+"f": 3,
+"chk": "巴黎、罗马游学",
+"v": "Miller–Scudder 1917 导言；Wessel《书信》"
+},
+{
+"op": "sset",
+"id": "P_bohm",
+"i": 0,
+"f": 3,
+"chk": "尼克劳斯豪森异象",
+"v": "Klaus Arnold, Niklashausen 1476 (1980) 史料部分；特里特米乌斯《希尔绍年代记》1476 年条"
+},
+{
+"op": "sset",
+"id": "P_bohm",
+"i": 1,
+"f": 3,
+"chk": "被捕处死",
+"v": "Arnold 1980；Lorenz Fries《维尔茨堡主教编年》"
+},
+{
+"op": "sset",
+"id": "P_talavera",
+"i": 0,
+"f": 3,
+"chk": "格拉纳达大主教",
+"v": "Coleman 2003, ch. 1；佩德罗·德·阿尔卡拉《阿拉伯语速成法》（1505）献词"
+},
+{
+"op": "sset",
+"id": "P_talavera",
+"i": 1,
+"f": 3,
+"chk": "改宗政策被西斯内罗斯接手",
+"v": "Coleman 2003, ch. 1–2；Harvey 2005《Muslims in Spain 1500–1614》ch. 1"
+},
+{
+"op": "sset",
+"id": "P_sprenger",
+"i": 0,
+"f": 3,
+"chk": "科隆玫瑰经兄弟会",
+"v": "施普伦格《玫瑰经兄弟会章程》（科隆 1475/1476 印本）；Winston-Allen 1997 第 1 章"
+},
+{
+"op": "sset",
+"id": "P_sprenger",
+"i": 1,
+"f": 3,
+"chk": "《女巫之锤》合署",
+"v": "《女巫之锤》所附 1487 年科隆神学院鉴定书；Jerouschek–Behringer 2000 导言"
+},
+{
+"op": "sset",
+"id": "P_pfefferkorn",
+"i": 0,
+"f": 3,
+"chk": "受洗",
+"v": "普费弗科恩《犹太镜》（1507）自述；Kirn 1989"
+},
+{
+"op": "sset",
+"id": "P_pfefferkorn",
+"i": 2,
+"f": 3,
+"chk": "没收希伯来书",
+"v": "马克西米利安一世 1509 年 8 月 19 日没收令；Price 2011"
+},
+{
+"op": "sset",
+"id": "P_caelestius",
+"i": 2,
+"f": 3,
+"chk": "在教宗佐西穆斯面前一度获得平反",
+"v": "佐西穆斯《Magnum pondus》（Coll. Avellana 45，CSEL 35 pp. 99–103）"
+},
+{
+"op": "sset",
+"id": "P_caelestius",
+"i": 3,
+"f": 3,
+"chk": "被佐西穆斯与皇帝谴责",
+"v": "佐西穆斯《通函》残篇；霍诺留敕令（418.4.30）；以弗所会议致切莱斯廷书"
+},
+{
+"op": "sset",
+"id": "P_julianE",
+"i": 1,
+"f": 3,
+"chk": "任埃克拉努姆主教",
+"v": "马里乌斯·墨卡托《备忘录》（Commonitorium）；Lössl 2001"
+},
+{
+"op": "sset",
+"id": "P_julianE",
+"i": 2,
+"f": 3,
+"chk": "拒签佐西穆斯《论辩书》被罢免",
+"v": "奥古斯丁《驳尤利安》；马里乌斯·墨卡托《备忘录》；Lössl 2001"
+},
+{
+"op": "sset",
+"id": "P_julianE",
+"i": 4,
+"f": 3,
+"chk": "东方流亡",
+"v": "根纳狄乌斯《名人传》45；马略·墨卡托；Lössl 2001"
+},
+{
+"op": "sset",
+"id": "P_orosius",
+"i": 3,
+"f": 3,
+"chk": "《反异教史七卷》",
+"v": "奥罗修斯《反异教史》序与 7.43；奥古斯丁《书信》166.2"
+},
+{
+"op": "sset",
+"id": "P_symmachus",
+"i": 0,
+"f": 3,
+"chk": "卢卡尼亚总督",
+"v": "CIL VI 1699（叙马库斯履历铭）；PLRE I, Symmachus 4（原为空）"
+},
+{
+"op": "sset",
+"id": "P_symmachus",
+"i": 2,
+"f": 3,
+"chk": "为篡位者马克西穆斯写颂词",
+"v": "苏格拉底《教会史》5.14；Sogno《Q. Aurelius Symmachus: A Political Biography》2006 第 3 章"
+},
+{
+"op": "sset",
+"id": "P_symmachus",
+"i": 3,
+"f": 3,
+"chk": "执政官",
+"v": "PLRE I, Symmachus 4；Sogno 2006（原为空）"
+},
+{
+"op": "sset",
+"id": "P_sophronius",
+"i": 0,
+"f": 3,
+"chk": "与约翰·莫斯科斯游历修道中心",
+"v": "约翰·莫斯科斯《灵修草地》序"
+},
+{
+"op": "sset",
+"id": "P_sophronius",
+"i": 1,
+"f": 3,
+"chk": "在亚历山大反对“一能”合一方案",
+"v": "塞尔吉乌斯致霍诺留书（第六次大公会议第 12 次会议所录，ACO ser. 2, II.2）；Allen 2009 导言"
+},
+{
+"op": "sset",
+"id": "P_sophronius",
+"i": 2,
+"f": 3,
+"chk": "耶路撒冷牧首，发表《会议书信》",
+"v": "索福罗尼乌斯《会议书信》（Allen 2009 校译）"
+},
+{
+"op": "sset",
+"id": "P_sophronius",
+"i": 3,
+"f": 3,
+"chk": "向哈里发欧麦尔交出耶路撒冷",
+"v": "塞奥法尼斯《编年史》AM 6127；年份有 637/638 两说"
+},
+{
+"op": "sset",
+"id": "P_wilfrid",
+"i": 2,
+"f": 3,
+"chk": "屡遭驱逐，屡次上诉罗马",
+"v": "比德《英吉利教会史》5.19；斯蒂芬《威尔弗里德传》24–60（原为空）"
+},
+{
+"op": "sset",
+"id": "P_constantineV",
+"i": 0,
+"f": 3,
+"chk": "即位",
+"v": "忏悔者狄奥法内斯《编年史》AM 6232–6233"
+},
+{
+"op": "sset",
+"id": "P_constantineV",
+"i": 2,
+"f": 3,
+"chk": "打击修士",
+"v": "忏悔者狄奥法内斯《编年史》AM 6257–6262；执事司提反《小斯蒂芬传》"
+},
+{
+"op": "sset",
+"id": "P_germanus",
+"i": 0,
+"f": 3,
+"chk": "君士坦丁堡牧首",
+"v": "塞奥法内斯《编年史》AM 6207（原为空）"
+},
+{
+"op": "sset",
+"id": "P_germanus",
+"i": 2,
+"f": 3,
+"chk": "拒绝禁像被罢",
+"v": "塞奥法内斯《编年史》AM 6221；第二次尼西亚会议文献（原为空）"
+},
+{
+"op": "sset",
+"id": "P_theodulf",
+"i": 0,
+"f": 3,
+"chk": "西哥特人，来法兰克宫廷",
+"v": "狄奥多尔夫《诗集》28（Versus contra iudices，MGH Poetae I pp. 493–517，自述哥特出身见 vv. 137–140）；Freeman 2003"
+},
+{
+"op": "sset",
+"id": "P_theodulf",
+"i": 3,
+"f": 3,
+"chk": "被控参与叛乱遭流放",
+"v": "《法兰克王室年代记》817–818 年条；狄奥多尔夫《诗集》71–72（流放诗）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_einhard",
+"i": 0,
+"f": 3,
+"chk": "富尔达送入宫廷",
+"v": "瓦拉弗里德·斯特拉博《查理大帝传》序；艾因哈德书信"
+},
+{
+"op": "sset",
+"id": "P_einhard",
+"i": 1,
+"f": 3,
+"chk": "《查理大帝传》",
+"v": "艾因哈德《查理大帝传》序；Tischler 2001"
+},
+{
+"op": "sset",
+"id": "P_agobard",
+"i": 0,
+"f": 3,
+"chk": "里昂大主教",
+"v": "《里昂年代记》（Annales Lugdunenses，MGH SS 1 p. 110）769、782、816 年条；Boshof《Erzbischof Agobard von Lyon. Leben und Werk》（1969）"
+},
+{
+"op": "sset",
+"id": "P_methodius",
+"i": 0,
+"f": 3,
+"chk": "与西里尔赴摩拉维亚",
+"v": "《美多德传》5；《君士坦丁传》14"
+},
+{
+"op": "sset",
+"id": "P_methodius",
+"i": 1,
+"f": 3,
+"chk": "潘诺尼亚大主教",
+"v": "《美多德传》8；哈德良二世致拉斯季斯拉夫等人书（Gloria in excelsis，载《美多德传》8）"
+},
+{
+"op": "sset",
+"id": "P_methodius",
+"i": 2,
+"f": 3,
+"chk": "被巴伐利亚主教监禁",
+"v": "《美多德传》9；约翰八世致路易德意志人及巴伐利亚主教诸书（873）"
+},
+{
+"op": "sset",
+"id": "P_ratherius",
+"i": 2,
+"f": 3,
+"chk": "批评教士婚配与无知",
+"v": "拉瑟里乌斯《论蔑视教规》（De contemptu canonum，963/964）、《论某人的非法婚配》（De nuptu cuiusdam illicito，966）等短论（Reid 编，CCCM 46；PL 136）"
+},
+{
+"op": "sset",
+"id": "P_liutprand",
+"i": 1,
+"f": 3,
+"chk": "《报复》",
+"v": "《报复》3.1（自述在法兰克福流亡中写作）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_liutprand",
+"i": 2,
+"f": 3,
+"chk": "克雷莫纳主教，投奥托一世",
+"v": "Chiesa 编《柳特普兰德全集》（CCCM 156，1998）导言；Dümmler 1877 本编者序 pp. v–vii（与贝伦加尔、维拉结仇投奥托，961 年末受任克雷莫纳主教）"
+},
+{
+"op": "sset",
+"id": "P_ulrich",
+"i": 1,
+"f": 3,
+"chk": "莱希费尔德守城",
+"v": "格哈德《乌尔里希传》I.12；科维的维杜金德《萨克森人史》3.44"
+},
+{
+"op": "sset",
+"id": "P_abbo",
+"i": 0,
+"f": 3,
+"chk": "在拉姆齐修院教学",
+"v": "弗勒里的艾穆安《阿博传》4（PL 139）；拜尔特弗特《奥斯瓦尔德传》（Lapidge 2009 本）；《拉姆齐编年》（RS 83）"
+},
+{
+"op": "sset",
+"id": "P_abbo",
+"i": 1,
+"f": 3,
+"chk": "弗勒里院长",
+"v": "艾穆安《阿博传》7（PL 139）"
+},
+{
+"op": "sset",
+"id": "P_abbo",
+"i": 2,
+"f": 3,
+"chk": "争取修院豁免主教管辖",
+"v": "阿博《护教书》（Liber apologeticus，PL 139 col. 461）；艾穆安《阿博传》8、11–12（PL 139）"
+},
+{
+"op": "sset",
+"id": "P_abbo",
+"i": 3,
+"f": 3,
+"chk": "在加斯科涅修院改革中被杀",
+"v": "艾穆安《阿博传》20（1004 年 11 月 13 日）"
+},
+{
+"op": "sset",
+"id": "P_glaber",
+"i": 0,
+"f": 3,
+"chk": "第戎与克吕尼修士",
+"v": "格拉贝《历史五卷》5.1；格拉贝《沃尔皮亚诺的威廉传》"
+},
+{
+"op": "sset",
+"id": "P_romuald",
+"i": 0,
+"f": 3,
+"chk": "因父杀人而入修道补赎",
+"v": "皮耶尔·达米亚尼《罗穆亚尔德传》1–2（Tabacco 1957 本）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_romuald",
+"i": 1,
+"f": 3,
+"chk": "建卡马尔多利",
+"v": "达米亚尼《罗穆亚尔德传》47（PL 144；部分抄本与早期印本称其所建隐修处为“Camaldulensis”）"
+},
+{
+"op": "sset",
+"id": "P_athanasiusA",
+"i": 2,
+"f": 3,
+"chk": "阿陀斯规章",
+"v": "阿塔纳修《规章》；《羊皮卷》（Tragos，972，Actes du Prôtaton no. 7）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_henryIV",
+"i": 4,
+"f": 3,
+"chk": "再被绝罚，立对立教宗，攻入罗马",
+"v": "格列高利七世《登记簿》7.14a（1080 年绝罚）；《布里克森会议决议》（MGH Const. 1 no. 70）"
+},
+{
+"op": "sset",
+"id": "P_richardSV",
+"i": 3,
+"f": 3,
+"chk": "圣维克托副院长、会长",
+"v": "圣维克托《死者名录》（3 月 10 日条）；亚历山大三世 1170 年致“会长理查德”及众修士书（PL 200）；Duggan, “The Deposition of Abbot Ernis of Saint-Victor: A New Letter?”, Journal of Ecclesiastical History 45 (1994) 642–660"
+},
+{
+"op": "sset",
+"id": "P_irnerius",
+"i": 1,
+"f": 3,
+"chk": "为亨利五世效力",
+"v": "小兰杜尔夫《米兰史》c. 45（MGH SS 20 p. 40）；《教宗名录》格拉修二世传"
+},
+{
+"op": "sset",
+"id": "P_simonM",
+"i": 2,
+"f": 3,
+"chk": "受封图卢兹伯国",
+"v": "第四次拉特兰会议决定（Innocent III, Reg.）；《阿尔比史》§§570–573"
+},
+{
+"op": "sset",
+"id": "P_gerardC",
+"i": 1,
+"f": 3,
+"chk": "译阿拉伯文著作约 70 部",
+"v": "门人所编《小传》与书目（Vita et Commemoratio librorum），Burnett, “The Coherence of the Arabic-Latin Translation Program in Toledo in the Twelfth Century”, Science in Context 14 (2001) 249–288 附录"
+},
+{
+"op": "sset",
+"id": "P_jacobusV",
+"i": 1,
+"f": 3,
+"chk": "《黄金传说》",
+"v": "Maggioni 编《Legenda aurea》（Firenze: SISMEL 1998，第 2 版）导言；雅各《热那亚编年史》第 12 部自述（Muratori, RIS 9）"
+},
+{
+"op": "sset",
+"id": "P_jacobusV",
+"i": 2,
+"f": 3,
+"chk": "热那亚大主教",
+"v": "雅各《热那亚编年史》第 12 部（原为空）"
+},
+{
+"op": "sset",
+"id": "P_guibert",
+"i": 0,
+"f": 3,
+"chk": "诺让院长",
+"v": "吉贝尔《独语》II.3"
+},
+{
+"op": "sset",
+"id": "P_guibert",
+"i": 1,
+"f": 3,
+"chk": "《神借法兰克人之事迹》",
+"v": "《神借法兰克人之事迹》序言（Huygens, CCCM 127A）"
+},
+{
+"op": "sset",
+"id": "P_guibert",
+"i": 2,
+"f": 3,
+"chk": "自传《独语》",
+"v": "《独语》（Labande 1981）I.1、III.7–10"
+},
+{
+"op": "sset",
+"id": "P_guibert",
+"i": 3,
+"f": 3,
+"chk": "《论圣人的圣髑》",
+"v": "吉贝尔《论圣人的圣髑》致辞与卷 1、卷 3（Huygens, CCCM 127）"
+},
+{
+"op": "sset",
+"id": "P_celestine",
+"i": 2,
+"f": 3,
+"chk": "五个月后辞位",
+"v": "Herde《Cölestin V. (1294) (Peter vom Morrone), der Engelpapst》（Stuttgart 1981，附两种传记校勘本）；切莱斯廷早期传记（AASS Maii IV）"
+},
+{
+"op": "sset",
+"id": "P_hadewijch",
+"i": 0,
+"f": 3,
+"chk": "布拉班特贝居安团体导师",
+"v": "哈德维希《书信》（Hart 1980 译本）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_hadewijch",
+"i": 2,
+"f": 3,
+"chk": "据说被团体排斥",
+"v": "哈德维希《书信》29（担心被迫流浪或下狱）、25–26（同伴萨拉、艾玛、玛格丽特与她分离）（Van Mierlo 编《Brieven》；Hart 1980 英译）"
+},
+{
+"op": "sset",
+"id": "P_nogaret",
+"i": 1,
+"f": 3,
+"chk": "阿纳尼事件",
+"v": "Holtzmann 1898 所收诺加雷辩护书；Digard, Philippe le Bel et le Saint-Siège（1936）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_nogaret",
+"i": 2,
+"f": 3,
+"chk": "主持圣殿骑士团逮捕",
+"v": "1307 年 9 月 14 日逮捕令；Barber, The Trial of the Templars（原为空）"
+},
+{
+"op": "sset",
+"id": "P_dubois",
+"i": 0,
+"f": 3,
+"chk": "库唐斯律师",
+"v": "Langlois 1891 导言；杜布瓦《关于应对之策的商议》（原为空）"
+},
+{
+"op": "sset",
+"id": "P_ball",
+"i": 0,
+"f": 3,
+"chk": "被逐教士",
+"v": "坎特伯雷大主教西蒙·兰厄姆 1366 年致博金教长令（Wilkins, Concilia III p. 64–65）；沃尔辛厄姆《英格兰史》1381 年条（RS 28.1, II pp. 32–34）"
+},
+{
+"op": "sset",
+"id": "P_ball",
+"i": 1,
+"f": 3,
+"chk": "农民起义讲道",
+"v": "沃尔辛厄姆《英格兰史》1381 年条（Riley 编，RS 28.1，第 2 卷 32–33 页）；Dobson 1983 英译（原为空）"
+},
+{
+"op": "sset",
+"id": "P_ball",
+"i": 2,
+"f": 3,
+"chk": "被处死",
+"v": "沃尔辛厄姆《英格兰史》1381 年条（RS 28.1，第 2 卷 34 页）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_hereford",
+"i": 0,
+"f": 3,
+"chk": "牛津讲道支持威克里夫",
+"v": "Forde 1989；《Fasciculi zizaniorum》(RS 5) 289–329（原为空）"
+},
+{
+"op": "sset",
+"id": "P_hereford",
+"i": 1,
+"f": 3,
+"chk": "参与早期英译圣经",
+"v": "Bodleian MS Douce 369 题记；Dove 2007（原为空）"
+},
+{
+"op": "sset",
+"id": "P_hereford",
+"i": 2,
+"f": 3,
+"chk": "撤回，晚年入加尔都西会",
+"v": "Hudson 1988；Knighton《编年史》（原为空）；另：撤回约在 1391 年，参与审判的是 1393 年赫里福德审沃尔特·布鲁特"
+},
+{
+"op": "sset",
+"id": "P_jeromeP",
+"i": 0,
+"f": 3,
+"chk": "牛津学习",
+"v": "Fudge 2016 第 1–2 章（牛津抄回《对话》《三一对话》）"
+},
+{
+"op": "sset",
+"id": "P_jeromeP",
+"i": 1,
+"f": 3,
+"chk": "宣扬威克里夫唯实论",
+"v": "Fudge 2016 第 2–3 章；Šmahel 1966"
+},
+{
+"op": "sset",
+"id": "P_rokycana",
+"i": 1,
+"f": 3,
+"chk": "《巴塞尔协约》",
+"v": "《巴塞尔协约》（1436 年 7 月 5 日伊赫拉瓦宣布），MC I；Šmahel 2002"
+},
+{
+"op": "sset",
+"id": "P_sigismund",
+"i": 0,
+"f": 3,
+"chk": "当选德意志国王",
+"v": "《德意志帝国议会文书》(RTA) 第7卷；Hoensch 1996 pp. 144–158"
+},
+{
+"op": "sset",
+"id": "P_sigismund",
+"i": 1,
+"f": 3,
+"chk": "召开康斯坦茨会议",
+"v": "乌尔里希·里兴塔尔《康斯坦茨会议编年》；Brandmüller 1991 卷1"
+},
+{
+"op": "sset",
+"id": "P_sigismund",
+"i": 2,
+"f": 3,
+"chk": "胡斯被烧死",
+"v": "Peter of Mladoňovice《Relatio》（Spinka 英译 1965）"
+},
+{
+"op": "sset",
+"id": "P_sigismund",
+"i": 3,
+"f": 3,
+"chk": "进入布拉格",
+"v": "Šmahel《Die Hussitische Revolution》卷 3（MGH Schriften 43/3, 2002）；《老捷克年代记》1436 年条"
+},
+{
+"op": "sset",
+"id": "P_segovia",
+"i": 1,
+"f": 3,
+"chk": "古兰经三语译本",
+"v": "塞哥维亚三语古兰经序言（Praefatio）；致库萨书信（1454）"
+},
+{
+"op": "sset",
+"id": "P_plethon",
+"i": 1,
+"f": 3,
+"chk": "《法律篇》",
+"v": "斯科拉里奥斯《致约瑟夫书》（焚书经过，约 1460）；Alexandre 1858 本《法律篇》残篇（原为空）；焚书者是前牧首斯科拉里奥斯，时已退位"
+},
+{
+"op": "sset",
+"id": "P_capistrano",
+"i": 0,
+"f": 3,
+"chk": "入方济会",
+"v": "Hofer 1964 第 1 卷第 3–4 章（1416 年被俘后入佩鲁贾蒙特里皮多会院）"
+},
+{
+"op": "sset",
+"id": "P_capistrano",
+"i": 1,
+"f": 3,
+"chk": "德意志、波兰巡回讲道",
+"v": "Hofer 1964 第 2 卷；《西里西亚编年》1453 年弗罗茨瓦夫案"
+},
+{
+"op": "sset",
+"id": "P_capistrano",
+"i": 2,
+"f": 3,
+"chk": "贝尔格莱德之战",
+"v": "乔瓦尼·达·塔利亚科佐致马尔凯的贾科莫书（Relatio de victoria Belgradensi，1456）；Housley 编《Crusading in the Fifteenth Century》（2004）"
+},
+{
+"op": "sset",
+"id": "P_nider",
+"i": 0,
+"f": 3,
+"chk": "巴塞尔会议",
+"v": "Bailey 2003《Battling Demons》第 1–2 章；巴塞尔会议记录（Monumenta conciliorum generalium saec. XV）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_nider",
+"i": 1,
+"f": 3,
+"chk": "《蚁丘》",
+"v": "尼德《蚁丘》第 5 卷；Tschacher 2000（其定年为 1437–1438，与条目 1435–1437 略异）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_cauchon",
+"i": 0,
+"f": 3,
+"chk": "博韦主教",
+"v": "Neveux, L'évêque Pierre Cauchon (1987) 第3–4章；Eubel, Hierarchia catholica I, p. 132"
+},
+{
+"op": "sset",
+"id": "P_paulB",
+"i": 0,
+"f": 3,
+"chk": "受洗",
+"v": "Cantera Burgos 1952（受洗年传统作 1390 年 7 月 21 日，Cantera 主张 1391）（原为空）"
+},
+{
+"op": "sset",
+"id": "P_paulB",
+"i": 1,
+"f": 3,
+"chk": "布尔戈斯主教",
+"v": "Serrano 1942（原为空）"
+},
+{
+"op": "sset",
+"id": "P_palamas",
+"i": 1,
+"f": 3,
+"chk": "回应巴尔拉姆",
+"v": "帕拉马斯《为神圣静修者辩护》（三组论，Meyendorff 1959 编）"
+},
+{
+"op": "sset",
+"id": "P_gregoras",
+"i": 0,
+"f": 3,
+"chk": "宫廷学者",
+"v": "格里高拉斯《罗马史》8.13（历法改革）；Guilland 1926"
+},
+{
+"op": "sset",
+"id": "P_cantacuzenus",
+"i": 0,
+"f": 3,
+"chk": "内战",
+"v": "康塔库泽努斯《历史》3.27–30；格雷戈拉斯《罗马史》12（原为空）"
+},
+{
+"op": "sset",
+"id": "P_cantacuzenus",
+"i": 1,
+"f": 3,
+"chk": "加冕",
+"v": "康塔库泽努斯《历史》4.3–4；格里高拉斯《罗马史》15"
+},
+{
+"op": "sset",
+"id": "P_cantacuzenus",
+"i": 2,
+"f": 3,
+"chk": "退位为修士",
+"v": "康塔库泽努斯《历史》4.42；格雷戈拉斯《罗马史》28–29（原为空）"
+},
+{
+"op": "sset",
+"id": "P_dorothy",
+"i": 0,
+"f": 3,
+"chk": "出嫁",
+"v": "约翰·冯·马林韦德《多罗特娅传》德文本（Töppen 编，Scriptores rerum Prussicarum II, 1863, pp. 197–350）；拉丁文《Vita Lindana》（AASS Oct. XIII）"
+},
+{
+"op": "sset",
+"id": "P_dorothy",
+"i": 1,
+"f": 3,
+"chk": "马林韦德隐修",
+"v": "约翰·冯·马林韦德《多罗特娅传》德文本（SRP II, 1863, pp. 197–350）；拉丁文《Vita Lindana》（AASS Oct. XIII）"
+},
+{
+"op": "sset",
+"id": "P_colette",
+"i": 0,
+"f": 3,
+"chk": "科尔比隐修",
+"v": "皮埃尔·德·瓦《高莱特传》；Lopez 1994（原为空）"
+},
+{
+"op": "sset",
+"id": "P_kramer",
+"i": 0,
+"f": 3,
+"chk": "审判官",
+"v": "Segl 1988；Jerouschek & Behringer 2000 导言（原为空）"
+},
+{
+"op": "sset",
+"id": "P_kramer",
+"i": 2,
+"f": 3,
+"chk": "《女巫之锤》",
+"v": "《女巫之锤》辩护书与序（施派尔：Drach，1486/87）；Mackay 2009 导言（原为空）"
+},
+{
+"op": "sset",
+"id": "P_hutten",
+"i": 1,
+"f": 3,
+"chk": "《蒙昧者书简》",
+"v": "《蒙昧者书简》（1515、1517）；Holborn 1937 第 4 章（原为空）；另：第一卷主要出自克罗图斯·鲁比亚努斯，胡滕主要写第二卷（1517）"
+},
+{
+"op": "sset",
+"id": "P_dozsa",
+"i": 0,
+"f": 3,
+"chk": "十字军转为起义",
+"v": "Housley, “Crusading as Social Revolt: The Hungarian Peasant Uprising of 1514”, Journal of Ecclesiastical History 49 (1998) 1–28；Taurinus《Stauromachia》（1519；Budapest 1944 校本）；Engel《The Realm of St Stephen》（London 2001）"
+},
+{
+"op": "sset",
+"id": "P_weselJ",
+"i": 0,
+"f": 3,
+"chk": "爱尔福特教授",
+"v": "Ullmann 1841–1842, Bd. 1"
+},
+{
+"op": "sset",
+"id": "P_standonck",
+"i": 0,
+"f": 3,
+"chk": "蒙泰古学院",
+"v": "Godet 1912；Renaudet 1916（原为空）"
+},
+{
+"op": "sset",
+"id": "P_standonck",
+"i": 1,
+"f": 3,
+"chk": "被逐",
+"v": "Renaudet 1916；Godet 1912（原为空）"
+},
+{
+"op": "sset",
+"id": "P_eck",
+"i": 0,
+"f": 3,
+"chk": "英戈尔施塔特",
+"v": "Iserloh, Johannes Eck (1981) 第2章"
+},
+{
+"op": "sset",
+"id": "P_eck",
+"i": 1,
+"f": 3,
+"chk": "论利息",
+"v": "Iserloh《Johannes Eck (1486–1543)》（Münster 1981）"
+},
+{
+"op": "sset",
+"id": "P_gregNy",
+"i": 1,
+"f": 3,
+"chk": "被巴西尔立为尼撒主教",
+"v": "巴西尔《书信》98.2（372 年致萨摩萨塔的优西比乌）"
+},
+{
+"op": "sset",
+"id": "P_estifanos",
+"i": 1,
+"f": 4,
+"chk": "御前受审",
+"v": "御前（地点不详）"
+},
+{
+"op": "tdel",
+"id": "P_estifanos",
+"i": 1
+},
+{
+"op": "tset",
+"id": "P_augustineC",
+"i": 3,
+"v": {
+"5": "596–597",
+"6": "受祝圣为主教（比德称在阿尔勒，时间先后有争议）"
+}
+},
+{
+"op": "rset",
+"k": "P_grigortatev|W_dion|1397",
+"v": {
+"y": 1397,
+"how": "注",
+"n": "《问题之书》第 3 卷专论“圣狄奥尼修斯的神学”",
+"src": "格里戈尔《问题之书》卷 3；La Porta, The Theology of the Holy Dionysius, Volume III of Grigor Tatʻewacʻi’s Book of Questions（Harvard 博士论文 2001）"
+}
+},
+{
+"op": "unmark",
+"k": "RD:P_grigortatev|W_dion|1397"
+},
+{
+"op": "litset",
+"id": "P_masona",
+"i": 3,
+"v": [
+"Dolores Castro，〈El obispo en movimiento: el itinerario de Masona entre Mérida, Toledo y el exilio〉，收入 Andrea Vanina Neyra、Mariel Verónica Pérez 编《Obispos y monasterios en la Edad Media: trayectorias personales, organización eclesiástica y dinámicas materiales》，Buenos Aires: Sociedad Argentina de Estudios Medievales，2020，23–53",
+"追踪马索纳在梅里达、托莱多与流放地之间的行迹，分析圣徒传如何塑造主教形象。"
+]
+},
+{
+"op": "rset",
+"k": "P_elipandus|W_etym|793",
+"v": {
+"y": 793,
+"how": "引用",
+"n": "西班牙主教致法兰克主教书（以埃利潘杜斯为主要执笔人）两次明引伊西多尔《词源》7.2.13：“独生子按神性之尊而称……首生者按取人性而称，因收养之恩而有众弟兄”，用以支持嗣子论",
+"src": "Epistola episcoporum Hispaniae ad episcopos Franciae（792–793），MGH Conc. II.1 no. 19A, pp. 112–113"
+}
+},
+{
+"op": "unmark",
+"k": "RD:P_elipandus|W_etym|793"
+},
+{
+"op": "litset",
+"id": "P_gregorySin",
+"i": 2,
+"v": [
+"Kallistos Ware，〈Rugăciunea lui Iisus la Sfântul Grigorie Sinaitul〉，Ștefan Voronca 译，《Ortodoxia》（布加勒斯特）2022 年第 1 期，134–156 页",
+"分析西奈的格列高利关于耶稣祷文的形式与内外技法，并讨论其与其他宗教修行的类同问题（卡利斯托斯·韦尔原作的罗马尼亚文译本）。"
+]
+},
+{
+"op": "sset",
+"id": "P_olivi",
+"i": 1,
+"f": 3,
+"chk": "被会内谴责",
+"v": ""
+},
+{
+"op": "sset",
+"id": "P_philoxenus",
+"i": 0,
+"f": 3,
+"chk": "埃德萨学生，转反狄奥多尔",
+"v": ""
+},
+{
+"op": "sset",
+"id": "P_caelestius",
+"i": 0,
+"f": 3,
+"chk": "罗马律师，佩拉纠门下",
+"v": ""
+},
+{
+"op": "sset",
+"id": "P_hutten",
+"i": 2,
+"f": 3,
+"chk": "支持路德",
+"v": ""
+},
+{
+"op": "sset",
+"id": "P_repingdon",
+"i": 1,
+"f": 3,
+"chk": "弃绝",
+"v": ""
+},
+{
+"op": "sdel",
+"id": "P_salamaII",
+"i": 2,
+"chk": "海克土地文书"
+},
+{
+"op": "tdel",
+"id": "P_clergue",
+"i": 3
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_bernardino",
+"b": "P_nider",
+"r": "被引用"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_albert",
+"b": "P_petrusD",
+"r": "师承"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_eliyanis",
+"b": "P_ibntayyib",
+"r": "支持"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_brynolf",
+"b": "P_bridget",
+"r": "关联"
+},
+{
+"op": "rdel",
+"k": "P_cisneros|W_vitachristi|1502"
+},
+{
+"op": "rdel",
+"k": "P_qilai|W_vulg|1500"
+},
+{
+"op": "rdel",
+"k": "P_gerson|W_wyclif|1415"
+},
+{
+"op": "rdel",
+"k": "P_bede|W_inst|710"
+},
+{
+"op": "rdel",
+"k": "P_bridget|W_legaurea|1340"
+},
+{
+"op": "rdel",
+"k": "P_dozsa|W_pelbart|1514"
+},
+{
+"op": "litdel",
+"id": "P_margaretS",
+"i": 3
+},
+{
+"op": "sset",
+"id": "P_clergue",
+"i": 3,
+"f": 4,
+"chk": "死于狱中",
+"v": ""
+},
+{
+"op": "unmark",
+"k": "S:P_clergue:3"
+}
+]

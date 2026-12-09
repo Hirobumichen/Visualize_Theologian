@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "P_origen#0",
+  "verdict": "ok",
+  "ref": "Pierre Nautin，《Origène: sa vie et son œuvre》，Paris: Beauchesne，1977",
+  "claim": "逐条审查优西比乌《教会史》第六卷的记载，重建奥利金生平年表，指出优西比乌的叙述带有护教加工。",
+  "url": "https://openalex.org/W434394800",
+  "note": ""
+ },
+ {
+  "id": "P_origen#1",
+  "verdict": "ok",
+  "ref": "Joseph W. Trigg，《Origen: The Bible and Philosophy in the Third-Century Church》，Atlanta: John Knox Press，1983",
+  "claim": "把奥利金放回三世纪教会处境，说明他的释经与哲学是为信徒的灵性进阶服务，而非单纯的柏拉图化。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Origen%20Bible%20Philosophy%20Third%20Century%20Trigg",
+  "note": ""
+ },
+ {
+  "id": "P_origen#2",
+  "verdict": "ok",
+  "ref": "Mark J. Edwards，《Origen against Plato》，Aldershot: Ashgate，2002",
+  "claim": "反驳把奥利金视为柏拉图主义者的通行看法，论证他在灵魂、身体、创造等关键处有意与柏拉图划清界限。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Origen%20against%20Plato%20Edwards",
+  "note": ""
+ },
+ {
+  "id": "P_origen#3",
+  "verdict": "ok",
+  "ref": "Anthony Grafton & Megan Williams，《Christianity and the Transformation of the Book: Origen, Eusebius, and the Library of Caesarea》，Cambridge, MA: Harvard University Press，2006",
+  "claim": "从书籍史角度研究《六文本合参》与凯撒利亚书库，说明奥利金如何开创基督教的文献学与学术工作方式。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Christianity%20Transformation%20Book%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_origen#4",
+  "verdict": "ok",
+  "ref": "Ilaria L. E. Ramelli，《The Christian Doctrine of Apokatastasis: A Critical Assessment from the New Testament to Eriugena》，Leiden: Brill，2013",
+  "claim": "系统梳理万物复归说的源流，认为奥利金的复归论以经文和自由意志为根据，并在其后长期流传。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Christian%20Doctrine%20Apokatastasis%20Ramelli",
+  "note": ""
+ },
+ {
+  "id": "P_origen#5",
+  "verdict": "ok",
+  "ref": "John Behr，《Origen: On First Principles》，Oxford: Oxford University Press，2017",
+  "claim": "新校本与英译，导言主张《论首要原理》是一部结构完整的作品，应从其释经目的整体解读。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Origen%20First%20Principles%20Behr",
+  "note": ""
+ },
+ {
+  "id": "P_origen#lit",
+  "verdict": "ok",
+  "ref": "Henri Crouzel, Origen (1985; 英译 1989)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Origen%20Crouzel",
+  "note": ""
+ },
+ {
+  "id": "P_cyprian#0",
+  "verdict": "ok",
+  "ref": "Michael M. Sage，《Cyprian》，Cambridge, MA: Philadelphia Patristic Foundation，1975",
+  "claim": "把西普里安的主教生涯放回迦太基城市社会，强调他的贵族出身与修辞训练如何塑造其治理方式。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Cyprian%20Sage",
+  "note": ""
+ },
+ {
+  "id": "P_cyprian#1",
+  "verdict": "ok",
+  "ref": "G. W. Clarke，《The Letters of St. Cyprian of Carthage》，4 vols，Ancient Christian Writers 43–44, 46–47，New York: Newman Press，1984–1989",
+  "claim": "书信全译附详注，重建各信的写作次序与年代，是研究德西乌斯迫害与背教者问题的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Letters%20St%20Cyprian%20Carthage%20Clarke",
+  "note": ""
+ },
+ {
+  "id": "P_cyprian#2",
+  "verdict": "ok",
+  "ref": "J. Patout Burns，《Cyprian the Bishop》，London: Routledge，2002",
+  "claim": "从仪式与社会结构分析西普里安的教会观，说明他把教会理解为以主教为中心的圣洁共同体。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Cyprian%20Bishop%20Burns",
+  "note": ""
+ },
+ {
+  "id": "P_cyprian#3",
+  "verdict": "ok",
+  "ref": "Allen Brent，《Cyprian and Roman Carthage》，Cambridge: Cambridge University Press，2010",
+  "claim": "认为西普里安的主教观借用了罗马帝国宗教与“和平”意识形态的语言，是对帝国宗教的回应和模仿。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Cyprian%20Roman%20Carthage%20Brent",
+  "note": ""
+ },
+ {
+  "id": "P_tertullian#0",
+  "verdict": "ok",
+  "ref": "Timothy D. Barnes，《Tertullian: A Historical and Literary Study》，Oxford: Clarendon Press，1971；1985 修订版",
+  "claim": "否定德尔图良是法学家和司铎的传统说法，并重排其著作年代，奠定现代研究的生平框架。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Tertullian%20Historical%20Literary%20Study%20Barnes",
+  "note": ""
+ },
+ {
+  "id": "P_tertullian#1",
+  "verdict": "ok",
+  "ref": "David Rankin，《Tertullian and the Church》，Cambridge: Cambridge University Press，1995",
+  "claim": "论证德尔图良转向新预言后并未另立教会，他的教会观仍以迦太基大公团体为框架。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Tertullian%20Church%20Rankin",
+  "note": ""
+ },
+ {
+  "id": "P_tertullian#2",
+  "verdict": "ok",
+  "ref": "Eric Osborn，《Tertullian, First Theologian of the West》，Cambridge: Cambridge University Press，1997",
+  "claim": "反对把德尔图良看作反理性的修辞家，重建他以悖论与救恩史为核心的神学思路。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Tertullian%20First%20Theologian%20West%20Osborn",
+  "note": ""
+ },
+ {
+  "id": "P_tertullian#3",
+  "verdict": "ok",
+  "ref": "Geoffrey D. Dunn，《Tertullian》，London: Routledge，2004",
+  "claim": "导论加选译，概述德尔图良的修辞方法与著作分类，适合作入门。",
+  "url": "https://doi.org/10.4324/9780203642870",
+  "note": ""
+ },
+ {
+  "id": "P_tertullian#4",
+  "verdict": "ok",
+  "ref": "David E. Wilhite，《Tertullian the African: An Anthropological Reading of Tertullian's Context and Identities》，Berlin: de Gruyter，2007",
+  "claim": "用后殖民与人类学视角强调德尔图良的非洲身份，认为他对罗马权力有自觉的抵抗意识。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Tertullian%20African%20Wilhite",
+  "note": ""
+ },
+ {
+  "id": "P_plotinus#0",
+  "verdict": "ok",
+  "ref": "Pierre Hadot，《Plotin ou la simplicité du regard》，Paris: Plon，1963（英译 1993）",
+  "claim": "把普罗提诺读作一种精神操练与生活方式，而非单纯的形而上学体系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Plotin%20ou%20simplicite%20regard%20Hadot",
+  "note": ""
+ },
+ {
+  "id": "P_plotinus#1",
+  "verdict": "ok",
+  "ref": "Paul Henry & Hans-Rudolf Schwyzer 编，《Plotini Opera》（牛津古典文本校勘本），Oxford: Clarendon Press，1964–1982",
+  "claim": "确立《九章集》的标准希腊文本，是现代一切译注的依据。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Plotini%20Opera%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_plotinus#2",
+  "verdict": "ok",
+  "ref": "Dominic J. O'Meara，《Plotinus: An Introduction to the Enneads》，Oxford: Clarendon Press，1993",
+  "claim": "按问题而非篇目介绍《九章集》的论证结构，突出普罗提诺对前人学说的批判性改造。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Plotinus%20Introduction%20Enneads%20O%27Meara",
+  "note": ""
+ },
+ {
+  "id": "P_plotinus#3",
+  "verdict": "ok",
+  "ref": "Lloyd P. Gerson，《Plotinus》，London: Routledge，1994",
+  "claim": "用分析哲学的方式重构普罗提诺关于太一、理智与个人自我的论证。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Plotinus%20Gerson",
+  "note": "《Plotinus》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_plotinus#4",
+  "verdict": "ok",
+  "ref": "Eyjólfur K. Emilsson，《Plotinus》，London: Routledge，2017",
+  "claim": "概述普罗提诺的形而上学、认识论与伦理学，强调理智的自我思维在其体系中的中心地位。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Plotinus%20Emilsson",
+  "note": ""
+ },
+ {
+  "id": "P_porphyry#0",
+  "verdict": "ok",
+  "ref": "Pierre Hadot，《Porphyre et Victorinus》，2 vols，Paris: Études augustiniennes，1968",
+  "claim": "把都灵残存的匿名《巴门尼德篇》注归于波菲利，并论证维克托里努斯的三一论大量借用波菲利。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Porphyre%20Victorinus%20Hadot",
+  "note": ""
+ },
+ {
+  "id": "P_porphyry#1",
+  "verdict": "ok",
+  "ref": "Andrew Smith 编，《Porphyrii philosophi fragmenta》，Stuttgart/Leipzig: Teubner，1993",
+  "claim": "汇编波菲利全部残篇，是研究其佚著的标准文本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Porphyrii%20philosophi%20fragmenta%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_porphyry#2",
+  "verdict": "ok",
+  "ref": "Jonathan Barnes，《Porphyry: Introduction》，Oxford: Clarendon Press，2003",
+  "claim": "《导论》新译附详细逻辑学评注，说明这部短书如何成为中世纪“共相问题”的起点。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Porphyry%20Introduction%20Barnes",
+  "note": ""
+ },
+ {
+  "id": "P_porphyry#3",
+  "verdict": "ok",
+  "ref": "Elizabeth DePalma Digeser，《A Threat to Public Piety: Christians, Platonists, and the Great Persecution》，Ithaca: Cornell University Press，2012",
+  "claim": "主张波菲利的反基督教著作写于大迫害前夕，并与戴克里先宫廷的迫害决策有关。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Threat%20Public%20Piety%20Digeser",
+  "note": ""
+ },
+ {
+  "id": "P_porphyry#4",
+  "verdict": "ok",
+  "ref": "Ariane Magny，《Porphyry in Fragments: Reception of an Anti-Christian Text in Late Antiquity》，Farnham: Ashgate，2014",
+  "claim": "质疑从教父引文重建《驳基督徒》的做法，指出所谓残篇多被引用者改写。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Porphyry%20Fragments%20Magny",
+  "note": ""
+ },
+ {
+  "id": "P_porphyry#lit",
+  "verdict": "ok",
+  "ref": "Andrew Smith, Porphyry's Place in the Neoplatonic Tradition (1974); Aaron P. Johnson, Religion and Identity in Porphyry of Tyre (2013)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Porphyry%20Place%20Neoplatonic%20Tradition%20Smith https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Religion%20Identity%20Porphyry%20Tyre%20Johnson",
+  "note": ""
+ },
+ {
+  "id": "P_lucian#0",
+  "verdict": "ok",
+  "ref": "Gustave Bardy，《Recherches sur saint Lucien d'Antioche et son école》，Paris: Beauchesne，1936",
+  "claim": "全面考订卢锡安的生平、文本修订与门生网络，至今仍是基础研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Recherches%20saint%20Lucien%20Antioche%20son%20Bardy",
+  "note": ""
+ },
+ {
+  "id": "P_lucian#1",
+  "verdict": "ok",
+  "ref": "Bruce M. Metzger，“The Lucianic Recension of the Greek Bible”，收入《Chapters in the History of New Testament Textual Criticism》，Leiden: Brill，1963",
+  "claim": "梳理“卢锡安本”的文本证据，指出其特征早于卢锡安本人，他可能只是整理者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Chapters%20History%20New%20Testament%20Textual%20Bible%E2%80%9D%EF%BC%8C%E6%94%B6%E5%85%A5",
+  "note": ""
+ },
+ {
+  "id": "P_lucian#2",
+  "verdict": "ok",
+  "ref": "R. P. C. Hanson，《The Search for the Christian Doctrine of God: The Arian Controversy 318–381》，Edinburgh: T&T Clark，1988",
+  "claim": "认为“同卢锡安派”只是门生间的联系，不能把阿里乌主义的源头简单归于卢锡安。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Search%20Christian%20Doctrine%20God%20Hanson",
+  "note": ""
+ },
+ {
+  "id": "P_lucian#3",
+  "verdict": "ok",
+  "ref": "Natalio Fernández Marcos，《The Septuagint in Context: Introduction to the Greek Versions of the Bible》，Leiden: Brill，2000",
+  "claim": "综述安提阿本七十士译本的特征与研究史，讨论其与卢锡安的关系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Septuagint%20Context%20Marcos",
+  "note": ""
+ },
+ {
+  "id": "P_lactantius#0",
+  "verdict": "ok",
+  "ref": "Timothy D. Barnes，“Lactantius and Constantine”，Journal of Roman Studies 63，1973",
+  "claim": "重定《神圣原理》与《论迫害者之死》的年代，并讨论拉克坦提乌斯与君士坦丁宫廷的关系。",
+  "url": "https://doi.org/10.2307/299163",
+  "note": ""
+ },
+ {
+  "id": "P_lactantius#1",
+  "verdict": "ok",
+  "ref": "J. L. Creed，《Lactantius: De Mortibus Persecutorum》，Oxford: Clarendon Press，1984",
+  "claim": "校勘本与英译，导言为《论迫害者之死》的作者归属与写作年代辩护。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Lactantius%20Mortibus%20Persecutorum%20Creed",
+  "note": ""
+ },
+ {
+  "id": "P_lactantius#2",
+  "verdict": "ok",
+  "ref": "Elizabeth DePalma Digeser，《The Making of a Christian Empire: Lactantius and Rome》，Ithaca: Cornell University Press，2000",
+  "claim": "主张《神圣原理》为君士坦丁的宗教宽容与一神政策提供了理论模型。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Making%20Christian%20Empire%20Digeser",
+  "note": ""
+ },
+ {
+  "id": "P_lactantius#3",
+  "verdict": "ok",
+  "ref": "Anthony Bowen & Peter Garnsey，《Lactantius: Divine Institutes》，Liverpool: Liverpool University Press，2003",
+  "claim": "首个完整英译本，导言分析拉克坦提乌斯对罗马宗教与哲学的批判策略。",
+  "url": "https://doi.org/10.3828/978-0-85323-988-8",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusC#0",
+  "verdict": "ok",
+  "ref": "Richard W. Burgess，《Studies in Eusebian and Post-Eusebian Chronography》，Stuttgart: Franz Steiner，1999",
+  "claim": "重新考证《编年史》与《教会史》各版次的年代，认为初版晚于传统所说。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Studies%20Eusebian%20Post%20Eusebian%20Chronography%20Burgess",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusC#1",
+  "verdict": "ok",
+  "ref": "Averil Cameron & Stuart G. Hall，《Eusebius: Life of Constantine》，Oxford: Clarendon Press，1999",
+  "claim": "英译附详注，论证《君士坦丁传》是未完成的混合体作品，兼有颂辞与文献汇编。",
+  "url": "https://doi.org/10.1093/oso/9780198149170.001.0001",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusC#2",
+  "verdict": "ok",
+  "ref": "Michael J. Hollerich，《Eusebius of Caesarea's Commentary on Isaiah: Christian Exegesis in the Age of Constantine》，Oxford: Clarendon Press，1999",
+  "claim": "以《以赛亚书注》说明优西比乌的政治神学比“宫廷神学家”形象更复杂。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eusebius%20Caesarea%20Commentary%20Isaiah%20Hollerich",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusC#3",
+  "verdict": "ok",
+  "ref": "Aaron P. Johnson，《Ethnicity and Argument in Eusebius' Praeparatio Evangelica》，Oxford: Oxford University Press，2006",
+  "claim": "指出《福音的准备》以民族叙事组织论证，把基督徒写成复兴古希伯来人的民族。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ethnicity%20Argument%20Eusebius%20Praeparatio%20Evangelica%20Johnson",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusC#4",
+  "verdict": "ok",
+  "ref": "Anthony Grafton & Megan Williams，《Christianity and the Transformation of the Book》，Cambridge, MA: Harvard University Press，2006",
+  "claim": "把优西比乌的年表与福音对照表放在凯撒利亚书库的学术工作中，强调其版式与文献学创新。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Christianity%20Transformation%20Book%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusC#lit",
+  "verdict": "ok",
+  "ref": "Timothy D. Barnes, Constantine and Eusebius (1981)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Constantine%20Eusebius%20Barnes",
+  "note": ""
+ },
+ {
+  "id": "P_arius#0",
+  "verdict": "ok",
+  "ref": "Robert C. Gregg & Dennis E. Groh，《Early Arianism: A View of Salvation》，Philadelphia: Fortress Press，1981",
+  "claim": "主张阿里乌派的核心关怀是救恩论：受造而可变的圣子是信徒效法的榜样。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Early%20Arianism%20Groh",
+  "note": ""
+ },
+ {
+  "id": "P_arius#1",
+  "verdict": "ok",
+  "ref": "R. P. C. Hanson，《The Search for the Christian Doctrine of God: The Arian Controversy 318–381》，Edinburgh: T&T Clark，1988",
+  "claim": "把四世纪争论看作一场共同探索，而非正统对异端的防卫，详细梳理阿里乌的残篇。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Search%20Christian%20Doctrine%20God%20Hanson",
+  "note": ""
+ },
+ {
+  "id": "P_arius#2",
+  "verdict": "ok",
+  "ref": "Lewis Ayres，《Nicaea and Its Legacy: An Approach to Fourth-Century Trinitarian Theology》，Oxford: Oxford University Press，2004",
+  "claim": "否认“阿里乌主义”是一个连贯传统，指出这一标签是论战建构。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicaea%20Legacy%20Ayres",
+  "note": ""
+ },
+ {
+  "id": "P_arius#3",
+  "verdict": "ok",
+  "ref": "Hans-Georg Opitz 编，《Athanasius Werke III/1: Urkunden zur Geschichte des arianischen Streites》，Berlin: de Gruyter，1934–1935",
+  "claim": "汇编争论初期的书信与文件并定其次序，是重建阿里乌生平的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Werke%20III%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_arius#lit",
+  "verdict": "ok",
+  "ref": "Rowan Williams, Arius: Heresy and Tradition (1987; 2001 修订)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Arius%20Heresy%20Tradition%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_alexander#0",
+  "verdict": "ok",
+  "ref": "Hans-Georg Opitz 编，《Athanasius Werke III/1: Urkunden zur Geschichte des arianischen Streites》，Berlin: de Gruyter，1934–1935",
+  "claim": "收录亚历山大的两封主要书信并为其定年，是讨论争论起始年代的依据。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Werke%20III%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_alexander#1",
+  "verdict": "ok",
+  "ref": "Rowan Williams，《Arius: Heresy and Tradition》，London: Darton, Longman & Todd，1987；2001 修订",
+  "claim": "把亚历山大与阿里乌的冲突放回亚历山大城教士结构中，并重排两人书信的先后。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Arius%20Heresy%20Tradition%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_alexander#2",
+  "verdict": "ok",
+  "ref": "Annick Martin，《Athanase d'Alexandrie et l'Église d'Égypte au IVe siècle (328–373)》，Rome: École française de Rome，1996",
+  "claim": "详述梅勒提乌派分裂与328年主教继任之争，对理解亚历山大晚年局势不可少。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanase%20Alexandrie%20Eglise%20Egypte%20IVe%20Martin",
+  "note": ""
+ },
+ {
+  "id": "P_alexander#3",
+  "verdict": "ok",
+  "ref": "Lewis Ayres，《Nicaea and Its Legacy》，Oxford: Oxford University Press，2004",
+  "claim": "分析亚历山大以“永恒受生”为核心的神学，说明尼西亚会议前双方立场。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicaea%20Legacy%20Ayres",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusN#0",
+  "verdict": "ok",
+  "ref": "R. P. C. Hanson，《The Search for the Christian Doctrine of God》，Edinburgh: T&T Clark，1988",
+  "claim": "辨析其书信残篇，指出他的神学比阿里乌更接近传统的从属论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Search%20Christian%20Doctrine%20God%20Hanson",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusN#1",
+  "verdict": "ok",
+  "ref": "Timothy D. Barnes，《Athanasius and Constantius: Theology and Politics in the Constantinian Empire》，Cambridge, MA: Harvard University Press，1993",
+  "claim": "重建327–341年间的会议与流放年表，说明优西比乌在宫廷政治中的作用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Constantius%20Barnes",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusN#2",
+  "verdict": "ok",
+  "ref": "David M. Gwynn，《The Eusebians: The Polemic of Athanasius of Alexandria and the Construction of the 'Arian Controversy'》，Oxford: Oxford University Press，2007",
+  "claim": "论证“优西比乌派”是亚他那修的论战建构，并非有共同神学纲领的党派。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eusebians%20Gwynn",
+  "note": ""
+ },
+ {
+  "id": "P_eusebiusN#3",
+  "verdict": "ok",
+  "ref": "Lewis Ayres，《Nicaea and Its Legacy》，Oxford: Oxford University Press，2004",
+  "claim": "把他归入“优西比乌式”神学传统，分析341年安提阿信经的神学内容。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicaea%20Legacy%20Ayres",
+  "note": ""
+ },
+ {
+  "id": "P_athanasius#0",
+  "verdict": "ok",
+  "ref": "David Brakke，“Canon Formation and Social Conflict in Fourth-Century Egypt: Athanasius of Alexandria's Thirty-Ninth Festal Letter”，Harvard Theological Review 87，1994",
+  "claim": "说明第39封节期书列正典是为了压制埃及修士与“学者型”教师读伪经，正典问题是权威之争。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Canon%20Formation%20Social%20Conflict%20Fourth%20Brakke",
+  "note": ""
+ },
+ {
+  "id": "P_athanasius#1",
+  "verdict": "ok",
+  "ref": "David Brakke，《Athanasius and the Politics of Asceticism》，Oxford: Clarendon Press，1995",
+  "claim": "论证亚他那修通过《安东尼传》与节期书把修士与守贞女纳入主教管辖。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Politics%20Asceticism%20Brakke",
+  "note": ""
+ },
+ {
+  "id": "P_athanasius#2",
+  "verdict": "ok",
+  "ref": "Annick Martin，《Athanase d'Alexandrie et l'Église d'Égypte au IVe siècle (328–373)》，Rome: École française de Rome，1996",
+  "claim": "以埃及教会内部为视角，重建亚他那修与梅勒提乌派、修士和城市民众的关系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanase%20Alexandrie%20Eglise%20Egypte%20IVe%20Martin",
+  "note": ""
+ },
+ {
+  "id": "P_athanasius#3",
+  "verdict": "ok",
+  "ref": "Khaled Anatolios，《Athanasius: The Coherence of His Thought》，London: Routledge，1998",
+  "claim": "认为亚他那修的思想以创造者与受造物之间的关系为统一主线，早晚期著作一致。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Coherence%20Thought%20Anatolios",
+  "note": ""
+ },
+ {
+  "id": "P_athanasius#4",
+  "verdict": "ok",
+  "ref": "David M. Gwynn，《The Eusebians》，Oxford: Oxford University Press，2007",
+  "claim": "指出亚他那修把对手塑造成统一的“阿里乌党”，这一建构左右了后世对四世纪争论的叙述。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eusebians%20Gwynn",
+  "note": ""
+ },
+ {
+  "id": "P_athanasius#lit",
+  "verdict": "ok",
+  "ref": "Timothy D. Barnes, Athanasius and Constantius (1993); David M. Gwynn, Athanasius of Alexandria (2012)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Constantius%20Barnes https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Alexandria%20Gwynn",
+  "note": ""
+ },
+ {
+  "id": "P_marcellus#0",
+  "verdict": "ok",
+  "ref": "Klaus Seibt，《Die Theologie des Markell von Ankyra》，Berlin: de Gruyter，1994",
+  "claim": "系统重建马塞卢斯的神学，指出他并非撒伯里乌主义者，而是以圣言的“经世展开”为中心。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Theologie%20Markell%20Ankyra%20Seibt",
+  "note": ""
+ },
+ {
+  "id": "P_marcellus#1",
+  "verdict": "ok",
+  "ref": "Markus Vinzent，《Markell von Ankyra: Die Fragmente; Der Brief an Julius von Rom》，Leiden: Brill，1997",
+  "claim": "残篇新校本，重新排列残篇次序并讨论致尤利乌斯书。",
+  "url": "https://doi.org/10.1163/9789004313064",
+  "note": ""
+ },
+ {
+  "id": "P_marcellus#2",
+  "verdict": "ok",
+  "ref": "Joseph T. Lienhard，《Contra Marcellum: Marcellus of Ancyra and Fourth-Century Theology》，Washington, DC: Catholic University of America Press，1999",
+  "claim": "提出四世纪争论的主线是“一实体”与“多实体”两种传统之争，马塞卢斯是关键人物。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Contra%20Marcellum%20Lienhard",
+  "note": ""
+ },
+ {
+  "id": "P_marcellus#3",
+  "verdict": "ok",
+  "ref": "Sara Parvis，《Marcellus of Ancyra and the Lost Years of the Arian Controversy 325–345》，Oxford: Oxford University Press，2006",
+  "claim": "认为马塞卢斯与亚他那修在325–345年间结成同盟，主导了尼西亚派的策略。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Marcellus%20Ancyra%20Lost%20Years%20Arian%20Parvis",
+  "note": ""
+ },
+ {
+  "id": "P_photinus#0",
+  "verdict": "ok",
+  "ref": "Hanns Christof Brennecke，《Hilarius von Poitiers und die Bischofsopposition gegen Konstantius II.》，Berlin: de Gruyter，1984",
+  "claim": "重建351年西尔米乌姆会议的背景，说明罢黜福提努斯是东西方主教难得的共同行动。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Hilarius%20Poitiers%20Bischofsopposition%20gegen%20Konstantius%20Brennecke",
+  "note": ""
+ },
+ {
+  "id": "P_photinus#1",
+  "verdict": "ok",
+  "ref": "R. P. C. Hanson，《The Search for the Christian Doctrine of God》，Edinburgh: T&T Clark，1988",
+  "claim": "汇集福提努斯残存的学说证据，区分他与马塞卢斯的差异。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Search%20Christian%20Doctrine%20God%20Hanson",
+  "note": ""
+ },
+ {
+  "id": "P_photinus#2",
+  "verdict": "ok",
+  "ref": "Joseph T. Lienhard，《Contra Marcellum》，Washington, DC: Catholic University of America Press，1999",
+  "claim": "把福提努斯放在“一实体”传统中，说明他的激进化如何让马塞卢斯失去支持。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Contra%20Marcellum%20Lienhard",
+  "note": ""
+ },
+ {
+  "id": "P_ursacius#0",
+  "verdict": "ok",
+  "ref": "Michel Meslin，《Les Ariens d'Occident 335–430》，Paris: Éditions du Seuil，1967",
+  "claim": "第一部系统研究西方“阿里乌派”的专著，把乌尔萨基乌斯与瓦伦斯视为西方相似派的组织核心。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ariens%20Occident%20335%20430%20Meslin",
+  "note": ""
+ },
+ {
+  "id": "P_ursacius#1",
+  "verdict": "ok",
+  "ref": "Hanns Christof Brennecke，《Hilarius von Poitiers und die Bischofsopposition gegen Konstantius II.》，Berlin: de Gruyter，1984",
+  "claim": "分析350年代他们在宫廷支持下压服西方主教的过程。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Hilarius%20Poitiers%20Bischofsopposition%20gegen%20Konstantius%20Brennecke",
+  "note": ""
+ },
+ {
+  "id": "P_ursacius#2",
+  "verdict": "ok",
+  "ref": "Hanns Christof Brennecke，《Studien zur Geschichte der Homöer》，Tübingen: Mohr Siebeck，1988",
+  "claim": "论证“相似派”是有自己神学与组织的帝国教会，而非简单的阿里乌派。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Studien%20Geschichte%20Homoer%20Brennecke",
+  "note": ""
+ },
+ {
+  "id": "P_ursacius#3",
+  "verdict": "ok",
+  "ref": "Timothy D. Barnes，《Athanasius and Constantius》，Cambridge, MA: Harvard University Press，1993",
+  "claim": "为335–360年间各会议重新定年，澄清他们347年认错与351年后复起的背景。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Athanasius%20Constantius%20Barnes",
+  "note": ""
+ },
+ {
+  "id": "P_valens#0",
+  "verdict": "ok",
+  "ref": "Michel Meslin，《Les Ariens d'Occident 335–430》，Paris: Éditions du Seuil，1967",
+  "claim": "把瓦伦斯视为西方相似派的神学与组织领袖。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ariens%20Occident%20335%20430%20Meslin",
+  "note": ""
+ },
+ {
+  "id": "P_valens#1",
+  "verdict": "ok",
+  "ref": "Hanns Christof Brennecke，《Studien zur Geschichte der Homöer》，Tübingen: Mohr Siebeck，1988",
+  "claim": "重建相似派信经的形成过程，说明瓦伦斯在里米尼—尼刻—君士坦丁堡一系列会议中的作用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Studien%20Geschichte%20Homoer%20Brennecke",
+  "note": ""
+ },
+ {
+  "id": "P_valens#2",
+  "verdict": "ok",
+  "ref": "Daniel H. Williams，《Ambrose of Milan and the End of the Arian-Nicene Conflicts》，Oxford: Clarendon Press，1995",
+  "claim": "说明瓦伦斯等人留下的相似派网络在360–380年代伊利里库姆和北意大利的延续。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrose%20Milan%20End%20Arian%20Nicene%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_valens#3",
+  "verdict": "ok",
+  "ref": "R. P. C. Hanson，《The Search for the Christian Doctrine of God》，Edinburgh: T&T Clark，1988",
+  "claim": "详析第二西尔米乌姆信经与里米尼会议，指出瓦伦斯的策略是以模糊措辞取得一致。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Search%20Christian%20Doctrine%20God%20Hanson",
+  "note": ""
+ },
+ {
+  "id": "P_aetius#0",
+  "verdict": "ok",
+  "ref": "Lionel R. Wickham，“The Syntagmation of Aetius the Anomean”，Journal of Theological Studies n.s. 19，1968",
+  "claim": "校订并英译《小论》，分析其逻辑形式，说明异质派以严格的三段论推出“非生者即本质”。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Syntagmation%20Aetius%20Anomean%20Wickham",
+  "note": ""
+ },
+ {
+  "id": "P_aetius#1",
+  "verdict": "ok",
+  "ref": "Thomas A. Kopecek，《A History of Neo-Arianism》，2 vols，Cambridge, MA: Philadelphia Patristic Foundation，1979",
+  "claim": "把埃提乌斯与欧诺米乌斯的运动当作独立的社会与神学现象，追溯其兴衰。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=History%20Neo%20Arianism%20Kopecek",
+  "note": ""
+ },
+ {
+  "id": "P_aetius#2",
+  "verdict": "ok",
+  "ref": "R. P. C. Hanson，《The Search for the Christian Doctrine of God》，Edinburgh: T&T Clark，1988",
+  "claim": "评估埃提乌斯的哲学背景，反对把异质派简单看作亚里士多德主义。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Search%20Christian%20Doctrine%20God%20Hanson",
+  "note": ""
+ },
+ {
+  "id": "P_aetius#3",
+  "verdict": "ok",
+  "ref": "Richard Paul Vaggione，《Eunomius of Cyzicus and the Nicene Revolution》，Oxford: Oxford University Press，2000",
+  "claim": "把埃提乌斯与欧诺米乌斯放在同一宗教共同体中，强调其敬虔与礼仪层面，而非只有逻辑。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eunomius%20Cyzicus%20Nicene%20Revolution%20Vaggione",
+  "note": ""
+ },
+ {
+  "id": "P_eunomius#0",
+  "verdict": "ok",
+  "ref": "Richard Paul Vaggione，《Eunomius: The Extant Works》，Oxford: Clarendon Press，1987",
+  "claim": "汇集欧诺米乌斯现存著作并英译，重建《为辩护的辩护》的残篇。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eunomius%20Extant%20Works%20Vaggione",
+  "note": ""
+ },
+ {
+  "id": "P_eunomius#1",
+  "verdict": "ok",
+  "ref": "Richard Paul Vaggione，《Eunomius of Cyzicus and the Nicene Revolution》，Oxford: Oxford University Press，2000",
+  "claim": "主张欧诺米乌斯代表一种保守的宗教传统，与卡帕多西亚人的争论是两种文化之争。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eunomius%20Cyzicus%20Nicene%20Revolution%20Vaggione",
+  "note": ""
+ },
+ {
+  "id": "P_eunomius#2",
+  "verdict": "ok",
+  "ref": "Thomas A. Kopecek，《A History of Neo-Arianism》，Cambridge, MA: Philadelphia Patristic Foundation，1979",
+  "claim": "重建欧诺米乌斯生平和异质派的社会基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=History%20Neo%20Arianism%20Kopecek",
+  "note": ""
+ },
+ {
+  "id": "P_eunomius#3",
+  "verdict": "ok",
+  "ref": "Mark DelCogliano，《Basil of Caesarea's Anti-Eunomian Theory of Names》，Leiden: Brill，2010",
+  "claim": "分析欧诺米乌斯与巴西尔关于神名的争论，指出双方都借用了当时的语言哲学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Basil%20Caesarea%20Anti%20Eunomian%20Theory%20DelCogliano",
+  "note": ""
+ },
+ {
+  "id": "P_ulfilas#0",
+  "verdict": "ok",
+  "ref": "E. A. Thompson，《The Visigoths in the Time of Ulfila》，Oxford: Clarendon Press，1966",
+  "claim": "从哥特社会结构解释乌尔菲拉传教的成败，以及基督教在哥特人中的政治含义。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Visigoths%20Time%20Ulfila%20Thompson",
+  "note": ""
+ },
+ {
+  "id": "P_ulfilas#1",
+  "verdict": "ok",
+  "ref": "Knut Schäferdiek，“Wulfila: Vom Bischof von Gotien zum Gotenbischof”，Zeitschrift für Kirchengeschichte 90，1979",
+  "claim": "区分他先作“哥特地区的主教”、后作“哥特人的主教”两个阶段，重定其祝圣年代。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wulfila%20Vom%20Bischof%20Gotien%20Gotenbischof%20Sch%C3%A4ferdiek",
+  "note": ""
+ },
+ {
+  "id": "P_ulfilas#2",
+  "verdict": "ok",
+  "ref": "Peter Heather & John Matthews，《The Goths in the Fourth Century》，Liverpool: Liverpool University Press，1991",
+  "claim": "英译奥克森提乌斯书信等史料，并讨论哥特文圣经的语言与文化背景。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Goths%20Fourth%20Century%20Matthews",
+  "note": ""
+ },
+ {
+  "id": "P_ulfilas#3",
+  "verdict": "ok",
+  "ref": "Carla Falluomini，《The Gothic Version of the Gospels and Pauline Epistles》，Berlin: de Gruyter，2015",
+  "claim": "研究哥特文译本的文本来源与传承，讨论哪些部分可确定出自乌尔菲拉。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gothic%20Version%20Gospels%20Pauline%20Epistles%20Falluomini",
+  "note": ""
+ },
+ {
+  "id": "P_auxentius#0",
+  "verdict": "ok",
+  "ref": "Roger Gryson，《Scolies ariennes sur le concile d'Aquilée》，Sources Chrétiennes 267，Paris: Cerf，1980",
+  "claim": "校订马克西米努斯的批注，其中包括奥克森提乌斯关于乌尔菲拉的书信。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Scolies%20ariennes%20concile%20Aquilee%20Gryson",
+  "note": ""
+ },
+ {
+  "id": "P_auxentius#1",
+  "verdict": "ok",
+  "ref": "Peter Heather & John Matthews，《The Goths in the Fourth Century》，Liverpool: Liverpool University Press，1991",
+  "claim": "英译奥克森提乌斯书信并加注，讨论其史料价值与年代。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Goths%20Fourth%20Century%20Matthews",
+  "note": ""
+ },
+ {
+  "id": "P_auxentius#2",
+  "verdict": "ok",
+  "ref": "Daniel H. Williams，《Ambrose of Milan and the End of the Arian-Nicene Conflicts》，Oxford: Clarendon Press，1995",
+  "claim": "讨论梅尔库里努斯·奥克森提乌斯在米兰的活动，审慎处理其与多罗斯托鲁姆主教的身份认定。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrose%20Milan%20End%20Arian%20Nicene%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_auxentius#3",
+  "verdict": "ok",
+  "ref": "Neil B. McLynn，《Ambrose of Milan: Church and Court in a Christian Capital》，Berkeley: University of California Press，1994",
+  "claim": "重建385–386年米兰圣堂之争，指出安布罗斯把对手塑造成外来的哥特人主教。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrose%20Milan%20McLynn",
+  "note": ""
+ },
+ {
+  "id": "P_hilary#0",
+  "verdict": "ok",
+  "ref": "Pierre Smulders，《La doctrine trinitaire de S. Hilaire de Poitiers》，Rome: Università Gregoriana，1944",
+  "claim": "最早系统研究希拉里三一论的专著，分析其流放前后的神学变化。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=doctrine%20trinitaire%20Hilaire%20Poitiers%20Smulders",
+  "note": ""
+ },
+ {
+  "id": "P_hilary#1",
+  "verdict": "ok",
+  "ref": "Hanns Christof Brennecke，《Hilarius von Poitiers und die Bischofsopposition gegen Konstantius II.》，Berlin: de Gruyter，1984",
+  "claim": "论证希拉里356年被流放主要出于政治原因，而非信仰审判，他的反阿里乌立场是流放后逐渐形成的。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Hilarius%20Poitiers%20Bischofsopposition%20gegen%20Konstantius%20Brennecke",
+  "note": ""
+ },
+ {
+  "id": "P_hilary#2",
+  "verdict": "ok",
+  "ref": "Mark Weedman，《The Trinitarian Theology of Hilary of Poitiers》，Leiden: Brill，2007",
+  "claim": "认为希拉里在流放中吸收了相似本质派的神学，并以此重写其三一论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Trinitarian%20Theology%20Hilary%20Poitiers%20Weedman",
+  "note": ""
+ },
+ {
+  "id": "P_hilary#3",
+  "verdict": "ok",
+  "ref": "Carl L. Beckwith，《Hilary of Poitiers on the Trinity: From De fide to De Trinitate》，Oxford: Oxford University Press，2008",
+  "claim": "论证《论三位一体》分阶段写成，前几卷原为独立的《论信仰》，重建其写作过程。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Hilary%20Poitiers%20Trinity%20Beckwith",
+  "note": ""
+ },
+ {
+  "id": "P_victorinus#0",
+  "verdict": "ok",
+  "ref": "Pierre Hadot，《Porphyre et Victorinus》，2 vols，Paris: Études augustiniennes，1968",
+  "claim": "论证维克托里努斯的三一论来自波菲利式新柏拉图主义，借此也重建波菲利的形而上学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Porphyre%20Victorinus%20Hadot",
+  "note": ""
+ },
+ {
+  "id": "P_victorinus#1",
+  "verdict": "ok",
+  "ref": "Pierre Hadot，《Marius Victorinus: recherches sur sa vie et ses oeuvres》，Paris: Études augustiniennes，1971",
+  "claim": "考订其生平与全部著作年代，是标准传记。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Marius%20Victorinus%20Hadot",
+  "note": ""
+ },
+ {
+  "id": "P_victorinus#2",
+  "verdict": "ok",
+  "ref": "Mary T. Clark，《Marius Victorinus: Theological Treatises on the Trinity》，Fathers of the Church 69，Washington, DC: Catholic University of America Press，1981",
+  "claim": "首次完整英译其三一论著作，导言评述其哲学来源。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Marius%20Victorinus%20Clark",
+  "note": ""
+ },
+ {
+  "id": "P_victorinus#3",
+  "verdict": "ok",
+  "ref": "Stephen Andrew Cooper，《Marius Victorinus' Commentary on Galatians》，Oxford: Oxford University Press，2005",
+  "claim": "英译并研究《加拉太书注》，指出其对保罗的读法预示了奥古斯丁的恩典论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Marius%20Victorinus%20Commentary%20Galatians%20Cooper",
+  "note": ""
+ },
+ {
+  "id": "P_julian#0",
+  "verdict": "ok",
+  "ref": "G. W. Bowersock，《Julian the Apostate》，London: Duckworth，1978",
+  "claim": "以简洁史笔重估尤利安，认为他的宗教复兴脱离现实，并淡化其哲学家形象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Julian%20Apostate%20Bowersock",
+  "note": ""
+ },
+ {
+  "id": "P_julian#1",
+  "verdict": "ok",
+  "ref": "Polymnia Athanassiadi，《Julian and Hellenism: An Intellectual Biography》，Oxford: Clarendon Press，1981",
+  "claim": "从思想史角度说明尤利安的希腊文化观和通神术信仰如何塑造其政策。",
+  "url": "https://openalex.org/W2040366515",
+  "note": "《Julian and Hellenism: An Intellectual Bi》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_julian#2",
+  "verdict": "ok",
+  "ref": "Rowland Smith，《Julian's Gods: Religion and Philosophy in the Thought and Action of Julian the Apostate》，London: Routledge，1995",
+  "claim": "细读尤利安著作，说明他的宗教是一种有哲学根据的新柏拉图主义信仰。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Julian%20Gods%20Smith",
+  "note": ""
+ },
+ {
+  "id": "P_julian#3",
+  "verdict": "ok",
+  "ref": "Klaus Rosen，《Julian: Kaiser, Gott und Christenhasser》，Stuttgart: Klett-Cotta，2006",
+  "claim": "德语标准传记，强调尤利安的自我神化倾向与反基督教政策的激进程度。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Julian%20Kaiser%20Gott%20Christenhasser%20Rosen",
+  "note": ""
+ },
+ {
+  "id": "P_julian#4",
+  "verdict": "ok",
+  "ref": "Susanna Elm，《Sons of Hellenism, Fathers of the Church: Emperor Julian, Gregory of Nazianzus, and the Vision of Rome》，Berkeley: University of California Press，2012",
+  "claim": "把尤利安与纳齐安的格列高利放在同一精英文化圈中对读，认为两人在争夺同一种希腊—罗马遗产。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sons%20Hellenism%20Fathers%20Church%20Elm",
+  "note": ""
+ },
+ {
+  "id": "P_basil#0",
+  "verdict": "ok",
+  "ref": "Volker Henning Drecoll，《Die Entwicklung der Trinitätslehre des Basilius von Cäsarea》，Göttingen: Vandenhoeck & Ruprecht，1996",
+  "claim": "按年代追踪巴西尔三一论的发展，说明他如何从相似本质派立场走向“一本质三位格”。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Entwicklung%20Trinitatslehre%20Basilius%20Casarea%20Drecoll",
+  "note": ""
+ },
+ {
+  "id": "P_basil#1",
+  "verdict": "ok",
+  "ref": "Susan R. Holman，《The Hungry Are Dying: Beggars and Bishops in Roman Cappadocia》，Oxford: Oxford University Press，2001",
+  "claim": "研究巴西尔与两位格列高利的济贫讲道，说明主教如何把穷人纳入城市公民想象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Hungry%20Are%20Dying%20Holman",
+  "note": ""
+ },
+ {
+  "id": "P_basil#2",
+  "verdict": "ok",
+  "ref": "Anna M. Silvas，《The Asketikon of St Basil the Great》，Oxford: Oxford University Press，2005",
+  "claim": "英译大小两种《修道规章》，重建其版本演变与修道团体背景。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Asketikon%20St%20Basil%20Great%20Silvas",
+  "note": ""
+ },
+ {
+  "id": "P_basil#3",
+  "verdict": "ok",
+  "ref": "Stephen M. Hildebrand，《The Trinitarian Theology of Basil of Caesarea: A Synthesis of Greek Thought and Biblical Truth》，Washington, DC: Catholic University of America Press，2007",
+  "claim": "认为巴西尔把希腊哲学概念服从于经文，避免了把他的三一论读成哲学化。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Trinitarian%20Theology%20Basil%20Caesarea%20Hildebrand",
+  "note": ""
+ },
+ {
+  "id": "P_basil#4",
+  "verdict": "ok",
+  "ref": "Mark DelCogliano，《Basil of Caesarea's Anti-Eunomian Theory of Names》，Leiden: Brill，2010",
+  "claim": "分析《驳欧诺米乌斯》中的名称理论，指出巴西尔借用斯多亚语言哲学反驳欧诺米乌斯。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Basil%20Caesarea%20Anti%20Eunomian%20Theory%20DelCogliano",
+  "note": ""
+ },
+ {
+  "id": "P_basil#lit",
+  "verdict": "ok",
+  "ref": "Philip Rousseau, Basil of Caesarea (1994)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Basil%20Caesarea%20Rousseau",
+  "note": ""
+ },
+ {
+  "id": "P_gregN#0",
+  "verdict": "ok",
+  "ref": "Frederick W. Norris，《Faith Gives Fullness to Reasoning: The Five Theological Orations of Gregory Nazianzen》，Leiden: Brill，1991",
+  "claim": "五篇神学讲辞的评注，说明格列高利如何运用修辞学而非哲学体系为三一论辩护。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Faith%20Gives%20Fullness%20Reasoning%20Norris",
+  "note": ""
+ },
+ {
+  "id": "P_gregN#1",
+  "verdict": "ok",
+  "ref": "Neil B. McLynn，“A Self-Made Holy Man: The Case of Gregory Nazianzen”，Journal of Early Christian Studies 6，1998",
+  "claim": "指出格列高利的自传作品有意塑造“被迫从政的隐修者”形象，不能直接当作史实。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Self%20Made%20Holy%20Man%20McLynn",
+  "note": ""
+ },
+ {
+  "id": "P_gregN#2",
+  "verdict": "ok",
+  "ref": "John A. McGuckin，《St. Gregory of Nazianzus: An Intellectual Biography》，Crestwood, NY: St Vladimir's Seminary Press，2001",
+  "claim": "详尽的现代传记，重建其各阶段行迹与人际网络。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=St%20Gregory%20Nazianzus%20McGuckin",
+  "note": ""
+ },
+ {
+  "id": "P_gregN#3",
+  "verdict": "ok",
+  "ref": "Christopher A. Beeley，《Gregory of Nazianzus on the Trinity and the Knowledge of God》，Oxford: Oxford University Press，2008",
+  "claim": "论证格列高利而非巴西尔是卡帕多西亚三一论的主要建构者，并以“父的君主性”为核心。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gregory%20Nazianzus%20Trinity%20Knowledge%20God%20Beeley",
+  "note": ""
+ },
+ {
+  "id": "P_gregN#4",
+  "verdict": "ok",
+  "ref": "Susanna Elm，《Sons of Hellenism, Fathers of the Church》，Berkeley: University of California Press，2012",
+  "claim": "把格列高利的早期讲辞读作与尤利安争夺罗马精英领导权的政治文本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sons%20Hellenism%20Fathers%20Church%20Elm",
+  "note": ""
+ },
+ {
+  "id": "P_gregNy#0",
+  "verdict": "ok",
+  "ref": "Jean Daniélou，《Platonisme et théologie mystique: essai sur la doctrine spirituelle de saint Grégoire de Nysse》，Paris: Aubier，1944",
+  "claim": "开创以“神秘神学”和“永恒进展”解读格列高利的传统，推动了二十世纪教父复兴。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Platonisme%20theologie%20mystique%20Dani%C3%A9lou",
+  "note": ""
+ },
+ {
+  "id": "P_gregNy#1",
+  "verdict": "ok",
+  "ref": "Ekkehard Mühlenberg，《Die Unendlichkeit Gottes bei Gregor von Nyssa》，Göttingen: Vandenhoeck & Ruprecht，1966",
+  "claim": "论证格列高利在与欧诺米乌斯争论中首次把“神的无限”确立为哲学神学概念。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Unendlichkeit%20Gottes%20bei%20Gregor%20Nyssa%20M%C3%BChlenberg",
+  "note": ""
+ },
+ {
+  "id": "P_gregNy#2",
+  "verdict": "ok",
+  "ref": "Sarah Coakley 编，《Re-Thinking Gregory of Nyssa》，Oxford: Blackwell，2003",
+  "claim": "论文集重新讨论格列高利的三一论、性别与身体观，挑战“社会三一论”式读法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Re%20Thinking%20Gregory%20Nyssa%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_gregNy#3",
+  "verdict": "ok",
+  "ref": "Morwenna Ludlow，《Gregory of Nyssa, Ancient and (Post)modern》，Oxford: Oxford University Press，2007",
+  "claim": "考察二十世纪各派神学家如何各取所需地解读格列高利。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gregory%20Nyssa%20Ancient%20Post%20modern%20Ludlow",
+  "note": ""
+ },
+ {
+  "id": "P_gregNy#4",
+  "verdict": "ok",
+  "ref": "Andrew Radde-Gallwitz，《Basil of Caesarea, Gregory of Nyssa, and the Transformation of Divine Simplicity》，Oxford: Oxford University Press，2009",
+  "claim": "说明两兄弟如何在反欧诺米乌斯中重新界定神的单纯性。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Basil%20Caesarea%20Gregory%20Nyssa%20Transformation%20Radde-Gallwitz",
+  "note": ""
+ },
+ {
+  "id": "P_gregNy#lit",
+  "verdict": "ok",
+  "ref": "Anthony Meredith, Gregory of Nyssa (1999)",
+  "claim": "",
+  "url": "https://openalex.org/W590725113",
+  "note": ""
+ },
+ {
+  "id": "P_apollinaris#0",
+  "verdict": "ok",
+  "ref": "Hans Lietzmann，《Apollinaris von Laodicea und seine Schule》，Tübingen: Mohr，1904",
+  "claim": "辨认出托名亚他那修、尤利乌斯等人流传的阿波利纳里斯著作并加以校订，奠定研究基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Apollinaris%20Laodicea%20seine%20Schule%20Lietzmann",
+  "note": ""
+ },
+ {
+  "id": "P_apollinaris#1",
+  "verdict": "ok",
+  "ref": "Charles E. Raven，《Apollinarianism: An Essay on the Christology of the Early Church》，Cambridge: Cambridge University Press，1923",
+  "claim": "全面论述阿波利纳里斯主义，强调其救恩论动机。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Apollinarianism%20Essay%20Christology%20Early%20Church%20Raven",
+  "note": ""
+ },
+ {
+  "id": "P_apollinaris#2",
+  "verdict": "ok",
+  "ref": "Ekkehard Mühlenberg，《Apollinaris von Laodicea》，Göttingen: Vandenhoeck & Ruprecht，1969",
+  "claim": "重建其基督论的哲学结构，指出他以“自我运动的理性”为核心概念。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Apollinaris%20Laodicea%20M%C3%BChlenberg",
+  "note": ""
+ },
+ {
+  "id": "P_apollinaris#3",
+  "verdict": "ok",
+  "ref": "Christopher A. Beeley，《The Unity of Christ: Continuity and Conflict in Patristic Tradition》，New Haven: Yale University Press，2012",
+  "claim": "把阿波利纳里斯放进从奥利金到迦克墩的基督论谱系，说明其问题意识延续到后世。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Unity%20Christ%20Beeley",
+  "note": ""
+ },
+ {
+  "id": "P_ambrosiaster#0",
+  "verdict": "ok",
+  "ref": "Alexander Souter，《A Study of Ambrosiaster》，Cambridge: Cambridge University Press，1905",
+  "claim": "证明保罗书信注与《新旧约问题集》出自同一作者，奠定研究基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Study%20Ambrosiaster%20Souter",
+  "note": ""
+ },
+ {
+  "id": "P_ambrosiaster#1",
+  "verdict": "ok",
+  "ref": "Heinrich Joseph Vogels 编，《Ambrosiastri qui dicitur commentarius in epistulas Paulinas》，CSEL 81/1–3，Vienna，1966–1969",
+  "claim": "标准校勘本，区分出注释的三次修订。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrosiastri%20qui%20dicitur%20commentarius%20epistulas%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_ambrosiaster#2",
+  "verdict": "ok",
+  "ref": "Sophie Lunn-Rockliffe，《Ambrosiaster's Political Theology》，Oxford: Oxford University Press，2007",
+  "claim": "分析他关于神的形象、皇帝与魔鬼的论述，说明其以等级秩序为核心的政治神学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrosiaster%20Political%20Theology%20Lunn-Rockliffe",
+  "note": ""
+ },
+ {
+  "id": "P_ambrosiaster#3",
+  "verdict": "ok",
+  "ref": "David G. Hunter，“The Significance of Ambrosiaster”，Journal of Early Christian Studies 17，2009",
+  "claim": "论证他是理解四世纪罗马教会、禁欲争论与哲罗姆处境的关键人物。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Significance%20Ambrosiaster%20Hunter",
+  "note": ""
+ },
+ {
+  "id": "P_ambrosiaster#4",
+  "verdict": "ok",
+  "ref": "Theodore S. de Bruyn, Stephen A. Cooper & David G. Hunter，《Ambrosiaster's Commentary on the Pauline Epistles: Romans》，Atlanta: SBL Press，2017",
+  "claim": "首个完整英译《罗马书注》，导言讨论其作者、版本与神学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrosiaster%20Commentary%20Pauline%20Epistles%20Hunter",
+  "note": ""
+ },
+ {
+  "id": "P_ambrose#0",
+  "verdict": "ok",
+  "ref": "F. Homes Dudden，《The Life and Times of St. Ambrose》，2 vols，Oxford: Clarendon Press，1935",
+  "claim": "经典的全面传记，系统整理安布罗斯的生平与著作。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Life%20Times%20St%20Ambrose%20Dudden",
+  "note": ""
+ },
+ {
+  "id": "P_ambrose#1",
+  "verdict": "ok",
+  "ref": "Daniel H. Williams，《Ambrose of Milan and the End of the Arian-Nicene Conflicts》，Oxford: Clarendon Press，1995",
+  "claim": "说明安布罗斯上任时米兰仍以相似派为主，他是逐步而非一开始就确立尼西亚正统。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrose%20Milan%20End%20Arian%20Nicene%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_ambrose#2",
+  "verdict": "ok",
+  "ref": "Ivor J. Davidson，《Ambrose: De officiis》，2 vols，Oxford: Oxford University Press，2001",
+  "claim": "校勘、英译并详注《论神职人员的职责》，分析其如何改写西塞罗。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrose%20officiis%20Davidson",
+  "note": ""
+ },
+ {
+  "id": "P_ambrose#3",
+  "verdict": "ok",
+  "ref": "J. H. W. G. Liebeschuetz，《Ambrose of Milan: Political Letters and Speeches》，Liverpool: Liverpool University Press，2005",
+  "claim": "英译安布罗斯的政治书信与讲辞，并讨论他亲自编订书信集的意图。",
+  "url": "https://doi.org/10.3828/978-0-85323-829-4",
+  "note": ""
+ },
+ {
+  "id": "P_ambrose#4",
+  "verdict": "ok",
+  "ref": "Brian P. Dunkle，《Enchantment and Creed in the Hymns of Ambrose of Milan》，Oxford: Oxford University Press，2016",
+  "claim": "论证安布罗斯的赞美诗是有意的教理工具，在礼仪中塑造会众的尼西亚信仰。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Enchantment%20Creed%20Hymns%20Ambrose%20Milan%20Dunkle",
+  "note": ""
+ },
+ {
+  "id": "P_ambrose#lit",
+  "verdict": "ok",
+  "ref": "Neil McLynn, Ambrose of Milan: Church and Court in a Christian Capital (1994)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ambrose%20Milan%20McLynn",
+  "note": ""
+ },
+ {
+  "id": "P_martin#0",
+  "verdict": "ok",
+  "ref": "Jacques Fontaine，《Sulpice Sévère: Vie de saint Martin》，Sources Chrétiennes 133–135，Paris: Cerf，1967–1969",
+  "claim": "校勘并详注《马丁传》，论证苏尔皮基乌斯的叙述有意借用《圣经》与古典文学模式。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sulpice%20Severe%20Fontaine",
+  "note": ""
+ },
+ {
+  "id": "P_martin#1",
+  "verdict": "ok",
+  "ref": "Raymond Van Dam，《Leadership and Community in Late Antique Gaul》，Berkeley: University of California Press，1985",
+  "claim": "把马丁放在高卢贵族主教与地方社会的权力结构中，说明他为何引起同侪反感。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Leadership%20Community%20Late%20Antique%20Gaul%20Dam",
+  "note": ""
+ },
+ {
+  "id": "P_martin#2",
+  "verdict": "ok",
+  "ref": "Sharon Farmer，《Communities of Saint Martin: Legend and Ritual in Medieval Tours》，Ithaca: Cornell University Press，1991",
+  "claim": "研究中世纪图尔各团体如何利用马丁崇拜争夺地位。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Communities%20Saint%20Martin%20Farmer",
+  "note": ""
+ },
+ {
+  "id": "P_martin#3",
+  "verdict": "ok",
+  "ref": "Raymond Van Dam，《Saints and Their Miracles in Late Antique Gaul》，Princeton: Princeton University Press，1993",
+  "claim": "分析马丁的圣墓崇拜与图尔的格列高利所记奇迹，说明圣人崇拜的社会功能。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Saints%20Miracles%20Late%20Antique%20Gaul%20Dam",
+  "note": ""
+ },
+ {
+  "id": "P_martin#lit",
+  "verdict": "ok",
+  "ref": "Clare Stancliffe, St. Martin and His Hagiographer (1983)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=St%20Martin%20Hagiographer%20Stancliffe",
+  "note": ""
+ },
+ {
+  "id": "P_sulpicius#0",
+  "verdict": "ok",
+  "ref": "Jacques Fontaine，《Sulpice Sévère: Vie de saint Martin》，Sources Chrétiennes 133–135，Paris: Cerf，1967–1969",
+  "claim": "分析《马丁传》的文学结构与资料来源，确立其文学价值。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sulpice%20Severe%20Fontaine",
+  "note": ""
+ },
+ {
+  "id": "P_sulpicius#1",
+  "verdict": "ok",
+  "ref": "Clare Stancliffe，《St. Martin and His Hagiographer: History and Miracle in Sulpicius Severus》，Oxford: Clarendon Press，1983",
+  "claim": "论证苏尔皮基乌斯的奇迹记载并非简单捏造，而反映当时人的世界观，并为其可信度辩护。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=St%20Martin%20Hagiographer%20Stancliffe",
+  "note": ""
+ },
+ {
+  "id": "P_sulpicius#2",
+  "verdict": "ok",
+  "ref": "Ghislaine de Senneville-Grave，《Sulpice Sévère: Chroniques》，Sources Chrétiennes 441，Paris: Cerf，1999",
+  "claim": "《编年史》校勘本与法译，讨论其史料来源和对普里西利安案的记载。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sulpice%20Severe%20Senneville-Grave",
+  "note": "《Sulpice Sévère: Chroniques》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_sulpicius#3",
+  "verdict": "ok",
+  "ref": "Richard J. Goodrich，《Sulpicius Severus: The Complete Works》，Ancient Christian Writers 70，New York: Newman Press，2015",
+  "claim": "全部著作英译，导言把苏尔皮基乌斯放在高卢苦修运动与贵族网络中。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sulpicius%20Severus%20Goodrich",
+  "note": ""
+ },
+ {
+  "id": "P_priscillian#0",
+  "verdict": "ok",
+  "ref": "Henry Chadwick，《Priscillian of Avila: The Occult and the Charismatic in the Early Church》，Oxford: Clarendon Press，1976",
+  "claim": "以维尔茨堡论著为据，论证普里西利安是正统框架内的苦修者，并非摩尼教徒。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Priscillian%20Avila%20Chadwick",
+  "note": ""
+ },
+ {
+  "id": "P_priscillian#1",
+  "verdict": "ok",
+  "ref": "Raymond Van Dam，《Leadership and Community in Late Antique Gaul》，Berkeley: University of California Press，1985",
+  "claim": "把普里西利安案解释为西班牙与高卢主教间的权力斗争。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Leadership%20Community%20Late%20Antique%20Gaul%20Dam",
+  "note": ""
+ },
+ {
+  "id": "P_priscillian#2",
+  "verdict": "ok",
+  "ref": "Virginia Burrus，《The Making of a Heretic: Gender, Authority, and the Priscillianist Controversy》，Berkeley: University of California Press，1995",
+  "claim": "指出“异端”罪名的形成与妇女参与、主教权威和公私界限之争密切相关。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Making%20Heretic%20Burrus",
+  "note": ""
+ },
+ {
+  "id": "P_priscillian#3",
+  "verdict": "fix",
+  "ref": "Marco Conti，《Priscillian of Avila: The Complete Works》，Oxford: Oxford University Press（Oxford Early Christian Texts），2010",
+  "claim": "维尔茨堡论著等文献的校订与英译，讨论其作者归属。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Life%20Works%20Priscillian%20Conti",
+  "note": "书名错：原写 The Life and Works of Priscillian，实为 Priscillian of Avila: The Complete Works。"
+ },
+ {
+  "id": "P_damasus#0",
+  "verdict": "ok",
+  "ref": "Antonio Ferrua，《Epigrammata Damasiana》，Vatican City: Pontificio Istituto di Archeologia Cristiana，1942",
+  "claim": "汇编并考订达马苏斯的墓窟铭诗，是研究其殉道者崇拜的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Epigrammata%20Damasiana%20Ferrua",
+  "note": ""
+ },
+ {
+  "id": "P_damasus#1",
+  "verdict": "ok",
+  "ref": "Charles Pietri，《Roma christiana: recherches sur l'Église de Rome, son organisation, sa politique, son idéologie de Miltiade à Sixte III (311–440)》，Rome: École française de Rome，1976",
+  "claim": "说明达马苏斯如何把罗马教会建成拥有财产、仪式和意识形态的城市机构。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Roma%20christiana%20Pietri",
+  "note": ""
+ },
+ {
+  "id": "P_damasus#2",
+  "verdict": "ok",
+  "ref": "Marianne Sághy，“Scinditur in partes populus: Pope Damasus and the Martyrs of Rome”，Early Medieval Europe 9，2000",
+  "claim": "论证达马苏斯借殉道者崇拜弥合366年选举造成的社群分裂。",
+  "url": "https://doi.org/10.1111/1468-0254.00070",
+  "note": ""
+ },
+ {
+  "id": "P_damasus#3",
+  "verdict": "ok",
+  "ref": "Ursula Reutter，《Damasus, Bischof von Rom (366–384): Leben und Werk》，Tübingen: Mohr Siebeck，2009",
+  "claim": "详尽的传记与书信研究，重新审查与他相关文献的真伪。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Damasus%20Bischof%20Rom%20366%20384%20Reutter",
+  "note": ""
+ },
+ {
+  "id": "P_damasus#4",
+  "verdict": "ok",
+  "ref": "Dennis Trout，《Damasus of Rome: The Epigraphic Poetry》，Oxford: Oxford University Press，2015",
+  "claim": "铭诗新校本与英译，分析其诗艺如何服务于罗马城的基督教化。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Damasus%20Rome%20Trout",
+  "note": ""
+ },
+ {
+  "id": "P_jerome#0",
+  "verdict": "ok",
+  "ref": "Stefan Rebenich，《Hieronymus und sein Kreis: Prosopographische und sozialgeschichtliche Untersuchungen》，Stuttgart: Franz Steiner，1992",
+  "claim": "从人际网络与赞助关系研究哲罗姆，说明他的学术事业依赖贵族女性资助。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Hieronymus%20sein%20Kreis%20Rebenich",
+  "note": ""
+ },
+ {
+  "id": "P_jerome#1",
+  "verdict": "ok",
+  "ref": "Adam Kamesar，《Jerome, Greek Scholarship, and the Hebrew Bible: A Study of the Quaestiones Hebraicae in Genesis》，Oxford: Clarendon Press，1993",
+  "claim": "论证哲罗姆的“希伯来真本”方法承袭希腊语文学与奥利金的学术传统。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jerome%20Greek%20Scholarship%20Hebrew%20Bible%20Kamesar",
+  "note": ""
+ },
+ {
+  "id": "P_jerome#2",
+  "verdict": "ok",
+  "ref": "Stefan Rebenich，《Jerome》，London: Routledge，2002",
+  "claim": "简明传记加选译，修正凯利传记中的若干年代。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jerome%20Rebenich",
+  "note": ""
+ },
+ {
+  "id": "P_jerome#3",
+  "verdict": "ok",
+  "ref": "Megan Hale Williams，《The Monk and the Book: Jerome and the Making of Christian Scholarship》，Chicago: University of Chicago Press，2006",
+  "claim": "认为哲罗姆把苦修与学术结合，创造了“学者修士”这一新身份。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Monk%20Book%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_jerome#4",
+  "verdict": "ok",
+  "ref": "Andrew Cain，《The Letters of Jerome: Asceticism, Biblical Exegesis, and the Construction of Christian Authority in Late Antiquity》，Oxford: Oxford University Press，2009",
+  "claim": "论证哲罗姆有意编排书信集，以塑造自己作为经学权威的形象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Letters%20Jerome%20Cain",
+  "note": ""
+ },
+ {
+  "id": "P_jerome#lit",
+  "verdict": "ok",
+  "ref": "J. N. D. Kelly, Jerome: His Life, Writings, and Controversies (1975)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jerome%20Life%20Writings%20Controversies%20Kelly",
+  "note": ""
+ },
+ {
+  "id": "P_rufinus#0",
+  "verdict": "ok",
+  "ref": "Francis X. Murphy，《Rufinus of Aquileia (345–411): His Life and Works》，Washington, DC: Catholic University of America Press，1945",
+  "claim": "第一部完整的英文传记，整理其生平与著作年表。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Rufinus%20Aquileia%20345%20411%20Murphy",
+  "note": ""
+ },
+ {
+  "id": "P_rufinus#1",
+  "verdict": "ok",
+  "ref": "Caroline P. Hammond，“The Last Ten Years of Rufinus' Life and the Date of His Move South from Aquileia”，Journal of Theological Studies n.s. 28，1977",
+  "claim": "重新考订他晚年译作的先后与离开阿奎莱亚的时间。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Last%20Ten%20Years%20Rufinus%20Life%20Hammond",
+  "note": ""
+ },
+ {
+  "id": "P_rufinus#2",
+  "verdict": "ok",
+  "ref": "Elizabeth A. Clark，《The Origenist Controversy: The Cultural Construction of an Early Christian Debate》，Princeton: Princeton University Press，1992",
+  "claim": "用社会网络分析说明鲁菲努斯与哲罗姆之争背后的赞助人与修道团体对立。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Origenist%20Controversy%20Clark",
+  "note": ""
+ },
+ {
+  "id": "P_rufinus#3",
+  "verdict": "ok",
+  "ref": "Philip R. Amidon，《The Church History of Rufinus of Aquileia, Books 10 and 11》，Oxford: Oxford University Press，1997",
+  "claim": "英译鲁菲努斯自撰的两卷续史，导言评估其史料价值。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Church%20History%20Rufinus%20Aquileia%20Books%20Amidon",
+  "note": ""
+ },
+ {
+  "id": "P_rufinus#4",
+  "verdict": "ok",
+  "ref": "Mark Humphries，“Rufinus's Eusebius: Translation, Continuation, and Edition in the Latin Ecclesiastical History”，Journal of Early Christian Studies 16，2008",
+  "claim": "论证鲁菲努斯对优西比乌的删改与续写是有意的再创作，反映410年前后意大利的处境。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Rufinus%20Eusebius%20Humphries",
+  "note": ""
+ },
+ {
+  "id": "P_epiphanius#0",
+  "verdict": "ok",
+  "ref": "Jon F. Dechow，《Dogma and Mysticism in Early Christianity: Epiphanius of Cyprus and the Legacy of Origen》，Macon, GA: Mercer University Press，1988",
+  "claim": "分析埃皮法尼乌斯对奥利金的指控，说明他攻击的是自己建构的“奥利金主义”。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Dogma%20Mysticism%20Early%20Christianity%20Dechow",
+  "note": ""
+ },
+ {
+  "id": "P_epiphanius#1",
+  "verdict": "ok",
+  "ref": "Aline Pourkier，《L'hérésiologie chez Épiphane de Salamine》，Paris: Beauchesne，1992",
+  "claim": "研究《良药箱》的资料来源与写作方法，重点分析他如何使用伊里奈乌与希波吕图。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=heresiologie%20chez%20Epiphane%20Salamine%20Pourkier",
+  "note": ""
+ },
+ {
+  "id": "P_epiphanius#2",
+  "verdict": "ok",
+  "ref": "Frank Williams，《The Panarion of Epiphanius of Salamis》，2 vols，Leiden: Brill，1987–1994；2009–2013 修订版",
+  "claim": "《良药箱》全译附注，使这部异端汇编为英语学界普遍使用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Panarion%20Epiphanius%20Salamis%20Williams",
+  "note": ""
+ },
+ {
+  "id": "P_epiphanius#3",
+  "verdict": "ok",
+  "ref": "Young Richard Kim，《Epiphanius of Cyprus: Imagining an Orthodox World》，Ann Arbor: University of Michigan Press，2015",
+  "claim": "把埃皮法尼乌斯重新评价为有意构建正统世界观的作者，而非轻信的编纂者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Epiphanius%20Cyprus%20Kim",
+  "note": ""
+ },
+ {
+  "id": "P_epiphanius#4",
+  "verdict": "ok",
+  "ref": "Andrew S. Jacobs，《Epiphanius of Cyprus: A Cultural Biography of Late Antiquity》，Oakland: University of California Press，2016",
+  "claim": "以文化传记方式研究其身后崇拜与形象，说明他在当时被普遍视为圣人。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Epiphanius%20Cyprus%20Jacobs",
+  "note": ""
+ },
+ {
+  "id": "P_theophilus#0",
+  "verdict": "ok",
+  "ref": "Elizabeth A. Clark，《The Origenist Controversy》，Princeton: Princeton University Press，1992",
+  "claim": "认为提阿非罗攻击的“奥利金主义”主要指埃瓦格里乌斯式的无像祈祷与灵智论，而非奥利金本人。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Origenist%20Controversy%20Clark",
+  "note": ""
+ },
+ {
+  "id": "P_theophilus#1",
+  "verdict": "ok",
+  "ref": "Christopher Haas，《Alexandria in Late Antiquity: Topography and Social Conflict》，Baltimore: Johns Hopkins University Press，1997",
+  "claim": "把塞拉皮斯神庙事件放回亚历山大城的社会与空间冲突中解读。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Alexandria%20Late%20Antiquity%20Haas",
+  "note": ""
+ },
+ {
+  "id": "P_theophilus#2",
+  "verdict": "ok",
+  "ref": "Norman Russell，《Theophilus of Alexandria》，London: Routledge，2007",
+  "claim": "首部英文专论，附现存著作选译，认为他的转向有神学而非纯粹政治的理由。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Theophilus%20Alexandria%20Russell",
+  "note": ""
+ },
+ {
+  "id": "P_theophilus#3",
+  "verdict": "ok",
+  "ref": "Krastu Banev，《Theophilus of Alexandria and the First Origenist Controversy: Rhetoric and Power》，Oxford: Oxford University Press，2015",
+  "claim": "分析其节期书的修辞，说明他如何以牧养名义行使主教权力。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Theophilus%20Alexandria%20First%20Origenist%20Controversy%20Banev",
+  "note": ""
+ },
+ {
+  "id": "P_chrysostom#0",
+  "verdict": "ok",
+  "ref": "Chrysostomus Baur，《Der heilige Johannes Chrysostomus und seine Zeit》，2 vols，Munich: Hueber，1929–1930",
+  "claim": "经典的大部头传记，系统整理生平史料。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=heilige%20Johannes%20Chrysostomus%20seine%20Zeit%20Baur",
+  "note": ""
+ },
+ {
+  "id": "P_chrysostom#1",
+  "verdict": "ok",
+  "ref": "Robert L. Wilken，《John Chrysostom and the Jews: Rhetoric and Reality in the Late Fourth Century》，Berkeley: University of California Press，1983",
+  "claim": "把《驳犹太人》放回安提阿的宗教竞争与修辞惯例中，解释其激烈语言的成因。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Chrysostom%20Jews%20Wilken",
+  "note": ""
+ },
+ {
+  "id": "P_chrysostom#2",
+  "verdict": "ok",
+  "ref": "Wendy Mayer & Pauline Allen，《John Chrysostom》，London: Routledge，2000",
+  "claim": "简明导论加选译，介绍讲道的写作背景与听众。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Chrysostom%20Allen",
+  "note": "《John Chrysostom》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_chrysostom#3",
+  "verdict": "ok",
+  "ref": "Margaret M. Mitchell，《The Heavenly Trumpet: John Chrysostom and the Art of Pauline Interpretation》，Tübingen: Mohr Siebeck，2000",
+  "claim": "研究他如何以修辞学中的人物描写塑造保罗形象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Heavenly%20Trumpet%20Mitchell",
+  "note": ""
+ },
+ {
+  "id": "P_chrysostom#4",
+  "verdict": "ok",
+  "ref": "Wendy Mayer，《The Homilies of St John Chrysostom—Provenance: Reshaping the Foundations》，Rome: Pontificio Istituto Orientale，2005",
+  "claim": "推翻以往把讲道划分为安提阿与君士坦丁堡两组的标准，许多讲道的地点需重新判定。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Homilies%20St%20John%20Chrysostom%20Provenance%20Mayer",
+  "note": ""
+ },
+ {
+  "id": "P_chrysostom#lit",
+  "verdict": "ok",
+  "ref": "J. N. D. Kelly, Golden Mouth (1995)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Golden%20Mouth%20Kelly",
+  "note": ""
+ },
+ {
+  "id": "P_diodore#0",
+  "verdict": "ok",
+  "ref": "Jean-Marie Olivier 编，《Diodori Tarsensis Commentarii in Psalmos I》，Corpus Christianorum Series Graeca 6，Turnhout: Brepols，1980",
+  "claim": "校订并确认狄奥多罗的《诗篇注》（1–50篇），使其解经原则可从原文研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Diodori%20Tarsensis%20Commentarii%20Psalmos%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_diodore#1",
+  "verdict": "ok",
+  "ref": "Christoph Schäublin，《Untersuchungen zu Methode und Herkunft der antiochenischen Exegese》，Cologne: Hanstein，1974",
+  "claim": "指出安提阿学派的解经方法源于希腊文法与修辞学的文本批评传统。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Untersuchungen%20Methode%20Herkunft%20antiochenischen%20Exegese%20Sch%C3%A4ublin",
+  "note": ""
+ },
+ {
+  "id": "P_diodore#2",
+  "verdict": "ok",
+  "ref": "Frances M. Young，《Biblical Exegesis and the Formation of Christian Culture》，Cambridge: Cambridge University Press，1997",
+  "claim": "反对把安提阿与亚历山大解经对立为“字面”与“寓意”，强调两者共享修辞学方法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Biblical%20Exegesis%20Formation%20Christian%20Culture%20Young",
+  "note": ""
+ },
+ {
+  "id": "P_diodore#3",
+  "verdict": "ok",
+  "ref": "John J. O'Keefe，“'A Letter that Killeth': Toward a Reassessment of Antiochene Exegesis, or Diodore, Theodore, and Theodoret on the Psalms”，Journal of Early Christian Studies 8，2000",
+  "claim": "指出安提阿解经并非现代意义的历史批判，其“字面”关注的是叙事连贯与道德意义。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Letter%20that%20Killeth%20O%27Keefe",
+  "note": ""
+ },
+ {
+  "id": "P_theodoreM#0",
+  "verdict": "ok",
+  "ref": "Robert Devreesse，《Essai sur Théodore de Mopsueste》，Vatican City: Biblioteca Apostolica Vaticana，1948",
+  "claim": "认为谴责狄奥多尔时所引的残篇经敌对者篡改，主张为其正统性平反。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Essai%20Theodore%20Mopsueste%20Devreesse",
+  "note": ""
+ },
+ {
+  "id": "P_theodoreM#1",
+  "verdict": "ok",
+  "ref": "Francis A. Sullivan，《The Christology of Theodore of Mopsuestia》，Rome: Università Gregoriana，1956",
+  "claim": "反驳德弗雷斯，认为会议所引残篇大体可靠，狄奥多尔的基督论确有缺陷。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Christology%20Theodore%20Mopsuestia%20Sullivan",
+  "note": ""
+ },
+ {
+  "id": "P_theodoreM#2",
+  "verdict": "ok",
+  "ref": "Rowan A. Greer，《Theodore of Mopsuestia: Exegete and Theologian》，London: Faith Press，1961",
+  "claim": "把他的解经与神学联系起来，强调其“两个时代”的救恩史框架。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Theodore%20Mopsuestia%20Greer",
+  "note": ""
+ },
+ {
+  "id": "P_theodoreM#3",
+  "verdict": "ok",
+  "ref": "Richard A. Norris，《Manhood and Christ: A Study in the Christology of Theodore of Mopsuestia》，Oxford: Clarendon Press，1963",
+  "claim": "从其人论出发重建基督论，说明他坚持基督完整人性的动机。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Manhood%20Christ%20Norris",
+  "note": ""
+ },
+ {
+  "id": "P_theodoreM#lit",
+  "verdict": "ok",
+  "ref": "Frederick G. McLeod, Theodore of Mopsuestia (2009)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Theodore%20Mopsuestia%20McLeod",
+  "note": ""
+ },
+ {
+  "id": "P_evagrius#0",
+  "verdict": "ok",
+  "ref": "Antoine Guillaumont，《Les 'Képhalaia gnostica' d'Évagre le Pontique et l'histoire de l'origénisme chez les grecs et chez les syriens》，Paris: Éditions du Seuil，1962",
+  "claim": "发现《灵知百章》未经删改的叙利亚文本，证明553年所谴责的奥利金主义主要出自埃瓦格里乌斯。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Kephalaia%20gnostica%20Evagre%20Pontique%20histoire%20Guillaumont",
+  "note": ""
+ },
+ {
+  "id": "P_evagrius#1",
+  "verdict": "ok",
+  "ref": "Columba Stewart，“Imageless Prayer and the Theological Vision of Evagrius Ponticus”，Journal of Early Christian Studies 9，2001",
+  "claim": "分析“无像祈祷”的含义，说明它与人论和三一论的关系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Imageless%20Prayer%20Theological%20Vision%20Evagrius%20Stewart",
+  "note": ""
+ },
+ {
+  "id": "P_evagrius#2",
+  "verdict": "ok",
+  "ref": "Robert E. Sinkewicz，《Evagrius of Pontus: The Greek Ascetic Corpus》，Oxford: Oxford University Press，2003",
+  "claim": "英译现存希腊文苦修著作，附导言与注释。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Evagrius%20Pontus%20Sinkewicz",
+  "note": ""
+ },
+ {
+  "id": "P_evagrius#3",
+  "verdict": "ok",
+  "ref": "Julia Konstantinovsky，《Evagrius Ponticus: The Making of a Gnostic》，Farnham: Ashgate，2009",
+  "claim": "系统重建其灵知论，强调理智在他体系中的核心地位。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Evagrius%20Ponticus%20Konstantinovsky",
+  "note": ""
+ },
+ {
+  "id": "P_evagrius#4",
+  "verdict": "ok",
+  "ref": "Augustine Casiday，《Reconstructing the Theology of Evagrius Ponticus: Beyond Heresy》，Cambridge: Cambridge University Press，2013",
+  "claim": "质疑过分依赖叙利亚文S2本的读法，认为埃瓦格里乌斯不像吉约蒙所说那样激进。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Reconstructing%20Theology%20Evagrius%20Ponticus%20Casiday",
+  "note": ""
+ },
+ {
+  "id": "P_tyconius#0",
+  "verdict": "ok",
+  "ref": "F. C. Burkitt，《The Book of Rules of Tyconius》，Cambridge: Cambridge University Press，1894",
+  "claim": "《规则书》第一个校勘本，并指出它是北非拉丁圣经的重要见证。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Book%20Rules%20Tyconius%20Burkitt",
+  "note": ""
+ },
+ {
+  "id": "P_tyconius#1",
+  "verdict": "ok",
+  "ref": "Paula Fredriksen Landes，“Tyconius and the End of the World”，Revue des Études Augustiniennes 28，1982",
+  "claim": "论证提科尼乌斯把启示录从末日年表中解放出来，直接影响奥古斯丁的末世论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Tyconius%20End%20World%20Landes",
+  "note": ""
+ },
+ {
+  "id": "P_tyconius#2",
+  "verdict": "ok",
+  "ref": "Pamela Bright，《The Book of Rules of Tyconius: Its Purpose and Inner Logic》，Notre Dame: University of Notre Dame Press，1988",
+  "claim": "主张《规则书》有完整内在逻辑，不应只透过奥古斯丁的转述理解。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Book%20Rules%20Tyconius%20Bright",
+  "note": ""
+ },
+ {
+  "id": "P_tyconius#3",
+  "verdict": "ok",
+  "ref": "Jean-Marc Vercruysse，《Tyconius: Le livre des règles》，Sources Chrétiennes 488，Paris: Cerf，2004",
+  "claim": "新校本与法译，讨论其修辞与神学框架。",
+  "url": "https://openalex.org/W4293449631",
+  "note": ""
+ },
+ {
+  "id": "P_tyconius#4",
+  "verdict": "ok",
+  "ref": "Roger Gryson 编，《Tyconii Afri Expositio Apocalypseos》，Corpus Christianorum Series Latina 107A，Turnhout: Brepols，2011",
+  "claim": "从中世纪引文与残篇重建《启示录注》。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Tyconii%20Afri%20Expositio%20Apocalypseos%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_donatus#0",
+  "verdict": "ok",
+  "ref": "Bernhard Kriegbaum，《Kirche der Traditoren oder Kirche der Märtyrer? Die Vorgeschichte des Donatismus》，Innsbruck: Tyrolia，1986",
+  "claim": "重建分裂前史，认为冲突根源在迫害中不同的殉道观与凯其利安的处置。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Kirche%20Traditoren%20oder%20Kirche%20Martyrer%20Kriegbaum",
+  "note": ""
+ }
+]

@@ -1,0 +1,37 @@
+{"op": "tfix", "k": "LIT:P_gildas:3", "old": "斯看作410", "new": "斯看作 410"}
+{"op": "tfix", "k": "LIT:P_columba:3", "old": "说明中世纪晚期两地对科尔姆·基勒的礼仪纪念。", "new": "说明中世纪晚期两地如何在礼仪中纪念他。"}
+{"op": "tfix", "k": "LIT:P_hydatius:3", "old": "，重建5世纪", "new": "，重建 5 世纪"}
+{"op": "tfix", "k": "LIT:P_remigius:3", "old": "重读同一书信，", "new": "重读雷米吉乌斯致克洛维的书信，"}
+{"op": "tfix", "k": "LIT:P_servatius:3", "old": "场1969–1970年", "new": "场 1969–1970 年"}
+{"op": "tfix", "k": "LIT:P_vachagan:2", "old": "综述高加索阿尔巴尼亚研究现状的国际手册，涵盖语言、文字、教会与史料，回应2020年战争后的史学争议。", "new": "国际手册，综述高加索阿尔巴尼亚研究现状，涵盖语言、文字、教会与史料，并回应 2020 年战争后的史学争议。"}
+{"op": "tfix", "k": "LIT:P_papa:4", "old": "帕帕与苏萨的米勒斯冲突", "new": "帕帕与苏萨的米莱斯冲突"}
+{"op": "tfix", "k": "LIT:P_jacobNis:4", "old": "集4世", "new": "集 4 世"}
+{"op": "tfix", "k": "E:A139:d", "old": "约 338 年又在尼特里亚以南辟出凯利亚。", "new": "约 338 年，阿蒙又在尼特里亚以南辟出凯利亚。"}
+{"op": "tfix", "k": "EL:A022>A024:激化", "old": "两位皇帝召开撒尔底迦会议", "new": "两位皇帝召开塞尔迪卡会议"}
+{"op": "tfix", "k": "EL:A024>A026:促成", "old": "撒尔底迦后西方坚持尼西亚，东方转而先处理马尔克卢斯门人福提努斯", "new": "塞尔迪卡会议后西方坚持尼西亚，东方转而先处理马塞卢斯门人福提努斯"}
+{"op": "tfix", "k": "LIT:P_johnExarch:3", "old": "作与14世纪", "new": "作与 14 世纪"}
+{"op": "tfix", "k": "LIT:P_olga:3", "old": "加约955年受", "new": "加约 955 年受"}
+{"op": "tfix", "k": "LIT:P_gilbertL:2", "old": "讨论吉勒的《论教会体制》与1111年雷斯布雷森会议", "new": "讨论吉勒的《论教会体制》与 1111 年拉斯布雷赛尔会议"}
+{"op": "tfix", "k": "LIT:P_laurenceOT:3", "old": "马拉奇与洛尔坎·瓦·图阿海尔时代", "new": "马拉奇与劳伦斯时代"}
+{"op": "tfix", "k": "LIT:P_hedwig:3", "old": "遗物与14世纪《", "new": "遗物与 14 世纪《"}
+{"op": "tfix", "k": "LIT:P_nemanja:3", "old": "分析1172年奈马", "new": "分析 1172 年奈马"}
+{"op": "tfix", "k": "LIT:P_nersesshnorhali:3", "old": "讨论1165–1173年纳尔", "new": "讨论 1165–1173 年纳尔"}
+{"op": "tfix", "k": "E:C005:d", "old": "罗马民众高呼让执事长格列高利七世为教宗", "new": "罗马民众高呼让执事长希尔德布兰德为教宗"}
+{"op": "tfix", "k": "L:P_gerardC>P_albert:被翻译", "old": "多出自杰拉德的译本", "new": "多出自杰拉尔多的译本"}
+{"op": "tfix", "k": "EL:C090>C075:导致", "old": "方济会士杰拉德", "new": "方济会士杰拉尔多"}
+{"op": "tfix", "k": "S:P_bernardG:0", "old": "判决约 900 余人", "new": "判决约 930 人"}
+{"op": "tfix", "k": "LIT:P_wardlaw:2", "old": "述12", "new": "述 12"}
+{"op": "tfix", "k": "LIT:P_wardlaw:2", "old": "16世", "new": "16 世"}
+{"op": "tfix", "k": "LIT:P_pecha:2", "old": "以吸引多信仰的受众", "new": "以吸引不同信仰的信众"}
+{"op": "tfix", "k": "LIT:P_pecha:2", "old": "察1389年", "new": "察 1389 年"}
+{"op": "tfix", "k": "LIT:P_salamaII:2", "old": "张12", "new": "张 12"}
+{"op": "tfix", "k": "LIT:P_salamaII:2", "old": "14世", "new": "14 世"}
+{"op": "tfix", "k": "S:P_tavelli:0", "old": "加入耶稣会士团｜加入科隆比尼团体。", "new": "加入耶稣阿蒂会｜加入科隆比尼创立的团体。"}
+{"op": "tfix", "k": "EL:E072>D260:对照", "old": "〔对照〕", "new": ""}
+{"op": "tfix", "k": "LIT:P_francisPaola:2", "old": "讨论1562年保拉的方济各遗骸被焚后米尼姆会对此事的记忆。", "new": "讨论 1562 年保拉的方济各遗骸被焚后，最小兄弟会对此事的记忆。"}
+{"op": "tfix", "k": "RDR:I_pr_claudedaynevielmeh_lyon:s", "old": "GW 所记印者：Claude Dayne vielmehr Jean de Vingle", "new": "GW 所记印者：Jean de Vingle（GW 订正，旧作 Claude Dayne）"}
+{"op": "tfix", "k": "RD:P_mohammed|W_injil|610", "old": "瑙法勒，瓦拉卡是基督徒，据说抄写福音书，他确认", "new": "瑙法勒。瓦拉卡是基督徒，据说抄写过福音书。他确认"}
+{"op": "gtext", "re": "彼得·达米安", "v": "皮耶尔·达米亚尼"}
+{"op": "gtext", "re": "锡耶纳的凯瑟琳", "v": "锡耶纳的卡特琳娜"}
+{"op": "gtext", "re": "《亚美尼亚问题大全》", "v": "《亚美尼亚人问题汇编》"}
+{"op": "gtext", "re": "《修院改革书》", "v": "《修院改革记》"}

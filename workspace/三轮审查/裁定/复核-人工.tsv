@@ -1,0 +1,57 @@
+编号	键	选择	最终值	依据	把握	问题
+Q029	RD:P_kempe|W_mariaoign|1436	B	读者=为她写书的司铎	《玛格丽·肯普之书》第 62 章：司铎读《瓦尼的玛丽传》后不再怀疑她的哭泣；凭记忆	高	阅读改作注记：读者找不到：为她写书的司铎
+Q034	S:P_codines:1	存疑		ADB 巡视录原件无法联网核对；日期本身已自标存疑	低	存疑（已加标注）
+Q039	S:P_gregNy:1	存疑		B 列的巴西尔书信 225、231、232 讲 375–376 年格列高利被罢黜与出逃，不是 372 年立为主教；A 只写“书信”不足。可考虑巴西尔《书信》98.2（372），待核	低	存疑（已加标注）
+Q042	RD:P_columbus|W_conc|1501	B	书=托名约阿希姆预言	哥伦布《预言书》所引“卡拉布里亚的院长约阿希姆”之语不见于《和谐之书》；凭记忆	中	阅读改作注记：书找不到：托名约阿希姆预言
+Q044	RD:P_innocentVIII|W_900|1487	A	读者：英诺森八世（依诺增爵八世）（1432–1492）｜书：《九百论题》（皮科·德拉·米兰多拉）｜年份：1487｜方式：谴责｜内容：先审出 13 条可疑，后以《虽受托付》全书禁止，并令持有者在三日内焚书｜出处：Et si iniuncto nobis（1487 年 8 月 4 日）；Farmer 1998	两条同书同年，合并；Farmer, Syncretism in the West (1998)	中	阅读改作注记：读者：英诺森八世（依诺增爵八世）（1432–1492）｜书：《九百论题》（皮科·
+Q071	S:P_estifanos:1	存疑		德布雷伯尔汉 1454/1456 年后才成扎拉·雅各布驻地，受审若在 1440s 则不在此；受审地点未能查到	低	存疑（已加标注）
+Q072	T:P_estifanos:1	存疑		同 Q071	低	存疑（已加标注）
+Q096	T:P_augustineC:3	存疑		比德 1.27 记登陆后往阿尔勒受祝圣（称“Aetherius”，其实是里昂主教）；格列高利 598 年致欧罗吉乌斯书（Reg. 8.29）只说由日耳曼诸主教祝圣，今人多认为在登陆前；时间与地点都未定，宜写“596–597｜高卢｜受祝圣为主教（比德称在阿尔勒，时间先后有争议）”	中	存疑（已加标注）
+Q098	S:P_repingdon:1	存疑		1382 年秋弃绝属实（10 月向考特尼服从，11 月在牛津教省会议公开弃绝），但地点在伦敦、奥特福德还是牛津未能核实	低	存疑（已加标注）
+Q106	RD:P_juliana|W_civ|1210	都不对	书=奥古斯丁著作（泛指）	传记 I.6 只说她读奥古斯丁与贝尔纳的著作；凭记忆	中	阅读改作注记：书找不到：奥古斯丁著作（泛指）
+Q115	RD:P_grigortatev|W_dion|1397	存疑		《问题之书》共 10 卷，按主题编排，未见第 3 卷专论托名狄奥尼修斯，原书卷目未能核对	低	存疑（已加标注）
+Q163	RD:P_cisneros|W_vitachristi|1502	存疑		阿尔卡拉 1502–1503 年 Stanislao Polono 印本卷首称奉天主教双王之命翻译；西斯内罗斯是否出资未见原文证据，Rummel 1999 未能核对	低	存疑（已加标注）
+Q185	RD:P_qilai|W_vulg|1500	存疑		基拉伊著作以扎杰尔诗、书信、信理论述为主；译武加大本《启示录》未能核到	低	存疑（已加标注）
+Q191	RD:P_gutenberg|W_catholicon|1460	B	读者：古腾堡（约1400–1468）｜书：《大全词典（Catholicon）》｜年份：1460｜方式：印行｜内容：首个印本（GW 03182）：Balbus, Johannes: Catholicon. Mainz: [Drucker des Catholicon (Johann Gutenberg?)], 1460. 2°；印者归属有争议｜出处：GW 03182	两条重复，保留 GW 一条；GW 03182 印者作“Drucker des Catholicon (Johann Gutenberg?)”	高	阅读改作注记：读者：古腾堡（约1400–1468）｜书：《大全词典（Catholicon）》｜
+Q206	RD:P_gerson|W_wyclif|1415	存疑		格尔森 1414 年 9 月致布拉格大主教康拉德书所附是胡斯《论教会》摘录，不是威克里夫论著；格尔森直接驳威克里夫的文本未能核到	低	存疑（已加标注）
+Q217	LIT:P_masona:3	存疑		OpenAlex 只著录 CONICET 机构库，pp. 23–54；原刊或论文集名未查得。“收入《CONICET Digital》”须删，但无可替换的出处	低	存疑（已加标注）
+Q231	L:P_bernardino>P_nider:被引用	存疑		未能核对《蚁丘》是否引贝尔纳迪诺审巫故事	低	存疑（已加标注）
+Q243	L:P_albert>P_petrusD:师承	存疑		彼得 1266–1269 年在科隆，大阿尔伯特此时主要在维尔茨堡、斯特拉斯堡；《克里斯蒂娜生平》中有无从学阿尔伯特的自述未能核对	低	存疑（已加标注）
+Q245	RD:P_bede|W_inst|710	存疑		比德是否读过《教育要义》学界有争议；“阿米亚提努斯抄本来源研究”不是具体出处	低	存疑（已加标注）
+Q248	L:P_eliyanis>P_ibntayyib:支持	存疑		未见伊本·塔伊卜与尼西比斯的埃利亚护教著作有关的记载	低	存疑（已加标注）
+Q252	RD:P_colet|W_ficplato|1499	都不对	书=费奇诺《书信集》；方式=批注；内容=在自藏费奇诺《书信集》上作批注，并致信费奇诺；出处=Jayne 1963	Jayne, John Colet and Marsilio Ficino (1963) 刊布的是科利特在《书信集》上的批注，凭记忆	中	阅读改作注记：书找不到：费奇诺《书信集》
+Q263	L:P_brynolf>P_bridget:关联	存疑		未找到比吉塔推崇布吕诺尔夫的原文；布吕诺尔夫崇拜主要在 15 世纪斯卡拉	低	存疑（已加标注）
+Q264	RD:P_bridget|W_legaurea|1340	存疑		古瑞典语圣徒传集多取材《黄金传说》，但比吉塔接触无直接证据	低	存疑（已加标注）
+Q287	RD:P_ildefonsus|W_etym|660	都不对	书=《名人录》（塞维利亚的伊西多尔（依西多禄））	伊尔德丰索《名人录》序说续伊西多尔之作（Codoñer 1972），只证明读过伊西多尔《名人录》	中	阅读改作注记：书找不到：《名人录》（塞维利亚的伊西多尔（依西多禄））
+Q313	RD:P_dozsa|W_pelbart|1514	存疑		Housley 讨论 1514 年十字军与方济守规派讲道者的作用；点名沿用佩尔巴特讲道集、宣讲“穷人为上帝所选”之说多见于匈牙利学者（如 Szűcs）的推论，未能核实 Housley 原书	低	存疑（已加标注）
+Q317	RD:P_elipandus|W_etym|793	存疑		条目自称“可能援用”；伊西多尔《词源》7.2 确有“独生子/首生者”之分，但未能核实埃利潘杜斯书信或 Cavadini 1993 指明此处；凭记忆	低	存疑（已加标注）
+Q320	RD:P_jacobB|W_philopd|570	B	书=菲洛波努斯论三位一体的三神论著作（如《论三位一体》）	《仲裁者》是一性论基督论著作；雅各派 6 世纪 60–70 年代谴责的是菲洛波努斯的三神论；凭记忆	中	阅读改作注记：书找不到：菲洛波努斯论三位一体的三神论著作（如《论三位一体》）
+Q370	LIT:P_margaretS:3	存疑		Woolf 书下限 1070，涉及玛格丽特与图尔戈的篇幅有限，论点概括未能核实	低	存疑（已加标注）
+Q373	S:P_salamaII:2	存疑		1375 年海克“阿拉伯语土地赐予文书”未能找到出处	低	存疑（已加标注）
+Q375	LIT:P_gregorySin:2	存疑		OpenAlex 有此文但无刊名卷期；网上只查到 Ware 此文的另一罗译本（Dâscă 译，Doxologia 2014），《Ortodoxia》2022/1 刊载与页码未能核实	低	存疑（已加标注）
+Q387	S:P_clergue:3	存疑		克莱格 1320 年被富尼耶逮捕、死于狱中（英文维基），具体在卡尔卡松还是帕米耶未能核实	低	存疑（已加标注）
+Q388	T:P_clergue:3	存疑		同上	低	存疑（已加标注）
+Q431	RD:I_bec|W_quint|1160	A	书=托名昆体良《演说辞》（Quintilianus de causis），不是《演说术原理》	archive.org catalogibiblioth00beck 全文（页眉定页）：nº 146 “Quintilianus de causis”，p. 265	高	阅读改作注记：书找不到：托名昆体良《演说辞》（Quintilianus de causis），
+Q433	RD:I_lorsch|W_livy|860	B	书=弗洛鲁斯《李维摘要》（Annaei Flori epitoma Livii … in libris CXLII），不是李维原书；出处=Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 93, pp. 83–84	archive.org catalogibiblioth00beck 全文（页眉定页）：nº 93 “Annaei Flori epitoma Livii Romanae historiae in libris CXLII”跨 pp. 83–84	高	阅读改作注记：书找不到：弗洛鲁斯《李维摘要》（Annaei Flori epitoma Liv
+Q496	RD:G_eng_nobles|W_horae|1415	B	〔萨福克伯爵迈克尔·德拉波尔条〕内容=萨福克伯爵迈克尔·德拉波尔把一部原属约翰·德拉波尔（受赠之子的兄弟）的小初级祈祷书留给儿子	Testamenta Vetusta I p. 190：“to my son, a little primer which belonged to John de la Pole, ‘his brother’”；约翰是伯爵之子，原文“his brother”指受赠之子的兄弟	高	阅读改作注记：〔萨福克伯爵迈克尔·德拉波尔条〕内容=萨福克伯爵迈克尔·德拉波尔把一部原属约翰·
+Q497	RD:G_chiltern_lollards|W_wycbible|1521	都不对	〔斯克里文纳借书条〕内容=老约翰·斯克里文纳被控“把书从一家带到另一家”；伦敦金匠约翰·巴雷特之妻琼把《马太福音》《马可福音》借给约翰·斯克里文纳，他后来交给了史密斯主教；出处=pp. 224–228	Foxe, A&M IV（Cattley 1837, archive.org actsmonumentsofj04foxe）p. 224 “John Scrivener, the elder; for carrying about books from one to another”；p. 228 “Joan his wife [约翰·巴雷特之妻], because she had lent to this John Scrivener the gospel of St. Matthew and Mark, which book he gave to bishop Smith”。B 的页码对，但两边都把出借人写成琼·斯克里文纳	高	阅读改作注记：〔斯克里文纳借书条〕内容=老约翰·斯克里文纳被控“把书从一家带到另一家”；伦敦金
+Q498	RD:G_chiltern_lollards|W_wycbible|1521	A	〔五马克英语书条〕内容=阿默舍姆的艾丽斯·桑德斯给托马斯·霍姆斯十二便士，托他给自己女儿买一部英语书（霍姆斯答一诺布尔都不够）；另一次她出六便士凑钱买一部值五马克的英语书；出处=p. 231	Foxe IV p. 231：“Alice Sanders, wife of Richard Sanders, of Amersham, for giving twelve-pence to Thomas Holmes, to buy a certain book in English for her daughter … a noble would not suffice … for giving six-pence to the buying of a certain book in English, which cost five marks”	高	阅读改作注记：〔五马克英语书条〕内容=阿默舍姆的艾丽斯·桑德斯给托马斯·霍姆斯十二便士，托他给
+Q499	RD:G_chiltern_lollards|W_wycbible|1521	B	〔科林斯另持约翰福音、书信等条〕出处=p. 236	Foxe IV p. 234 “great reader”一段；p. 236 “crime against Richard Colins, for having certain English books, as Wickliff's Wicket, the Gospel of St. John, the Epistles of St. Paul, James, and Peter in English, an Exposition of the Apocalypse, a book of our Lady's Matins in English, a book of Solomon in English, and a book called the Prick of Conscience”	高	阅读改作注记：〔科林斯另持约翰福音、书信等条〕出处=p. 236
+Q500	RD:G_chiltern_lollards|W_horae|1521	A	〔科林斯英语圣母晨祷条〕出处=p. 236	同上 p. 236	高	阅读改作注记：〔科林斯英语圣母晨祷条〕出处=p. 236
+Q505	RD:I_pr_anon_augsburg|W_josephus|1470	A	读者=约翰·许斯勒印坊（Johann Schüssler，奥格斯堡）；年份=1470（6 月 28 日与 8 月 23 日）	GW M15160：“Augsburg: Johann Schüssler, 28.VI. u. 23.VIII.1470”（gesamtkatalogderwiegendrucke.de/docs/M15160.htm）	高	阅读改作注记：读者找不到：约翰·许斯勒印坊（Johann Schüssler，奥格斯堡）
+Q506	RD:I_pr_anon_rom|W_cypep|1471	B	读者=康拉德·施魏因海姆与阿诺德·潘纳茨印坊（罗马）；年份=1471（1 或 2 月）	GW 07883：“Rom: Konrad Sweynheym und Arnold Pannartz, [Januar oder Februar] 1471”	高	阅读改作注记：读者找不到：康拉德·施魏因海姆与阿诺德·潘纳茨印坊（罗马）
+Q507	RD:I_pr_anon_florenz|W_horae|1477	A	读者=佛罗伦萨圣雅各布·迪里波利修女院印坊（Apud S. Jacobum de Ripoli）；年份=不晚于 1477 年 8 月；内容=意大利语“鞭笞会兄弟会”（Compagnia dei Battuti）时辰书（GW 13391）	GW 13391：“Horae, ital. Compagnia dei Battuti. [Florenz: Apud S. Jacobum de Ripoli, nicht nach August 1477]”	高	阅读改作注记：读者找不到：佛罗伦萨圣雅各布·迪里波利修女院印坊（Apud S. Jacobum
+Q508	RD:I_pr_anon_nurnberg|W_mor|1471	A	读者=约翰·森森施密特印坊（纽伦堡，GW 推定）；年份=1471（9 月 10–11 日）	GW 11429：“Nürnberg: [Johann Sensenschmidt], 10. u. 11.IX.1471”	高	阅读改作注记：读者找不到：约翰·森森施密特印坊（纽伦堡，GW 推定）
+Q509	RD:I_pr_anon_valencia|W_vulg|1478	B	书=加泰罗尼亚语圣经（博尼法西·费雷尔译，“瓦伦西亚圣经”）；读者=阿方索·费尔南德斯与兰贝特·帕尔马特印坊（为菲利普·菲兹兰特印）；内容=首个加泰罗尼亚语印本，今仅存版记一叶	GW 04322：“Biblia, katalan. von Bonifacio Ferrer … Valencia: Alfonso Fernandez und Lambert Palmart für Philipp Vizlant, März 1478 … [1] Bl.”；ISTC 注只存版记一叶	高	阅读改作注记：读者找不到：阿方索·费尔南德斯与兰贝特·帕尔马特印坊（为菲利普·菲兹兰特印）
+Q510	RD:I_pr_antoineverard_paris|W_vulg|1500	A	书=法语《历史圣经》（Bible historiale，科梅斯托尔《经院史》由居亚尔·德穆兰译编、让·德雷利校订）；年份=1500 年后（GW 作“nach 1500”）	GW IV Sp. 178a：“Biblia, franz. (Petrus Comestor: Historia scholastica … übersetzt von Guiard des Moulins … hrsg. von Jean de Rély …). Paris: Antoine Vérard, [nach 1500]”。“首个法语印本”一说不稳（凭记忆，更早已有里昂约 1473 年的法语圣经节本），建议不写“首个”	中	阅读改作注记：书找不到：法语《历史圣经》（Bible historiale，科梅斯托尔《经院史
+Q511	RD:I_pr_druckerdesspeculum_utrecht|W_doctrinale|1463	A	读者=尼德兰“原型印刷”（Prototypographie）；年份=不晚于 1463	GW 00936XIb：“[Utrecht(?): Drucker des Speculum, um 1470/71] [vielmehr Niederlande: Prototypographie, nicht nach 1463]”	高	阅读改作注记：读者找不到：尼德兰“原型印刷”（Prototypographie）
+Q512	RD:I_pr_druckerdesspeculum_utrecht|W_cato|1465	A	读者=尼德兰“原型印刷”（Prototypographie）；年份=约 1465（不晚于 1480）	GW 06250：“[vielmehr Niederlande: Prototypographie, um 1465; nicht nach 1480]”	高	阅读改作注记：读者找不到：尼德兰“原型印刷”（Prototypographie）
+Q513	RD:I_pr_johannmentelin_strassburg|W_vulg|1466	B	书=德语圣经（门特林圣经，斯特拉斯堡，1466 年 6 月 27 日前），不是拉丁通行本	GW 04295 “Biblia, deutsch. [Strassburg: Johann Mentelin, vor 27.VI.1466]”；门特林拉丁文圣经为 GW 4203“nicht nach 1460/61”	高	阅读改作注记：书找不到：德语圣经（门特林圣经，斯特拉斯堡，1466 年 6 月 27 日前），
+Q514	RD:I_pr_claudedaynevielmeh_lyon|W_cicoff|1493	B	读者=让·德万格勒印坊（Jean de Vingle，里昂）；年份=1494（版记 1493 年 2 月 11 日，旧历）；书为法译本（昂茹朗·布雷译）	GW 06976：“Lyon: [Claude Dayne] [vielmehr Jean de Vingle], 11.II.1493/94”	高	阅读改作注记：读者找不到：让·德万格勒印坊（Jean de Vingle，里昂）
+Q516	RD:I_pr_simonvostre_paris|W_lignumvitae|1500	A	年份=1500 年后（GW 作“nach 1500”）；读者=西蒙·沃斯特（出资者，für Simon Vostre）	GW IV Sp. 408a：“Bonaventura: Lignum vitae, franz. [Paris: für] Simon Vostre, [nach 1500]”；Peddie 与 Thomas 定为 16 世纪	高	阅读改作注记：读者找不到：西蒙·沃斯特（出资者，für Simon Vostre）
+Q517	RD:I_pr_antoineverard_paris|W_eth|1488	A	读者=安托万·韦拉尔印坊（GW 加问号；CIBN 作卡约与马尔尚为韦拉尔印）；书为奥雷姆法译本	GW 02381：“Paris: [Antoine Vérard(?)], 8.IX.1488 … Laut CIBN: [Antoine Caillaut und Guy Marchant für Antoine Vérard]”	高	阅读改作注记：读者找不到：安托万·韦拉尔印坊（GW 加问号；CIBN 作卡约与马尔尚为韦拉尔印
+Q522	RD:I_pr_anon_brugge|W_ovid|1484	B	读者=I_pr_colardmansion_brugge（科拉尔·芒雄印坊）	GW M28937：“Brügge: Colard Mansion, Mai 1484”	高	阅读改作注记：读者找不到：I_pr_colardmansion_brugge（科拉尔·芒雄印坊
+Q523	RD:I_pr_antoniomiscomini_florenz|W_civ|1476	A	读者=威尼斯佚名印坊；地点=威尼斯；年份=约 1476/77	GW 02892：“[Florenz: Antonio Miscomini, nicht nach 1483] [vielmehr Venedig: um 1476/77]”，原归属米斯科米尼已被订正	高	阅读改作注记：读者找不到：威尼斯佚名印坊；地点=威尼斯
+Q529	RD:I_pr_albrechtpfister_bamberg|W_bibpaup|1462	都不对	〔德语本条〕内容=首个德语活字印本（GW 04325，班贝格普菲斯特，约 1462）；〔拉丁本条〕年份=约 1462/63；内容=首个拉丁文活字印本（GW 04326），此前已有雕版本《穷人圣经》	GW 04325 “um 1462”；GW 04326 “um 1462/63”。雕版本年代学界有争议（凭记忆），故只称“活字印本”	中	阅读改作注记：〔德语本条〕内容=首个德语活字印本（GW 04325，班贝格普菲斯特，约 146
+Q531	RD:I_syon|W_incendium|1504	都不对	书=理查德·罗尔《爱之歌》（Melos amoris / Melos contemplativorum），不是《爱之火》；内容=罗尔《默观之歌》，目录注明“据说为其亲笔”，同册另有其所作圣母颂歌（Canticum amoris）；库中无此书则删除	Bateson 1898：“M 27 … Melos contemplacionis Ricardi hampole & dicitur manu propria hunc scripsisse librum. fo. 9. Canticum amoris de gloriosa virgine …”；《爱之火》在 V 66（“Ricardus hampoll de incendio amoris”）	高	阅读改作注记：书找不到：理查德·罗尔《爱之歌》（Melos amoris / Melos co
+Q532	RD:I_bobbio|W_peristeph|950	都不对	书=《灵魂之战》（库中无此书则在内容注明借普鲁登修斯代表作挂靠）；内容=普鲁登修斯著作至少 4 部：nº 397、612 未注篇名，nº 510 为《灵魂之战》，nº 586 与塞杜利乌斯、尤文库斯、普罗斯佩尔合订；未见《殉道者花冠》专名；出处=Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 32（博比奥 10 世纪目录，据 Muratori 刊本），nº 397, 510, 586, 612, pp. 64–73	Becker 1885 no. 32：“397. librum Prudentii I”“510. librum psichomachiae Prudentii”“586. Sedulii, Iuvencii & Prosperi ac Prudentii”“612. librum Prudentii”	高	阅读改作注记：书找不到：《灵魂之战》（库中无此书则在内容注明借普鲁登修斯代表作挂靠）

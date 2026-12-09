@@ -1,0 +1,105 @@
+[
+{
+"op": "set",
+"t": "rd:P_boethius|W_cat|510",
+"f": "n",
+"v": "翻译并注释亚里士多德《范畴篇》"
+},
+{
+"op": "set",
+"t": "rd:P_boethius|W_cat|510",
+"f": "src",
+"v": "Boethius, In Categorias Aristotelis"
+},
+{
+"op": "add",
+"kind": "rd",
+"rec": {
+"p": "P_boethius",
+"w": "W_periherm",
+"y": 510,
+"how": "译注",
+"n": "翻译《解释篇》并写前后两部注释",
+"src": "Boethius, In Peri hermeneias（editio prima, editio secunda）"
+}
+},
+{
+"op": "wmerge",
+"from": "W_cat",
+"to": "W_categ"
+},
+{
+"op": "wmerge",
+"from": "W_deinvent",
+"to": "W_cicinv"
+},
+{
+"op": "wmerge",
+"from": "W_vitaepatrum",
+"to": "W_vitapatrum"
+},
+{
+"op": "wmerge",
+"from": "W_eunom",
+"to": "W_basilce"
+},
+{
+"op": "wmerge",
+"from": "W_basilrule",
+"to": "W_basreg"
+},
+{
+"op": "set",
+"t": "wk:W_basreg",
+"f": "t",
+"v": "修道规章（详规与简规）"
+},
+{
+"op": "set",
+"t": "wk:W_basilreg",
+"f": "t",
+"v": "小修道规章（早期问答本）"
+},
+{
+"op": "wmerge",
+"from": "W_ambigua",
+"to": "W_maxamb"
+},
+{
+"op": "wmerge",
+"from": "W_scala",
+"to": "W_ladder"
+},
+{
+"op": "wmerge",
+"from": "W_petrhisp",
+"to": "W_petrushisp"
+},
+{
+"op": "wmerge",
+"from": "W_pauper",
+"to": "W_depauperie"
+},
+{
+"op": "set",
+"t": "wk:W_depauperie",
+"f": "a",
+"v": "P_fitzralph"
+},
+{
+"op": "set",
+"t": "wk:W_depauperie",
+"f": "au",
+"v": null
+},
+{
+"op": "wmerge",
+"from": "W_vitaSeverini",
+"to": "W_vitasev"
+},
+{
+"op": "wmerge",
+"from": "W_annales",
+"to": "W_tacitus"
+}
+]

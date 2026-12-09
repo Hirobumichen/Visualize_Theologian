@@ -1,0 +1,698 @@
+[
+ {
+  "id": "P_biel#2",
+  "verdict": "ok",
+  "ref": "Wilfrid Werbeck、Udo Hofmann 编，《Gabrielis Biel Collectorium circa quattuor libros Sententiarum》，Tübingen: Mohr，1973–1992",
+  "claim": "《四部语录汇集》校勘本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gabrielis%20Biel%20Collectorium%20circa%20quattuor%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_biel#3",
+  "verdict": "ok",
+  "ref": "Gerhard Faix，《Gabriel Biel und die Brüder vom gemeinsamen Leben》，Tübingen: Mohr Siebeck，1999",
+  "claim": "研究他在共同生活弟兄会中的组织工作与灵修。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gabriel%20Biel%20Bruder%20vom%20gemeinsamen%20Faix",
+  "note": ""
+ },
+ {
+  "id": "P_staupitz#0",
+  "verdict": "ok",
+  "ref": "David C. Steinmetz，《Misericordia Dei: The Theology of Johannes von Staupitz in Its Late Medieval Setting》，Leiden: Brill，1968",
+  "claim": "把施陶皮茨的恩典神学放在奥古斯丁主义与晚期中世纪传统中定位。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Misericordia%20Dei%20Steinmetz",
+  "note": ""
+ },
+ {
+  "id": "P_staupitz#1",
+  "verdict": "ok",
+  "ref": "David C. Steinmetz，《Luther and Staupitz: An Essay in the Intellectual Origins of the Protestant Reformation》，Durham: Duke University Press，1980",
+  "claim": "认为路德受其牧养影响深，但神学结论并非来自施陶皮茨。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Luther%20Staupitz%20Steinmetz",
+  "note": ""
+ },
+ {
+  "id": "P_staupitz#2",
+  "verdict": "ok",
+  "ref": "Franz Posset，《The Front-Runner of the Catholic Reformation: The Life and Works of Johann von Staupitz》，Aldershot: Ashgate，2003",
+  "claim": "强调他终身留在天主教会，视其为天主教改革的先行者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Front%20Runner%20Catholic%20Reformation%20Posset",
+  "note": ""
+ },
+ {
+  "id": "P_staupitz#3",
+  "verdict": "ok",
+  "ref": "Lothar Graf zu Dohna、Richard Wetzel 编，《Johann von Staupitz: Sämtliche Schriften》，Berlin: De Gruyter，1979–",
+  "claim": "著作全集校勘本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johann%20Staupitz%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_luther#0",
+  "verdict": "ok",
+  "ref": "Martin Brecht，《Martin Luther》（三卷），Stuttgart: Calwer，1981–1987（英译 Minneapolis: Fortress，1985–1993）",
+  "claim": "最详尽的学术传记，按年梳理其著作与事件。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Martin%20Luther%20Brecht",
+  "note": "《Martin Luther》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_luther#1",
+  "verdict": "fix",
+  "ref": "Bernhard Lohse，《Luthers Theologie in ihrer historischen Entwicklung und in ihrem systematischen Zusammenhang》，Göttingen: Vandenhoeck & Ruprecht，1995",
+  "claim": "把路德神学的历史发展与系统结构结合论述。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Martin%20Luthers%20Theologie%20ihrer%20historischen%20Lohse",
+  "note": "书名：原书名以 Luthers Theologie 开头，没有 Martin。"
+ },
+ {
+  "id": "P_luther#2",
+  "verdict": "ok",
+  "ref": "Ernst Bizer，《Fides ex auditu》，Neukirchen: Neukirchener Verlag，1958",
+  "claim": "把“宗教改革突破”定在 1518 年，引发关于突破年代的长期争论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Fides%20ex%20auditu%20Bizer",
+  "note": ""
+ },
+ {
+  "id": "P_luther#3",
+  "verdict": "ok",
+  "ref": "Berndt Hamm，《The Early Luther: Stages in a Reformation Reorientation》，Grand Rapids: Eerdmans，2014",
+  "claim": "主张突破不是一次事件，而是分阶段的转变。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Early%20Luther%20Hamm",
+  "note": ""
+ },
+ {
+  "id": "P_luther#4",
+  "verdict": "ok",
+  "ref": "Volker Leppin，《Martin Luther》，Darmstadt: WBG，2006",
+  "claim": "强调中世纪神秘主义对青年路德的影响，淡化“突破”叙事。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Martin%20Luther%20Leppin",
+  "note": "《Martin Luther》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_luther#lit",
+  "verdict": "ok",
+  "ref": "Heiko A. Oberman, Luther: Man between God and the Devil (1982; 英译 1989); Lyndal Roper, Martin Luther: Renegade and Prophet (2016)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Heiko%20Oberman%20Luther https://openalex.org/W2799194333",
+  "note": "《Heiko A. Oberman, Luther: Man between Go》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_karlstadt#0",
+  "verdict": "ok",
+  "ref": "Hermann Barge，《Andreas Bodenstein von Karlstadt》（两卷），Leipzig: Brandstetter，1905",
+  "claim": "经典传记，首次为卡尔施塔特翻案，强调其独立性。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Andreas%20Bodenstein%20Karlstadt%20Barge",
+  "note": "《Andreas Bodenstein von Karlstadt》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_karlstadt#1",
+  "verdict": "ok",
+  "ref": "Ulrich Bubenheimer，《Consonantia Theologiae et Iurisprudentiae: Andreas Bodenstein von Karlstadt als Theologe und Jurist zwischen Scholastik und Reformation》，Tübingen: Mohr，1977",
+  "claim": "研究其早期经院与法学背景及向宗教改革的转变。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Consonantia%20Theologiae%20Iurisprudentiae%20Bubenheimer",
+  "note": ""
+ },
+ {
+  "id": "P_karlstadt#2",
+  "verdict": "ok",
+  "ref": "Ronald J. Sider，《Andreas Bodenstein von Karlstadt: The Development of His Thought, 1517–1525》，Leiden: Brill，1974",
+  "claim": "追踪其神学从奥古斯丁主义到神秘主义与圣餐论的发展。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Andreas%20Bodenstein%20Karlstadt%20Sider",
+  "note": ""
+ },
+ {
+  "id": "P_karlstadt#3",
+  "verdict": "ok",
+  "ref": "Amy Nelson Burnett，《Karlstadt and the Origins of the Eucharistic Controversy》，Oxford: Oxford University Press，2011",
+  "claim": "指出圣餐之争起于卡尔施塔特的小册子，重估其对宗教改革分裂的作用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Karlstadt%20Origins%20Eucharistic%20Controversy%20Burnett",
+  "note": ""
+ },
+ {
+  "id": "P_frederick#0",
+  "verdict": "ok",
+  "ref": "Ingetraut Ludolphy，《Friedrich der Weise: Kurfürst von Sachsen 1463–1525》，Göttingen: Vandenhoeck & Ruprecht，1984",
+  "claim": "标准传记，依档案重建其帝国政治与宗教态度。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Friedrich%20Weise%20Ludolphy",
+  "note": ""
+ },
+ {
+  "id": "P_frederick#1",
+  "verdict": "ok",
+  "ref": "Paul Kirn，《Friedrich der Weise und die Kirche》，Leipzig: Teubner，1926",
+  "claim": "研究其领地教会政策，指出保护路德出于诸侯教会权。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Friedrich%20Weise%20Kirche%20Kirn",
+  "note": ""
+ },
+ {
+  "id": "P_frederick#2",
+  "verdict": "ok",
+  "ref": "Livia Cárdenas，《Friedrich der Weise und das Wittenberger Heiltumsbuch: Mediale Repräsentation zwischen Mittelalter und Neuzeit》，Berlin: Lukas，2002",
+  "claim": "把圣髑书看作诸侯自我展示的媒介。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Friedrich%20Weise%20Wittenberger%20Heiltumsbuch%20C%C3%A1rdenas",
+  "note": ""
+ },
+ {
+  "id": "P_albrecht#0",
+  "verdict": "ok",
+  "ref": "Friedhelm Jürgensmeier 编，《Erzbischof Albrecht von Brandenburg (1490–1545): Ein Kirchen- und Reichsfürst der Frühen Neuzeit》，Frankfurt: Knecht，1991",
+  "claim": "论文集，全面评估其教会与帝国政治角色。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Erzbischof%20Albrecht%20Brandenburg%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_albrecht#1",
+  "verdict": "ok",
+  "ref": "Andreas Tacke 编，《Der Kardinal Albrecht von Brandenburg: Renaissancefürst und Mäzen》，Regensburg: Schnell & Steiner，2006",
+  "claim": "展览图录与论文，聚焦其艺术赞助与圣髑收藏。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Kardinal%20Albrecht%20Brandenburg%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_albrecht#2",
+  "verdict": "ok",
+  "ref": "Aloys Schulte，《Die Fugger in Rom 1495–1523》（两卷），Leipzig: Duncker & Humblot，1904",
+  "claim": "依富格尔与教廷账目，揭示美因茨豁免费、借款与赎罪券的财务关联。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Fugger%20Rom%201495%201523%20Schulte",
+  "note": ""
+ },
+ {
+  "id": "P_tetzel#0",
+  "verdict": "ok",
+  "ref": "Nikolaus Paulus，《Johann Tetzel der Ablassprediger》，Mainz: Kirchheim，1899",
+  "claim": "天主教史家的辩护性传记，澄清部分不实指控。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johann%20Tetzel%20Ablassprediger%20Paulus",
+  "note": ""
+ },
+ {
+  "id": "P_tetzel#1",
+  "verdict": "ok",
+  "ref": "Nikolaus Paulus，《Geschichte des Ablasses im Mittelalter》（三卷），Paderborn: Schöningh，1922–1923",
+  "claim": "中世纪赎罪券的标准通史，为理解特泽尔的布道提供背景。",
+  "url": "https://openalex.org/W1529498832",
+  "note": "《Geschichte des Ablasses im Mittelalter》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_tetzel#2",
+  "verdict": "ok",
+  "ref": "Hartmut Kühne、Enno Bünz、Peter Wiegand 编，《Johann Tetzel und der Ablass》，Berlin: Lukas，2017",
+  "claim": "展览与论文集，依新发现的赎罪券凭证与账目重估其活动。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johann%20Tetzel%20Ablass%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_fugger#0",
+  "verdict": "ok",
+  "ref": "Götz Freiherr von Pölnitz，《Jakob Fugger》（两卷），Tübingen: Mohr，1949–1951",
+  "claim": "依富格尔档案写成的标准传记。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jakob%20Fugger%20P%C3%B6lnitz",
+  "note": ""
+ },
+ {
+  "id": "P_fugger#1",
+  "verdict": "ok",
+  "ref": "Aloys Schulte，《Die Fugger in Rom 1495–1523》（两卷），Leipzig: Duncker & Humblot，1904",
+  "claim": "揭示富格尔与教廷财务、美因茨赎罪券的关系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Fugger%20Rom%201495%201523%20Schulte",
+  "note": ""
+ },
+ {
+  "id": "P_fugger#2",
+  "verdict": "ok",
+  "ref": "Mark Häberlein，《The Fuggers of Augsburg: Pursuing Wealth and Honor in Renaissance Germany》，Charlottesville: University of Virginia Press，2012",
+  "claim": "以家族为单位考察其商业网络与社会地位追求。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Fuggers%20Augsburg%20H%C3%A4berlein",
+  "note": ""
+ },
+ {
+  "id": "P_machiavelli#0",
+  "verdict": "ok",
+  "ref": "Quentin Skinner，《Machiavelli》，Oxford: Oxford University Press，1981",
+  "claim": "把他放在人文主义“君主之鉴”传统中，指出其颠覆在于重新定义德性。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Machiavelli%20Skinner",
+  "note": "《Machiavelli》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_machiavelli#1",
+  "verdict": "ok",
+  "ref": "John M. Najemy，《Between Friends: Discourses of Power and Desire in the Machiavelli–Vettori Letters of 1513–1515》，Princeton: Princeton University Press，1993",
+  "claim": "通过书信重建《君主论》写作时的处境与思路。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Between%20Friends%20Najemy",
+  "note": ""
+ },
+ {
+  "id": "P_machiavelli#2",
+  "verdict": "ok",
+  "ref": "Maurizio Viroli，《Niccolò's Smile: A Biography of Machiavelli》，New York: Farrar, Straus and Giroux，2000",
+  "claim": "可读性强的传记，强调其共和主义与对宗教的复杂态度。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Niccolo%20Smile%20Viroli",
+  "note": "《Niccolò's Smile: A Biography of Machiave》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_machiavelli#3",
+  "verdict": "ok",
+  "ref": "Alison Brown，《The Return of Lucretius to Renaissance Florence》，Cambridge, MA: Harvard University Press，2010",
+  "claim": "根据其手抄卢克莱修，论证伊壁鸠鲁主义对他的影响。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Return%20Lucretius%20Renaissance%20Florence%20Brown",
+  "note": ""
+ },
+ {
+  "id": "P_dozsa#0",
+  "verdict": "ok",
+  "ref": "Norman Housley，“Crusading as Social Revolt: The Hungarian Peasant Uprising of 1514”，Journal of Ecclesiastical History 49，1998",
+  "claim": "论证起义源自十字军理念本身，方济守规派的末世讲道使十字军转向贵族。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Crusading%20Social%20Revolt%20Housley",
+  "note": ""
+ },
+ {
+  "id": "P_dozsa#1",
+  "verdict": "ok",
+  "ref": "Gábor Barta、Antal Fekete Nagy，《Parasztháború 1514-ben》，Budapest: Gondolat，1973",
+  "claim": "匈牙利学界对 1514 年农民战争的综合研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Paraszthaboru%201514%20ben%20Nagy",
+  "note": ""
+ },
+ {
+  "id": "P_dozsa#2",
+  "verdict": "ok",
+  "ref": "Pál Engel，《The Realm of St Stephen: A History of Medieval Hungary, 895–1526》，London: I. B. Tauris，2001",
+  "claim": "标准通史，把起义放在雅盖隆王朝晚期的政治危机中。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Realm%20St%20Stephen%20Engel",
+  "note": ""
+ },
+ {
+  "id": "P_jetzer#0",
+  "verdict": "ok",
+  "ref": "Rudolf Steck 编，《Die Akten des Jetzerprozesses nebst dem Defensorium》，Basel: Basler Buch- und Antiquariatshandlung，1904",
+  "claim": "刊布审判档案，是研究此案的基础史料。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Akten%20Jetzerprozesses%20nebst%20dem%20Defensorium%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_jetzer#1",
+  "verdict": "ok",
+  "ref": "Nikolaus Paulus，《Ein Justizmord an vier Dominikanern begangen: Aktenmäßige Revision des Jetzerprozesses》，Frankfurt am Main，1897",
+  "claim": "主张四名修士是冤案受害者，雅策才是骗局主谋。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Justizmord%20vier%20Dominikanern%20begangen%20Paulus",
+  "note": ""
+ },
+ {
+  "id": "P_jetzer#2",
+  "verdict": "ok",
+  "ref": "Kathrin Utz Tremp，《Warum Maria blutige Tränen weinte: Der Jetzerhandel und die Jetzerprozesse in Bern (1507–1509)》，Hannover: Harrassowitz（MGH Schriften 78），2022",
+  "claim": "全面重审档案与程序，重新评估修士与雅策的责任。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Warum%20Maria%20blutige%20Tranen%20weinte%20Tremp",
+  "note": ""
+ },
+ {
+  "id": "P_trithemius#0",
+  "verdict": "ok",
+  "ref": "Klaus Arnold，《Johannes Trithemius (1462–1516)》，Würzburg: Schöningh，1971（第2版 1991）",
+  "claim": "标准传记，考订其著作与藏书活动。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Trithemius%20Arnold",
+  "note": ""
+ },
+ {
+  "id": "P_trithemius#1",
+  "verdict": "ok",
+  "ref": "Noel L. Brann，《The Abbot Trithemius (1462–1516): The Renaissance of Monastic Humanism》，Leiden: Brill，1981",
+  "claim": "把他视为修院人文主义的代表。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Abbot%20Trithemius%20Brann",
+  "note": ""
+ },
+ {
+  "id": "P_trithemius#2",
+  "verdict": "ok",
+  "ref": "Noel L. Brann，《Trithemius and Magical Theology: A Chapter in the Controversy over Occult Studies in Early Modern Europe》，Albany: SUNY Press，1999",
+  "claim": "研究《密写术》与魔法争议，说明他如何区分合法与非法魔法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Trithemius%20Magical%20Theology%20Brann",
+  "note": ""
+ },
+ {
+  "id": "P_trithemius#3",
+  "verdict": "ok",
+  "ref": "Klaus Arnold 编译，《Johannes Trithemius: De laude scriptorum. Zum Lobe der Schreiber》，Würzburg: Freunde mainfränkischer Kunst und Geschichte，1973",
+  "claim": "《赞抄写者》校勘与德译。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Trithemius%20%E7%BC%96%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_wessel#0",
+  "verdict": "ok",
+  "ref": "Edward Waite Miller、Jared W. Scudder，《Wessel Gansfort: Life and Writings》（两卷），New York: Putnam，1917",
+  "claim": "英译主要著作并附传记。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wessel%20Gansfort%20Scudder",
+  "note": "《Wessel Gansfort: Life and Writings》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_wessel#1",
+  "verdict": "ok",
+  "ref": "Maarten van Rhijn，《Wessel Gansfort》，The Hague: Nijhoff，1917",
+  "claim": "荷兰学界经典研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wessel%20Gansfort%20Rhijn",
+  "note": ""
+ },
+ {
+  "id": "P_wessel#2",
+  "verdict": "ok",
+  "ref": "F. Akkerman、G. C. Huisman、A. J. Vanderjagt 编，《Wessel Gansfort (1419–1489) and Northern Humanism》，Leiden: Brill，1993",
+  "claim": "论文集，把他放在北方人文主义网络中，修正“宗教改革先驱”的说法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wessel%20Gansfort%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_wessel#3",
+  "verdict": "ok",
+  "ref": "Heiko A. Oberman，《Forerunners of the Reformation: The Shape of Late Medieval Thought》，New York: Holt, Rinehart and Winston，1966",
+  "claim": "选译其文本，讨论“先驱”概念的适用性。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Forerunners%20Reformation%20Oberman",
+  "note": ""
+ },
+ {
+  "id": "P_weselJ#0",
+  "verdict": "ok",
+  "ref": "Carl Ullmann，《Reformatoren vor der Reformation》（两卷），Hamburg: Perthes，1841–1842（英译《Reformers before the Reformation》，Edinburgh: T&T Clark，1855）",
+  "claim": "把他与韦塞尔·甘斯福特并列为宗教改革前的改革者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Reformatoren%20vor%20Reformation%20Ullmann",
+  "note": "《Reformatoren vor der Reformation》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_weselJ#1",
+  "verdict": "ok",
+  "ref": "Heiko A. Oberman，《Forerunners of the Reformation: The Shape of Late Medieval Thought》，New York: Holt, Rinehart and Winston，1966",
+  "claim": "英译其《驳赎罪券》，讨论其在晚期中世纪思想中的位置。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Forerunners%20Reformation%20Oberman",
+  "note": ""
+ },
+ {
+  "id": "P_pomponazzi#0",
+  "verdict": "ok",
+  "ref": "Bruno Nardi，《Studi su Pietro Pomponazzi》，Firenze: Le Monnier，1965",
+  "claim": "意大利学界经典研究，考订其讲义与思想来源。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Studi%20su%20Pietro%20Pomponazzi%20Nardi",
+  "note": ""
+ },
+ {
+  "id": "P_pomponazzi#1",
+  "verdict": "ok",
+  "ref": "Martin L. Pine，《Pietro Pomponazzi: Radical Philosopher of the Renaissance》，Padova: Antenore，1986",
+  "claim": "认为他的“双重真理”立场掩饰了对宗教的根本怀疑。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Pietro%20Pomponazzi%20Pine",
+  "note": ""
+ },
+ {
+  "id": "P_pomponazzi#2",
+  "verdict": "ok",
+  "ref": "Paul Oskar Kristeller，《Eight Philosophers of the Italian Renaissance》，Stanford: Stanford University Press，1964",
+  "claim": "专章讨论其灵魂论与亚里士多德主义的关系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eight%20Philosophers%20Italian%20Renaissance%20Kristeller",
+  "note": ""
+ },
+ {
+  "id": "P_torquemadaJ#0",
+  "verdict": "ok",
+  "ref": "Thomas M. Izbicki，《Protector of the Faith: Cardinal Johannes de Turrecremata and the Defense of the Institutional Church》，Washington: Catholic University of America Press，1981",
+  "claim": "标准研究，分析其教会论与对公会议主义的反驳。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Protector%20Faith%20Izbicki",
+  "note": ""
+ },
+ {
+  "id": "P_torquemadaJ#1",
+  "verdict": "ok",
+  "ref": "Karl Binder，《Wesen und Eigenschaften der Kirche bei Kardinal Juan de Torquemada》，Innsbruck: Tyrolia，1955",
+  "claim": "系统研究《论教会大全》的教会论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wesen%20Eigenschaften%20Kirche%20bei%20Kardinal%20Binder",
+  "note": ""
+ },
+ {
+  "id": "P_torquemadaJ#2",
+  "verdict": "ok",
+  "ref": "Antony Black，《Monarchy and Community: Political Ideas in the Later Conciliar Controversy, 1430–1450》，Cambridge: Cambridge University Press，1970",
+  "claim": "把托尔克马达放在巴塞尔会议的政治思想争论中比较。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Monarchy%20Community%20Black",
+  "note": ""
+ },
+ {
+  "id": "P_standonck#0",
+  "verdict": "ok",
+  "ref": "Marcel Godet，《La Congrégation de Montaigu (1490–1580)》，Paris: Champion，1912",
+  "claim": "依章程与档案研究蒙泰古学院及其分院网络。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Congregation%20Montaigu%20Godet",
+  "note": ""
+ },
+ {
+  "id": "P_standonck#1",
+  "verdict": "ok",
+  "ref": "Augustin Renaudet，《Préréforme et humanisme à Paris pendant les premières guerres d'Italie (1494–1517)》，Paris: Champion，1916",
+  "claim": "把斯坦东克放在巴黎改革运动中，与人文主义者对照。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Prereforme%20humanisme%20Paris%20pendant%20premieres%20Renaudet",
+  "note": ""
+ },
+ {
+  "id": "P_standonck#2",
+  "verdict": "ok",
+  "ref": "James K. Farge，《Orthodoxy and Reform in Early Reformation France: The Faculty of Theology of Paris, 1500–1543》，Leiden: Brill，1985",
+  "claim": "研究巴黎神学院，涉及蒙泰古的传统及其影响。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Orthodoxy%20Reform%20Early%20Reformation%20France%20Farge",
+  "note": ""
+ },
+ {
+  "id": "P_catherineG#0",
+  "verdict": "ok",
+  "ref": "Friedrich von Hügel，《The Mystical Element of Religion as Studied in Saint Catherine of Genoa and Her Friends》（两卷），London: Dent，1908",
+  "claim": "经典研究，考辨其文本层次，区分她本人与编者的成分。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Mystical%20Element%20Religion%20Studied%20Saint%20H%C3%BCgel",
+  "note": "《The Mystical Element of Religion as Stud》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_catherineG#1",
+  "verdict": "ok",
+  "ref": "Umile Bonzi da Genova，《S. Caterina Fieschi Adorno》（两卷），Torino: Marietti，1961–1962",
+  "claim": "考订其著作的抄本传统，提供校勘本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Caterina%20Fieschi%20Adorno%20Genova",
+  "note": "《S. Caterina Fieschi Adorno》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_catherineG#2",
+  "verdict": "ok",
+  "ref": "Serge Hughes 译，Benedict J. Groeschel 导言，《Catherine of Genoa: Purgation and Purgatory, The Spiritual Dialogue》，New York: Paulist Press，1979",
+  "claim": "英译主要文本，导言讨论炼狱论的神学意义。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Catherine%20Genoa%20%E5%AF%BC%E8%A8%80",
+  "note": ""
+ },
+ {
+  "id": "P_caritas#0",
+  "verdict": "ok",
+  "ref": "Josef Pfanner 编，《Die \"Denkwürdigkeiten\" der Caritas Pirckheimer (aus den Jahren 1524–1528)》，Landshut: Solanus，1962",
+  "claim": "《回忆录》校勘本，属其著作全集的一部分。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Denkwurdigkeiten%20Caritas%20Pirckheimer%20aus%20den%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_caritas#1",
+  "verdict": "ok",
+  "ref": "Lotte Kurras、Franz Machilek 编，《Caritas Pirckheimer 1467–1532: Eine Ausstellung》，München: Prestel，1982",
+  "claim": "纪念展图录，汇集其书信、手稿与人文主义交往资料。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Caritas%20Pirckheimer%201467%201532%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_caritas#2",
+  "verdict": "ok",
+  "ref": "Paul A. MacKenzie 译，《Caritas Pirckheimer: A Journal of the Reformation Years 1524–1528》，Cambridge: D. S. Brewer，2006",
+  "claim": "《回忆录》英译与导言，讨论女修院对宗教改革的抵抗。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Caritas%20Pirckheimer%20%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_zwingli#0",
+  "verdict": "ok",
+  "ref": "G. R. Potter，《Zwingli》，Cambridge: Cambridge University Press，1976",
+  "claim": "英语标准传记，重视政治与苏黎世背景。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Zwingli%20Potter",
+  "note": ""
+ },
+ {
+  "id": "P_zwingli#1",
+  "verdict": "ok",
+  "ref": "W. P. Stephens，《The Theology of Huldrych Zwingli》，Oxford: Clarendon Press，1986",
+  "claim": "系统论述其神学，强调人文主义与奥古斯丁两种来源。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Theology%20Huldrych%20Zwingli%20Stephens",
+  "note": ""
+ },
+ {
+  "id": "P_zwingli#2",
+  "verdict": "ok",
+  "ref": "Gottfried W. Locher，《Die Zwinglische Reformation im Rahmen der europäischen Kirchengeschichte》，Göttingen: Vandenhoeck & Ruprecht，1979",
+  "claim": "把苏黎世改革放在欧洲教会史中，论证其独立于路德。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Zwinglische%20Reformation%20Rahmen%20europaischen%20Kirchengeschichte%20Locher",
+  "note": ""
+ },
+ {
+  "id": "P_zwingli#3",
+  "verdict": "ok",
+  "ref": "Bruce Gordon，《Zwingli: God's Armed Prophet》，New Haven: Yale University Press，2021",
+  "claim": "新传记，利用新研究重写其政治与神学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Zwingli%20God%20Armed%20Prophet%20Gordon",
+  "note": ""
+ },
+ {
+  "id": "P_eck#0",
+  "verdict": "ok",
+  "ref": "Erwin Iserloh，《Johannes Eck (1486–1543): Scholastiker, Humanist, Kontroverstheologe》，Münster: Aschendorff，1981",
+  "claim": "简明评传，把他看作兼具经院与人文训练的论战神学家。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Eck%20Iserloh",
+  "note": ""
+ },
+ {
+  "id": "P_eck#1",
+  "verdict": "ok",
+  "ref": "Erwin Iserloh 编，《Johannes Eck (1486–1543) im Streit der Jahrhunderte》，Münster: Aschendorff，1988",
+  "claim": "会议论文集，讨论其神学与身后评价。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Eck%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_eck#2",
+  "verdict": "ok",
+  "ref": "Max Ziegelbauer，《Johannes Eck: Mann der Kirche im Zeitalter der Glaubensspaltung》，St. Ottilien: EOS，1987",
+  "claim": "较详尽的传记。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Eck%20Ziegelbauer",
+  "note": ""
+ },
+ {
+  "id": "P_eck#3",
+  "verdict": "ok",
+  "ref": "Joseph Greving，《Johann Eck als junger Gelehrter》，Münster: Aschendorff，1906",
+  "claim": "研究其早年学术，含利息论争。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johann%20Eck%20als%20junger%20Gelehrter%20Greving",
+  "note": ""
+ },
+ {
+  "id": "E002#lit",
+  "verdict": "ok",
+  "ref": "Steven Runciman, The Fall of Constantinople 1453 (1965)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Fall%20Constantinople%201453%20Runciman",
+  "note": "《The Fall of Constantinople 1453》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "E004#lit",
+  "verdict": "ok",
+  "ref": "Elizabeth L. Eisenstein, The Printing Press as an Agent of Change (1979); Andrew Pettegree, The Book in the Renaissance (2010)",
+  "claim": "",
+  "url": "https://doi.org/10.2307/3103643 https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Book%20Renaissance%20Pettegree",
+  "note": ""
+ },
+ {
+  "id": "E017#lit",
+  "verdict": "ok",
+  "ref": "Robert W. Shaffern, The Penitents' Treasury (2007)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Penitents%20Treasury%20Shaffern",
+  "note": ""
+ },
+ {
+  "id": "E018#lit",
+  "verdict": "ok",
+  "ref": "Richard Wunderli, Peasant Fires: The Drummer of Niklashausen (1992)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Peasant%20Fires%20Wunderli",
+  "note": ""
+ },
+ {
+  "id": "E019#lit",
+  "verdict": "ok",
+  "ref": "R. Po-chia Hsia, Trent 1475: Stories of a Ritual Murder Trial (1992)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Trent%201475%20Hsia",
+  "note": ""
+ },
+ {
+  "id": "E021#lit",
+  "verdict": "ok",
+  "ref": "Henry Kamen, The Spanish Inquisition: A Historical Revision (1997)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Spanish%20Inquisition%20Kamen",
+  "note": ""
+ },
+ {
+  "id": "E025#lit",
+  "verdict": "ok",
+  "ref": "Hans Peter Broedel, The Malleus Maleficarum and the Construction of Witchcraft (2003)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Malleus%20Maleficarum%20Construction%20Witchcraft%20Broedel",
+  "note": ""
+ },
+ {
+  "id": "E029#lit",
+  "verdict": "ok",
+  "ref": "Haim Beinart, The Expulsion of the Jews from Spain (2002)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Expulsion%20Jews%20Spain%20Beinart",
+  "note": "《The Expulsion of the Jews from Spain》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "E035#lit",
+  "verdict": "ok",
+  "ref": "Donald Weinstein, Savonarola (2011)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Savonarola%20Weinstein",
+  "note": ""
+ },
+ {
+  "id": "E036#lit",
+  "verdict": "ok",
+  "ref": "Donald Weinstein, Savonarola (2011)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Savonarola%20Weinstein",
+  "note": ""
+ },
+ {
+  "id": "E038#lit",
+  "verdict": "ok",
+  "ref": "L. P. Harvey, Islamic Spain 1250 to 1500 (1990); Muslims in Spain 1500 to 1614 (2005)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Islamic%20Spain%201250%201500%20Harvey https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Muslims%20Spain%201500%201614",
+  "note": ""
+ },
+ {
+  "id": "E045#lit",
+  "verdict": "ok",
+  "ref": "Erika Rummel, The Case against Johann Reuchlin (2002)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Case%20against%20Johann%20Reuchlin%20Rummel",
+  "note": ""
+ },
+ {
+  "id": "E048#lit",
+  "verdict": "ok",
+  "ref": "Nelson H. Minnich, The Fifth Lateran Council (1512–17) (1993)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Fifth%20Lateran%20Council%20Minnich",
+  "note": ""
+ },
+ {
+  "id": "E053#lit",
+  "verdict": "ok",
+  "ref": "Robert W. Shaffern, The Penitents' Treasury: Indulgences in Latin Christendom (2007)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Penitents%20Treasury%20Shaffern",
+  "note": ""
+ },
+ {
+  "id": "E055#lit",
+  "verdict": "ok",
+  "ref": "Erika Rummel, Erasmus' Annotations on the New Testament (1986)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Erasmus%20Annotations%20New%20Testament%20Rummel",
+  "note": ""
+ },
+ {
+  "id": "E058#lit",
+  "verdict": "fix",
+  "ref": "Erwin Iserloh, Luthers Thesenanschlag: Tatsache oder Legende? (Wiesbaden: Steiner, 1962)（张贴之争）；Heiko Oberman, Luther (1982)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Luthers%20Thesenanschlag%20Iserloh https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Luther%20Oberman",
+  "note": "年份：这本讲稿是 1962 年出版的（Wiesbaden: Steiner）。1966/1968 年出版的是扩充本 Luther zwischen Reform und Reformation: Der Thesenanschlag fand nicht statt。 《Luther》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ }
+]

@@ -1,0 +1,4718 @@
+[
+{
+"op": "lset",
+"kind": "e",
+"a": "A016",
+"b": "A020",
+"r": "促成",
+"v": {
+"a": "A016",
+"b": "A020",
+"r": "关联",
+"n": "尼西亚之后阿里乌几经流放与召回，336 年在被正式接纳前夕死于君士坦丁堡"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "A056",
+"b": "A088",
+"r": "导致",
+"v": {
+"a": "A056",
+"b": "A088",
+"r": "先例",
+"n": "6 世纪巴勒斯坦新老拉伏拉的奥利金派之争才是 553 年谴责的直接起因，393 年之争为先例"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "A094",
+"b": "A095",
+"r": "先例",
+"v": {
+"a": "A094",
+"b": "A095",
+"r": "对照",
+"n": "帕科米乌斯的团体修道与埃瓦格里乌斯所入下埃及尼特里亚、凯利亚的半独修是埃及修道的两种模式"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "A036",
+"b": "A045",
+"r": "促成",
+"v": {
+"a": "A036",
+"b": "A045",
+"r": "关联",
+"n": "同一位达马苏斯委托哲罗姆"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "A091",
+"b": "A111",
+"r": "记述",
+"v": {
+"a": "A111",
+"b": "A091",
+"r": "记述",
+"n": "图尔的格列高利在《法兰克人史》9.40 记拉德贡德从君士坦丁堡求得十字架遗物"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "B048",
+"b": "B059",
+"r": "促成",
+"v": {
+"a": "B048",
+"b": "B059",
+"r": "关联",
+"n": "安斯加尔出自科尔比/新科尔维修院，826 年由虔诚者路易派往丹麦"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "B097",
+"b": "C003",
+"r": "促成",
+"v": {
+"a": "B097",
+"b": "C003",
+"r": "关联",
+"n": "巴塔里亚由阿里亚尔多与兰杜尔夫发起；达米安 1059 年以教宗使节身份到米兰调停"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "C024",
+"b": "C094",
+"r": "导致",
+"v": {
+"a": "C024",
+"b": "C094",
+"r": "促成",
+"n": "宪章使远方子院仍受统一管理，熙笃会因此迅速扩张〔目标事件须改：1135 年远不到 300 院，1153 年贝尔纳去世时约 340 院，宜改为“熙笃会扩张到约 340 院（1153）”〕"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "C023",
+"b": "C038",
+"r": "导致",
+"v": {
+"a": "C023",
+"b": "C038",
+"r": "关联",
+"n": "1144 年埃德萨陷落，1145 年《Quantum praedecessores》，贝尔纳 1146 年在韦兹莱讲道号召"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "C023",
+"b": "C032",
+"r": "导致",
+"v": {
+"a": "C023",
+"b": "C032",
+"r": "关联",
+"n": "贝尔纳从明谷写信动员主教，在桑斯会议前已让阿伯拉尔的命题被判"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "C023",
+"b": "C031",
+"r": "促成",
+"v": {
+"a": "C023",
+"b": "C031",
+"r": "关联",
+"n": "1130 年双重选举后，贝尔纳巡游各国游说君主支持英诺森二世，帮助在 1138 年结束分裂"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "C090",
+"b": "C075",
+"r": "导致",
+"v": {
+"a": "C090",
+"b": "C075",
+"r": "关联",
+"n": "方济会士杰拉德以约阿希姆的著作为“永恒福音”，宣称第三时代将于 1260 年开始"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "C099",
+"b": "C065",
+"r": "记述",
+"v": {
+"a": "C065",
+"b": "C099",
+"r": "记述",
+"n": "《黄金传说》把方济各受五伤写入圣人传记，使之广泛流传"
+}
+},
+{
+"op": "ldel",
+"kind": "e",
+"a": "C047",
+"b": "C276",
+"r": "关联"
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "D017",
+"b": "D016",
+"r": "时序",
+"v": {
+"a": "D016",
+"b": "D017",
+"r": "时序",
+"n": "路德维希 1328 年 1 月在罗马加冕、5 月另立尼古拉五世，切塞纳与奥卡姆 5 月 26 日夜逃出阿维尼翁，到比萨投奔"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "D022",
+"b": "D065",
+"r": "导致",
+"v": {
+"a": "D022",
+"b": "D065",
+"r": "导致",
+"n": "1348 年 8 月斯特拉特福德去世（死因不明），继任的厄福德 1349 年 5 月未及祝圣即死于瘟疫，布拉德沃丁 1349 年 7 月祝圣，8 月也死于瘟疫"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "D044",
+"b": "D074",
+"r": "先例",
+"v": {
+"a": "D044",
+"b": "D074",
+"r": "关联",
+"n": "与《神圣会议》相承的是库萨在巴塞尔会议上作的《论公教协和》（1433），他后转向教宗一方"
+}
+},
+{
+"op": "lset",
+"kind": "e",
+"a": "E067",
+"b": "E033",
+"r": "记述",
+"v": {
+"a": "E033",
+"b": "E067",
+"r": "记述",
+"n": "马基雅维利在书中说查理八世“用粉笔就征服了意大利”"
+}
+},
+{
+"op": "rset",
+"k": "P_oldcastle|W_wyclif|1413",
+"v": {
+"n": "在伦敦帕特诺斯特街一家彩绘匠铺查获属于他的若干罗拉德派小册（quires），呈国王"
+}
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_cyrilS",
+"b": "P_methodius",
+"r": "兄弟/师承",
+"v": {
+"a": "P_cyrilS",
+"b": "P_methodius",
+"r": "兄弟/同工",
+"topic": "兄弟同赴摩拉维亚，弟死后美多德继续斯拉夫礼仪"
+}
+},
+{
+"op": "rset",
+"k": "P_methodius|W_lxx|884",
+"v": {
+"n": "据传记，他晚年在六个月内（自三月至十月二十六日）译出除《马加比书》外的全部圣经"
+}
+},
+{
+"op": "litset",
+"id": "P_codines",
+"i": 1,
+"v": [
+"Pere Guaita i Jiménez，《Dona i medicina a la Corona d'Aragó (segles XIII–XV)》，Manresa: Arxiu Històric de les Ciències de la Salut，2010",
+"汇集 13–15 世纪阿拉贡联合王国女性行医者、药剂师、外科与助产者的资料，附人名辞典与文书附录。"
+]
+},
+{
+"op": "mark",
+"k": "S:P_codines:1",
+"why": "ADB 巡视录原件无法联网核对；日期本身已自标存疑"
+},
+{
+"op": "sset",
+"id": "P_recared",
+"i": 4,
+"f": 3,
+"chk": "与格列高利一世通信",
+"v": "格列高利一世《书信集》9.227（致利安德）、9.228（致雷卡尔德）"
+},
+{
+"op": "sset",
+"id": "P_caelestius",
+"i": 1,
+"f": 3,
+"chk": "迦太基会议被绝罚（411 或 411/412 年之交）",
+"v": "奥古斯丁《论佩拉纠的作为》11.23；《论基督的恩典与原罪》2.2.2–2.4.3"
+},
+{
+"op": "tset",
+"id": "P_philoxenus",
+"i": 8,
+"v": {
+"5": "519",
+"6": "被查士丁一世流放",
+"0": 739.4,
+"1": 517.0,
+"2": "腓立比波利斯"
+}
+},
+{
+"op": "tset",
+"id": "P_philoxenus",
+"i": 9,
+"v": {
+"5": "约 520–523",
+"6": "转至帕弗拉戈尼亚的甘格拉，约 523 年卒于此",
+"0": 871.3,
+"1": 548.0,
+"2": "甘格拉"
+}
+},
+{
+"op": "mark",
+"k": "S:P_gregNy:1",
+"why": "B 列的巴西尔书信 225、231、232 讲 375–376 年格列高利被罢黜与出逃，不是 372 年立为主教；A 只写“书信”不足。可考虑巴西尔《书信》98.2（372），待核"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_hrotsvit",
+"b": "P_ulrich",
+"r": "关联"
+},
+{
+"op": "rdel",
+"k": "P_alexVI|W_colletter|1493"
+},
+{
+"op": "tset",
+"id": "P_giles2",
+"i": 6,
+"v": {
+"5": "1517–1532",
+"6": "任枢机（1517 年 7 月 1 日受封），1532 年死于罗马"
+}
+},
+{
+"op": "sset",
+"id": "P_porphyry",
+"i": 4,
+"f": 3,
+"chk": "《致马塞拉书》与降神术怀疑",
+"v": "《致阿奈波书》残篇；《致马塞拉书》"
+},
+{
+"op": "tset",
+"id": "P_porphyry",
+"i": 1,
+"v": {
+"5": "约 250 前",
+"6": "年少时见过奥利金（优西比乌《教会史》6.19.5 引其自述，未言地点）",
+"0": 890.1,
+"1": 710.0,
+"2": "凯撒利亚"
+}
+},
+{
+"op": "rset",
+"k": "P_valla|W_dion|1457",
+"v": {
+"src": "瓦拉《新约校注》（Adnotationes）使徒行传 17:34"
+}
+},
+{
+"op": "rset",
+"k": "P_valla|W_meta|1439",
+"v": {
+"w": "W_categ"
+}
+},
+{
+"op": "sset",
+"id": "P_haraldK",
+"i": 1,
+"f": 4,
+"chk": "受洗",
+"v": "美因茨（圣阿尔班修院，据《法兰克王室编年史》826）；英格尔海姆为埃尔莫尔杜斯所述的宫廷庆典地"
+},
+{
+"op": "tset",
+"id": "P_haraldK",
+"i": 1,
+"v": {
+"5": "826",
+"6": "受洗（圣阿尔班修院；埃尔莫尔杜斯记英格尔海姆宫廷庆典）",
+"0": 494.5,
+"1": 360.0,
+"2": "美因茨"
+}
+},
+{
+"op": "litset",
+"id": "P_vachagan",
+"i": 2,
+"v": [
+"Jost Gippert、Jasmine Dum-Tragut 编，《Caucasian Albania: An International Handbook》，Berlin/Boston: De Gruyter，2023",
+"综述高加索阿尔巴尼亚研究现状的国际手册，涵盖语言、文字、教会与史料，回应 2020 年战争后的史学争议。"
+]
+},
+{
+"op": "tset",
+"id": "P_dominic",
+"i": 13,
+"v": {
+"5": "1217",
+"6": "8 月 15 日把会士分派到巴黎、西班牙与博洛尼亚",
+"0": 402.0,
+"1": 496.0,
+"2": "普鲁耶"
+}
+},
+{
+"op": "rset",
+"k": "P_louisIX|W_talmud|1242",
+"v": {
+"src": "《塔木德审判》拉丁卷宗（BnF lat. 16558）；罗滕堡的梅尔哀歌《Sha'ali serufah ba-esh》；Le Goff 1996"
+}
+},
+{
+"op": "rset",
+"k": "P_siger|W_meta|1272",
+"v": {
+"src": "西格尔《形而上学问题集》（Dunphy 1981 / Maurer 1983 编本）"
+}
+},
+{
+"op": "rset",
+"k": "P_siger|W_avercomm|1268",
+"v": {
+"src": "西格尔《论灵魂第三卷问题集》（Bazán 1972）"
+}
+},
+{
+"op": "litset",
+"id": "P_fitzralph",
+"i": 2,
+"v": [
+"Michael J. Haren，〈Richard FitzRalph and the Friars: Emergence and Course of the Conflict〉，收入 Michael W. Dunne、Simon Nolan 编《A Companion to Richard FitzRalph》，Leiden: Brill，2023，pp. 323–351",
+"挑战沃尔什（1981）把菲茨拉尔夫反托钵修会立场归因于爱尔兰处境的通行看法，认为他到任前已形成这种立场。"
+]
+},
+{
+"op": "litset",
+"id": "P_fitzralph",
+"i": 3,
+"v": [
+"Severin Valentinov Kitanov，〈Richard FitzRalph on Beatitude〉，收入 Michael W. Dunne、Simon Nolan 编《A Companion to Richard FitzRalph》，Leiden: Brill，2023，pp. 31–61",
+"追踪菲茨拉尔夫关于至福的论述从《箴言集注》到《亚美尼亚问题大全》的变化。"
+]
+},
+{
+"op": "litset",
+"id": "P_fitzralph",
+"i": 4,
+"v": [
+"Kimberly Georgedes，〈Richard Fitzralph〉，收入 Jorge J. E. Gracia、Timothy B. Noone 编《A Companion to Philosophy in the Middle Ages》，Oxford: Blackwell，2003，pp. 569–570",
+"概述菲茨拉尔夫的哲学与神学著作，属于中世纪哲学指南类条目。"
+]
+},
+{
+"op": "litset",
+"id": "P_beaufort",
+"i": 2,
+"v": [
+"Sally Fisher，〈“Margaret R”: Lady Margaret Beaufort’s Self-fashioning and Female Ambition〉，收入 Carey Fleiner、Elena Woodacre 编《Virtuous or Villainess? The Image of the Royal Mother from the Early Medieval to the Early Modern Era》，New York: Palgrave Macmillan，2016，pp. 151–172",
+"讨论玛格丽特·博福特的自我塑造与政治抱负。"
+]
+},
+{
+"op": "litset",
+"id": "P_alopen",
+"i": 4,
+"v": [
+"Daniel H. N. Yeung，〈The Multiple Identities of the Nestorian Monk Mar Alopen: A Discussion on Diplomacy and Politics〉，收入 Paulos Z. Huang 编《Yearbook of Chinese Theology 2018》，Leiden: Brill，2019，pp. 37–49",
+"讨论阿罗本在唐朝外交与政治中的多重身份。"
+]
+},
+{
+"op": "litset",
+"id": "P_haraldK",
+"i": 3,
+"v": [
+"Volker Helten，〈Die Nordpolitik Ludwigs des Frommen und das Scheitern Harald Klaks〉，见氏著《Zwischen Kooperation und Konfrontation: Dänemark und das Frankenreich im 9. Jahrhundert》，2011，第 4 章，pp. 91–162",
+"讨论虔诚者路易的北方政策与哈拉尔·克拉克的失败。"
+]
+},
+{
+"op": "litset",
+"id": "P_martinPerez",
+"i": 0,
+"v": [
+"Antonio García y García、Bernardo Alonso Rodríguez、Francisco Cantelar Rodríguez，〈El «Libro de las confesiones» de Martín Pérez〉，收入《Miscellanea Domenico Maffei dicata》第 2 卷，Goldbach: Keip，1995，pp. 255–307",
+"介绍手稿与结构，指出它是半岛最大的俗语告解手册。"
+]
+},
+{
+"op": "tset",
+"id": "P_arundel",
+"i": 2,
+"v": {
+"5": "1386–1389",
+"6": "任大法官"
+}
+},
+{
+"op": "rset",
+"k": "P_arundel|W_wyclif|1408",
+"v": {
+"y": 1409,
+"src": "Wilkins, Concilia III, 314–319（阿伦德尔宪章第 6 条：威克里夫著作未经牛津、剑桥审查不得读）"
+}
+},
+{
+"op": "sset",
+"id": "P_brinton",
+"i": 0,
+"f": 0,
+"chk": "牛津与阿维尼翁",
+"v": "1360s"
+},
+{
+"op": "sset",
+"id": "P_brinton",
+"i": 0,
+"f": 1,
+"chk": "牛津与阿维尼翁",
+"v": "牛津与阿维尼翁"
+},
+{
+"op": "sset",
+"id": "P_brinton",
+"i": 0,
+"f": 2,
+"chk": "牛津与阿维尼翁",
+"v": "先在剑桥、后在牛津求学，1364 年在牛津取得教会法博士；在教廷任赦罪院神父（penitentiary）。"
+},
+{
+"op": "sset",
+"id": "P_brinton",
+"i": 0,
+"f": 3,
+"chk": "牛津与阿维尼翁",
+"v": "Devlin 1954 导言"
+},
+{
+"op": "sset",
+"id": "P_brinton",
+"i": 0,
+"f": 4,
+"chk": "牛津与阿维尼翁",
+"v": "阿维尼翁"
+},
+{
+"op": "sset",
+"id": "P_hilda",
+"i": 2,
+"f": 3,
+"chk": "惠特比双修院院长",
+"v": "比德《英吉利教会史》4.23（建院、五主教）；3.25（惠特比会议）"
+},
+{
+"op": "rdel",
+"k": "P_moone|W_wycbible|1430"
+},
+{
+"op": "peset",
+"p": "P_ferdIsa",
+"e": "E137",
+"v": "斐迪南与西斯内罗斯 在「皮德拉伊塔虔修女受调查」（1509）中：庇护"
+},
+{
+"op": "litset",
+"id": "P_pecha",
+"i": 2,
+"v": [
+"Amanda Valdés Sánchez，〈“A Desora Desperto y vio una Grand Claridat”: The Role of Dreams and Light in the Construction of a Multi-Confessional Audience of the Miracles of the Virgin of Guadalupe〉，《Religions》10.12（2019）：652（文章号）",
+"考察 1389 年起主持瓜达卢佩圣母朝圣地的哲罗姆会如何编纂神迹集以吸引多信仰的受众，说明该会早期的传教取向。"
+]
+},
+{
+"op": "mark",
+"k": "S:P_estifanos:1",
+"why": "德布雷伯尔汉 1454/1456 年后才成扎拉·雅各布驻地，受审若在 1440s 则不在此；受审地点未能查到"
+},
+{
+"op": "mark",
+"k": "T:P_estifanos:1",
+"why": "同 Q071"
+},
+{
+"op": "sset",
+"id": "P_smbatsparapet",
+"i": 1,
+"f": 2,
+"chk": "出使哈拉和林",
+"v": "朝见贵由。"
+},
+{
+"op": "tset",
+"id": "P_smbatsparapet",
+"i": 2,
+"v": {
+"5": "1248",
+"6": "朝见贵由（一说 1247–1248）"
+}
+},
+{
+"op": "tset",
+"id": "P_marcellus",
+"i": 0,
+"v": {
+"5": "314",
+"6": "任主教，安基拉会议在此召开"
+}
+},
+{
+"op": "sset",
+"id": "P_ratramnus",
+"i": 2,
+"f": 0,
+"chk": "驳希腊人",
+"v": "868"
+},
+{
+"op": "rset",
+"k": "P_zwingli|W_erasnt|1516",
+"v": {
+"src": "茨温利手抄保罗书信希腊文本（苏黎世中央图书馆藏，1516–1517）；Bullinger, Reformationsgeschichte"
+}
+},
+{
+"op": "sset",
+"id": "P_celestine",
+"i": 1,
+"f": 4,
+"chk": "被选为教宗",
+"v": "佩鲁贾（1294 年 7 月 5 日在佩鲁贾选出，8 月 29 日在拉奎拉加冕）；出处=Herde 1981"
+},
+{
+"op": "tset",
+"id": "P_celestine",
+"i": 4,
+"v": {
+"5": "1274",
+"6": "到里昂会议请格列高利十世保全其修会"
+}
+},
+{
+"op": "sset",
+"id": "P_tavelli",
+"i": 0,
+"f": 2,
+"chk": "加入耶稣会士团",
+"v": "加入耶稣阿蒂会（Gesuati，科隆比尼创立的团体，非耶稣会）。"
+},
+{
+"op": "docset",
+"id": "P_einarH",
+"i": 0,
+"v": [
+"《法律宣讲人编年》",
+"编年史",
+"约 1360–1393",
+"G. Storm 编，《Islandske Annaler indtil 1578》，Christiania: Grøndahl，1888（Det Norske Historiske Kildeskriftfonds skrifter 21），收 Lögmanns-annáll，pp. 231–291〔页码未核〕",
+"按年记冰岛与挪威的主教任免、教区会议、教产纠纷、瘟疫与灾异，可补主教萨迦之缺。"
+]
+},
+{
+"op": "sset",
+"id": "P_pelagius",
+"i": 0,
+"f": 3,
+"chk": "来到罗马",
+"v": "奥古斯丁《书信》186.1（称其为 Brito）；马里乌斯·梅尔卡托《备忘录》"
+},
+{
+"op": "litset",
+"id": "P_olga",
+"i": 3,
+"v": [
+"Andrzej Poppe，〈Once Again Concerning the Baptism of Olga, Archontissa of Rus'〉，《Dumbarton Oaks Papers》46（1992）：271–277；重印于 Poppe, Christian Russia in the Making，Aldershot: Ashgate Variorum，2007，no. II",
+"据全部已知史料支持奥尔加约 955 年受洗之说。"
+]
+},
+{
+"op": "litset",
+"id": "P_dunstan",
+"i": 2,
+"v": [
+"George Garnett，〈Dunstan, Edgar and the History of Not-So-Recent Events〉，收入 Julie Barrau、David Bates 编《Lives, Identities and Histories in the Central Middle Ages》，Cambridge: Cambridge University Press，2021，pp. 282–313",
+"讨论邓斯坦与埃德加时代如何被后世史家写成黄金时代〔“埃德默”一说未核〕。"
+]
+},
+{
+"op": "litset",
+"id": "P_arnost",
+"i": 3,
+"v": [
+"Karel Pacovský，〈Conflict between Archbishop Arnošt of Pardubice and St. George’s Abbey in Prague〉，《Historie – Otázky – Problémy》14.1（2022）：56–71",
+"研究阿尔诺什特与布拉格城堡圣乔治女修院的冲突与禁令。"
+]
+},
+{
+"op": "litset",
+"id": "P_hedwig",
+"i": 3,
+"v": [
+"Jacqueline E. Jung，〈The Boots of Saint Hedwig〉，收入 Grażyna Jurkowlaniec、Ika Matyjaszkiewicz、Zuzanna Sarnecka 编《The Agency of Things in Medieval and Early Modern Art》，New York: Routledge，2017，pp. 173–196",
+"以海德维希的鞋为例，讨论圣徒遗物与 14 世纪《海德维希传》插图抄本。"
+]
+},
+{
+"op": "litset",
+"id": "P_timotheos",
+"i": 3,
+"v": [
+"Tomasz Derda、Adam Łajtar，〈Organization of the Church in Medieval Nubia in the Light of a Newly Discovered Wall Inscription in Dongola〉，《Jahrbuch der Österreichischen Byzantinistik》69（2019，2020 年出版）：135–154",
+"刊布栋古拉一处记载九位主教出席教堂祝圣的希腊文墙铭，借此重建中世纪努比亚的教会组织与主教座。"
+]
+},
+{
+"op": "litset",
+"id": "P_johnExarch",
+"i": 2,
+"v": [
+"Lara Sels，〈John the Exarch and his Sources: New Sources of the Sixth Book of the Šestodnev〉，《Slavica Gandensia》35（2008）：123–149",
+"考订约翰·埃克萨赫《六日创世》第六卷所用的尼撒的格列高利等来源。"
+]
+},
+{
+"op": "litset",
+"id": "P_johnExarch",
+"i": 3,
+"v": [
+"Lara Sels，〈Lexical Diversification versus Terminological Standardization. John the Exarch's 'Bogoslovie' and 'Sestodnev' and parallel 14th-century South Slavonic Translations〉，收入 Lora Taseva 等编《Многократните преводи в Южнославянското средновековие》，Sofia: GoreksPres，2006，pp. 301–308",
+"比较约翰·埃克萨赫译作与 14 世纪南斯拉夫译本的术语差异。"
+]
+},
+{
+"op": "litset",
+"id": "P_papa",
+"i": 4,
+"v": [
+"Nunzia Di Rienzo，〈Risemantizzare la memoria. Il conflitto tra Papa bar Aggai e Miles di Susa nell'ottica del catholicos di Seleucia〉，《Cristianesimo nella storia》38.3（2017）：637–654",
+"比较各史料中帕帕与苏萨的米勒斯冲突的叙述，指出塞琉西亚牧首立场对记忆的改写。"
+]
+},
+{
+"op": "litset",
+"id": "P_francisPaola",
+"i": 2,
+"v": [
+"Eric Nelson，〈Remembering the Martyrdom of Saint Francis of Paola: History, Memory and Minim Identity in Seventeenth-Century France〉，《History and Memory》26.2（2014）：76 起",
+"讨论 1562 年保拉的方济各遗骸被焚后米尼姆会对此事的记忆。"
+]
+},
+{
+"op": "litdel",
+"id": "P_katarina",
+"i": 2
+},
+{
+"op": "litset",
+"id": "P_jeanF",
+"i": 1,
+"v": [
+"Ludwig Falkenstein，书评 Joseph Avril 编《Les statuts synodaux de Jean de Flandre, évêque de Liège (1288)》（1996），《Zeitschrift der Savigny-Stiftung für Rechtsgeschichte, Kanonistische Abteilung》85（1999）：590–595",
+"评估 Avril 的来源考证，并讨论列日法令与科隆教省法令的关系〔具体论点存疑〕。"
+]
+},
+{
+"op": "rset",
+"k": "P_richardSV|W_didasc|1150",
+"v": {
+"src": "圣维克托的理查德《摘录集》（Liber exceptionum）第一部分（Châtillon 1958 校本）"
+}
+},
+{
+"op": "rset",
+"k": "P_thierry|W_opsacr|1140",
+"v": {
+"src": "蒂埃里学派波伊提乌《论三位一体》注（Häring 1971）"
+}
+},
+{
+"op": "mark",
+"k": "T:P_augustineC:3",
+"why": "比德 1.27 记登陆后往阿尔勒受祝圣（称“Aetherius”，其实是里昂主教）；格列高利 598 年致欧罗吉乌斯书（Reg. 8.29）只说由日耳曼诸主教祝圣，今人多认为在登陆前；时间与地点都未定，宜写“596–597｜高卢｜受祝圣为主教（比德称在阿尔勒，时间先后有争议）”"
+},
+{
+"op": "tset",
+"id": "P_hughW",
+"i": 0,
+"v": {
+"5": "1209",
+"6": "流亡期间在法国受祝圣",
+"0": 411.1,
+"1": 389.2,
+"2": "默伦"
+}
+},
+{
+"op": "mark",
+"k": "S:P_repingdon:1",
+"why": "1382 年秋弃绝属实（10 月向考特尼服从，11 月在牛津教省会议公开弃绝），但地点在伦敦、奥特福德还是牛津未能核实"
+},
+{
+"op": "pedel",
+"p": "P_hesychius",
+"e": "A126"
+},
+{
+"op": "sset",
+"id": "P_margitH",
+"i": 0,
+"f": 4,
+"chk": "出生",
+"v": "克利斯（达尔马提亚 Klis 要塞）"
+},
+{
+"op": "tset",
+"id": "P_margitH",
+"i": 0,
+"v": {
+"5": "1242",
+"6": "出生",
+"0": 617.1,
+"1": 488.8,
+"2": "克利斯",
+"3": "城镇"
+}
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_raymondP",
+"b": "P_pmarin",
+"r": "关联"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_jerome",
+"b": "P_melania",
+"r": "批判",
+"v": {
+"a": "P_melania",
+"b": "P_jerome",
+"r": "批判",
+"topic": "奥利金争论后"
+}
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_maximus",
+"b": "P_symeonNT",
+"r": "继承",
+"v": {
+"a": "P_maximus",
+"b": "P_symeonNT",
+"r": "影响",
+"topic": "神化"
+}
+},
+{
+"op": "litset",
+"id": "P_laurentius",
+"i": 2,
+"v": [
+"J. Højgaard Jørgensen，《Bispesagaer – Laurentius saga: studier i Laurentius saga biskups》，Odense: Odense Universitet，[1978]（Udgivelsesudvalgets samling af studenterafhandlinger 12）",
+"分析萨迦作为主教传的文类特点。"
+]
+},
+{
+"op": "pedel",
+"p": "P_fotii",
+"e": "D274"
+},
+{
+"op": "sset",
+"id": "P_bonaventure",
+"i": 2,
+"f": 3,
+"chk": "任总会长",
+"v": "萨林贝内《编年史》1257 年条；《二十四任总会长编年史》（Chronica XXIV Generalium）"
+},
+{
+"op": "sset",
+"id": "P_columbanus",
+"i": 0,
+"f": 3,
+"chk": "班戈修院",
+"v": "约纳斯《科伦巴努斯传》1.3–4"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_alanus",
+"b": "P_valdes",
+"r": "批判",
+"v": {
+"a": "P_valdes",
+"b": "P_alanus",
+"r": "批判",
+"topic": "《驳异端》第二卷专驳瓦勒度派的平信徒讲道"
+}
+},
+{
+"op": "sset",
+"id": "P_lull",
+"i": 2,
+"f": 3,
+"chk": "兰达山启示“艺术”",
+"v": "《当代生平》14"
+},
+{
+"op": "sset",
+"id": "P_cyrilII",
+"i": 1,
+"f": 2,
+"chk": "移驻开罗并颁教规",
+"v": "驻开罗（驻地移往开罗始于前任克里斯托杜洛斯）；约 1086 年颁 34 条教规整顿主教与圣职。"
+},
+{
+"op": "mark",
+"k": "RD:P_grigortatev|W_dion|1397",
+"why": "《问题之书》共 10 卷，按主题编排，未见第 3 卷专论托名狄奥尼修斯，原书卷目未能核对"
+},
+{
+"op": "litset",
+"id": "P_michaelsyr",
+"i": 2,
+"v": [
+"Arthur Vööbus，〈Discovery of a Treatise about the Ecclesiastical Administration Ascribed to Michael the Syrian: A Unique Document in the Literary Genre of Canon Law〉，《Church History》47.1（1978）：23–26",
+"介绍新发现的归于米海尔的教会治理论著，认为它是教会法文献中的特殊一类。"
+]
+},
+{
+"op": "docset",
+"id": "P_michaelsyr",
+"i": 1,
+"v": [
+"论教会治理",
+"法典教规集",
+"1166–1199",
+"Arthur Vööbus，〈Discovery of a Treatise about the Ecclesiastical Administration Ascribed to Michael the Syrian〉，《Church History》47.1（1978）：23–26",
+"归于米海尔名下的教会治理论著，讨论主教与教区的管理，沃布斯认为是叙利亚教会法文献中独特的一类；相关教规另见 Vööbus 编《The Synodicon in the West Syrian Tradition》（CSCO 367–368、375–376，1975–1976）。"
+]
+},
+{
+"op": "docset",
+"id": "P_michaelsyr",
+"i": 0,
+"v": [
+"编年史",
+"编年史",
+"至 1195",
+"J.-B. Chabot 编译，《Chronique de Michel le Syrien》，4 vols，Paris，1899–1910",
+"埃德萨—阿勒颇抄本影印本，Gregorios Yuhanna Ibrahim 编，Piscataway, NJ: Gorgias，2009（Texts and Translations of the Chronicle of Michael the Great 1，总编 George A. Kiraz）；Amir Harrak 编译第 15–21 卷，Gorgias，2019（Gorgias Chronicles of Late Antiquity 3）；大量引用已佚的会议文书、书信与地方史；附录逐一列出历任牧首祝圣的主教及其教区，等于叙利亚正教的主教登记簿，可见各教区的存废与主教来源。"
+]
+},
+{
+"op": "docset",
+"id": "P_cyrilII",
+"i": 0,
+"v": [
+"西里尔二世教规",
+"法典教规集",
+"约 1086",
+"O. H. E. Burmester，〈The Canons of Cyril II, LXVII Patriarch of Alexandria〉，《Le Muséon》49（1936）：245–288",
+"34 条，规定主教的选立与驻地、主教不得擅离本教区、禁止收费祝圣、圣职人员的婚姻与品行、教堂财产的管理，可见 11 世纪科普特教会在法蒂玛治下如何重整主教团。"
+]
+},
+{
+"op": "sset",
+"id": "P_marienwerder",
+"i": 0,
+"f": 4,
+"chk": "出生",
+"v": "马林韦德"
+},
+{
+"op": "sset",
+"id": "P_marienwerder",
+"i": 2,
+"f": 4,
+"chk": "回普鲁士",
+"v": "马林韦德"
+},
+{
+"op": "sset",
+"id": "P_marienwerder",
+"i": 3,
+"f": 4,
+"chk": "作多罗特娅告解神父",
+"v": "马林韦德"
+},
+{
+"op": "sset",
+"id": "P_marienwerder",
+"i": 4,
+"f": 4,
+"chk": "写生平、推动封圣",
+"v": "马林韦德"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_peterV",
+"b": "P_lull",
+"r": "先例",
+"v": {
+"a": "P_peterV",
+"b": "P_lull",
+"r": "先例",
+"topic": "向穆斯林说理"
+}
+},
+{
+"op": "peset",
+"p": "P_lull",
+"e": "C100",
+"v": "拉蒙·柳利（约1232–1316） 在「柳利的“艺术”」（1274）中：作者"
+},
+{
+"op": "sset",
+"id": "P_brunoQ",
+"i": 4,
+"f": 0,
+"chk": "殉道",
+"v": "1009"
+},
+{
+"op": "sset",
+"id": "P_brunoQ",
+"i": 4,
+"f": 1,
+"chk": "殉道",
+"v": "殉道"
+},
+{
+"op": "sset",
+"id": "P_brunoQ",
+"i": 4,
+"f": 2,
+"chk": "殉道",
+"v": "2 月 14 日（蒂特马尔作 XVI Kal. Mart.；一说 3 月 9 日）与十八名同伴被杀。"
+},
+{
+"op": "sset",
+"id": "P_brunoQ",
+"i": 4,
+"f": 3,
+"chk": "殉道",
+"v": "蒂特马尔《编年史》6.94–95；《奎德林堡年代记》1009 年条"
+},
+{
+"op": "sset",
+"id": "P_brunoQ",
+"i": 4,
+"f": 4,
+"chk": "殉道",
+"v": "立陶宛"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 0,
+"f": 0,
+"chk": "布拉格大学学生",
+"v": "1390s"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 0,
+"f": 1,
+"chk": "布拉格大学学生",
+"v": "布拉格大学学生"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 0,
+"f": 2,
+"chk": "布拉格大学学生",
+"v": "自称当初想当司铎是为求衣食与名望。"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 0,
+"f": 3,
+"chk": "布拉格大学学生",
+"v": "胡斯捷克语《讲道集》（Postila，1413）"
+},
+{
+"op": "sset",
+"id": "P_hus",
+"i": 0,
+"f": 4,
+"chk": "布拉格大学学生",
+"v": "布拉格"
+},
+{
+"op": "litset",
+"id": "P_mateuszK",
+"i": 0,
+"v": [
+"Helmut Beifuss，《Der Dialogus rationis et conscientiae des Matthäus von Krakau: geistesgeschichtliche Einordnung, Interpretation und Textausgabe》，Leipzig，Univ.，Habil.-Schr.，2007",
+"校勘《对话》并论其在领圣体虔信史上的位置。"
+]
+},
+{
+"op": "tset",
+"id": "P_cartagenaA",
+"i": 2,
+"v": {
+"5": "1439/1440",
+"6": "任主教（1435 年受任时仍在巴塞尔会议，会后才回布尔戈斯）"
+}
+},
+{
+"op": "litset",
+"id": "P_mariaSD",
+"i": 1,
+"v": [
+"Rebeca Sanmartín Bastida、María Victoria Curto Hernández，《El «Libro de la oración» de María de Santo Domingo: estudio y edición》，Madrid: Iberoamericana / Frankfurt am Main: Vervuert，2019（Medievalia Hispanica 29）",
+"校勘《祈祷书》并讨论其成书。"
+]
+},
+{
+"op": "litset",
+"id": "P_mariaSD",
+"i": 2,
+"v": [
+"Mary E. Giles，〈Holy Theatre/Ecstatic Theatre〉，收入 Anne Clark Bartlett 等编《Vox Mystica: Essays on Medieval Mysticism in Honor of Professor Valerie M. Lagorio》，Cambridge: D. S. Brewer，1995，p. 117 起",
+"把她的出神当作公开表演来分析。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_cassian",
+"b": "P_augustine",
+"r": "批判",
+"v": {
+"a": "P_augustine",
+"b": "P_cassian",
+"r": "批判",
+"topic": "意志的第一步"
+}
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_vincent",
+"b": "P_augustine",
+"r": "隐性批判",
+"v": {
+"a": "P_augustine",
+"b": "P_vincent",
+"r": "隐性批判",
+"topic": "新奇教义"
+}
+},
+{
+"op": "rset",
+"k": "P_maximus|W_dion|630",
+"v": {
+"src": "马克西姆《疑难》（致托马斯）"
+}
+},
+{
+"op": "litset",
+"id": "P_lukeS",
+"i": 2,
+"v": [
+"Nicolas Oikonomidès，〈The First Century of the Monastery of Hosios Loukas〉，《Dumbarton Oaks Papers》46（1992）：245–255",
+"据文献重建奥西奥斯·卢卡斯修院创立后的第一个世纪。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_suso",
+"b": "P_kempis",
+"r": "被引用",
+"v": {
+"a": "P_suso",
+"b": "P_kempis",
+"r": "影响",
+"topic": "《效法基督》与苏索的《永恒智慧小书》在情感灵修上相近"
+}
+},
+{
+"op": "sset",
+"id": "P_megenberg",
+"i": 1,
+"f": 2,
+"chk": "巴黎任教",
+"v": "巴黎文学院反奥卡姆派章程颁于 1339 年 9 月与 1340 年 12 月，不是 1342 年；康拉德 1342 年离开巴黎，其反奥卡姆论著是 1354 年的《驳奥卡姆论》，他是否参与制定章程未见史料。"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_ockham",
+"b": "P_megenberg",
+"r": "批判",
+"v": {
+"a": "P_ockham",
+"b": "P_megenberg",
+"r": "批判",
+"topic": "1354 年作《驳奥卡姆论》（Tractatus contra Occam），终身攻击奥卡姆"
+}
+},
+{
+"op": "rset",
+"k": "P_tetzel|W_95|1518",
+"v": {
+"src": "温皮纳起草、特泽尔答辩的《106 条反论纲》（Frankfurt/Oder 1518）"
+}
+},
+{
+"op": "sset",
+"id": "P_innocentIII",
+"i": 2,
+"f": 3,
+"chk": "当选教宗",
+"v": "英诺森三世即位讲道（Sermo 2/3）与登记簿诸信（“基督的代理”）；书信《Sicut universitatis conditor》（1198，日月之喻）"
+},
+{
+"op": "sset",
+"id": "P_nilsH",
+"i": 3,
+"f": 0,
+"chk": "林雪平主教",
+"v": "1375–1391"
+},
+{
+"op": "tset",
+"id": "P_nilsH",
+"i": 4,
+"v": {
+"5": "1375",
+"6": "就任主教"
+}
+},
+{
+"op": "litset",
+"id": "P_sergiusR",
+"i": 3,
+"v": [
+"David B. Miller，《Saint Sergius of Radonezh, His Trinity Monastery, and the Formation of the Russian Identity》，DeKalb: Northern Illinois University Press，2010",
+"讨论谢尔盖与圣三一修院在俄罗斯认同形成中的作用。"
+]
+},
+{
+"op": "sset",
+"id": "P_eliyanis",
+"i": 5,
+"f": 4,
+"chk": "卒",
+"v": "马亚法里金（Mayyafariqin）"
+},
+{
+"op": "tset",
+"id": "P_eliyanis",
+"i": 4,
+"v": {
+"5": "1046",
+"6": "卒",
+"0": 981.1,
+"1": 597.2,
+"2": "马亚法里金",
+"3": "城镇"
+}
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_ockham",
+"b": "P_buridan",
+"r": "影响",
+"v": {
+"a": "P_ockham",
+"b": "P_buridan",
+"r": "影响",
+"topic": "布里丹的唯名论逻辑与奥卡姆相近，但今人多认为是独立发展"
+}
+},
+{
+"op": "rset",
+"k": "P_buridan|W_meta|1340",
+"v": {
+"src": "布里丹《形而上学问题集》（Paris 1518 刊本）"
+}
+},
+{
+"op": "rset",
+"k": "P_buridan|W_eth|1340",
+"v": {
+"src": "布里丹《尼各马可伦理学问题集》（Quaestiones super decem libros Ethicorum，Paris 1513 刊本）"
+}
+},
+{
+"op": "rset",
+"k": "P_gerardB|W_conc|1254",
+"v": {
+"src": "阿纳尼委员会记录（Denifle，〈Das Evangelium aeternum und die Commission zu Anagni〉，ALKG 1，1885）"
+}
+},
+{
+"op": "peset",
+"p": "P_hincmar",
+"e": "B053",
+"v": "接收与看管"
+},
+{
+"op": "rset",
+"k": "P_hincmar|W_gottconf|849",
+"v": {
+"how": "驳",
+"n": "849 年基耶尔西会议审读戈特沙尔克的信仰告白，判其鞭刑，迫其亲手把自辩文书投入火中",
+"src": "《圣贝尔坦年代记》849 年；兴克马尔致尼古拉一世书；兴克马尔《论预定》；Gillis 2017"
+}
+},
+{
+"op": "tset",
+"id": "P_victricius",
+"i": 5,
+"v": {
+"5": "约 386–389",
+"6": "与马丁、保利努斯相会"
+}
+},
+{
+"op": "sset",
+"id": "P_cantilupeW",
+"i": 0,
+"f": 0,
+"chk": "任伍斯特主教",
+"v": "1236–1237"
+},
+{
+"op": "sset",
+"id": "P_cantilupeW",
+"i": 0,
+"f": 1,
+"chk": "任伍斯特主教",
+"v": "任伍斯特主教"
+},
+{
+"op": "sset",
+"id": "P_cantilupeW",
+"i": 0,
+"f": 2,
+"chk": "任伍斯特主教",
+"v": "1236 年 8 月 30 日当选，1237 年 5 月 3 日由格列高利九世在维泰博祝圣。"
+},
+{
+"op": "sset",
+"id": "P_cantilupeW",
+"i": 0,
+"f": 3,
+"chk": "任伍斯特主教",
+"v": "Fasti Ecclesiae Anglicanae 1066–1300 卷 2；Handbook of British Chronology"
+},
+{
+"op": "sset",
+"id": "P_cantilupeW",
+"i": 0,
+"f": 4,
+"chk": "任伍斯特主教",
+"v": "维泰博"
+},
+{
+"op": "sset",
+"id": "P_ockham",
+"i": 2,
+"f": 3,
+"chk": "研究约翰二十二世的清贫诏书",
+"v": "奥卡姆《致方济会士书》（Epistola ad fratres minores，1334）"
+},
+{
+"op": "sset",
+"id": "P_michaelVIII",
+"i": 0,
+"f": 2,
+"chk": "篡位",
+"v": "1258 年任约翰四世摄政，1259 年 1 月加冕为共治皇帝；1261 年 12 月 25 日（收复君士坦丁堡后）刺瞎约翰四世。"
+},
+{
+"op": "litset",
+"id": "P_yisi",
+"i": 4,
+"v": [
+"Max Deeg，〈The Rhetoric of Antiquity: Politico-Religious Propaganda in the Nestorian Stele of Chang'an 長安〉，《Journal for Late Antique Religion and Culture》1（2007）：17–30",
+"重读景教碑，认为它是有意借古史修辞的政治宗教宣传。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_basil",
+"b": "P_gregN",
+"r": "友人",
+"v": {
+"a": "P_basil",
+"b": "P_gregN",
+"r": "友人",
+"topic": "雅典同学，共编奥利金选集《爱美集》，一起奠定三一论语汇"
+}
+},
+{
+"op": "pedel",
+"p": "P_bfeltre",
+"e": "E128"
+},
+{
+"op": "mark",
+"k": "RD:P_cisneros|W_vitachristi|1502",
+"why": "阿尔卡拉 1502–1503 年 Stanislao Polono 印本卷首称奉天主教双王之命翻译；西斯内罗斯是否出资未见原文证据，Rummel 1999 未能核对"
+},
+{
+"op": "sset",
+"id": "P_giyorgissagla",
+"i": 1,
+"f": 0,
+"chk": "任宫廷司铎",
+"v": "约 1400"
+},
+{
+"op": "sset",
+"id": "P_giyorgissagla",
+"i": 1,
+"f": 1,
+"chk": "任宫廷司铎",
+"v": "任宫廷司铎"
+},
+{
+"op": "sset",
+"id": "P_giyorgissagla",
+"i": 1,
+"f": 2,
+"chk": "任宫廷司铎",
+"v": "在达维特一世宫中任职，教导诸王子。"
+},
+{
+"op": "sset",
+"id": "P_giyorgissagla",
+"i": 1,
+"f": 3,
+"chk": "任宫廷司铎",
+"v": "《吉约尔吉斯传》；Taddesse Tamrat 1972"
+},
+{
+"op": "sset",
+"id": "P_giyorgissagla",
+"i": 1,
+"f": 4,
+"chk": "任宫廷司铎",
+"v": "埃塞俄比亚"
+},
+{
+"op": "litset",
+"id": "P_safi",
+"i": 2,
+"v": [
+"Khalil Samir，〈La réponse d'al-Ṣafī Ibn al-ʿAssāl à la réfutation des chrétiens de ʿAlī al-Ṭabarī〉，《Parole de l'Orient》11（1983）：281–328",
+"考证萨菲所反驳的穆斯林论辩作者的身份，并刊出其反驳阿里·塔巴里的文本导言。"
+]
+},
+{
+"op": "litset",
+"id": "P_colombini",
+"i": 1,
+"v": [
+"Isabella Gagliardi，〈I Gesuati e i volgarizzamenti (seconda metà XIV–prima metà XV secolo)〉，收入 Sara Bischetti、Michele Lodone、Cristiano Lorenzi、Antonio Montefusco 编《Toscana bilingue (1260 ca.–1430 ca.)》，Berlin: De Gruyter，2021，415–434",
+"研究这个团体抄写和传播意大利文灵修译本的情况。"
+]
+},
+{
+"op": "litset",
+"id": "P_elphinstone",
+"i": 2,
+"v": [
+"Leslie J. Macfarlane，〈William Elphinstone's Library Revisited〉，收入 A. A. MacDonald、M. Lynch、I. B. Cowan 编《The Renaissance in Scotland: Studies in Literature, Religion, History and Culture Offered to John Durkan》，Leiden: Brill，1994，66–81",
+"重建埃尔芬斯通藏书。"
+]
+},
+{
+"op": "litset",
+"id": "P_meyerJ",
+"i": 1,
+"v": [
+"Meri Heinonen，〈Between Friars and Nuns: The Relationships of Religious Men and Women in Johannes Meyer's Buch der Reformacio Predigerordens〉，《Oxford German Studies》42.3（2013）：237–258",
+"分析迈尔怎样描绘改革中男女修会成员的合作与紧张。"
+]
+},
+{
+"op": "litset",
+"id": "P_martinBraga",
+"i": 3,
+"v": [
+"Alberto Ferreiro，〈Introduction: The Kingdom of the Sueves and Martin of Braga〉，收入 Ferreiro《Epistolae Plenae: The Correspondence of the Bishops of Hispania with the Bishops of Rome (Third through Seventh Centuries)》，Leiden: Brill，2020，257–259",
+"概述苏维汇王国与马丁的传教和教会组织。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_theodulf",
+"b": "P_walterO",
+"r": "影响",
+"v": {
+"a": "P_theodulf",
+"b": "P_walterO",
+"r": "影响",
+"topic": "戈蒂埃在狄奥多尔夫（卒于 821）身后约半个世纪任奥尔良主教（869 年起），其主教法令可能沿用狄奥多尔夫的传统"
+}
+},
+{
+"op": "pedel",
+"p": "P_walterO",
+"e": "B159"
+},
+{
+"op": "pedel",
+"p": "P_stephenP",
+"e": "D274"
+},
+{
+"op": "tset",
+"id": "P_becket",
+"i": 11,
+"v": {
+"5": "1162",
+"6": "5 月下旬在威斯敏斯特当选，6 月 3 日在坎特伯雷祝圣为大主教"
+}
+},
+{
+"op": "rset",
+"k": "P_becket|W_decr|1150",
+"v": {
+"n": "受西奥博尔德派遣在博洛尼亚与欧塞尔学教会法；格拉提安《教令集》是当时的基本教本，读过属推断"
+}
+},
+{
+"op": "sset",
+"id": "P_chad",
+"i": 3,
+"f": 0,
+"chk": "西奥多补行祝圣",
+"v": "669"
+},
+{
+"op": "sset",
+"id": "P_chad",
+"i": 3,
+"f": 1,
+"chk": "西奥多补行祝圣",
+"v": "西奥多补行祝圣"
+},
+{
+"op": "sset",
+"id": "P_chad",
+"i": 3,
+"f": 2,
+"chk": "西奥多补行祝圣",
+"v": "西奥多认定前次祝圣不合规，查德愿辞职，西奥多补行祝圣。"
+},
+{
+"op": "sset",
+"id": "P_chad",
+"i": 3,
+"f": 3,
+"chk": "西奥多补行祝圣",
+"v": "比德《英吉利教会史》4.2"
+},
+{
+"op": "sset",
+"id": "P_chad",
+"i": 3,
+"f": 4,
+"chk": "西奥多补行祝圣",
+"v": "诺森布里亚（比德未载具体地点）"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_wilfrid",
+"b": "P_chad",
+"r": "论敌",
+"v": {
+"a": "P_wilfrid",
+"b": "P_chad",
+"r": "关联",
+"topic": "约克主教座更替"
+}
+},
+{
+"op": "sset",
+"id": "P_foliot",
+"i": 1,
+"f": 4,
+"chk": "任赫里福德主教",
+"v": "圣奥梅尔"
+},
+{
+"op": "litset",
+"id": "P_wardlaw",
+"i": 2,
+"v": [
+"Michael H. Brown、Katie Stevenson，〈'Ancient Magnificence': St Andrews in the Middle Ages: An Introduction〉，收入 M. Brown、K. Stevenson 编《Medieval St Andrews: Church, Cult, City》，Woodbridge: Boydell，2017，1–19",
+"概述12–16世纪圣安德鲁斯作为苏格兰教会首府的地位，以及大学与主教座在城中的作用。"
+]
+},
+{
+"op": "sset",
+"id": "P_mieszko",
+"i": 0,
+"f": 2,
+"chk": "首见于史籍",
+"v": "与维希曼（Wichmann）交战，两次败之（维杜金德 3.66）；格罗使其臣服见蒂特马尔 2.14"
+},
+{
+"op": "tset",
+"id": "P_mieszko",
+"i": 4,
+"v": {
+"5": "992",
+"6": "去世（卒地史无明文，一般认为葬于波兹南主教座堂）",
+"0": 623.2,
+"1": 311.8,
+"2": "波兹南"
+}
+},
+{
+"op": "peset",
+"p": "P_sigismund",
+"e": "D291",
+"v": "出席"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_montecorvino",
+"b": "P_andrewP",
+"r": "提拔",
+"v": {
+"a": "P_montecorvino",
+"b": "P_andrewP",
+"r": "关联",
+"topic": "同属汗八里教省；孟高维诺曾欲以他任泉州主教而被推辞，1322 年佩雷格里诺死后他依教廷先前授权接任"
+}
+},
+{
+"op": "rdel",
+"k": "P_diodore|W_princ|370"
+},
+{
+"op": "mark",
+"k": "RD:P_qilai|W_vulg|1500",
+"why": "基拉伊著作以扎杰尔诗、书信、信理论述为主；译武加大本《启示录》未能核到"
+},
+{
+"op": "docset",
+"id": "P_gabrielII",
+"i": 0,
+"v": [
+"加布里埃尔二世教规",
+"法典教规集",
+"1131–1145",
+"O. H. E. Burmester，〈The Canons of Gabriel ibn Turaik, LXX Patriarch of Alexandria (First Series)〉，《Orientalia Christiana Periodica》1（1935）：5–45",
+"第一组规定圣职祝圣的条件、禁止收费、教堂管理；第二组规定科普特人的婚约、离婚与继承份额，可见牧首如何为信众提供穆斯林法庭以外的规范。"
+]
+},
+{
+"op": "sset",
+"id": "P_shenoute",
+"i": 2,
+"f": 0,
+"chk": "反异教行动",
+"v": "5 世纪初"
+},
+{
+"op": "sset",
+"id": "P_shenoute",
+"i": 2,
+"f": 1,
+"chk": "反异教行动",
+"v": "反异教行动"
+},
+{
+"op": "sset",
+"id": "P_shenoute",
+"i": 2,
+"f": 2,
+"chk": "反异教行动",
+"v": "率修士毁潘诺波利斯一带神庙，与格西奥斯冲突。"
+},
+{
+"op": "sset",
+"id": "P_shenoute",
+"i": 2,
+"f": 3,
+"chk": "反异教行动",
+"v": "谢努特《并非因狐狸吠叫》《主雷鸣》等篇（Emmel, Shenoute's Literary Corpus, 2004）"
+},
+{
+"op": "sset",
+"id": "P_shenoute",
+"i": 2,
+"f": 4,
+"chk": "反异教行动",
+"v": "上埃及"
+},
+{
+"op": "litset",
+"id": "P_nemanja",
+"i": 3,
+"v": [
+"Martin Marko Vučetić，〈Das Ritual der Unterwerfung Stefan Nemanjas unter Manuel I. Komnenos (1172)〉，《Zbornik radova Vizantološkog instituta》50.1（2013）：493–503",
+"分析1172年奈马尼亚向曼努埃尔一世臣服的仪式。"
+]
+},
+{
+"op": "rset",
+"k": "P_eck|W_husecc|1519",
+"v": {
+"src": "《莱比锡辩论记录》1519 年 7 月 5–6 日（WA 59, 466–480 一带；WA 2, 279）"
+}
+},
+{
+"op": "litset",
+"id": "P_konradM",
+"i": 0,
+"v": [
+"Alexander Patschovsky，〈Konrad von Marburg und die Ketzer seiner Zeit〉，收入《Sankt Elisabeth: Fürstin, Dienerin, Heilige》（马尔堡展览文集），Sigmaringen: Thorbecke，1981，70–77",
+"核对全部原始材料，认为“路西法派”是康拉德审讯中逼供与套话的产物。"
+]
+},
+{
+"op": "litset",
+"id": "P_servatius",
+"i": 3,
+"v": [
+"Frans Theuws、M. Kars，《The Saint-Servaas complex in Maastricht: The Vrijthof excavations (1969–1970)》，Bonn: Habelt，2017（Merovingian Archaeology in the Low Countries 4）",
+"发表马斯特里赫特弗赖特霍夫广场1969–1970年发掘成果，涉及塞尔瓦提乌斯墓区的早期遗存。"
+]
+},
+{
+"op": "sset",
+"id": "P_utenheim",
+"i": 4,
+"f": 4,
+"chk": "辞职与去世",
+"v": "波朗特吕（Pruntrut/Porrentruy）"
+},
+{
+"op": "tset",
+"id": "P_utenheim",
+"i": 3,
+"v": {
+"5": "1527",
+"6": "辞职并去世",
+"0": 476.8,
+"1": 411.6,
+"2": "波朗特吕",
+"3": "城镇"
+}
+},
+{
+"op": "rset",
+"k": "P_ambrose|W_enn|386",
+"v": {
+"src": "P. Courcelle, Recherches sur les Confessions de saint Augustin (1950; 1968²) pp. 106–138；P. Hadot, “Platon et Plotin dans trois sermons de saint Ambroise”, REL 34 (1956)；所见篇目为《论以撒》《论好死》"
+}
+},
+{
+"op": "sset",
+"id": "P_josephV",
+"i": 0,
+"f": 4,
+"chk": "博罗夫斯克出家",
+"v": "博罗夫斯克"
+},
+{
+"op": "tset",
+"id": "P_josephV",
+"i": 1,
+"v": {
+"5": "约1460",
+"6": "在博罗夫斯克出家",
+"0": 913.9,
+"1": 255.8,
+"2": "博罗夫斯克",
+"3": "城镇"
+}
+},
+{
+"op": "rdel",
+"k": "P_josephV|W_gennbible|1504"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_timothyI",
+"b": "P_hunayn",
+"r": "关联"
+},
+{
+"op": "litset",
+"id": "P_vakhtang",
+"i": 3,
+"v": [
+"Udo Reinhold Jeck，〈Vakhtang I Gorgasali (r. 447–522) as a Christian Monarch in Georgia: His Depiction in the Life of Kartli〉，收入 Philip Michael Forness、Alexandra Hasse-Ungeheuer、Hartmut Leppin 编《The Good Christian Ruler in the First Millennium》，Berlin: De Gruyter，2021，221–238",
+"分析《格鲁吉亚编年》如何把瓦赫唐塑造成基督教君主。"
+]
+},
+{
+"op": "sset",
+"id": "P_avitusV",
+"i": 4,
+"f": 4,
+"chk": "主持埃波讷会议",
+"v": "埃波讷（Epao）"
+},
+{
+"op": "tset",
+"id": "P_avitusV",
+"i": 4,
+"v": {
+"5": "517",
+"6": "主持埃波讷会议",
+"0": 444.0,
+"1": 455.0,
+"2": "埃波讷",
+"3": "城镇"
+}
+},
+{
+"op": "peset",
+"p": "P_gerson",
+"e": "D044",
+"v": "推动"
+},
+{
+"op": "mark",
+"k": "RD:P_gerson|W_wyclif|1415",
+"why": "格尔森 1414 年 9 月致布拉格大主教康拉德书所附是胡斯《论教会》摘录，不是威克里夫论著；格尔森直接驳威克里夫的文本未能核到"
+},
+{
+"op": "rset",
+"k": "P_gerson|W_cant|1400",
+"v": {
+"y": 1400,
+"src": "格尔森《雅歌论》（1429，Glorieux VIII）"
+}
+},
+{
+"op": "sset",
+"id": "P_humbertR",
+"i": 1,
+"f": 4,
+"chk": "任多明我会总会长",
+"v": "布达（1254 年布达总会上当选）"
+},
+{
+"op": "tset",
+"id": "P_humbertR",
+"i": 2,
+"v": {
+"5": "1254",
+"6": "在布达总会上当选总会长",
+"0": 654.6,
+"1": 410.0,
+"2": "布达"
+}
+},
+{
+"op": "sset",
+"id": "P_williamAq",
+"i": 0,
+"f": 0,
+"chk": "继为奥弗涅伯爵",
+"v": "886"
+},
+{
+"op": "sset",
+"id": "P_williamAq",
+"i": 0,
+"f": 1,
+"chk": "继为奥弗涅伯爵",
+"v": "继为奥弗涅伯爵"
+},
+{
+"op": "sset",
+"id": "P_williamAq",
+"i": 0,
+"f": 2,
+"chk": "继为奥弗涅伯爵",
+"v": "后称阿基坦公爵。"
+},
+{
+"op": "sset",
+"id": "P_williamAq",
+"i": 0,
+"f": 3,
+"chk": "继为奥弗涅伯爵",
+"v": "布里乌德文书（Doniol 编《Cartulaire de Brioude》）"
+},
+{
+"op": "sset",
+"id": "P_williamAq",
+"i": 0,
+"f": 4,
+"chk": "继为奥弗涅伯爵",
+"v": "奥弗涅"
+},
+{
+"op": "sset",
+"id": "P_sanchezV",
+"i": 3,
+"f": 0,
+"chk": "图卢兹印本",
+"v": "约 1477/78"
+},
+{
+"op": "docset",
+"id": "P_sanchezV",
+"i": 0,
+"v": [
+"圣事书",
+"神父手册",
+"1421–1423",
+"《Sacramental》[Toulouse: Heinrich Turner, 约 1477/78]（GW M39907）",
+"最早印本为[西班牙，约 1475]（GW M39899），另有塞维利亚 1477 年本（GW M39901）；葡萄牙语本影印《Sacramental (Chaves 1488)》，Braga: Vercial，2010；研究见 R. E. Horch，《Luzes e fogueiras》，São Paulo，1985〔尚无现代校勘本〕；序言直说许多神父不懂拉丁文、读不懂教会法令，所以用俗语写成。全书讲信经、十诫、七圣事、罪宗、告解与补赎，附主祷文讲解。是 15 世纪卡斯蒂利亚与葡萄牙堂区神父实际使用的手册，从印本数量可见其流通。"
+]
+},
+{
+"op": "litset",
+"id": "P_sanchezV",
+"i": 0,
+"v": [
+"J. E. Keller，〈The Libro de los exenplos por a.b.c.〉，《Hispania》40.2（1957）：179–186",
+"整理例话来源，为 1961 年校勘本打基础。"
+]
+},
+{
+"op": "litset",
+"id": "P_sanchezV",
+"i": 1,
+"v": [
+"J. O. Bragança，〈O «Sacramental» de Clemente Sánchez de Vercial e o seu comentário ao Pai-Nosso〉，《Didaskalia》8.1（1978）：157–174",
+"讨论葡萄牙语本与其中的主祷文讲解。"
+]
+},
+{
+"op": "litset",
+"id": "P_gualba",
+"i": 0,
+"v": [
+"R. Benito，〈La visita pastoral de 1303 al Penedès i Garraf〉，《Del Penedès》18（2008）：29–42",
+"用 1303 年巡视记录描写佩内德斯与加拉夫各堂的状况。"
+]
+},
+{
+"op": "litset",
+"id": "P_gualba",
+"i": 1,
+"v": [
+"H. Garrigós Cabezas，〈La moral sexual de clergues i laics a les parròquies del Maresme a partir de les visites pastorals (1305–1447)〉，《Acta historica et archaeologica mediaevalia》11–12（1990–1991）：345–400",
+"以巡视录统计教士姘居与平信徒的婚姻问题。"
+]
+},
+{
+"op": "mark",
+"k": "LIT:P_masona:3",
+"why": "OpenAlex 只著录 CONICET 机构库，pp. 23–54；原刊或论文集名未查得。“收入《CONICET Digital》”须删，但无可替换的出处"
+},
+{
+"op": "litset",
+"id": "P_nicetiusT",
+"i": 3,
+"v": [
+"Benjamin Wheaton，〈Nicetius of Trier's Letter to Justinian and the Aphthartodocetic Controversy〉，收入 Scott G. Bruce 编《Litterarum dulces fructus: Studies in Early Medieval Latin Culture in Honour of Michael W. Herren》，Turnhout: Brepols，2021（Instrumenta Patristica et Mediaevalia），461–476",
+"讨论尼克提乌斯致查士丁尼书所斥的“不朽派”异端，评估此信的神学含义。"
+]
+},
+{
+"op": "litset",
+"id": "P_avitusV",
+"i": 2,
+"v": [
+"Brendan McCarthy，〈The Letter Collection of Avitus of Vienne〉，收入 Cristiana Sogno、Bradley K. Storin、Edward J. Watts 编《Late Antique Letter Collections: A Critical Introduction and Reference Guide》，Oakland: University of California Press，2016，357–368",
+"分析阿维图斯书信集的结构与通信网络，包括勃艮第诸王与东罗马皇帝。"
+]
+},
+{
+"op": "litset",
+"id": "P_utenheim",
+"i": 0,
+"v": [
+"Francis Rapp，〈Deux destins d'évêques: ébaucher des réformes, subir la Réformation. Christophe d'Utenheim à Bâle, Guillaume de Honstein à Strasbourg〉，收入 Joël Fouilleron、Henri Michel 编《Mélanges à la mémoire de Michel Péronnet》第 1 卷，Montpellier: Université Paul-Valéry，2006，73–89",
+"比较巴塞尔与斯特拉斯堡两位主教，说明改革尝试怎样被咏祷团和城市阻挡。"
+]
+},
+{
+"op": "litset",
+"id": "P_olofS",
+"i": 3,
+"v": [
+"Władysław Duczko，〈Ett kungligt dop: Olof skötkonung och Bruno av Querfurt〉，《Fornvännen》103.4（2008）：283–287",
+"讨论奥洛夫受洗与奎尔富特的布鲁诺的关系。"
+]
+},
+{
+"op": "litset",
+"id": "P_olofS",
+"i": 4,
+"v": [
+"Bertil Nilsson，〈Kring några bortglömda tankar om Suigi och Olof Skötkonungs dop〉，《Fornvännen》98.3（2003）：207–213",
+"重提关于“Suigi”与奥洛夫受洗的旧说。"
+]
+},
+{
+"op": "sset",
+"id": "P_georgeOngut",
+"i": 0,
+"f": 2,
+"chk": "尚公主为驸马",
+"v": "先尚裕宗（皇太子真金）之女忽答的迷失公主（忽必烈孙女），继尚成宗之女爱牙失里公主，统领汪古部；非“忽必烈之女”"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_bathild",
+"b": "P_wilfrid",
+"r": "批判",
+"v": {
+"a": "P_bathild",
+"b": "P_wilfrid",
+"r": "关联",
+"topic": "称巴尔蒂尔德为“耶洗别”的是传记作者斯蒂芬（《威尔弗里德传》6），其手下几乎处死威尔弗里德"
+}
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 0,
+"f": 3,
+"chk": "阿奎莱亚苦修团体",
+"v": "哲罗姆《编年史》374 年条（“阿奎莱亚教士如同真福者的歌队”）；书信 3、7"
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 1,
+"f": 0,
+"chk": "埃及沙漠与亚历山大",
+"v": "约 373–380"
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 1,
+"f": 1,
+"chk": "埃及沙漠与亚历山大",
+"v": "埃及沙漠与亚历山大"
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 1,
+"f": 2,
+"chk": "埃及沙漠与亚历山大",
+"v": "师从盲人狄迪莫斯，结识沙漠修士。"
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 1,
+"f": 3,
+"chk": "埃及沙漠与亚历山大",
+"v": "鲁菲努斯《驳哲罗姆》2.12；《教会史》11.7"
+},
+{
+"op": "sset",
+"id": "P_rufinus",
+"i": 1,
+"f": 4,
+"chk": "埃及沙漠与亚历山大",
+"v": "亚历山大"
+},
+{
+"op": "tset",
+"id": "P_cantacuzenus",
+"i": 1,
+"v": {
+"5": "1328–1341",
+"6": "任大总管（megas domestikos，即全军统帅），主持朝政"
+}
+},
+{
+"op": "sset",
+"id": "P_eckhart",
+"i": 5,
+"f": 4,
+"chk": "1328 年前后死于候审期间〔地点不详〕",
+"v": "不详（可能在阿维尼翁）"
+},
+{
+"op": "rset",
+"k": "P_eckhart|W_summa|1302",
+"v": {
+"src": "埃克哈特《巴黎问题集》1（1302–03）；Flasch 2010"
+}
+},
+{
+"op": "tset",
+"id": "P_nider",
+"i": 9,
+"v": {
+"5": "1432",
+"6": "代表巴塞尔会议与胡斯派在海布谈判",
+"0": 555.4,
+"1": 358.4,
+"2": "海布"
+}
+},
+{
+"op": "mark",
+"k": "L:P_bernardino>P_nider:被引用",
+"why": "未能核对《蚁丘》是否引贝尔纳迪诺审巫故事"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_celestine",
+"b": "P_bonifaceVIII",
+"r": "论敌",
+"v": {
+"a": "P_celestine",
+"b": "P_bonifaceVIII",
+"r": "关联",
+"topic": "卜尼法斯在法律上论证辞位合法，继位后把切莱斯廷软禁至死（“劝其辞位”出自敌对宣传，有争议）"
+}
+},
+{
+"op": "rset",
+"k": "P_bonifaceVIII|W_ecclpot|1302",
+"v": {
+"how": "相近",
+"src": "R. W. Dyson 译《Giles of Rome's On Ecclesiastical Power》导言（2004）"
+}
+},
+{
+"op": "rset",
+"k": "P_marsilius|W_landolfo|1340",
+"v": {
+"y": 1326
+}
+},
+{
+"op": "litset",
+"id": "P_nersesshnorhali",
+"i": 3,
+"v": [
+"Andrew F. Stone，〈Nerses IV \"the Gracious\", Manuel I Komnenos, the Patriarch Michael III Anchialos and Negotiations for Church Union between Byzantium and the Armenian Church, 1165–1173〉，《Jahrbuch der Österreichischen Byzantinistik》55（2005）：191–208",
+"讨论1165–1173年纳尔西斯与曼努埃尔一世的教会合一谈判。"
+]
+},
+{
+"op": "litset",
+"id": "P_nicetasR",
+"i": 2,
+"v": [
+"Alina Soroceanu，《Niceta von Remesiana: Seelsorge und Kirchenpolitik im spätantiken unteren Donauraum》，Frankfurt am Main: Peter Lang，2013（Zivilisationen und Geschichte 23）",
+"从牧灵与教会政治两面研究尼克塔。"
+]
+},
+{
+"op": "litset",
+"id": "P_gmarca",
+"i": 2,
+"v": [
+"Maria Giuseppina Muzzarelli，〈La memoria e il presente. Tre sermoni su Bernardino da Siena〉，《Horizonte》15.48（2017）：1324–1353",
+"比较卡拉乔洛、马尔凯的贾科莫与费尔特雷的贝尔纳迪诺纪念贝尔纳迪诺的讲道。"
+]
+},
+{
+"op": "litset",
+"id": "P_hermenegild",
+"i": 2,
+"v": [
+"Rafael Barroso Cabrera、Jorge Morín de Pablos、Isabel Sánchez Ramos，《Hermenegildvs Rex: Prince, Usurper, and Martyr》，Oxford: Archaeopress（Access Archaeology），2025",
+"专著，梳理赫尔梅内吉尔德作为王子、篡位者与殉道者的不同叙述及其史料来源。"
+]
+},
+{
+"op": "litset",
+"id": "P_lalibela",
+"i": 2,
+"v": [
+"Yirga Gelaw Woldeyes，〈Lalibela: Spiritual Genealogy beyond Epistemic Violence in Ethiopia〉，《Genealogy》3.4（2019）：文章号 66",
+"讨论拉利贝拉岩凿教堂在埃塞俄比亚“圣地”意识中的意义。"
+]
+},
+{
+"op": "litset",
+"id": "P_laurenceOT",
+"i": 3,
+"v": [
+"F. X. Martin，〈Ireland in the Time of St Bernard, St Malachy, St Laurence O'Toole〉，《Seanchas Ardmhacha》15.1（1992）：1–〔止页待补〕",
+"概述圣贝尔纳、马拉奇与洛尔坎·瓦·图阿海尔时代爱尔兰教会改革的总体背景。"
+]
+},
+{
+"op": "litset",
+"id": "P_vladimirK",
+"i": 3,
+"v": [
+"Andrzej Poppe，〈The Sainthood of Vladimir the Great: Veneration in-the-Making〉，收入 Poppe《Christian Russia in the Making》，Aldershot: Ashgate (Variorum)，2007，VIII:1–52（Routledge 2023 年重印）",
+"讨论弗拉基米尔的基督教信仰及其被尊为圣徒的过程。"
+]
+},
+{
+"op": "mark",
+"k": "L:P_albert>P_petrusD:师承",
+"why": "彼得 1266–1269 年在科隆，大阿尔伯特此时主要在维尔茨堡、斯特拉斯堡；《克里斯蒂娜生平》中有无从学阿尔伯特的自述未能核对"
+},
+{
+"op": "rset",
+"k": "P_bede|W_eushe|731",
+"v": {
+"n": "以优西比乌为范本（据鲁菲努斯拉丁译本）",
+"src": "现代研究（如 R. Ray 论比德史学）；《英吉利教会史》序未提优西比乌"
+}
+},
+{
+"op": "mark",
+"k": "RD:P_bede|W_inst|710",
+"why": "比德是否读过《教育要义》学界有争议；“阿米亚提努斯抄本来源研究”不是具体出处"
+},
+{
+"op": "rset",
+"k": "P_gregthaum|W_origpss|238",
+"v": {
+"w": "W_bible",
+"n": "在奥利金门下研读圣经与先知书"
+}
+},
+{
+"op": "peset",
+"p": "P_bede",
+"e": "B117",
+"v": "建议者"
+},
+{
+"op": "mark",
+"k": "L:P_eliyanis>P_ibntayyib:支持",
+"why": "未见伊本·塔伊卜与尼西比斯的埃利亚护教著作有关的记载"
+},
+{
+"op": "sset",
+"id": "P_damian",
+"i": 1,
+"f": 0,
+"chk": "入丰泰阿韦拉纳",
+"v": "1035"
+},
+{
+"op": "sset",
+"id": "P_damian",
+"i": 1,
+"f": 1,
+"chk": "入丰泰阿韦拉纳",
+"v": "入丰泰阿韦拉纳"
+},
+{
+"op": "sset",
+"id": "P_damian",
+"i": 1,
+"f": 2,
+"chk": "入丰泰阿韦拉纳",
+"v": "极端苦修，自我鞭笞。"
+},
+{
+"op": "sset",
+"id": "P_damian",
+"i": 1,
+"f": 3,
+"chk": "入丰泰阿韦拉纳",
+"v": "洛迪的约翰《达米亚尼传》"
+},
+{
+"op": "sset",
+"id": "P_damian",
+"i": 1,
+"f": 4,
+"chk": "入丰泰阿韦拉纳",
+"v": "丰泰阿韦拉纳"
+},
+{
+"op": "sset",
+"id": "P_isabelleF",
+"i": 3,
+"f": 2,
+"chk": "修订会规获批",
+"v": "1263 年乌尔班四世批准修订会规，修女称“小姐妹”（Sorores minores）。"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 2,
+"f": 0,
+"chk": "圣保罗教长",
+"v": "1504–1505"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 2,
+"f": 1,
+"chk": "圣保罗教长",
+"v": "圣保罗教长"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 2,
+"f": 2,
+"chk": "圣保罗教长",
+"v": "1504 年受任、1505 年就任圣保罗座堂教长；约 1509–1512 年用父亲遗产创办圣保罗学校，教拉丁文与希腊文。"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 2,
+"f": 3,
+"chk": "圣保罗教长",
+"v": "Gleason 1989"
+},
+{
+"op": "sset",
+"id": "P_colet",
+"i": 2,
+"f": 4,
+"chk": "圣保罗教长",
+"v": "伦敦"
+},
+{
+"op": "rset",
+"k": "P_colet|W_vulg|1497",
+"v": {
+"y": 1497,
+"n": "依拉丁通行本逐章讲解《罗马书》（牛津讲课约 1497 年；讲义成文多在 1505 年后，见 Gleason 1989）"
+}
+},
+{
+"op": "litset",
+"id": "P_gilbertL",
+"i": 2,
+"v": [
+"Marie Therese Flanagan，《The Transformation of the Irish Church in the Twelfth and Thirteenth Centuries》，Woodbridge: Boydell Press，2010",
+"讨论吉勒的《论教会的状态》与1111年拉斯布雷赛尔会议在爱尔兰教会改组中的作用。"
+]
+},
+{
+"op": "sset",
+"id": "P_winchelsey",
+"i": 1,
+"f": 4,
+"chk": "任坎特伯雷大主教",
+"v": "阿奎拉（L'Aquila）"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_zizka",
+"b": "P_mikulasP",
+"r": "支持",
+"v": {
+"a": "P_zizka",
+"b": "P_mikulasP",
+"r": "关联",
+"topic": "同在塔博尔派，1423 年后杰式卡另立“小塔博尔”"
+}
+},
+{
+"op": "sset",
+"id": "P_stanislaus",
+"i": 0,
+"f": 3,
+"chk": "生于什切帕努夫",
+"v": "凯尔恰的文岑蒂（Wincenty z Kielczy）《斯坦尼斯瓦夫大传》1.1"
+},
+{
+"op": "rdel",
+"k": "P_jacobAbuna|W_eastlit|1504"
+},
+{
+"op": "litset",
+"id": "P_hydatius",
+"i": 3,
+"v": [
+"Andrew Gillett，〈The Provincial View of Hydatius〉，收入 Gillett《Envoys and Political Communication in the Late Antique West, 411–533》，Cambridge: Cambridge University Press，2003，ch. 2，36–83",
+"从许达提乌斯所记使节往来，重建5世纪西班牙地方视角下的蛮族政治。"
+]
+},
+{
+"op": "sset",
+"id": "P_nikonM",
+"i": 0,
+"f": 4,
+"chk": "入修院",
+"v": "本都（帕弗拉戈尼亚与本都交界的“金岩”修院）"
+},
+{
+"op": "sset",
+"id": "P_lioba",
+"i": 3,
+"f": 4,
+"chk": "去世",
+"v": "朔恩斯海姆（卒地），葬富尔达"
+},
+{
+"op": "tset",
+"id": "P_lioba",
+"i": 4,
+"v": {
+"5": "782",
+"6": "去世（葬于富尔达）",
+"0": 493.0,
+"1": 363.2,
+"2": "朔恩斯海姆",
+"3": "城镇"
+}
+},
+{
+"op": "mark",
+"k": "L:P_brynolf>P_bridget:关联",
+"why": "未找到比吉塔推崇布吕诺尔夫的原文；布吕诺尔夫崇拜主要在 15 世纪斯卡拉"
+},
+{
+"op": "mark",
+"k": "RD:P_bridget|W_legaurea|1340",
+"why": "古瑞典语圣徒传集多取材《黄金传说》，但比吉塔接触无直接证据"
+},
+{
+"op": "sset",
+"id": "P_martinV",
+"i": 3,
+"f": 4,
+"chk": "帕维亚—锡耶纳会议",
+"v": "帕维亚/锡耶纳；出处→Brandmüller 1968–1974"
+},
+{
+"op": "docset",
+"id": "P_sacconi",
+"i": 0,
+"v": [
+"论卡塔尔派与里昂穷人大全",
+"论著",
+"1250",
+"A. Dondaine 编，《Un traité néo-manichéen du XIIIe siècle: le Liber de duobus principiis》，Roma: Istituto Storico Domenicano，1939，附录",
+"前卡塔尔派完人、后任审讯官者所写的调查报告，列出卡塔尔派各教会的分布、教义分歧与人数估计，并述瓦勒度派主张。"
+]
+},
+{
+"op": "litset",
+"id": "P_rimbert",
+"i": 3,
+"v": [
+"Eric Knibbs，《Ansgar, Rimbert and the Forged Foundations of Hamburg-Bremen》，Farnham: Ashgate，2011（Church, Faith and Culture in the Medieval West）",
+"论证汉堡—不来梅建立的文书多为伪造，重估安斯加尔与林贝特的作用。"
+]
+},
+{
+"op": "sset",
+"id": "P_kirillB",
+"i": 0,
+"f": 0,
+"chk": "在西蒙诺夫修院出家",
+"v": "约 1380"
+},
+{
+"op": "sset",
+"id": "P_ishoyahbIII",
+"i": 5,
+"f": 4,
+"chk": "去世",
+"v": "贝特阿贝修院"
+},
+{
+"op": "tset",
+"id": "P_ishoyahbIII",
+"i": 5,
+"v": {
+"5": "659",
+"6": "去世并安葬",
+"0": 1018.9,
+"1": 621.0,
+"2": "贝特阿贝修院",
+"3": "城镇"
+}
+},
+{
+"op": "docset",
+"id": "P_durandG",
+"i": 0,
+"v": [
+"主教礼书",
+"礼仪书",
+"约 1293–1295",
+"Michel Andrieu 编，《Le Pontifical romain au Moyen-Âge》t. 3，Città del Vaticano: Biblioteca Apostolica Vaticana，1940",
+"分三卷规定主教对人（祝圣、坚振）、对物（祝圣教堂、祭台、器物）和对教会事务（巡视、会议、绝罚）的礼仪，其中有主教巡视堂区的礼节。"
+]
+},
+{
+"op": "docset",
+"id": "P_durandG",
+"i": 1,
+"v": [
+"礼仪论",
+"礼仪注释（神学论著）",
+"约 1286–1291",
+"A. Davril、T. M. Thibodeau 编，《Guillelmi Duranti Rationale divinorum officiorum》，CCCM 140–140B，Turnhout: Brepols，1995–2000",
+"逐项解释教堂建筑、祭服、弥撒各部分、日课和礼仪年的象征意义，是中世纪后期神父理解礼仪的标准参考书。"
+]
+},
+{
+"op": "litset",
+"id": "P_jetzer",
+"i": 2,
+"v": [
+"Kathrin Utz Tremp，《Warum Maria blutige Tränen weinte: Der Jetzerhandel und die Jetzerprozesse in Bern (1507–1509)》，2 册，Wiesbaden: Harrassowitz，2022（MGH Schriften 78）",
+"全面重审档案与程序，重新评估修士与雅策的责任。"
+]
+},
+{
+"op": "litset",
+"id": "P_petronilla",
+"i": 3,
+"v": [
+"Berenice Kerr，〈Petronilla de Chemillé, Mulier Fortis〉，收入 Kathleen O'Grady、Ann L. Gilroy、Janette Gray 编《Bodies, Lives, Voices: Gender in Theology》，Sheffield: Sheffield Academic Press，1998（Bloomsbury 2016 年电子版），93–117",
+"评述佩特罗妮拉作为丰特夫罗首任女院长的作为。"
+]
+},
+{
+"op": "litset",
+"id": "P_petronilla",
+"i": 4,
+"v": [
+"Bruce L. Venarde，〈Making History at Fontevraud: Abbess Petronilla de Chemillé and Practical Literacy〉，收入 Virginia Blanton、Veronica O'Mara、Patricia Stoop 编《Nuns' Literacies in Medieval Europe: The Hull Dialogue》，Turnhout: Brepols，2013（Medieval Women: Texts and Contexts 26），19–31",
+"研究佩特罗妮拉在丰特夫罗的档案与实用文书工作。"
+]
+},
+{
+"op": "litset",
+"id": "P_albornoz",
+"i": 1,
+"v": [
+"D. Olivares Martínez，〈Albornoz, Tenorio y Rojas: las empresas artísticas de tres arzobispos de Toledo en la Baja Edad Media. Estado de la cuestión〉，《Estudios Medievales Hispánicos》2（2013）：129–174",
+"从赞助艺术看他作为大主教的作为。"
+]
+},
+{
+"op": "litset",
+"id": "P_nikonM",
+"i": 3,
+"v": [
+"Jan Olof Rosenqvist，〈The Text of the Life of Saint Nikon \"Metanoeite\" Reconsidered〉，收入 J. O. Rosenqvist 编《ΛΕΙΜΩΝ: Studies Presented to Lennart Rydén on His Sixty-Fifth Birthday》，Uppsala，1996（Studia Byzantina Upsaliensia 6），93–111",
+"重审《尼孔传》的文本传统。"
+]
+},
+{
+"op": "litset",
+"id": "P_diogoSousa",
+"i": 0,
+"v": [
+"N. de N. Castro Soares，〈O arcebispo de Braga D. Diogo de Sousa «Principe Umanizzato» do Renascimento e o seu projecto educativo moderno〉，《Humanitas》63（2011）：527–561",
+"讨论他在布拉加的教育与人文主义计划。"
+]
+},
+{
+"op": "litset",
+"id": "P_diogoSousa",
+"i": 1,
+"v": [
+"Diovani Matheus Marques，〈Emendar e prescrever: a ação pastoral de bispos do norte de Portugal entre finais do século XV e início do XVI〉，《Epígrafe》13.1（2024）：103–125",
+"比较索萨与皮雷斯等北葡主教的宪章。"
+]
+},
+{
+"op": "rset",
+"k": "P_aethelwold|W_rb|965",
+"v": {
+"y": 960,
+"src": "古英语《本笃会规》译本所附〈埃德加建立修院记〉"
+}
+},
+{
+"op": "docset",
+"id": "P_bernham",
+"i": 0,
+"v": [
+"伯纳姆主教礼书（含祝圣名单）",
+"礼仪书",
+"1240–1253",
+"C. Wordsworth 编，《Pontificale Ecclesiae S. Andreae: The Pontifical Offices Used by David de Bernham》，Edinburgh，1885",
+"D. Patrick 译，《Statutes of the Scottish Church 1225–1559》，Edinburgh: Scottish History Society，1907；礼书记下他祝圣的每座教堂和日期，可重建一位 13 世纪主教的巡行路线；《苏格兰教会法令》收同时期的教区与教省法令。"
+]
+},
+{
+"op": "docset",
+"id": "P_colton",
+"i": 0,
+"v": [
+"《阿马大主教科尔顿巡视德里教区记》",
+"巡视录",
+"1397",
+"W. Reeves 编，《Acts of Archbishop Colton in His Metropolitan Visitation of the Diocese of Derry, A.D. MCCCXCVII》，Dublin: Irish Archaeological Society，1850",
+"逐日记下巡视路线、与首领和管地人的交涉、神职姘居与教产被占的控诉、婚姻案和教会地租，可见盖尔人地区教会的运作。"
+]
+},
+{
+"op": "litset",
+"id": "P_gildas",
+"i": 3,
+"v": [
+"Magali Coumert，〈Gildas〉，收入 Jennifer Jahner、Emily Steiner、Elizabeth M. Tyler 编《Medieval Historical Writing: Britain and Ireland, 500–1500》，Cambridge: Cambridge University Press，2019，19–34",
+"把吉尔达斯看作410年后第一位为不列颠作证的作者，讨论其世界观与拉丁学识。"
+]
+},
+{
+"op": "rset",
+"k": "P_jeromeP|W_wyclif|1401",
+"v": {
+"src": "Fudge 2016 第 1 章；康斯坦茨审讯控词（承认抄回《对话》《三一对话》）"
+}
+},
+{
+"op": "litset",
+"id": "P_eimeric",
+"i": 1,
+"v": [
+"Claudia Heimann，〈Der Inquisitor Nicolaus Eymerich OP (ca. 1316/19–1399) und sein Directorium inquisitorum〉，《Wort und Antwort》44.1（2003）：38–42",
+"概述艾梅里克生平与《指南》的成书。"
+]
+},
+{
+"op": "docset",
+"id": "P_eimeric",
+"i": 0,
+"v": [
+"裁判官指南",
+"审讯手册",
+"1376",
+"N. Eymerich、F. Peña，《Directorium inquisitorum》，Roma，1578",
+"L. Sala-Molins 法译，《Le manuel des inquisiteurs》，Paris，1973（Paris: Albin Michel，2001 重印）；研究见 D. Hill，2019；汇集信仰条目、可判为异端的错误清单和审讯、刑讯、判决的程序与格式，引用阿拉贡审讯的实例。能看到 14 世纪阿拉贡宗教裁判的实际运作，以及对柳利派、贝居安、犹太改宗者等的处置。"
+]
+},
+{
+"op": "litset",
+"id": "P_eugeniusC",
+"i": 3,
+"v": [
+"Roland Delmaire，〈La date de l'ambassade d'Alexander à Carthage et l'élection de l'évêque Eugenius〉，《Revue des Études Augustiniennes》33.1（1987）：85–89",
+"考订亚历山大使团到迦太基的年份，从而确定欧根尼乌斯当选主教的时间。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_cyril",
+"b": "P_julian",
+"r": "论敌",
+"v": {
+"a": "P_julian",
+"b": "P_cyril",
+"r": "论敌",
+"topic": "西里尔《驳尤利安》"
+}
+},
+{
+"op": "peset",
+"p": "P_philotheos",
+"e": "D271",
+"v": "其任内文书收于登记簿（非 1315 年参与者）"
+},
+{
+"op": "rset",
+"k": "P_ailly|W_wyclif|1415",
+"v": {
+"src": "Finke《Acta concilii Constanciensis》；康斯坦茨会议第 8 次会期（1415 年 5 月 4 日）判词"
+}
+},
+{
+"op": "rset",
+"k": "P_ailly|W_dialogus|1400",
+"v": {
+"y": 1402,
+"src": "Oakley 1964 第 4–5 章（《论教会权力》1416）"
+}
+},
+{
+"op": "rset",
+"k": "P_ailly|W_husecc|1415",
+"v": {
+"src": "Palacký《Documenta Mag. Joannis Hus》（1869）所收阿伊审查条款"
+}
+},
+{
+"op": "rset",
+"k": "P_ailly|W_opmaius|1410",
+"v": {
+"src": "阿伊《世界图景》第 8 章（De quantitate terre habitabilis）；Edmond Buron 编本（1930）"
+}
+},
+{
+"op": "litset",
+"id": "P_ekbert",
+"i": 0,
+"v": [
+"Robert J. Harrison，《Eckbert of Schönau's Sermones contra Kataros》，2 卷，博士论文，Ohio State University，1990（Ann Arbor: UMI 1992 年影印）",
+"据全部手稿重校文本，论证埃克贝特对卡特里派教义的记述并非套用奥古斯丁笔下的摩尼教，而是西欧卡特里派的可靠早期证据。"
+]
+},
+{
+"op": "docset",
+"id": "P_ekbert",
+"i": 0,
+"v": [
+"驳卡特里派讲道",
+"讲道集",
+"1163",
+"PL 195, 11–102",
+"R. J. Harrison，《Eckbert of Schönau's Sermones contra Kataros》，Ohio State University 博士论文，1990（Ann Arbor: UMI 1992 年影印）；十三篇讲道记下科隆、波恩一带卡特里派的教阶、按手礼、拒婚拒肉、否认婴儿洗礼与炼狱，以及 1163 年科隆火刑，是德意志最早的系统异端记录。"
+]
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_bernardG",
+"b": "P_angelo",
+"r": "论敌"
+},
+{
+"op": "rdel",
+"k": "P_gratian|W_sicnon|1140"
+},
+{
+"op": "litset",
+"id": "P_absalon",
+"i": 3,
+"v": [
+"Niels Lund，〈A bishop in arms: Absalon and the leding〉，收入 Karsten Friis-Jensen、Inge Skovgaard-Petersen 编《Archbishop Absalon of Lund and His World》，Roskilde: Roskilde Museums Forlag，2000，9–19",
+"讨论阿布萨隆作为主教而领军出征的角色。"
+]
+},
+{
+"op": "sset",
+"id": "P_abrahamK",
+"i": 3,
+"f": 0,
+"chk": "订立修院规章",
+"v": "571"
+},
+{
+"op": "litset",
+"id": "P_abrahamK",
+"i": 4,
+"v": [
+"Florence Jullien，〈Aux sources du monachisme oriental: Abraham de Kashkar et le développement de la légende de Mar Awgin〉，《Revue de l'histoire des religions》225.1（2008）：37–52",
+"分析亚伯拉罕与马尔·奥金传说的交织，说明东方修道起源叙事如何形成。"
+]
+},
+{
+"op": "litset",
+"id": "P_jacobNis",
+"i": 3,
+"v": [
+"Victoria Jugeli，〈The Georgian \"Life of Jacob from Nisibis\" and Its Greek and Syriac Sources〉，《Phasis: Greek and Roman Studies》15–16（2012–2013）：111–125",
+"考察格鲁吉亚文《尼西比斯的雅各传》及其希腊文、叙利亚文来源。"
+]
+},
+{
+"op": "litset",
+"id": "P_jacobNis",
+"i": 4,
+"v": [
+"Paul S. Russell，〈Nisibis as the background to the Life of Ephrem the Syrian〉，《Hugoye: Journal of Syriac Studies》8.2（2005）：179–235",
+"汇集4世纪尼西比斯的城市背景材料，雅各是其中的主教。"
+]
+},
+{
+"op": "litset",
+"id": "P_davidgareja",
+"i": 2,
+"v": [
+"Zaza Skhirtladze，〈The Stone of Grace in the Gareja Desert, Georgia〉，收入 Renana Bartal、Neta Bodner、Bianca Kühnel 编《Natural Materials of the Holy Land and the Visual Translation of Place, 500–1500》，London: Routledge，2017，94–108",
+"介绍大卫在加雷贾荒漠所建修院群及“恩典之石”传统。"
+]
+},
+{
+"op": "docset",
+"id": "P_durandJ",
+"i": 0,
+"v": [
+"论召开公会议的方式",
+"论著",
+"约 1308–1311",
+"Tractatus de modo generalis concilii celebrandi，Lyon，1531 等早期印本",
+"研究与内容分析见 Constantin Fasolt，《Council and Hierarchy》，Cambridge UP，1991；为维埃纳会议写的改革意见：从门德教区出发，列举神父无知、修会豁免于主教巡视、教廷委任圣俸和抽税的弊病，提出定期召开公会议的方案。"
+]
+},
+{
+"op": "sset",
+"id": "P_aidan",
+"i": 1,
+"f": 3,
+"chk": "徒步传教",
+"v": "比德 3.3, 3.5"
+},
+{
+"op": "rset",
+"k": "P_aidan|W_latercus|640",
+"v": {
+"src": "Bede, Historia ecclesiastica 3.3, 3.17（只说他按本族习惯守复活节）；“八十四年周期”是学界对爱奥那算法的推定，见 T. M. Charles-Edwards，《Early Christian Ireland》（2000）"
+}
+},
+{
+"op": "litset",
+"id": "P_columba",
+"i": 3,
+"v": [
+"Ann Buckley，〈Pater Columba: The Irish and Scottish Offices of St Columba of Iona (Colum Cille)〉，收入 Helen Deeming、Elizabeth Eva Leach 编《Music and Liturgy in Medieval Britain and Ireland》，Cambridge: Cambridge University Press，2022，208–234",
+"整理科尔姆·基勒的爱尔兰与苏格兰日课，说明中世纪晚期两地对科尔姆·基勒的礼仪纪念。"
+]
+},
+{
+"op": "litset",
+"id": "P_malachy",
+"i": 2,
+"v": [
+"Marie Flanagan，〈Saint Malachy and the introduction of Cistercian monasticism to the Irish church〉，《Seanchas Ard Mhacha》22（2009）：8–24",
+"讨论马拉奇引入熙笃会、创建梅利丰特修院对爱尔兰教会改革的意义。"
+]
+},
+{
+"op": "rset",
+"k": "P_wyclif|W_causadei|1370",
+"v": {
+"src": "G. Leff，《Bradwardine and the Pelagians》（1957）；A. Kenny，《Wyclif》（1985）"
+}
+},
+{
+"op": "rdel",
+"k": "P_wyclif|W_depauperie|1375"
+},
+{
+"op": "mark",
+"k": "RD:P_dozsa|W_pelbart|1514",
+"why": "Housley 讨论 1514 年十字军与方济守规派讲道者的作用；点名沿用佩尔巴特讲道集、宣讲“穷人为上帝所选”之说多见于匈牙利学者（如 Szűcs）的推论，未能核实 Housley 原书"
+},
+{
+"op": "litset",
+"id": "P_tomaS",
+"i": 2,
+"v": [
+"S. Gioanni，〈Les évêques de Salone (IIe–VIIe siècle) d'après l'Historia Salonitana (XIIIe siècle) de Thomas l'Archidiacre: histoire et hagiographie〉，收入 F. Bougard、M. Sot 编《Liber, gesta, histoire: écrire l'histoire des évêques et des papes, de l'Antiquité au XXIe siècle》，Turnhout: Brepols，2009，243–263",
+"分析托马如何改写古代萨洛纳主教的历史以支持斯普利特的都主教地位。"
+]
+},
+{
+"op": "litset",
+"id": "P_jordanus",
+"i": 3,
+"v": [
+"박용진（朴容振），〈Medieval Travel Account and the Newly Acquired Information: In Case of Jordanus’ ‘Mirabilia Descripta’〉，《梨大史學研究》（EWHA SAHAK YEONGU）57（2018）：61–85",
+"分析约尔达努斯《奇观记》中的新获信息，讨论其在中世纪晚期游记中的独特性。"
+]
+},
+{
+"op": "mark",
+"k": "RD:P_elipandus|W_etym|793",
+"why": "条目自称“可能援用”；伊西多尔《词源》7.2 确有“独生子/首生者”之分，但未能核实埃利潘杜斯书信或 Cavadini 1993 指明此处；凭记忆"
+},
+{
+"op": "rdel",
+"k": "P_mohammed|W_injil|610"
+},
+{
+"op": "pedel",
+"p": "P_jacobB",
+"e": "A152"
+},
+{
+"op": "rset",
+"k": "P_kydones|W_triads|1368",
+"v": {
+"src": "1368 年君士坦丁堡会议谴责普罗霍罗斯·基多尼斯的决议（Tomos 1368）；Judith R. Ryder，《The Career and Writings of Demetrius Kydones》（2010）"
+}
+},
+{
+"op": "rset",
+"k": "P_kydones|W_summa|1360",
+"v": {
+"src": "G. Mercati，《Notizie di Procoro e Demetrio Cidone》（1931）；M. Plested，《Orthodox Readings of Aquinas》（2012）第 3 章"
+}
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_gerardC",
+"b": "P_albert",
+"r": "被翻译",
+"v": {
+"a": "P_gerardC",
+"b": "P_albert",
+"r": "影响",
+"topic": "阿尔伯特所用阿拉伯科学（如《至大论》、阿维森纳《医典》）多出自杰拉尔多的译本；亚里士多德则主要用希腊—拉丁译本"
+}
+},
+{
+"op": "rset",
+"k": "P_albert|W_eth|1250",
+"v": {
+"src": "阿尔伯特《伦理学注》（Super Ethica，科隆 1250–1252；第二部 Ethica 约 1262）"
+}
+},
+{
+"op": "rset",
+"k": "P_albert|W_shifa|1250",
+"v": {
+"src": "阿尔伯特《论灵魂》《物理学》等注释（大量引阿维森纳）；Weisheipl 1980"
+}
+},
+{
+"op": "rset",
+"k": "P_albert|W_guide|1250",
+"v": {
+"src": "阿尔伯特《四部语录注》《论创造物大全》引“拉比摩西”"
+}
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_agobard",
+"b": "P_louis",
+"r": "批判",
+"v": {
+"a": "P_louis",
+"b": "P_agobard",
+"r": "批判",
+"topic": "阿戈巴德 833 年作《辩护书》，支持诸子废黜路易"
+}
+},
+{
+"op": "rset",
+"k": "P_pfefferkorn|W_talmud|1509",
+"v": {
+"src": "马克西米利安一世 1509 年 8 月没收令；D. H. Price，《Johannes Reuchlin and the Campaign to Destroy Jewish Books》（2011）"
+}
+},
+{
+"op": "rset",
+"k": "P_pfefferkorn|W_augen|1511",
+"v": {
+"src": "普费弗科恩《手镜》（Handspiegel，1511）、《火镜》（Brandspiegel，1513）；Price 2011"
+}
+},
+{
+"op": "sset",
+"id": "P_caracciolo",
+"i": 0,
+"f": 2,
+"chk": "入方济会",
+"v": "先入住院派（Conventuals），后转守规派（Observants），1450 年代因守规派内部冲突又离开守规派"
+},
+{
+"op": "litset",
+"id": "P_caracciolo",
+"i": 0,
+"v": [
+"Giacomo Mariani，《Roberto Caracciolo da Lecce (1425–1495): Life, Works, and Fame of a Renaissance Preacher》，Leiden: Brill，2022（The Medieval Franciscans 19）",
+"最新全面研究，重建他的讲道生涯、作品印行与声誉。"
+]
+},
+{
+"op": "litset",
+"id": "P_arni",
+"i": 2,
+"v": [
+"Erika Sigurdson，《The Church in Fourteenth-Century Iceland: The Formation of an Elite Clerical Identity》，Leiden: Brill，2016（The Northern World 72）",
+"把阿德尼的改革看作冰岛神职阶层形成独立身份的起点。"
+]
+},
+{
+"op": "sset",
+"id": "P_thorlak",
+"i": 4,
+"f": 3,
+"chk": "议会立圣",
+"v": "《托尔拉克萨迦》（神迹与封圣部分）；《冰岛编年》1198"
+},
+{
+"op": "litset",
+"id": "P_euthymiusT",
+"i": 2,
+"v": [
+"Nevena Gavazova，〈The Epistle of St. Euthymius of Tarnovo to Monk Cyprian RAS No. 317〉，《Tarnovo Literary School》（Търновска книжовна школа）12.1（2024）：27–56",
+"刊布并研究尤西米乌斯致修士西普里安书的布加勒斯特抄本，作为全面研究其书信的起点。"
+]
+},
+{
+"op": "litset",
+"id": "P_euthymiusT",
+"i": 3,
+"v": [
+"Vasil Gyuzelev，〈Patriarch Euthymius of Tarnovo (1375 – 1393) on the Meaning and Importance of History〉，《Tarnovo Literary School》（Търновска книжовна школа）11.1（2019）",
+"讨论尤西米乌斯对历史意义与作用的看法。"
+]
+},
+{
+"op": "rdel",
+"k": "P_euthymiusT|W_vitaclem|1380"
+},
+{
+"op": "litset",
+"id": "P_ahudemmeh",
+"i": 4,
+"v": [
+"Jeanne-Nicole Mellon Saint-Laurent，〈Ahudemmeh among the Arabs〉，收入其《Missionary Stories and the Formation of the Syriac Churches》，Oakland: University of California Press，2015，第 7 章，110–128",
+"研究阿胡德梅在阿拉伯人中传教的叙述，作为叙利亚教会传教故事的个案。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_philipIV",
+"b": "P_clementV",
+"r": "庇护",
+"v": {
+"a": "P_philipIV",
+"b": "P_clementV",
+"r": "影响",
+"topic": "克雷芒五世在腓力压力下撤销对其不利的诏书、解散圣殿骑士团"
+}
+},
+{
+"op": "rset",
+"k": "P_clementV|W_unam|1306",
+"v": {
+"src": "克雷芒五世诏书 Meruit（1306 年 2 月 1 日；Extravagantes communes 5.7.2）"
+}
+},
+{
+"op": "pedel",
+"p": "P_pecham",
+"e": "D229"
+},
+{
+"op": "pedel",
+"p": "P_adalbertP",
+"e": "B137"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_jogaila",
+"b": "P_kanty",
+"r": "赞助"
+},
+{
+"op": "sset",
+"id": "P_fulgentius",
+"i": 0,
+"f": 4,
+"chk": "生于迦太基",
+"v": "特莱普特（Thelepte）"
+},
+{
+"op": "tset",
+"id": "P_fulgentius",
+"i": 0,
+"v": {
+"5": "约 467",
+"6": "出生",
+"0": 499.4,
+"1": 660.0,
+"2": "特莱普特",
+"3": "城镇"
+}
+},
+{
+"op": "peset",
+"p": "P_arius",
+"e": "A016",
+"v": "被谴责（被定罪流放）"
+},
+{
+"op": "sset",
+"id": "P_erasmus",
+"i": 4,
+"f": 4,
+"chk": "《基督精兵手册》",
+"v": "圣奥梅尔（1501 年在圣奥梅尔附近写成，1503 年在安特卫普由迪尔克·马滕斯刊印）"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_kolde",
+"b": "P_erasmus",
+"r": "影响"
+},
+{
+"op": "peset",
+"p": "P_julius",
+"e": "E047",
+"v": "被反对者（会议针对的教宗）"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_ioannII",
+"b": "P_nestor",
+"r": "关联"
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_durandG",
+"b": "P_eudesR",
+"r": "关联"
+},
+{
+"op": "litset",
+"id": "P_adalbertP",
+"i": 4,
+"v": [
+"Jana Maříková-Kubková、Jan Mařík，〈Saint Adalbert of Prague: A (Czech) Site of Memory〉，收入 B. Gediga、A. Grossman、W. Piotrowski 编《Miejsca pamięci – pradzieje, średniowiecze i współczesność》，Biskupin: Muzeum Archeologiczne w Biskupinie，2015，465–483",
+"讨论阿达尔贝特作为捷克记忆之所的历史。"
+]
+},
+{
+"op": "litset",
+"id": "P_busch",
+"i": 3,
+"v": [
+"Julie Hotchin，〈Guidance for Men Who Minister to Women in the Liber de reformatione monasteriorum of Johannes Busch〉，收入 Juanita Feros Ruys 编《What Nature Does Not Teach: Didactic Literature in the Medieval and Early-Modern Periods》（Disputatio 15），Turnhout: Brepols，2008，231–259",
+"讨论布施《修院改革书》中对男性神职指导修女的要求。"
+]
+},
+{
+"op": "litset",
+"id": "P_marisul",
+"i": 1,
+"v": [
+"Bo Holmberg，〈A Reconsideration of the Kitāb al-Mağdal〉，《Parole de l'Orient》18（1993）：255–273",
+"厘清马里与后来同名之书的关系及作者归属。"
+]
+},
+{
+"op": "docset",
+"id": "P_pecham",
+"i": 0,
+"v": [
+"佩卡姆书信登记簿与兰贝斯法令",
+"主教登记簿",
+"1279–1292",
+"C. T. Martin 编，《Registrum epistolarum fratris Johannis Peckham, archiepiscopi Cantuariensis》，London: Rolls Series 77，1882–1885，3 卷",
+"《Registrum Johannis Pecham》，Canterbury and York Society 64–65，第 1 卷 F. N. Davis 等编（1908–1968 分册刊出），第 2 卷 Decima L. Douie 编（1968–1969）；《Councils and Synods II》，第 886–918 页；收大主教巡视、处分、任命的书信，以及兰贝斯会议《神父的无知》全文，可见教理纲目怎样被规定、巡视中发现了哪些问题。"
+]
+},
+{
+"op": "sset",
+"id": "P_escobar",
+"i": 1,
+"f": 0,
+"chk": "任主教",
+"v": "约 1410–1428"
+},
+{
+"op": "sset",
+"id": "P_escobar",
+"i": 1,
+"f": 1,
+"chk": "任主教",
+"v": "任主教"
+},
+{
+"op": "sset",
+"id": "P_escobar",
+"i": 1,
+"f": 2,
+"chk": "任主教",
+"v": "约 1410 年任罗德里戈城主教，1422 年转阿雅克肖（科西嘉），1428 年辞阿雅克肖，任墨伽拉名义主教。"
+},
+{
+"op": "sset",
+"id": "P_escobar",
+"i": 1,
+"f": 3,
+"chk": "任主教",
+"v": "Reyes Gómez 2004；Catholic-Hierarchy “Andrés Dias de Escobar”"
+},
+{
+"op": "sset",
+"id": "P_escobar",
+"i": 1,
+"f": 4,
+"chk": "任主教",
+"v": "罗德里戈城"
+},
+{
+"op": "docset",
+"id": "P_escobar",
+"i": 0,
+"v": [
+"告解方法",
+"告解手册",
+"约 1430s",
+"GW 1769–1855a 著录 80 余种古版书（最早约 1474 年科隆 Arnold ter Hoernen、约 1475 年奥格斯堡 Johann Wiener 与罗马印本，有署名与不署名两系），16 世纪续有罗马 Antonio Blado、斯特拉斯堡 1515、纽伦堡/兰茨胡特 Weyssenburger 等印本",
+"中低地德语抄本数字版《Andreas de Escobar: Modus confitendi》，2015；简短的告解询问清单：按十诫、七罪宗、五官、哀矜工夫逐项发问，附补赎法规和保留给教宗、主教的案件。从印本和译本之多可以看出，这是欧洲各地普通神父最常用的告解工具之一。"
+]
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_bede",
+"b": "P_alfred",
+"r": "被翻译",
+"v": {
+"a": "P_bede",
+"b": "P_alfred",
+"r": "影响",
+"topic": "古英语《英吉利教会史》属阿尔弗雷德时代译书风气，译者多认为是麦西亚人，不是阿尔弗雷德本人"
+}
+},
+{
+"op": "rdel",
+"k": "P_alfred|W_oros|890"
+},
+{
+"op": "rset",
+"k": "P_alfred|W_oros|893",
+"v": {
+"src": "古英语《奥罗修斯》；J. Bately 编，EETS SS 6（1980）导言；Abels 1998"
+}
+},
+{
+"op": "rset",
+"k": "P_alfred|W_vulg|895",
+"v": {
+"n": "用古英语散文翻译前五十首诗篇（所据主要为“罗马诗篇”拉丁本），存于“巴黎诗篇”"
+}
+},
+{
+"op": "tset",
+"id": "P_davidI",
+"i": 1,
+"v": {
+"5": "约 1100 后",
+"6": "在亨利一世宫中"
+}
+},
+{
+"op": "sset",
+"id": "P_grosseteste",
+"i": 0,
+"f": 0,
+"chk": "牛津教师",
+"v": "约 1214–1235"
+},
+{
+"op": "sset",
+"id": "P_grosseteste",
+"i": 0,
+"f": 1,
+"chk": "牛津教师",
+"v": "牛津教师"
+},
+{
+"op": "sset",
+"id": "P_grosseteste",
+"i": 0,
+"f": 2,
+"chk": "牛津教师",
+"v": "1214 年后在牛津，或为首任 magister scholarum（校长）；Southern 认为约 1225 年前后才在牛津任教。"
+},
+{
+"op": "sset",
+"id": "P_grosseteste",
+"i": 0,
+"f": 3,
+"chk": "牛津教师",
+"v": "McEvoy，《Robert Grosseteste》（2000）；Southern 1986"
+},
+{
+"op": "sset",
+"id": "P_grosseteste",
+"i": 0,
+"f": 4,
+"chk": "牛津教师",
+"v": "牛津"
+},
+{
+"op": "pedel",
+"p": "P_grosseteste",
+"e": "C089"
+},
+{
+"op": "mark",
+"k": "LIT:P_margaretS:3",
+"why": "Woolf 书下限 1070，涉及玛格丽特与图尔戈的篇幅有限，论点概括未能核实"
+},
+{
+"op": "litset",
+"id": "P_agnesP",
+"i": 2,
+"v": [
+"J. David Puett，〈Saint Agnes of Bohemia: A Thirteenth-Century Iconoclast and the Enduring Legacy of Her Convent as a Sacred Space for Religious Art〉，《Religions》12.10（2021）：826（文章编号）",
+"讨论阿格尼丝拒婚入修院及其修院的艺术遗产。"
+]
+},
+{
+"op": "litset",
+"id": "P_salamaII",
+"i": 2,
+"v": [
+"Marie-Laure Derat、François-Xavier Fauvelle、Romain Mensan 等，〈Nazret, Tigray, the Metropolitan Seat of the Church of Ethiopia from the Twelfth to the Fourteenth Century: Material and Written Evidence〉，《Dumbarton Oaks Papers》79（2025）：95–141",
+"据两季考古发掘和文献重读，主张12–14世纪埃塞俄比亚都主教座在提格雷南部的纳兹雷特，而非通常所说的阿克苏姆或拉利贝拉。"
+]
+},
+{
+"op": "mark",
+"k": "S:P_salamaII:2",
+"why": "1375 年海克“阿拉伯语土地赐予文书”未能找到出处"
+},
+{
+"op": "sset",
+"id": "P_jerome",
+"i": 0,
+"f": 3,
+"chk": "罗马求学",
+"v": "哲罗姆《编年史》354 年条（“Donatus grammaticus praeceptor meus”）；《驳鲁菲努斯》1.16"
+},
+{
+"op": "mark",
+"k": "LIT:P_gregorySin:2",
+"why": "OpenAlex 有此文但无刊名卷期；网上只查到 Ware 此文的另一罗译本（Dâscă 译，Doxologia 2014），《Ortodoxia》2022/1 刊载与页码未能核实"
+},
+{
+"op": "litset",
+"id": "P_gregorySin",
+"i": 3,
+"v": [
+"Graham Speake，〈St Gregory of Sinai (c. 1265–1346): Initiator of the ‘Hesychast International’〉，收入其《A History of the Athonite Commonwealth: The Spiritual and Cultural Diaspora of Mount Athos》，Cambridge: Cambridge University Press，2018，93–104",
+"把西奈的格列高利看作在巴尔干和阿陀斯传播静修主义、形成“静修国际网络”的发起者。"
+]
+},
+{
+"op": "sset",
+"id": "P_amandus",
+"i": 0,
+"f": 0,
+"chk": "受祝圣为传教主教",
+"v": "约 628"
+},
+{
+"op": "sset",
+"id": "P_amandus",
+"i": 0,
+"f": 1,
+"chk": "受祝圣为传教主教",
+"v": "受祝圣为传教主教"
+},
+{
+"op": "sset",
+"id": "P_amandus",
+"i": 0,
+"f": 2,
+"chk": "受祝圣为传教主教",
+"v": "在图尔修道、布尔日独居十五年并赴罗马后，回国受祝圣为传教主教。"
+},
+{
+"op": "sset",
+"id": "P_amandus",
+"i": 0,
+"f": 3,
+"chk": "受祝圣为传教主教",
+"v": "《阿芒传》1–8（MGH SRM 5，Krusch 本；8 记受祝圣为主教）"
+},
+{
+"op": "sset",
+"id": "P_amandus",
+"i": 0,
+"f": 4,
+"chk": "受祝圣为传教主教",
+"v": "图尔"
+},
+{
+"op": "sset",
+"id": "P_caesariusH",
+"i": 4,
+"f": 0,
+"chk": "自开书目",
+"v": "约 1238"
+},
+{
+"op": "sset",
+"id": "P_caesariusH",
+"i": 4,
+"f": 1,
+"chk": "自开书目",
+"v": "自开书目"
+},
+{
+"op": "sset",
+"id": "P_caesariusH",
+"i": 4,
+"f": 2,
+"chk": "自开书目",
+"v": "致马林施塔特副院长彼得信（Epistola catalogica），列出 36 种著作。"
+},
+{
+"op": "sset",
+"id": "P_caesariusH",
+"i": 4,
+"f": 3,
+"chk": "自开书目",
+"v": "Epistola catalogica ad Petrum priorem de Loco Sanctae Mariae"
+},
+{
+"op": "sset",
+"id": "P_caesariusH",
+"i": 4,
+"f": 4,
+"chk": "自开书目",
+"v": "海斯特巴赫"
+},
+{
+"op": "litset",
+"id": "P_eych",
+"i": 0,
+"v": [
+"Jürgen Dendorfer 编，《Reform und früher Humanismus in Eichstätt: Bischof Johann von Eych (1445–1464)》，Regensburg: Friedrich Pustet，2015（Eichstätter Studien N.F. 69）",
+"论文集，讨论他的教区会议、视察与人文主义圈子。"
+]
+},
+{
+"op": "litset",
+"id": "P_bitz",
+"i": 3,
+"v": [
+"DOC：Missale Aboense（图尔库弥撒书）；弥撒书；1488；Lübeck: Bartholomäus Ghotan，1488；数字版 Doria（Kansalliskirjasto）；芬兰唯一的摇篮本，序言由主教比茨撰写，卷首木刻描绘圣亨利与比茨。",
+"芬兰唯一的摇篮本《图尔库弥撒书》的数字版，序言由主教比茨撰写，卷首木刻描绘圣亨利与比茨。"
+]
+},
+{
+"op": "litset",
+"id": "P_nifont",
+"i": 0,
+"v": [
+"V. V. Mil'kov、R. A. Simonov，《Kirik Novgorodec: učenyj i myslitel'》，Moskva: Krug'，2011（Pamjatniki drevnerusskoj mysli 7）",
+"校订《基里克问答》并分析尼丰特答复中的牧灵态度。"
+]
+},
+{
+"op": "ldel",
+"kind": "p",
+"a": "P_bakuriani",
+"b": "P_giorgiath",
+"r": "关联"
+},
+{
+"op": "litset",
+"id": "P_johnXXII",
+"i": 2,
+"v": [
+"Guillaume Mollat，《Les papes d'Avignon (1305–1378)》，Paris: Lecoffre (J. Gabalda)，1912（第 10 版 Paris: Letouzey et Ané，1964）",
+"阿维尼翁教廷的经典通史，详述约翰二十二世的财政与行政改革。"
+]
+},
+{
+"op": "peset",
+"p": "P_averroes",
+"e": "C080",
+"v": "学说被谴责（未点名）"
+},
+{
+"op": "pedel",
+"p": "P_radulfB",
+"e": "B159"
+},
+{
+"op": "mark",
+"k": "S:P_clergue:3",
+"why": "克莱格 1320 年被富尼耶逮捕、死于狱中（英文维基），具体在卡尔卡松还是帕米耶未能核实"
+},
+{
+"op": "mark",
+"k": "T:P_clergue:3",
+"why": "同上"
+},
+{
+"op": "litset",
+"id": "P_joanArago",
+"i": 0,
+"v": [
+"J. M. Pons i Guri 编，〈Constitucions conciliars tarraconenses (1229–1330)〉，Analecta Sacra Tarraconensia 47（1974）：65–128；续完，48（1975）：241–363",
+"刊布到他汇编为止的塔拉戈纳会议法令。"
+]
+},
+{
+"op": "rset",
+"k": "P_scholarios|W_nomoi|1460",
+"v": {
+"src": "斯科拉里奥斯致约瑟夫书（Œuvres complètes IV）；John Monfasani，“Pletho's Date of Death and the Burning of His Laws”，Byzantinische Zeitschrift 98.2（2005）：459–463"
+}
+},
+{
+"op": "sset",
+"id": "P_brigid",
+"i": 0,
+"f": 3,
+"chk": "出身与守贞",
+"v": "《布里吉德第一传》(Vita prima) 1–9；《布里吉德传》(Bethu Brigte) 1–3"
+},
+{
+"op": "sset",
+"id": "P_brigid",
+"i": 4,
+"f": 0,
+"chk": "长明火的记载",
+"v": "约 1188"
+},
+{
+"op": "lset",
+"kind": "p",
+"a": "P_wyclif",
+"b": "P_hereford",
+"r": "师承",
+"v": {
+"a": "P_wyclif",
+"b": "P_hereford",
+"r": "影响",
+"topic": "赫里福德在牛津讲道支持威克里夫，参与早期英译圣经"
+}
+},
+{
+"op": "sset",
+"id": "P_poore",
+"i": 5,
+"f": 4,
+"chk": "去世",
+"v": "塔兰特（多塞特郡）；内容→1237 年 4 月 15 日卒于家乡塔兰特（时任达勒姆主教），葬于塔兰特修女院"
+},
+{
+"op": "tset",
+"id": "P_poore",
+"i": 4,
+"v": {
+"5": "1237",
+"6": "去世",
+"0": 340.2,
+"1": 343.4,
+"2": "塔兰特",
+"3": "城镇"
+}
+},
+{
+"op": "litset",
+"id": "P_barrientos",
+"i": 1,
+"v": [
+"Antonia Rísquez Madrid，〈Vida, muerte y espolio de Lope de Barrientos〉，《eHumanista》63（2025）：477–492",
+"梳理他的生平、1469 年卒于昆卡及身后遗产被查抄（espolio）的经过。"
+]
+},
+{
+"op": "sset",
+"id": "P_felix",
+"i": 2,
+"f": 3,
+"chk": "亚琛与阿尔昆辩论",
+"v": "阿尔昆《致里昂主教莱德拉德等书》；阿戈巴德《驳费利克斯教义》1–3（死后发现其遗稿）"
+},
+{
+"op": "sset",
+"id": "P_paulB",
+"i": 2,
+"f": 0,
+"chk": "《经文之检视》",
+"v": "1432"
+},
+{
+"op": "sset",
+"id": "P_quodvultdeus",
+"i": 4,
+"f": 0,
+"chk": "去世",
+"v": "约 453"
+},
+{
+"op": "sset",
+"id": "P_quodvultdeus",
+"i": 4,
+"f": 1,
+"chk": "去世",
+"v": "去世"
+},
+{
+"op": "sset",
+"id": "P_quodvultdeus",
+"i": 4,
+"f": 2,
+"chk": "去世",
+"v": "卒于那不勒斯。"
+},
+{
+"op": "sset",
+"id": "P_quodvultdeus",
+"i": 4,
+"f": 3,
+"chk": "去世",
+"v": "维克多《汪达尔迫害史》1.15（流放那不勒斯）；卒年据 454 年迦太基选立德奥格拉提亚斯推定；圣真纳罗地下墓穴镶嵌画像只证其葬于那不勒斯"
+},
+{
+"op": "sset",
+"id": "P_quodvultdeus",
+"i": 4,
+"f": 4,
+"chk": "去世",
+"v": "那不勒斯"
+},
+{
+"op": "sset",
+"id": "P_amphilochius",
+"i": 0,
+"f": 3,
+"chk": "律师转为苦修者",
+"v": "纳齐安的格列高利《书信》9、13、22–28"
+},
+{
+"op": "tset",
+"id": "P_amphilochius",
+"i": 0,
+"v": {
+"5": "约 340",
+"6": "出生",
+"0": 886.6,
+"1": 591.0,
+"2": "狄奥凯撒利亚",
+"3": "城镇"
+}
+},
+{
+"op": "sset",
+"id": "P_sergius",
+"i": 2,
+"f": 3,
+"chk": "身后被谴责",
+"v": "第三次君士坦丁堡会议第 13 次会议（ACO ser. 2, II.2）"
+},
+{
+"op": "rset",
+"k": "P_hutten|W_vallacon|1518",
+"v": {
+"src": "瓦拉《论君士坦丁献土之伪》胡滕刊本（[Mainz: Schöffer], 1518/1519，题献利奥十世）"
+}
+},
+{
+"op": "rset",
+"k": "P_hutten|W_augen|1517",
+"v": {
+"src": "《蒙昧者书简》第二卷（1517）；Holborn 1937"
+}
+},
+{
+"op": "sset",
+"id": "P_francis",
+"i": 0,
+"f": 3,
+"chk": "佩鲁贾战俘",
+"v": "《三伴传》4；切拉诺《第二传》1.4"
+},
+{
+"op": "sset",
+"id": "P_brynolf",
+"i": 4,
+"f": 0,
+"chk": "封圣听证",
+"v": "1417"
+},
+{
+"op": "sset",
+"id": "P_brynolf",
+"i": 4,
+"f": 1,
+"chk": "封圣听证",
+"v": "封圣听证"
+},
+{
+"op": "sset",
+"id": "P_brynolf",
+"i": 4,
+"f": 2,
+"chk": "封圣听证",
+"v": "1417 年 4 月在斯卡拉与瓦斯泰纳听取证人（经康斯坦茨会议准许），马丁五世准许续办；未见 1418 年封圣诏书。"
+},
+{
+"op": "sset",
+"id": "P_brynolf",
+"i": 4,
+"f": 3,
+"chk": "封圣听证",
+"v": "Vita et processus S. Brynolphi，Lübeck: Ghotan，约 1492"
+},
+{
+"op": "sset",
+"id": "P_brynolf",
+"i": 4,
+"f": 4,
+"chk": "封圣听证",
+"v": "瓦斯泰纳"
+},
+{
+"op": "sset",
+"id": "P_bernardG",
+"i": 0,
+"f": 2,
+"chk": "图卢兹异端审判官",
+"v": "判决书集记录 1308–1323 年间约 930 项判决，涉及约 630 人"
+},
+{
+"op": "litset",
+"id": "P_zollernF",
+"i": 1,
+"v": [
+"Christof Paulus，“Unns zu eren und euch und dem stifft zugut: Die Augsburger Bischofswahl des Jahres 1486 im Machtfeld der politischen Interessen”，《Jahrbuch des Vereins für Augsburger Bistumsgeschichte》43（2009），81–107",
+"分析他当选背后的哈布斯堡与施瓦本政治。"
+]
+},
+{
+"op": "litset",
+"id": "P_brigid",
+"i": 3,
+"v": [
+"Maeve Brigid Callan，〈“The Safest City of Refuge”: Brigid the Bishop〉，收入其《Sacred Sisters: Gender, Sanctity, and Power in Medieval Ireland》，Amsterdam: Amsterdam University Press，2019，第 3 章，85–112",
+"从布里吉德“主教”传说切入，讨论早期爱尔兰女性所能掌握的宗教权威。"
+]
+},
+{
+"op": "litset",
+"id": "P_remigius",
+"i": 3,
+"v": [
+"Pablo Poveda Arias，〈Clovis and Remigius of Reims in the making of the Merovingian Kingdoms〉，《European Review of History / Revue européenne d'histoire》26.2（2019）：197–218",
+"重读同一书信，讨论雷米吉乌斯与克洛维的合作对墨洛温王国形成的作用。"
+]
+},
+{
+"op": "sset",
+"id": "P_maruthaT",
+"i": 0,
+"f": 2,
+"chk": "在马尔马太修院修道",
+"v": "生于巴拉德附近，在波斯境内各校求学、在纳尔多斯为修士和司铎后，到罗马境内拉卡（卡利尼库斯）附近的马尔扎凯修院随修士狄奥多尔学习十年，又在埃德萨附近隐修；605 年才入马尔马太修院任教；地点→卡利尼库斯（马尔扎凯修院）"
+},
+{
+"op": "tset",
+"id": "P_maruthaT",
+"i": 0,
+"v": {
+"5": "约 590",
+"6": "修道",
+"0": 951.2,
+"1": 641.0,
+"2": "马尔扎凯修院",
+"3": "城镇"
+}
+},
+{
+"op": "tset",
+"id": "P_maruthaT",
+"i": 1,
+"v": {
+"5": "约 600",
+"6": "隐修，习书法",
+"0": 948.1,
+"1": 616.8,
+"2": "埃德萨附近",
+"3": "城镇"
+}
+},
+{
+"op": "litset",
+"id": "P_pavelJ",
+"i": 1,
+"v": [
+"Thomas A. Fudge，〈“The Law of God”: Reform and Religious Practice in Late Medieval Bohemia〉，收入 David R. Holeton 编《The Bohemian Reformation and Religious Practice》1，Praha，1996，49–72",
+"用巡视录说明胡斯运动前堂区神职的姘居、酗酒与经商问题。"
+]
+},
+{
+"op": "rset",
+"k": "I_bec|W_ambroff|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 51, p. 260"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_ambhex|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 51, p. 260"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_bedetr|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 77, p. 262（de temporibus lib. I maior）"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_bedehe|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 79, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_pros|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 82, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_conl|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 85, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_pomer|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 86, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_vitapatrum|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 87, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_eushe|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 95, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_oros|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 98, p. 262"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_euschron|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 116, p. 264"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_merlin|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 117, p. 264"
+}
+},
+{
+"op": "rset",
+"k": "I_bec|W_greghist|1160",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 118, p. 264"
+}
+},
+{
+"op": "rdel",
+"k": "I_bec|W_panormia|1160"
+},
+{
+"op": "rset",
+"k": "I_bec|W_macsomn|1160",
+"v": {
+"n": "马克罗比乌斯〈西庇阿之梦〉注 1 部（与算术、音乐等合订）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 127, nº 158, p. 266"
+}
+},
+{
+"op": "rdel",
+"k": "I_bec|W_ovid|1160"
+},
+{
+"op": "rset",
+"k": "I_lorsch|W_civ|860",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 100–102, p. 84（三册合一部，10+7+5 卷）；nº 570, p. 118"
+}
+},
+{
+"op": "rset",
+"k": "I_lorsch|W_etym|860",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 328, p. 106；nº 526, p. 114"
+}
+},
+{
+"op": "rset",
+"k": "I_lorsch|W_cassps|860",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 325–327, p. 106"
+}
+},
+{
+"op": "rset",
+"k": "I_lorsch|W_peristeph|860",
+"v": {
+"n": "普鲁登提乌斯颂诗集 1 部，含《殉道者花冠》诸篇（埃梅特里乌斯、劳伦斯、欧拉莉娅、萨拉戈萨十八殉道者、文森特）及《日课颂》等；另 nº 418、443 为未注篇名的普鲁登修斯诗",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 560, p. 116"
+}
+},
+{
+"op": "rset",
+"k": "I_lorsch|W_basreg|860",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 37, nº 532, p. 115（OCR 误作 523）"
+}
+},
+{
+"op": "rset",
+"k": "I_corbie|W_lucan|1200",
+"v": {
+"n": "卢坎 4 部",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 136, nº 319、321、323、338，p. 285"
+}
+},
+{
+"op": "rset",
+"k": "I_corbie|W_livy|1200",
+"v": {
+"n": "李维第三个十卷 2 部",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 136, nº 331–332，p. 285"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_enchir|1080",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 46, p. 150"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_mor|1080",
+"v": {
+"n": "《约伯记道德论》1 部，分 4 册",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 52–55, p. 150"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_hilarytrin|1080",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 83, p. 151"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_cypep|1080",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 84, p. 151"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_oros|1080",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 88, p. 151"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_diadema|1080",
+"v": {
+"n": "斯马拉格杜斯《修士冠冕》1 部（与《施赈者约翰传》合订）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 92, p. 151"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_rb|1080",
+"v": {
+"n": "各家对本笃会规的注释（glossae diversorum doctorum in regula S. Benedicti），不是会规正文",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 105, p. 151"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_vitmart|1080",
+"v": {
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 108, p. 151"
+}
+},
+{
+"op": "rset",
+"k": "I_toulstevre|W_ovid|1080",
+"v": {
+"n": "奥维德一部（未注篇名，不能确定是《变形记》）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 68, nº 202, p. 152"
+}
+},
+{
+"op": "rset",
+"k": "I_pruefening|W_hierep|1158",
+"v": {
+"n": "哲罗姆书信 2 部（nº 12 “quaedam epistolae B. Ier.”；nº 67 与《驳赫尔维狄乌斯》《论最好的翻译》等合订的书信集）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 95, nº 12, p. 210；nº 67, p. 212"
+}
+},
+{
+"op": "rdel",
+"k": "I_pruefening|W_cypep|1158"
+},
+{
+"op": "rset",
+"k": "I_pruefening|W_past|1158",
+"v": {
+"n": "《牧职规章》1 部（与《对话录》合订）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 95, nº 10, p. 210"
+}
+},
+{
+"op": "rset",
+"k": "I_pruefening|W_ambhex|1158",
+"v": {
+"n": "安布罗斯《创世六日》1 部（与《论乐园》合订）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 95（普吕芬宁修院 1158 年目录，Clm 13002 fol. 6 起），nº 30, p. 210"
+}
+},
+{
+"op": "rset",
+"k": "I_pruefening|W_diadema|1158",
+"v": {
+"n": "斯马拉格杜斯一部（nº 91 合订本中的“Liber smaragdi”，未注篇名）",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 95（普吕芬宁修院 1158 年目录，Clm 13002 fol. 6 起），nº 91, p. 213"
+}
+},
+{
+"op": "rset",
+"k": "I_pruefening|W_statius|1158",
+"v": {
+"n": "斯塔提乌斯《忒拜战纪》1 部（nº 168）；nº 179 为《阿基琉斯纪》，另计",
+"src": "Becker, Catalogi bibliothecarum antiqui (Bonn 1885), no. 95，nº 168, p. 215，录自 Monumenta Boica XIII 所载另一目录"
+}
+},
+{
+"op": "rset",
+"k": "I_pruefening|W_terence|1158",
+"v": {
+"n": "泰伦斯《喜剧集》的注释（glose Terentii，与科尔努图斯《佩尔西乌斯注》同册），未必含正文"
+}
+},
+{
+"op": "rdel",
+"k": "I_pruefening|W_chrysmatt|1158"
+},
+{
+"op": "rset",
+"k": "I_striquier|W_mor|831",
+"v": {
+"n": "《约伯记道德论》1 部，分装 5 册（nº 55–59）"
+}
+},
+{
+"op": "rset",
+"k": "I_striquier|W_greghomev|831",
+"v": {
+"n": "格列高利《福音讲道四十篇》1 部，分装 2 册（nº 60–61）"
+}
+},
+{
+"op": "rset",
+"k": "I_striquier|W_pomer|831",
+"v": {
+"n": "“尤利安·波梅里乌斯注”与托莱多的尤利安《预知》合列，共 2 册（nº 141–142），计 1 部；原文只作 expositio，是否即《论默观生活》不能确定"
+}
+},
+{
+"op": "rset",
+"k": "I_striquier|W_euschron|831",
+"v": {
+"n": "哲罗姆所译《编年史》1 部，分装 2 册（nº 196–197）"
+}
+},
+{
+"op": "rset",
+"k": "I_heiligenkreuz|W_enarr|1140",
+"v": {
+"n": "奥古斯丁《诗篇详解》1 部，分装 3 册"
+}
+},
+{
+"op": "rset",
+"k": "I_heiligenkreuz|W_mor|1140",
+"v": {
+"n": "《约伯记道德论》1 部，分装 4 册"
+}
+},
+{
+"op": "rset",
+"k": "I_heiligenkreuz|W_vitapatrum|1140",
+"v": {
+"n": "《教父传》、会谈录与教父言行合为 1 部，分装 2 册"
+}
+},
+{
+"op": "rset",
+"k": "I_dover|W_sent|1389",
+"v": {
+"n": "伦巴第人《语录》第四卷单行本 6 部（nº 35, 38–41, 47），另有语录简编（nº 37, 48）、语录大全（nº 42）等",
+"src": "M. R. James, The Ancient Libraries of Canterbury and Dover (Cambridge 1903), pp. 407–495（多佛圣马丁修院 1389 年目录），第一部分流水号 nº 35–48, pp. 414–415"
+}
+},
+{
+"op": "rset",
+"k": "I_dover|W_ovid|1389",
+"v": {
+"n": "奥维德《变形记》1 部（nº 418，第 433 页），另一合订本（约 nº 202/203，第 464 页）亦收《变形记》；nº 397 为《岁时记》",
+"src": "M. R. James, The Ancient Libraries of Canterbury and Dover (Cambridge 1903)（多佛圣马丁修院 1389 年目录），nº 418, p. 433"
+}
+},
+{
+"op": "rset",
+"k": "I_dover|W_aeneid|1389",
+"v": {
+"n": "维吉尔《牧歌》与《埃涅阿斯纪》合订（nº 400）；另 nº 396 斯塔提乌斯卷内也收《埃涅阿斯纪》",
+"src": "M. R. James, The Ancient Libraries of Canterbury and Dover (Cambridge 1903)（多佛圣马丁修院 1389 年目录），nº 400, p. 432（第二部分 nº 396、400 细目约 p. 488）"
+}
+},
+{
+"op": "rset",
+"k": "I_striquier|W_aeneid|831",
+"v": {
+"n": "维吉尔 1 部（nº 185）；nº 186 为带注的《牧歌》，另计"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_past|1475",
+"v": {
+"n": "格列高利《牧职规章》6 部",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887), pp. 159–250（西克斯图四世时期 1475 年清册，普拉蒂纳任馆长，Vat. lat. 3954），pp. 176–177"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_mor|1475",
+"v": {
+"n": "《约伯记道德论》约 7 部（prima pars in Job；Moralia et Thomas super Job；Moralia 白封；Moralia 大册；Gregorius in Job；Moralia 红封 2 部）",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887), pp. 159–250（1475 年清册，Vat. lat. 3954），p. 177"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_dial|1475",
+"v": {
+"n": "格列高利《对话录》5 部（白、绿、白、孔雀蓝、伦巴第字体带图各一）",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），pp. 176–177"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_trin|1475",
+"v": {
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 178"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_conf|1475",
+"v": {
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 178"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_doctr|1475",
+"v": {
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 178"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_civ|1475",
+"v": {
+"n": "《上帝之城》约 9 部（其一只有前十卷），另有其索引 1 部",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），pp. 177–180"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_chrysmatt|1475",
+"v": {
+"n": "金口约翰马太福音讲道 4 部（羊皮纸 3 部、纸本 1 部）",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），pp. 182–183"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_lyra|1475",
+"v": {
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 174（圣经第一部分带利拉注）；pp. 190–191（各卷利拉注）"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_ordinatio|1475",
+"v": {
+"n": "司各脱《语录》注约 8 部（第一卷 3 部、第四卷 3 部、全书 2 部）",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 189（“Scotus”类，fol. 28）"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_ptolgeo|1475",
+"v": {
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 193（Cosmographia Ptolomei … cum figuris）及 p. 223（另 2 部）"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_plinynh|1475",
+"v": {
+"n": "老普林尼《自然史》2 部",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 220"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_thuc|1475",
+"v": {
+"n": "修昔底德（瓦拉拉丁译本）2 部",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 220"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_valmax|1475",
+"v": {
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），p. 221"
+}
+},
+{
+"op": "rset",
+"k": "I_vatican|W_livy|1475",
+"v": {
+"n": "李维约 12 部：第一个十卷 3 部、第二次布匿战争 2 部、马其顿战争 4 部、《建城以来史》2 部（一为纸本）、全集 1 部",
+"src": "E. Müntz & P. Fabre, La Bibliothèque du Vatican au XVe siècle (Paris 1887)（1475 年清册，Vat. lat. 3954），pp. 220–223"
+}
+},
+{
+"op": "rset",
+"k": "I_sorbonne|W_scg|1338",
+"v": {
+"n": "《驳异教大全》2 部：nº 65 与《神学大全》第一部节本合订，方丹的戈弗鲁瓦遗赠，第二叶首字 “divinum”；nº 69 科隆的雷尼耶遗赠，第二叶首字 “raciones”"
+}
+},
+{
+"op": "rset",
+"k": "G_stpaul_parishes|W_antiphonale|1297",
+"v": {
+"n": "阿德利：全本带谱对经集 2 部（一部附章节、集祷文与礼规，一部单行）"
+}
+},
+{
+"op": "rset",
+"k": "G_stpaul_parishes|W_homiliary|1458",
+"v": {
+"src": "Simpson 1895，第 73 页"
+}
+},
+{
+"op": "rset",
+"k": "G_stpaul_parishes|W_manuale|1458",
+"v": {
+"src": "Simpson 1895，第 73 页"
+}
+},
+{
+"op": "rset",
+"k": "G_leipzig_arts|W_donatus|1480",
+"v": {
+"y": 1436,
+"n": "“小多纳图斯”在第二次章程编订（1436–1465）第 20 条已列入学士书目，第三次编订（1471–1490）沿用",
+"src": "Zarncke, p. 326（第二次编订第 20 条）；pp. 410–411（第三次编订）"
+}
+},
+{
+"op": "rset",
+"k": "G_leipzig_arts|W_florista|1480",
+"v": {
+"y": 1436,
+"n": "《语法之花》（Florista）在第二次章程编订（1436–1465）第 20 条已列入学士书目，第三次编订沿用",
+"src": "Zarncke, p. 326（第二次编订第 20 条）；pp. 410–411（第三次编订）"
+}
+},
+{
+"op": "rset",
+"k": "G_leipzig_arts|W_algorismus|1480",
+"v": {
+"y": 1436,
+"n": "算法（algorismus）在第二次章程编订（1436–1465）第 20 条已列入学士书目，第三次编订沿用",
+"src": "Zarncke, p. 326（第二次编订第 20 条）；pp. 410–411（第三次编订）"
+}
+},
+{
+"op": "rset",
+"k": "G_leipzig_arts|W_computus|1480",
+"v": {
+"y": 1436,
+"n": "历算（computus）在第二次章程编订（1436–1465）第 20 条已列入学士书目，第三次编订沿用",
+"src": "Zarncke, p. 326（第二次编订第 20 条）；pp. 410–411（第三次编订）"
+}
+},
+{
+"op": "rset",
+"k": "G_frank_priests|W_penitential|813",
+"v": {
+"src": "MGH Conc. II.1，第 37 号 c. 38，第 281 页"
+}
+},
+{
+"op": "rset",
+"k": "G_eng_nobles|W_bible|1457",
+"v": {
+"src": "N. H. Nicolas 编，Testamenta Vetusta 第 1 卷（London 1826），pp. 282–283"
+}
+},
+{
+"op": "rset",
+"k": "G_chiltern_lollards|W_prick|1521",
+"v": {
+"src": "p. 236"
+}
+},
+{
+"op": "rset",
+"k": "G_philipbold|W_eth|1404",
+"v": {
+"n": "《伦理学与政治学》法译本 1 套（nº 620，银镀金扣、公爵纹章）；nº 621《政治学》金扣有国王纹章，不计入",
+"src": "J. Barrois, Bibliothèque protypographique（Paris 1830），nº 620–621，pp. 106–107"
+}
+},
+{
+"op": "rset",
+"k": "G_bologna_jurists|W_decr|1317",
+"v": {
+"src": "Denifle, Archiv III, p. 304（1317 年章程 rubr. 40“受薪博士的选举”）"
+}
+},
+{
+"op": "rset",
+"k": "G_bologna_jurists|W_cjc|1317",
+"v": {
+"src": "Denifle, Archiv III, p. 304（1317 年章程 rubr. 40“受薪博士的选举”）"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_antoineverard_paris|W_terence|1500",
+"v": {
+"y": 1501
+}
+},
+{
+"op": "rset",
+"k": "I_pr_johannmentelin_strassburg|W_specmaius|1473",
+"v": {
+"n": "《大镜》之《历史之镜》（Speculum historiale）的首个印本（GW M50587）；若库中已有同一版本的另一条，删去重复者"
+}
+},
+{
+"op": "rset",
+"k": "G_gniezno_priests|W_bible|1285",
+"v": {
+"w": "W_prayers",
+"how": "规定（用俗语讲解）"
+}
+},
+{
+"op": "rset",
+"k": "G_florence_children|W_bible|1403",
+"v": {
+"w": "W_psalms"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_johannbamler_augsburg|W_lucidarius|1479",
+"v": {
+"n": "早期德语印本（GW M09328）；最早德语本是安东·佐尔格本（奥格斯堡，1479 年 3 月 2 日，GW M09336），法语本约 1475 年已有"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_guillaumeleroy_lyon|W_lucidarius|1477",
+"v": {
+"n": "首个法语印本（GW M09363：Lucidarius, franz. [Lyon: Guillaume Le Roy für Barthélemy Buyer, um 1475]）",
+"y": 1475
+}
+},
+{
+"op": "rset",
+"k": "I_pr_martinhuss_lyon|W_mandeville|1480",
+"v": {
+"n": "早期法语印本（GW M20426）",
+"y": 1481
+}
+},
+{
+"op": "rset",
+"k": "I_pr_johannesfabri_caselle|W_vitapatrum|1475",
+"v": {
+"n": "早期拉丁文印本（GW M50862）"
+}
+},
+{
+"op": "rset",
+"k": "I_pr_typeder42zeiligenb_mainz|W_donatus|1457",
+"v": {
+"y": 1457,
+"n": "早期印本之一（GW 0871750N，美因茨 42 行圣经字体，约 1457/70）；更早的多纳图斯残页用 DK 字体（36 行圣经字体）印成，“首个印本”不宜"
+}
+},
+{
+"op": "rset",
+"k": "I_syon|W_imit|1504",
+"v": {
+"n": "《效法基督》（英格兰流传的拉丁本题作 Musica ecclesiastica，印本）"
+}
+},
+{
+"op": "eset",
+"id": "C208",
+"f": "y",
+"v": "约 1190–1230"
+},
+{
+"op": "eset",
+"id": "A112",
+"f": "y",
+"v": "489 年（埃德萨学校关闭后迁入）至 6 世纪末"
+},
+{
+"op": "eset",
+"id": "B089",
+"f": "y",
+"v": "约 715–720 年（一说 8 世纪初）"
+},
+{
+"op": "eset",
+"id": "A137",
+"f": "y",
+"v": "传统定为约 467 年（瓦赫唐·戈尔加萨利在位时，首任彼得）；有学者断为 475/476 年，也有人认为“卡托利科斯”称号到 6 世纪初才确立"
+},
+{
+"op": "eset",
+"id": "B070",
+"f": "y",
+"v": "989 年（沙鲁会议，6 月 1 日）；继有 990 年纳博讷、994 年勒皮与利摩日等会议"
+},
+{
+"op": "eset",
+"id": "B098",
+"f": "y",
+"v": "997 年（格列高利五世特许状；此前阿博多次赴罗马）"
+},
+{
+"op": "eset",
+"id": "D221",
+"f": "y",
+"v": "1457/1458 年（1467 年自立神职）"
+},
+{
+"op": "pset",
+"id": "P_adomnan",
+"f": "d",
+"v": "约 624–704"
+},
+{
+"op": "pset",
+"id": "P_bertha",
+"f": "d",
+"v": "约 565–约 601 后（卒年不详，616 年前）"
+},
+{
+"op": "pset",
+"id": "P_merkurios",
+"f": "d",
+"v": "卒约 710 后（在位约 697–710 后）"
+},
+{
+"op": "pset",
+"id": "P_willehad",
+"f": "d",
+"v": "约 735/745–789"
+},
+{
+"op": "pset",
+"id": "P_aelfric",
+"f": "d",
+"v": "约 955–约 1010"
+},
+{
+"op": "pset",
+"id": "P_optatus",
+"f": "d",
+"v": "4 世纪（活动约 364–385）"
+},
+{
+"op": "pset",
+"id": "P_ishoyahbIII",
+"f": "d",
+"v": "约 580–659"
+},
+{
+"op": "pset",
+"id": "P_ezana",
+"f": "d",
+"v": "生卒不详（约 320 年代–约 360 年在位）"
+},
+{
+"op": "pset",
+"id": "P_paulosF",
+"f": "d",
+"v": "? –?（707 年在任）"
+},
+{
+"op": "pset",
+"id": "P_caelestius",
+"f": "d",
+"v": "生卒不详（约 400–431 年后有活动；维基数据 380/500 为估算）"
+},
+{
+"op": "pset",
+"id": "P_athanasiusA",
+"f": "d",
+"v": "约 920–约 1003"
+},
+{
+"op": "pset",
+"id": "P_gregorySin",
+"f": "d",
+"v": "约 1260 年代–1346.11.27"
+},
+{
+"op": "pset",
+"id": "P_einhard",
+"f": "d",
+"v": "约 775–840.3.14"
+},
+{
+"op": "pset",
+"id": "P_ilarion",
+"f": "d",
+"v": "? –约 1054/1055 后"
+},
+{
+"op": "pset",
+"id": "P_frumentius",
+"f": "d",
+"v": "4 世纪初–约 383"
+},
+{
+"op": "pset",
+"id": "P_amoun",
+"f": "d",
+"v": "约 294–约 356"
+},
+{
+"op": "pset",
+"id": "P_auxentius",
+"f": "d",
+"v": "4 世纪下半（活动约 380s）"
+},
+{
+"op": "pset",
+"id": "P_johnExarch",
+"f": "d",
+"v": "9 世纪中–10 世纪上半（活动约 890–927）"
+},
+{
+"op": "pset",
+"id": "P_hadewijch",
+"f": "d",
+"v": "13 世纪上半（活动约 1220–1260）"
+},
+{
+"op": "pset",
+"id": "P_servatius",
+"f": "d",
+"v": "4 世纪（活动约 343–359）"
+},
+{
+"op": "pset",
+"id": "P_bernardS",
+"f": "d",
+"v": "约 1085–约 1160（不确）"
+},
+{
+"op": "pset",
+"id": "P_nicholasI",
+"f": "d",
+"v": "约 800–867.11.13"
+},
+{
+"op": "pset",
+"id": "P_henryL",
+"f": "d",
+"v": "?–约 1148"
+},
+{
+"op": "pset",
+"id": "P_timotheos",
+"f": "qid",
+"v": "Q104822654"
+},
+{
+"op": "pset",
+"id": "P_matthewE",
+"f": "d",
+"v": "1271/72–约 1355/60"
+},
+{
+"op": "pset",
+"id": "P_alexisM",
+"f": "qid",
+"v": "Q717251"
+},
+{
+"op": "pset",
+"id": "P_biel",
+"f": "d",
+"v": "约 1410/1415–1495"
+},
+{
+"op": "pset",
+"id": "P_ambrosiaster",
+"f": "d",
+"v": "活动约 366–384"
+},
+{
+"op": "pset",
+"id": "P_irnerius",
+"f": "d",
+"v": "约 1050–1125 年后"
+},
+{
+"op": "pset",
+"id": "P_abrahamK",
+"f": "d",
+"v": "约 491/492–588"
+},
+{
+"op": "pset",
+"id": "P_johnS",
+"f": "d",
+"v": "约 1110/1120–1180.10.25"
+},
+{
+"op": "pset",
+"id": "P_jacobAbuna",
+"f": "qid",
+"v": "Q6118265"
+},
+{
+"op": "pset",
+"id": "P_gilbert",
+"f": "d",
+"v": "约 1085–1154.9.4"
+},
+{
+"op": "pset",
+"id": "P_honoratus",
+"f": "d",
+"v": "约 350/365–429/430.1.6?"
+},
+{
+"op": "pset",
+"id": "P_petronilla",
+"f": "d",
+"v": "约 1080–1149.4.24"
+}
+]

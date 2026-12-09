@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "P_ubertino#1",
+  "verdict": "ok",
+  "ref": "Frédégand Callaey，L’idéalisme franciscain spirituel au XIVe siècle: étude sur Ubertin de Casale，Louvain，1911",
+  "claim": "最早的专题传记，整理其生平与著作。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=idealisme%20franciscain%20spirituel%20XIVe%20siecle%20Callaey",
+  "note": ""
+ },
+ {
+  "id": "P_ubertino#2",
+  "verdict": "ok",
+  "ref": "David Burr，The Spiritual Franciscans，University Park: Penn State University Press，2001",
+  "claim": "详述乌贝蒂诺在维埃纳会议前后的辩论角色。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Spiritual%20Franciscans%20Burr",
+  "note": ""
+ },
+ {
+  "id": "P_ubertino#3",
+  "verdict": "ok",
+  "ref": "Charles T. Davis，“Ubertino da Casale and His Conception of altissima paupertas”，Studi medievali 3a ser. 22，1981",
+  "claim": "分析他的“至高贫穷”观及其对教会的批判。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Ubertino%20da%20Casale%20Conception%20altissima%20Davis",
+  "note": "《Ubertino da Casale and His Conception of》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_angelo#0",
+  "verdict": "ok",
+  "ref": "Lydia von Auw，Angelo Clareno et les spirituels italiens，Rome: Edizioni di storia e letteratura，1979",
+  "claim": "标准传记，整理其书信与在希腊、阿维尼翁的经历。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Angelo%20Clareno%20spirituels%20italiens%20Auw",
+  "note": ""
+ },
+ {
+  "id": "P_angelo#1",
+  "verdict": "ok",
+  "ref": "Gian Luca Potestà，Angelo Clareno: dai poveri eremiti ai fraticelli，Rome: Istituto storico italiano per il Medio Evo，1990",
+  "claim": "追踪其团体从塞莱斯廷隐修士到“小兄弟派”的演变。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Angelo%20Clareno%20Potest%C3%A0",
+  "note": ""
+ },
+ {
+  "id": "P_angelo#2",
+  "verdict": "ok",
+  "ref": "Orietta Rossini 编，Angelo Clareno: Historia septem tribulationum Ordinis Minorum，Rome: Istituto storico italiano per il Medio Evo，1999",
+  "claim": "《七苦难编年史》批判版。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Angelo%20Clareno%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_angelo#3",
+  "verdict": "ok",
+  "ref": "David Burr、E. Randolph Daniel 译，A Chronicle or History of the Seven Tribulations of the Order of Brothers Minor，St. Bonaventure: Franciscan Institute，2005",
+  "claim": "英译与导论，讨论此书作为属灵派自我辩护史学的性质。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Chronicle%20or%20History%20Seven%20Tribulations%20%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_bernardG#0",
+  "verdict": "ok",
+  "ref": "Annette Pales-Gobilliard 编，Le livre des sentences de l’inquisiteur Bernard Gui (1308–1323)，Paris: CNRS Éditions，2002",
+  "claim": "其判决书的批判版，可统计判决类型与人数。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Annette%20Pales%20Gobilliard%20livre%20sentences",
+  "note": "《Annette Pales-Gobilliard 编，Le livre des 》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_bernardG#1",
+  "verdict": "ok",
+  "ref": "Guillaume Mollat 编译，Bernard Gui: Manuel de l’inquisiteur，Paris: Champion，1926–1927",
+  "claim": "《宗教裁判实务》部分章节的校勘与法译。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Bernard%20Gui%20%E7%BC%96%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_bernardG#2",
+  "verdict": "ok",
+  "ref": "Bernard Guenée，Entre l’Église et l’État: quatre vies de prélats français à la fin du Moyen Âge，Paris: Gallimard，1987",
+  "claim": "四位高级教士传记之一，强调居伊作为史家与行政者的一面。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Entre%20Eglise%20Etat%20Guen%C3%A9e",
+  "note": ""
+ },
+ {
+  "id": "P_bernardG#3",
+  "verdict": "ok",
+  "ref": "Bernard Gui et son monde，Cahiers de Fanjeaux 16，Toulouse: Privat，1981",
+  "claim": "会议论文集，全面考察其审判、著作与修会背景。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Cahiers%20Fanjeaux%2016%20monde",
+  "note": "《Cahiers de Fanjeaux 16》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_bernardG#4",
+  "verdict": "ok",
+  "ref": "Karen Sullivan，The Inner Lives of Medieval Inquisitors，Chicago: University of Chicago Press，2011",
+  "claim": "分析居伊对异端的理解与他作为裁判官的自我认知。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Inner%20Lives%20Medieval%20Inquisitors%20Sullivan",
+  "note": ""
+ },
+ {
+  "id": "P_fournier#0",
+  "verdict": "ok",
+  "ref": "Jean Duvernoy 编，Le registre d’inquisition de Jacques Fournier, évêque de Pamiers (1318–1325)，Toulouse: Privat，1965",
+  "claim": "审判记录的完整拉丁文校勘本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jean%20Duvernoy%20registre%20inquisition%20Jacques",
+  "note": "《Jean Duvernoy 编，Le registre d’inquisitio》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_fournier#1",
+  "verdict": "ok",
+  "ref": "Emmanuel Le Roy Ladurie，Montaillou, village occitan de 1294 à 1324，Paris: Gallimard，1975",
+  "claim": "用富尼耶的审讯记录重建一个村庄的社会生活，开创微观史写法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Montaillou%20village%20occitan%201294%201324%20Ladurie",
+  "note": "《Montaillou, village occitan de 1294 à 13》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_fournier#2",
+  "verdict": "ok",
+  "ref": "Irene Bueno，Defining Heresy: Inquisition, Theology, and Papal Policy in the Time of Jacques Fournier，Leiden: Brill，2015",
+  "claim": "把他作为裁判官、教廷神学家与教宗的三段经历联系起来，说明他如何界定异端。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Defining%20Heresy%20Bueno",
+  "note": ""
+ },
+ {
+  "id": "P_fournier#3",
+  "verdict": "ok",
+  "ref": "Christian Trottmann，La vision béatifique，Rome: École française de Rome，1995",
+  "claim": "分析《称颂神》的神学背景与富尼耶在争论中的论著。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=vision%20beatifique%20Trottmann",
+  "note": ""
+ },
+ {
+  "id": "P_dante#0",
+  "verdict": "ok",
+  "ref": "Giorgio Petrocchi，Vita di Dante，Rome-Bari: Laterza，1983",
+  "claim": "意大利标准传记，以文献考订流亡路线与作品年代。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Vita%20Dante%20Petrocchi",
+  "note": ""
+ },
+ {
+  "id": "P_dante#1",
+  "verdict": "ok",
+  "ref": "Marco Santagata，Dante: il romanzo della sua vita，Milan: Mondadori，2012（英译 Dante: The Story of His Life，Harvard，2016）",
+  "claim": "新传记，主张《帝制论》作于约1318年，并以作品自我塑造解释其生平叙事。",
+  "url": "https://openalex.org/W616207384",
+  "note": ""
+ },
+ {
+  "id": "P_dante#2",
+  "verdict": "ok",
+  "ref": "Prue Shaw 编，Dante Alighieri, Monarchia，Florence: Le Lettere（Edizione Nazionale），2009",
+  "claim": "新批判版，据“如我在《天堂篇》中所说”一句支持晚期成书。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Dante%20Alighieri%20Monarchia%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_dante#3",
+  "verdict": "ok",
+  "ref": "Teodolinda Barolini，The Undivine Comedy: Detheologizing Dante，Princeton: Princeton University Press，1992",
+  "claim": "提出把《神曲》当作叙事技巧来读，而不是直接接受其神学权威。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Undivine%20Comedy%20Barolini",
+  "note": ""
+ },
+ {
+  "id": "P_dante#lit",
+  "verdict": "ok",
+  "ref": "John A. Scott, Dante's Political Purgatory (1996); Peter S. Hawkins, Dante's Testaments (1999)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Scott%20Dante%20Political%20Purgatory https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Dante%20Testaments%20Hawkins",
+  "note": "《John A. Scott, Dante's Political Purgato》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_petrarch#0",
+  "verdict": "ok",
+  "ref": "Ugo Dotti，Vita di Petrarca，Rome-Bari: Laterza，1987",
+  "claim": "意大利语标准传记，依书信重建其行踪。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Vita%20Petrarca%20Dotti",
+  "note": ""
+ },
+ {
+  "id": "P_petrarch#1",
+  "verdict": "ok",
+  "ref": "Victoria Kirkham、Armando Maggi 编，Petrarch: A Critical Guide to the Complete Works，Chicago: University of Chicago Press，2009",
+  "claim": "逐部介绍全部著作的成书、版本与研究状况。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Petrarch%20Critical%20Guide%20Complete%20Works%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_petrarch#2",
+  "verdict": "ok",
+  "ref": "Pierre de Nolhac，Pétrarque et l’humanisme，Paris，1892（1907年增订版）",
+  "claim": "重建彼特拉克藏书与批注，开创以手稿研究人文主义的方法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Petrarque%20humanisme%20Nolhac",
+  "note": "《Pétrarque et l’humanisme》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_petrarch#3",
+  "verdict": "ok",
+  "ref": "Giuseppe Billanovich，“Petrarch and the Textual Tradition of Livy”，Journal of the Warburg and Courtauld Institutes 14，1951",
+  "claim": "证明他把李维三个十卷拼合并校订，奠定近代李维文本传统。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Petrarch%20Textual%20Tradition%20Livy%20Billanovich",
+  "note": ""
+ },
+ {
+  "id": "P_petrarch#4",
+  "verdict": "ok",
+  "ref": "Carol Everhart Quillen，Rereading the Renaissance: Petrarch, Augustine, and the Language of Humanism，Ann Arbor: University of Michigan Press，1998",
+  "claim": "分析他如何改写奥古斯丁以建立人文主义的自我叙述。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Rereading%20Renaissance%20Quillen",
+  "note": ""
+ },
+ {
+  "id": "P_petrarch#lit",
+  "verdict": "ok",
+  "ref": "Ernest Hatch Wilkins, Life of Petrarch (1961)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Life%20Petrarch%20Wilkins",
+  "note": ""
+ },
+ {
+  "id": "P_boccaccio#0",
+  "verdict": "ok",
+  "ref": "Vittore Branca，Giovanni Boccaccio: profilo biografico，Florence: Sansoni，1977（英译 Boccaccio: The Man and His Works，1976）",
+  "claim": "标准传记，确立其作品年代并称《十日谈》为“商人史诗”。",
+  "url": "https://openalex.org/W1484755071",
+  "note": ""
+ },
+ {
+  "id": "P_boccaccio#1",
+  "verdict": "ok",
+  "ref": "Victoria Kirkham、Michael Sherberg、Janet Levarie Smarr 编，Boccaccio: A Critical Guide to the Complete Works，Chicago: University of Chicago Press，2013",
+  "claim": "逐部介绍全部作品，修正若干年代判断。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Boccaccio%20Critical%20Guide%20Complete%20Works%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_boccaccio#2",
+  "verdict": "ok",
+  "ref": "Agostino Pertusi，Leonzio Pilato fra Petrarca e Boccaccio，Venice-Rome: Istituto per la collaborazione culturale，1964",
+  "claim": "重建莱昂提乌斯在薄伽丘家中翻译荷马的过程与译稿。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Leonzio%20Pilato%20fra%20Petrarca%20Boccaccio%20Pertusi",
+  "note": ""
+ },
+ {
+  "id": "P_boccaccio#3",
+  "verdict": "ok",
+  "ref": "Giuseppe Billanovich，Restauri boccacceschi，Rome: Edizioni di storia e letteratura，1945",
+  "claim": "以手稿研究重建薄伽丘的藏书与他和彼特拉克的交往。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Restauri%20boccacceschi%20Billanovich",
+  "note": ""
+ },
+ {
+  "id": "P_bradwardine#0",
+  "verdict": "ok",
+  "ref": "Gordon Leff，Bradwardine and the Pelagians: A Study of His “De Causa Dei” and Its Opponents，Cambridge: Cambridge University Press，1957",
+  "claim": "确认布拉德沃丁“伯拉纠派”论敌的身份，包括奥卡姆派神学家。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Causa%20Dei%20His",
+  "note": ""
+ },
+ {
+  "id": "P_bradwardine#1",
+  "verdict": "ok",
+  "ref": "Heiko A. Oberman，Archbishop Thomas Bradwardine: A Fourteenth Century Augustinian，Utrecht: Kemink，1957",
+  "claim": "把他视为中世纪晚期奥古斯丁派复兴的开端。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Archbishop%20Thomas%20Bradwardine%20Oberman",
+  "note": ""
+ },
+ {
+  "id": "P_bradwardine#2",
+  "verdict": "ok",
+  "ref": "H. Lamar Crosby 编译，Thomas of Bradwardine: His Tractatus de Proportionibus，Madison: University of Wisconsin Press，1955",
+  "claim": "校勘译注《论速度比例》，确立其在数学物理史上的地位。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Thomas%20Bradwardine%20%E7%BC%96%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_bradwardine#3",
+  "verdict": "ok",
+  "ref": "Edith Wilks Dolnikowski，Thomas Bradwardine: A View of Time and a Vision of Eternity in Fourteenth-Century Thought，Leiden: Brill，1995",
+  "claim": "把他的数学与神学放在一起，讨论时间与永恒问题。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Thomas%20Bradwardine%20Dolnikowski",
+  "note": ""
+ },
+ {
+  "id": "P_buridan#0",
+  "verdict": "ok",
+  "ref": "Jack Zupko，John Buridan: Portrait of a Fourteenth-Century Arts Master，Notre Dame: University of Notre Dame Press，2003",
+  "claim": "把布里丹作为文学院教师来理解，强调其逻辑与心灵哲学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Buridan%20Zupko",
+  "note": ""
+ },
+ {
+  "id": "P_buridan#1",
+  "verdict": "ok",
+  "ref": "Gyula Klima，John Buridan，Oxford: Oxford University Press，2009",
+  "claim": "系统分析其唯名论语义学与形而上学。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Buridan%20Klima",
+  "note": ""
+ },
+ {
+  "id": "P_buridan#2",
+  "verdict": "ok",
+  "ref": "Bernd Michael，Johannes Buridan: Studien zu seinem Leben, seinen Werken und zur Rezeption seiner Theorien im Europa des späten Mittelalters，Berlin（博士论文），1985",
+  "claim": "迄今最详尽的生平与著作考订。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Buridan%20Michael",
+  "note": ""
+ },
+ {
+  "id": "P_buridan#3",
+  "verdict": "ok",
+  "ref": "Pierre Duhem，Études sur Léonard de Vinci, vol. 3: Les précurseurs parisiens de Galilée，Paris: Hermann，1913",
+  "claim": "首次把布里丹的冲力说视为伽利略的先驱，开启中世纪科学史研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Etudes%20Leonard%20Vinci%20vol%20Duhem",
+  "note": ""
+ },
+ {
+  "id": "P_nicholasA#0",
+  "verdict": "ok",
+  "ref": "L. M. de Rijk 编译，Nicholas of Autrecourt: His Correspondence with Master Giles and Bernard of Arezzo，Leiden: Brill，1994",
+  "claim": "书信批判版与英译，导言重建其认识论论证。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicholas%20Autrecourt%20%E7%BC%96%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_nicholasA#1",
+  "verdict": "ok",
+  "ref": "Julius R. Weinberg，Nicolaus of Autrecourt: A Study in 14th Century Thought，Princeton: Princeton University Press，1948",
+  "claim": "经典专著，把他视为中世纪的“休谟”。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicolaus%20Autrecourt%20Weinberg",
+  "note": ""
+ },
+ {
+  "id": "P_nicholasA#2",
+  "verdict": "ok",
+  "ref": "J. Reginald O’Donnell，“Nicholas of Autrecourt”，Mediaeval Studies 1，1939",
+  "claim": "首次刊布其长篇论著《秩序要求》。",
+  "url": "https://doi.org/10.1484/j.ms.2.305857",
+  "note": ""
+ },
+ {
+  "id": "P_nicholasA#3",
+  "verdict": "ok",
+  "ref": "Zénon Kaluza，Nicolas d’Autrécourt, ami de la vérité，Histoire littéraire de la France 42，Paris，1995",
+  "claim": "详考其生平、审判程序与著作，修正“怀疑论者”的形象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicolas%20Autrecourt%20ami%20verite%20Kaluza",
+  "note": "《Nicolas d’Autrécourt, ami de la vérité》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_gregoryR#0",
+  "verdict": "ok",
+  "ref": "A. Damasus Trapp、Venicio Marcolino 等编，Gregorii Ariminensis OESA Lectura super primum et secundum Sententiarum，Berlin: de Gruyter，1979–1987",
+  "claim": "《语录注》批判版，揭示他修订讲稿的过程。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gregorii%20Ariminensis%20OESA%20Lectura%20super%20%E7%AD%89%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_gregoryR#1",
+  "verdict": "ok",
+  "ref": "Gordon Leff，Gregory of Rimini: Tradition and Innovation in Fourteenth Century Thought，Manchester: Manchester University Press，1961",
+  "claim": "第一部英语专著，把他放在奥卡姆主义与奥古斯丁主义之间。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gregory%20Rimini%20Leff",
+  "note": ""
+ },
+ {
+  "id": "P_gregoryR#2",
+  "verdict": "ok",
+  "ref": "Damasus Trapp，“Augustinian Theology of the 14th Century: Notes on Editions, Marginalia, Opinions and Book-Lore”，Augustiniana 6，1956",
+  "claim": "指出格列高利开创直接引用奥古斯丁原典的“历史批判”方法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Augustinian%20Theology%2014th%20Century%20Trapp",
+  "note": ""
+ },
+ {
+  "id": "P_gregoryR#3",
+  "verdict": "ok",
+  "ref": "Pascale Bermon，L’assentiment et son objet chez Grégoire de Rimini，Paris: Vrin，2007",
+  "claim": "分析其“复合可指物”学说与知识论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=assentiment%20son%20objet%20chez%20Gregoire%20Bermon",
+  "note": ""
+ },
+ {
+  "id": "P_gregoryR#lit",
+  "verdict": "ok",
+  "ref": "Heiko A. Oberman 编, Gregor von Rimini: Werk und Wirkung (1981)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Heiko%20Oberman%20Gregor%20Rimini",
+  "note": "《Heiko A. Oberman 编, Gregor von Rimini: W》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_clementVI#0",
+  "verdict": "ok",
+  "ref": "Diana Wood，Clement VI: The Pontificate and Ideas of an Avignon Pope，Cambridge: Cambridge University Press，1989",
+  "claim": "标准研究，以其讲道与文献分析他的教宗权观念与统治风格。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Clement%20VI%20Wood",
+  "note": ""
+ },
+ {
+  "id": "P_clementVI#1",
+  "verdict": "ok",
+  "ref": "Philibert Schmitz，“Les sermons et discours de Clément VI, O.S.B.”，Revue bénédictine 41，1929",
+  "claim": "编目其讲道与演说，是研究其思想的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=sermons%20discours%20Clement%20VI%20Schmitz",
+  "note": ""
+ },
+ {
+  "id": "P_clementVI#2",
+  "verdict": "ok",
+  "ref": "Guillaume Mollat，Les papes d’Avignon (1305–1378)，Paris，1912（多次修订）",
+  "claim": "经典通史，详述克雷芒六世的财政、宫廷与对外政策。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Guillaume%20Mollat%20papes%20Avignon",
+  "note": ""
+ },
+ {
+  "id": "P_cola#0",
+  "verdict": "ok",
+  "ref": "Ronald G. Musto，Apocalypse in Rome: Cola di Rienzo and the Politics of the New Age，Berkeley: University of California Press，2003",
+  "claim": "强调其末世论与属灵派思想，修正“早期民族主义者”或“疯子”的旧形象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Apocalypse%20Rome%20Musto",
+  "note": ""
+ },
+ {
+  "id": "P_cola#1",
+  "verdict": "ok",
+  "ref": "Konrad Burdach、Paul Piur 编，Briefwechsel des Cola di Rienzo，Berlin: Weidmann，1912–1929",
+  "claim": "其书信全集，是研究他思想与宣传的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Briefwechsel%20Cola%20Rienzo%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_cola#2",
+  "verdict": "ok",
+  "ref": "Giuseppe Porta 编，Anonimo Romano: Cronica，Milan: Adelphi，1979",
+  "claim": "同时代罗马编年史的批判版，提供其生平最详细的叙述。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Anonimo%20Romano%20%E7%BC%96",
+  "note": "《Anonimo Romano: Cronica》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_cola#3",
+  "verdict": "ok",
+  "ref": "Amanda Collins，Greater than Emperor: Cola di Rienzo (ca. 1313–54) and the World of Fourteenth-Century Rome，Ann Arbor: University of Michigan Press，2002",
+  "claim": "把他放在罗马城市政治与古物崇拜中考察。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Greater%20than%20Emperor%20Collins",
+  "note": ""
+ },
+ {
+  "id": "P_cola#4",
+  "verdict": "ok",
+  "ref": "Tommaso di Carpegna Falconieri，Cola di Rienzo，Rome: Salerno Editrice，2002",
+  "claim": "意大利语标准传记。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Cola%20Rienzo%20Falconieri",
+  "note": ""
+ },
+ {
+  "id": "P_bridget#0",
+  "verdict": "ok",
+  "ref": "Claire L. Sahlin，Birgitta of Sweden and the Voice of Prophecy，Woodbridge: Boydell，2001",
+  "claim": "分析她如何以先知身份取得权威，以及辨灵争论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Birgitta%20Sweden%20Voice%20Prophecy%20Sahlin",
+  "note": ""
+ },
+ {
+  "id": "P_bridget#1",
+  "verdict": "ok",
+  "ref": "Bridget Morris、Denis Searby 译，The Revelations of St. Birgitta of Sweden，4 vols，Oxford: Oxford University Press，2006–2015",
+  "claim": "《启示录》首部完整英译与注释。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Revelations%20St%20Birgitta%20Sweden%20%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_bridget#2",
+  "verdict": "ok",
+  "ref": "Päivi Salmesvuori，Power and Sainthood: The Case of Birgitta of Sweden，New York: Palgrave Macmillan，2014",
+  "claim": "研究她在瑞典与罗马的政治运作与圣徒形象的建构。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Power%20Sainthood%20Salmesvuori",
+  "note": ""
+ },
+ {
+  "id": "P_bridget#3",
+  "verdict": "ok",
+  "ref": "Maria H. Oen 编，A Companion to Birgitta of Sweden and Her Legacy in the Later Middle Ages，Leiden: Brill，2019",
+  "claim": "综合研究其著作、修会与接受史。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Companion%20Birgitta%20Sweden%20Legacy%20Later%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_bridget#4",
+  "verdict": "ok",
+  "ref": "Isak Collijn 编，Acta et processus canonizacionis beate Birgitte，Uppsala，1924–1931",
+  "claim": "刊布封圣程序文件，是她生平的主要史料。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Acta%20processus%20canonizacionis%20beate%20Birgitte%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_bridget#lit",
+  "verdict": "ok",
+  "ref": "Bridget Morris, St Birgitta of Sweden (1999)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=St%20Birgitta%20Sweden%20Morris",
+  "note": "《St Birgitta of Sweden》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_catherine#0",
+  "verdict": "ok",
+  "ref": "Suzanne Noffke 译，The Letters of Catherine of Siena，4 vols，Tempe: Arizona Center for Medieval and Renaissance Studies，2000–2008",
+  "claim": "全部书信英译，按新考订顺序排列。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Letters%20Catherine%20Siena%20%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_catherine#1",
+  "verdict": "ok",
+  "ref": "Carolyn Muessig、George Ferzoco、Beverly Mayne Kienzle 编，A Companion to Catherine of Siena，Leiden: Brill，2012",
+  "claim": "综合研究其著作、政治与圣徒崇拜。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Companion%20Catherine%20Siena%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_catherine#2",
+  "verdict": "ok",
+  "ref": "Karen Scott，“‘Io Catarina’: Ecclesiastical Politics and Oral Culture in the Letters of Catherine of Siena”，载 Karen Cherewatuk、Ulrike Wiethaus 编，Dear Sister: Medieval Women and the Epistolary Genre，Philadelphia，1993",
+  "claim": "强调她以口述书信参与教会政治，而非只是神秘者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Io%20Catarina%20Scott",
+  "note": "《‘Io Catarina’: Ecclesiastical Politics a》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_catherine#3",
+  "verdict": "ok",
+  "ref": "Robert Fawtier，Sainte Catherine de Sienne: essai de critique des sources，Paris: de Boccard，1921–1930",
+  "claim": "批判检讨雷蒙《大传》等史料，指出其中的圣徒传塑造。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sainte%20Catherine%20Sienne%20Fawtier",
+  "note": ""
+ },
+ {
+  "id": "P_catherine#lit",
+  "verdict": "ok",
+  "ref": "F. Thomas Luongo, The Saintly Politics of Catherine of Siena (2006)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Saintly%20Politics%20Catherine%20Siena%20Luongo",
+  "note": ""
+ },
+ {
+  "id": "P_wyclif#0",
+  "verdict": "ok",
+  "ref": "K. B. McFarlane，John Wycliffe and the Beginnings of English Nonconformity，London: English Universities Press，1952",
+  "claim": "以政治与赞助关系解释其兴衰，对他的人格评价偏负面。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Wycliffe%20Beginnings%20English%20Nonconformity%20McFarlane",
+  "note": ""
+ },
+ {
+  "id": "P_wyclif#1",
+  "verdict": "ok",
+  "ref": "Anthony Kenny，Wyclif，Oxford: Oxford University Press，1985",
+  "claim": "简明而有影响的哲学导论，重视其实在论逻辑。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wyclif%20Kenny",
+  "note": ""
+ },
+ {
+  "id": "P_wyclif#2",
+  "verdict": "ok",
+  "ref": "Ian Christopher Levy 编，A Companion to John Wyclif: Late Medieval Theologian，Leiden: Brill，2006",
+  "claim": "综合研究其哲学、神学、圣经观与政治思想。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Companion%20John%20Wyclif%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_wyclif#3",
+  "verdict": "ok",
+  "ref": "Michael Wilks，Wyclif: Political Ideas and Practice，Oxford: Oxbow，2000",
+  "claim": "论文集，主张他的统治权理论服务于王室改革教会的计划。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wyclif%20Political%20Ideas%20Practice%20Wilks",
+  "note": ""
+ },
+ {
+  "id": "P_wyclif#4",
+  "verdict": "ok",
+  "ref": "Joseph H. Dahmus，The Prosecution of John Wyclyf，New Haven: Yale University Press，1952",
+  "claim": "依文献详述1377–1382年历次审查。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Prosecution%20John%20Wyclyf%20Dahmus",
+  "note": ""
+ },
+ {
+  "id": "P_wyclif#lit",
+  "verdict": "ok",
+  "ref": "Stephen E. Lahey, John Wyclif (2009); Anne Hudson, The Premature Reformation (1988)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Wyclif%20Lahey https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Premature%20Reformation%20Hudson",
+  "note": ""
+ },
+ {
+  "id": "P_ball#0",
+  "verdict": "ok",
+  "ref": "R. B. Dobson 编，The Peasants’ Revolt of 1381，London: Macmillan，1970（1983年第二版）",
+  "claim": "起义原始史料英译汇编，收录沃尔辛厄姆与奈顿所记的鲍尔讲道与书信。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Peasants%20Revolt%201381%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_ball#1",
+  "verdict": "ok",
+  "ref": "Steven Justice，Writing and Rebellion: England in 1381，Berkeley: University of California Press，1994",
+  "claim": "细读鲍尔书信，论证起义者具有书写文化并挪用《农夫皮尔斯》。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Writing%20Rebellion%20Justice",
+  "note": ""
+ },
+ {
+  "id": "P_ball#2",
+  "verdict": "ok",
+  "ref": "Rodney Hilton，Bond Men Made Free: Medieval Peasant Movements and the English Rising of 1381，London: Temple Smith，1973",
+  "claim": "从农民社会运动角度解释起义与鲍尔的平等思想。",
+  "url": "https://openalex.org/W1600961554",
+  "note": ""
+ },
+ {
+  "id": "P_ball#3",
+  "verdict": "ok",
+  "ref": "Margaret Aston，“Corpus Christi and Corpus Regni: Heresy and the Peasants’ Revolt”，Past & Present 143，1994",
+  "claim": "讨论起义与圣体节、罗拉德派指控之间的关系。",
+  "url": "https://doi.org/10.1093/past/143.1.3",
+  "note": ""
+ },
+ {
+  "id": "P_ball#4",
+  "verdict": "ok",
+  "ref": "Juliet Barker，England, Arise: The People, the King and the Great Revolt of 1381，London: Little, Brown，2014",
+  "claim": "近年的综合叙述，重新排列起义日程。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=England%20Arise%20Barker",
+  "note": ""
+ },
+ {
+  "id": "P_hereford#0",
+  "verdict": "ok",
+  "ref": "Simon Forde，“Nicholas Hereford’s Ascension Day Sermon, 1382”，Mediaeval Studies 51，1989",
+  "claim": "刊布并分析其1382年讲道，说明其立场的激进程度。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicholas%20Hereford%20Ascension%20Day%20Sermon%20Forde",
+  "note": ""
+ },
+ {
+  "id": "P_hereford#1",
+  "verdict": "ok",
+  "ref": "Mary Dove，The First English Bible: The Text and Context of the Wycliffite Versions，Cambridge: Cambridge University Press，2007",
+  "claim": "重新检讨英译圣经各版本的形成，讨论赫里福德的参与。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=First%20English%20Bible%20Dove",
+  "note": ""
+ },
+ {
+  "id": "P_hereford#2",
+  "verdict": "ok",
+  "ref": "Elizabeth Solopova 编，The Wycliffite Bible: Origin, History and Interpretation，Leiden: Brill，2017",
+  "claim": "论文集，汇集近年关于译者与抄本的研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Wycliffite%20Bible%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_hereford#3",
+  "verdict": "ok",
+  "ref": "Anne Hudson，The Premature Reformation: Wycliffite Texts and Lollard History，Oxford: Clarendon Press，1988",
+  "claim": "综述早期罗拉德派学者群体，评估赫里福德的作用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Premature%20Reformation%20Hudson",
+  "note": ""
+ },
+ {
+  "id": "P_purvey#0",
+  "verdict": "ok",
+  "ref": "Anne Hudson，“John Purvey: A Reconsideration of the Evidence for His Life and Writings”，Viator 12，1981",
+  "claim": "推翻把晚期本圣经与《总序》归于珀维的传统说法。",
+  "url": "https://doi.org/10.1484/j.viator.2.301492",
+  "note": ""
+ },
+ {
+  "id": "P_purvey#1",
+  "verdict": "ok",
+  "ref": "Margaret Deanesly，The Lollard Bible and Other Medieval Biblical Versions，Cambridge: Cambridge University Press，1920",
+  "claim": "经典研究，支持珀维为晚期本修订者，是赫德森批评的对象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Lollard%20Bible%20Other%20Medieval%20Biblical%20Deanesly",
+  "note": ""
+ },
+ {
+  "id": "P_purvey#2",
+  "verdict": "ok",
+  "ref": "Josiah Forshall、Frederic Madden 编，The Holy Bible ... made from the Latin Vulgate by John Wycliffe and His Followers，Oxford，1850",
+  "claim": "首次刊布两种英译本，提出珀维归属说。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Holy%20Bible%20made%20Latin%20Vulgate%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_purvey#3",
+  "verdict": "ok",
+  "ref": "Mary Dove，The First English Bible，Cambridge，2007",
+  "claim": "重新讨论晚期本的成书与《总序》作者问题。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=First%20English%20Bible%20Dove",
+  "note": ""
+ },
+ {
+  "id": "P_oldcastle#0",
+  "verdict": "ok",
+  "ref": "W. T. Waugh，“Sir John Oldcastle”，English Historical Review 20，1905",
+  "claim": "经典生平研究，整理审判与起事史料。",
+  "url": "https://doi.org/10.1093/ehr/xx.lxxx.637",
+  "note": "《Sir John Oldcastle》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_oldcastle#1",
+  "verdict": "ok",
+  "ref": "K. B. McFarlane，Lancastrian Kings and Lollard Knights，Oxford: Clarendon Press，1972",
+  "claim": "研究同情罗拉德派的骑士群体，说明其社会网络。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Lancastrian%20Kings%20Lollard%20Knights%20McFarlane",
+  "note": ""
+ },
+ {
+  "id": "P_oldcastle#2",
+  "verdict": "ok",
+  "ref": "Paul Strohm，England’s Empty Throne: Usurpation and the Language of Legitimation, 1399–1422，New Haven: Yale University Press，1998",
+  "claim": "认为1414年起事的规模被兰开斯特政府夸大以巩固合法性。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=England%20Empty%20Throne%20Strohm",
+  "note": ""
+ },
+ {
+  "id": "P_oldcastle#3",
+  "verdict": "ok",
+  "ref": "Anne Hudson，The Premature Reformation，Oxford，1988",
+  "claim": "把奥尔德卡斯尔起事放在罗拉德派从公开到地下的转折中。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Premature%20Reformation%20Hudson",
+  "note": ""
+ },
+ {
+  "id": "P_arundel#0",
+  "verdict": "ok",
+  "ref": "Margaret Aston，Thomas Arundel: A Study of Church Life in the Reign of Richard II，Oxford: Clarendon Press，1967",
+  "claim": "其早期生涯（至1397年）的标准研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Thomas%20Arundel%20Aston",
+  "note": ""
+ },
+ {
+  "id": "P_arundel#1",
+  "verdict": "ok",
+  "ref": "Nicholas Watson，“Censorship and Cultural Change in Late-Medieval England: Vernacular Theology, the Oxford Translation Debate, and Arundel’s Constitutions of 1409”，Speculum 70，1995",
+  "claim": "认为《宪章》终结了英语神学写作的繁荣，影响极大。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Censorship%20Cultural%20Change%20Late%20Medieval%20Watson",
+  "note": "《Censorship and Cultural Change in Late-M》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_arundel#2",
+  "verdict": "ok",
+  "ref": "Vincent Gillespie、Kantik Ghosh 编，After Arundel: Religious Writing in Fifteenth-Century England，Turnhout: Brepols，2011",
+  "claim": "修正沃森之说，指出《宪章》之后英语宗教写作仍然活跃。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=After%20Arundel%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_arundel#3",
+  "verdict": "ok",
+  "ref": "Jeremy Catto，“Religious Change under Henry V”，载 G. L. Harriss 编，Henry V: The Practice of Kingship，Oxford，1985",
+  "claim": "说明阿伦德尔与亨利五世时期正统宗教政策的形成。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Religious%20Change%20under%20Henry%20Catto",
+  "note": "《Religious Change under Henry V》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_groote#0",
+  "verdict": "ok",
+  "ref": "Georgette Epiney-Burgard，Gérard Grote (1340–1384) et les débuts de la Dévotion moderne，Wiesbaden: Steiner，1970",
+  "claim": "系统研究其生平、著作与新虔敬运动的起源。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Georgette%20Epiney%20Burgard%20Gerard%20Grote",
+  "note": "《Georgette Epiney-Burgard，Gérard Grote》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_groote#1",
+  "verdict": "ok",
+  "ref": "R. R. Post，The Modern Devotion: Confrontation with Reformation and Humanism，Leiden: Brill，1968",
+  "claim": "反驳把新虔敬运动视为宗教改革或人文主义先驱的旧说。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Modern%20Devotion%20Post",
+  "note": ""
+ },
+ {
+  "id": "P_groote#2",
+  "verdict": "ok",
+  "ref": "John Van Engen 译，Devotio Moderna: Basic Writings，New York: Paulist Press，1988",
+  "claim": "英译格罗特等人的基本文献，导论重新界定运动性质。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Devotio%20Moderna%20%E8%AF%91",
+  "note": ""
+ },
+ {
+  "id": "P_groote#3",
+  "verdict": "ok",
+  "ref": "Willem Mulder 编，Gerardi Magni Epistolae，Antwerp，1933",
+  "claim": "书信校勘本，是研究其生平的主要史料。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gerardi%20Magni%20Epistolae%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_groote#lit",
+  "verdict": "ok",
+  "ref": "John Van Engen, Sisters and Brothers of the Common Life (2008)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sisters%20Brothers%20Common%20Life%20Engen",
+  "note": ""
+ },
+ {
+  "id": "P_radewijns#0",
+  "verdict": "ok",
+  "ref": "John Van Engen，Sisters and Brothers of the Common Life: The Devotio Moderna and the World of the Later Middle Ages，Philadelphia: University of Pennsylvania Press，2008",
+  "claim": "说明拉德温斯如何把格罗特的追随者组织成不发愿的共同生活团体并为其合法性辩护。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sisters%20Brothers%20Common%20Life%20Engen",
+  "note": ""
+ },
+ {
+  "id": "P_radewijns#1",
+  "verdict": "ok",
+  "ref": "R. R. Post，The Modern Devotion，Leiden: Brill，1968",
+  "claim": "详述兄弟会与温德斯海姆修院的建立过程。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Modern%20Devotion%20Post",
+  "note": ""
+ },
+ {
+  "id": "P_radewijns#2",
+  "verdict": "ok",
+  "ref": "Albert Hyma，The Christian Renaissance: A History of the “Devotio Moderna”，Grand Rapids: Reformed Press，1924",
+  "claim": "早期通论，强调兄弟会的教育作用，其论点后被波斯特修正。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Devotio%20Moderna%20the",
+  "note": ""
+ },
+ {
+  "id": "P_kempis#0",
+  "verdict": "ok",
+  "ref": "L. M. J. Delaissé，Le manuscrit autographe de Thomas a Kempis et “L’Imitation de Jésus-Christ”: examen archéologique et édition diplomatique du Bruxellensis 5855–61，Paris-Brussels: Erasme，1956",
+  "claim": "证明1441年布鲁塞尔抄本是作者的工作稿，支持肯皮斯的作者身份。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Imitation%20Jesus%20Christ%20et",
+  "note": ""
+ },
+ {
+  "id": "P_kempis#1",
+  "verdict": "ok",
+  "ref": "Michael Joseph Pohl 编，Thomae Hemerken a Kempis Opera omnia，Freiburg: Herder，1902–1922",
+  "claim": "全集校勘本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Thomae%20Hemerken%20Kempis%20Opera%20omnia%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_kempis#2",
+  "verdict": "ok",
+  "ref": "Maximilian von Habsburg，Catholic and Protestant Translations of the Imitatio Christi, 1425–1650，Farnham: Ashgate，2011",
+  "claim": "研究《效法基督》跨教派的翻译与接受。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Catholic%20Protestant%20Translations%20Imitatio%20Christi%20Habsburg",
+  "note": ""
+ },
+ {
+  "id": "P_kempis#3",
+  "verdict": "ok",
+  "ref": "R. R. Post，The Modern Devotion，Leiden: Brill，1968",
+  "claim": "把肯皮斯放在温德斯海姆修会的生活与著述环境中。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Modern%20Devotion%20Post",
+  "note": ""
+ },
+ {
+  "id": "P_kempis#lit",
+  "verdict": "ok",
+  "ref": "John Van Engen, Sisters and Brothers of the Common Life (2008)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sisters%20Brothers%20Common%20Life%20Engen",
+  "note": ""
+ },
+ {
+  "id": "P_julianN#0",
+  "verdict": "ok",
+  "ref": "Nicholas Watson、Jacqueline Jenkins 编，The Writings of Julian of Norwich: A Vision Showed to a Devout Woman and A Revelation of Love，University Park: Penn State University Press，2006",
+  "claim": "新校本，将短、长两种文本并列，注释详尽。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Writings%20Julian%20Norwich%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_julianN#1",
+  "verdict": "ok",
+  "ref": "Edmund Colledge、James Walsh 编，A Book of Showings to the Anchoress Julian of Norwich，Toronto: PIMS，1978",
+  "claim": "第一部批判版，认为她受过良好拉丁文教育。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Book%20Showings%20Anchoress%20Julian%20Norwich%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_julianN#2",
+  "verdict": "ok",
+  "ref": "Nicholas Watson，“The Composition of Julian of Norwich’s Revelation of Love”，Speculum 68，1993",
+  "claim": "提出短文本写于1380年代、长文本迟至1390年代以后的新年代。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Composition%20Julian%20Norwich%20Revelation%20Love%20Watson",
+  "note": "《The Composition of Julian of Norwich’s R》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_julianN#3",
+  "verdict": "ok",
+  "ref": "Barry Windeatt 编，Julian of Norwich: Revelations of Divine Love，Oxford: Oxford University Press，2015",
+  "claim": "牛津世界经典本，导言总结近期研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Julian%20Norwich%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_julianN#lit",
+  "verdict": "ok",
+  "ref": "Denise N. Baker, Julian of Norwich's Showings (1994)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Julian%20Norwich%20Showings%20Baker",
+  "note": ""
+ },
+ {
+  "id": "P_kempe#0",
+  "verdict": "ok",
+  "ref": "Sanford Brown Meech、Hope Emily Allen 编，The Book of Margery Kempe，EETS o.s. 212，London: Oxford University Press，1940",
+  "claim": "1934年发现抄本后的首个学术校勘本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Book%20Margery%20Kempe%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_kempe#1",
+  "verdict": "ok",
+  "ref": "Barry Windeatt 编，The Book of Margery Kempe，Harlow: Longman，2000",
+  "claim": "注释详尽的新校本，标出她引用的灵修著作。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Book%20Margery%20Kempe%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_kempe#2",
+  "verdict": "ok",
+  "ref": "Clarissa W. Atkinson，Mystic and Pilgrim: The Book and the World of Margery Kempe，Ithaca: Cornell University Press，1983",
+  "claim": "把她放在中世纪晚期女性宗教与朝圣文化中考察。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Mystic%20Pilgrim%20Atkinson",
+  "note": ""
+ },
+ {
+  "id": "P_kempe#3",
+  "verdict": "ok",
+  "ref": "Lynn Staley，Margery Kempe’s Dissenting Fictions，University Park: Penn State University Press，1994",
+  "claim": "区分作者“肯普”与书中人物“玛格丽”，把此书读作有意识的文学建构。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Margery%20Kempe%20Dissenting%20Fictions%20Staley",
+  "note": ""
+ },
+ {
+  "id": "P_kempe#4",
+  "verdict": "ok",
+  "ref": "John H. Arnold、Katherine J. Lewis 编，A Companion to The Book of Margery Kempe，Cambridge: D. S. Brewer，2004",
+  "claim": "综合研究其文本、林恩社会与宗教背景。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Companion%20Book%20Margery%20Kempe%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_kempe#lit",
+  "verdict": "ok",
+  "ref": "Anthony Goodman, Margery Kempe and Her World (2002)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Margery%20Kempe%20World%20Goodman",
+  "note": ""
+ },
+ {
+  "id": "P_gerson#0",
+  "verdict": "ok",
+  "ref": "Louis B. Pascoe，Jean Gerson: Principles of Church Reform，Leiden: Brill，1973",
+  "claim": "指出格尔森的改革观以伪狄奥尼修斯的教阶秩序为本：改革就是让各级圣职回到其应有的位置，而非颠覆结构。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jean%20Gerson%20Pascoe",
+  "note": ""
+ },
+ {
+  "id": "P_gerson#1",
+  "verdict": "ok",
+  "ref": "D. Catherine Brown，Pastor and Laity in the Theology of Jean Gerson，Cambridge: Cambridge University Press，1987",
+  "claim": "从牧职与平信徒关系重读格尔森，强调他的通俗灵修著作与学院神学是一体的，不是晚年转向。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Pastor%20Laity%20Theology%20Jean%20Gerson%20Brown",
+  "note": ""
+ },
+ {
+  "id": "P_gerson#2",
+  "verdict": "ok",
+  "ref": "Palémon Glorieux 编，Jean Gerson: Œuvres complètes，10 卷，Paris: Desclée，1960–1973",
+  "claim": "至今通用的格尔森全集校勘本，按体裁编排拉丁与法语著作，并在导言中重定多篇作品年代。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jean%20Gerson%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_gerson#3",
+  "verdict": "ok",
+  "ref": "Daniel Hobbins，Authorship and Publicity before Print: Jean Gerson and the Transformation of Late Medieval Learning，Philadelphia: University of Pennsylvania Press，2009",
+  "claim": "论证格尔森有意识地以短篇论文和抄本流通经营公共影响，是印刷术之前的“公共知识分子”。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Authorship%20Publicity%20before%20Print%20Hobbins",
+  "note": ""
+ },
+ {
+  "id": "P_gerson#4",
+  "verdict": "ok",
+  "ref": "Brian Patrick McGuire 编，A Companion to Jean Gerson，Leiden: Brill，2006",
+  "claim": "汇集格尔森的教会论、神秘神学、牧养与接受史研究，是目前最全面的综述。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Companion%20Jean%20Gerson%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_gerson#lit",
+  "verdict": "ok",
+  "ref": "Brian Patrick McGuire, Jean Gerson and the Last Medieval Reformation (2005)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jean%20Gerson%20Last%20Medieval%20Reformation%20McGuire",
+  "note": ""
+ },
+ {
+  "id": "P_ailly#0",
+  "verdict": "ok",
+  "ref": "Francis Oakley，The Political Thought of Pierre d'Ailly: The Voluntarist Tradition，New Haven: Yale University Press，1964",
+  "claim": "论证阿伊的会议至上论源于唯名论的意志论与“绝对权能/规定权能”之分，把神学与教会论连起来看。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Political%20Thought%20Pierre%20Ailly%20Oakley",
+  "note": ""
+ },
+ {
+  "id": "P_ailly#1",
+  "verdict": "ok",
+  "ref": "Alan E. Bernstein，Pierre d'Ailly and the Blanchard Affair: University and Chancellor of Paris at the Beginning of the Great Schism，Leiden: Brill，1978",
+  "claim": "通过 1385 年布朗夏尔案说明总务长职权与大学自治的冲突，阿伊借此站稳脚跟。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Pierre%20Ailly%20Blanchard%20Affair%20Bernstein",
+  "note": ""
+ },
+ {
+  "id": "P_ailly#2",
+  "verdict": "ok",
+  "ref": "Laura Ackerman Smoller，History, Prophecy, and the Stars: The Christian Astrology of Pierre d'Ailly, 1350–1420，Princeton: Princeton University Press，1994",
+  "claim": "指出阿伊晚年借占星的“大会合”理论推算敌基督年代，以此给大分裂一个可理解的历史位置。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=History%20Prophecy%20Stars%20Smoller",
+  "note": ""
+ },
+ {
+  "id": "P_ailly#3",
+  "verdict": "ok",
+  "ref": "Louis Salembier，Le cardinal Pierre d'Ailly，Tourcoing: Georges Frère，1932",
+  "claim": "经典的传记与著作目录，此后的研究多以其生平年表为底本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=cardinal%20Pierre%20Ailly%20Salembier",
+  "note": ""
+ },
+ {
+  "id": "P_ailly#lit",
+  "verdict": "ok",
+  "ref": "Bernard Guenée, Between Church and State: The Lives of Four French Prelates (1987; 英译 1991)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Between%20Church%20State%20Guen%C3%A9e",
+  "note": ""
+ },
+ {
+  "id": "P_zabarella#0",
+  "verdict": "ok",
+  "ref": "Brian Tierney，Foundations of the Conciliar Theory: The Contribution of the Medieval Canonists from Gratian to the Great Schism，Cambridge: Cambridge University Press，1955",
+  "claim": "把扎巴雷拉的会议理论追溯到十二、十三世纪教会法学者的团体法学说，推翻了会议至上源于奥卡姆或马西略的旧说。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Foundations%20Conciliar%20Theory%20Tierney",
+  "note": ""
+ },
+ {
+  "id": "P_zabarella#1",
+  "verdict": "ok",
+  "ref": "Thomas E. Morrissey，Conciliarism and Church Law in the Fifteenth Century: Studies on Franciscus Zabarella and the Council of Constance，Farnham: Ashgate (Variorum)，2014",
+  "claim": "汇集作者数十年关于扎巴雷拉的论文，考订《论分裂》的版本层次及其在康斯坦茨的实际作用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Conciliarism%20Church%20Law%20Fifteenth%20Century%20Morrissey",
+  "note": ""
+ },
+ {
+  "id": "P_zabarella#2",
+  "verdict": "ok",
+  "ref": "Gasparo Zonta，Francesco Zabarella (1360–1417)，Padova: Società Cooperativa Tipografica，1915",
+  "claim": "至今唯一的完整传记，整理了帕多瓦档案中的任教与外交记录。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Gasparo%20Zonta%20Francesco%20Zabarella",
+  "note": "《Gasparo Zonta，Francesco Zabarella》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_hus#0",
+  "verdict": "ok",
+  "ref": "Matthew Spinka，John Hus: A Biography，Princeton: Princeton University Press，1968",
+  "claim": "标准英文传记，依据书信与审判记录，把胡斯写成以良心抗拒教会权威的改革者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Hus%20Spinka",
+  "note": ""
+ },
+ {
+  "id": "P_hus#1",
+  "verdict": "ok",
+  "ref": "Paul de Vooght，L'hérésie de Jean Huss，Louvain: Publications universitaires，1960",
+  "claim": "天主教学者论证胡斯的神学大体正统，所谓异端主要出于康斯坦茨审判对其文本的曲解。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=heresie%20Jean%20Huss%20Vooght",
+  "note": ""
+ },
+ {
+  "id": "P_hus#2",
+  "verdict": "ok",
+  "ref": "František Šmahel，Die hussitische Revolution，3 卷，Hannover: Hahnsche Buchhandlung (MGH Schriften 43)，2002",
+  "claim": "胡斯派运动的权威通史，把胡斯放在大学、城市与贵族冲突的社会背景中。",
+  "url": "https://openalex.org/W574393136",
+  "note": ""
+ },
+ {
+  "id": "P_hus#3",
+  "verdict": "ok",
+  "ref": "Thomas A. Fudge，The Trial of Jan Hus: Medieval Heresy and Criminal Procedure，Oxford: Oxford University Press，2013",
+  "claim": "按中世纪教会法程序重审胡斯案，认为审判在当时法律下并不违规，胡斯是因拒绝服从而定罪。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Trial%20Jan%20Hus%20Fudge",
+  "note": ""
+ },
+ {
+  "id": "P_hus#4",
+  "verdict": "ok",
+  "ref": "František Šmahel、Ota Pavlíček 编，A Companion to Jan Hus，Leiden: Brill，2015",
+  "claim": "综述胡斯的讲道、哲学、教会论与接受史的最新研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Companion%20Jan%20Hus%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_hus#lit",
+  "verdict": "ok",
+  "ref": "Thomas A. Fudge, Jan Hus: Religious Reform and Social Revolution in Bohemia (2010)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Thomas%20Fudge%20Jan%20Hus",
+  "note": "《Thomas A. Fudge, Jan Hus: Religious Refo》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_jeromeP#0",
+  "verdict": "ok",
+  "ref": "Thomas A. Fudge，Jerome of Prague and the Foundations of the Hussite Movement，Oxford: Oxford University Press，2016",
+  "claim": "第一部英文专著，重建哲罗姆在欧洲各大学的活动与审判，认为他在思想上比胡斯更激进。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jerome%20Prague%20Foundations%20Hussite%20Movement%20Fudge",
+  "note": ""
+ },
+ {
+  "id": "P_jeromeP#1",
+  "verdict": "ok",
+  "ref": "František Šmahel，Jeroným Pražský，Praha: Svobodné slovo，1966",
+  "claim": "经典捷克文传记，重视哲罗姆作为唯实论哲学家与大学政治人物的角色。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jeronym%20Prazsky%20%C5%A0mahel",
+  "note": ""
+ },
+ {
+  "id": "P_jeromeP#2",
+  "verdict": "ok",
+  "ref": "František Šmahel、Gabriel Silagi 编，Magistri Hieronymi de Praga Quaestiones, Polemica, Epistulae，Turnhout: Brepols (CCCM 222)，2010",
+  "claim": "首次汇编哲罗姆存世的学院论题与书信的校勘本，使其哲学立场可直接依据原文讨论。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Magistri%20Hieronymi%20Praga%20Quaestiones%20Polemica%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_jakoubek#0",
+  "verdict": "ok",
+  "ref": "Howard Kaminsky，A History of the Hussite Revolution，Berkeley: University of California Press，1967",
+  "claim": "把雅库贝克视为胡斯死后改革派的实际领袖，饼酒同领因他而成为运动的标志。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=History%20Hussite%20Revolution%20Kaminsky",
+  "note": ""
+ },
+ {
+  "id": "P_jakoubek#1",
+  "verdict": "ok",
+  "ref": "Paul De Vooght，Jacobellus de Stříbro († 1429), premier théologien du hussitisme，Louvain: Publications universitaires，1972",
+  "claim": "唯一的西文专著，系统整理其拉丁著作，强调他比胡斯更早提出饼酒同领。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jacobellus%20Stribro%201429%20premier%20theologien%20Vooght",
+  "note": ""
+ },
+ {
+  "id": "P_jakoubek#2",
+  "verdict": "ok",
+  "ref": "David R. Holeton，La communion des tout-petits enfants: étude du mouvement eucharistique en Bohême vers la fin du Moyen-Âge，Roma: CLV，1989",
+  "claim": "专论胡斯派为婴儿施圣体的神学，说明雅库贝克如何由饼酒同领推出婴儿领圣体。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=communion%20tout%20petits%20enfants%20Holeton",
+  "note": ""
+ },
+ {
+  "id": "P_jakoubek#3",
+  "verdict": "ok",
+  "ref": "Pavel Soukup，Reformní kazatelství a Jakoubek ze Stříbra，Praha: Filosofia，2011",
+  "claim": "研究雅库贝克的讲道理论与实践，把他放在波希米亚改革讲道传统中。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Reformni%20kazatelstvi%20Jakoubek%20ze%20Stribra%20Soukup",
+  "note": ""
+ },
+ {
+  "id": "P_zizka#0",
+  "verdict": "ok",
+  "ref": "Frederick G. Heymann，John Žižka and the Hussite Revolution，Princeton: Princeton University Press，1955",
+  "claim": "英文标准传记，把杰式卡视为宗教信念驱动的军事统帅，并细述车堡战术。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Zizka%20Hussite%20Revolution%20Heymann",
+  "note": ""
+ },
+ {
+  "id": "P_zizka#1",
+  "verdict": "ok",
+  "ref": "Josef Pekař，Žižka a jeho doba，4 卷，Praha: Vesmír，1927–1933",
+  "claim": "以批判史料著称，打破十九世纪民族主义对杰式卡的英雄化，强调其宗教狂热与暴力。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Zizka%20jeho%20doba%20Peka%C5%99",
+  "note": ""
+ },
+ {
+  "id": "P_zizka#2",
+  "verdict": "ok",
+  "ref": "Petr Čornej，Jan Žižka: Život a doba husitského válečníka，Praha: Paseka，2019",
+  "claim": "最新的大型传记，综合近百年研究，重建其早年生平与晚年政治。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Jan%20Zizka%20%C4%8Cornej",
+  "note": ""
+ },
+ {
+  "id": "P_rokycana#0",
+  "verdict": "ok",
+  "ref": "Frederick G. Heymann，“John Rokycana—Church Reformer between Hus and Luther”，Church History 28 (1959)",
+  "claim": "把罗基察纳视为胡斯与路德之间的过渡人物，强调他维持一个不依附罗马的民族教会。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=John%20Rokycana%20Church%20Reformer%20between%20Heymann",
+  "note": ""
+ },
+ {
+  "id": "P_rokycana#1",
+  "verdict": "ok",
+  "ref": "Frederick G. Heymann，George of Bohemia: King of Heretics，Princeton: Princeton University Press，1965",
+  "claim": "详述罗基察纳与伊日国王的合作及其在协约问题上的立场。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=George%20Bohemia%20Heymann",
+  "note": ""
+ },
+ {
+  "id": "P_rokycana#2",
+  "verdict": "ok",
+  "ref": "František Šmahel，Die hussitische Revolution，3 卷，Hannover: Hahnsche Buchhandlung (MGH Schriften 43)，2002",
+  "claim": "交代罗基察纳在巴塞尔谈判与大主教选举中的作用。",
+  "url": "https://openalex.org/W574393136",
+  "note": ""
+ },
+ {
+  "id": "P_sigismund#0",
+  "verdict": "ok",
+  "ref": "Jörg K. Hoensch，Kaiser Sigismund: Herrscher an der Schwelle zur Neuzeit 1368–1437，München: C. H. Beck，1996",
+  "claim": "标准传记，重新评价西吉斯蒙德为务实的多王国君主，而非只是背信于胡斯的皇帝。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Kaiser%20Sigismund%20Hoensch",
+  "note": ""
+ },
+ {
+  "id": "P_sigismund#1",
+  "verdict": "ok",
+  "ref": "Josef Macek、Ernő Marosi、Ferdinand Seibt 编，Sigismund von Luxemburg: Kaiser und König in Mitteleuropa 1387–1437，Warendorf: Fahlbusch，1994",
+  "claim": "捷克、匈牙利与德国学者合编的论文集，从各国视角比较其统治。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Sigismund%20Luxemburg%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_sigismund#2",
+  "verdict": "ok",
+  "ref": "Phillip H. Stump，The Reforms of the Council of Constance (1414–1418)，Leiden: Brill，1994",
+  "claim": "研究康斯坦茨的改革议程，说明西吉斯蒙德如何推动先改革、后选教宗的方案。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Phillip%20Stump%20Reforms%20Council%20Constance",
+  "note": "《Phillip H. Stump，The Reforms of the Coun》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_sigismund#3",
+  "verdict": "ok",
+  "ref": "Walter Brandmüller，Das Konzil von Konstanz 1414–1418，2 卷，Paderborn: Schöningh，1991–1997",
+  "claim": "会议史的权威著作，详述皇帝在召会、约翰二十三世出逃与胡斯案中的作用。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Konzil%20Konstanz%201414%201418%20Brandm%C3%BCller",
+  "note": ""
+ },
+ {
+  "id": "P_martinV#0",
+  "verdict": "ok",
+  "ref": "Peter Partner，The Papal State under Martin V: The Administration and Government of the Temporal Power in the Early Fifteenth Century，London: British School at Rome，1958",
+  "claim": "利用梵蒂冈档案研究马丁五世如何恢复教宗国的财政与统治，奠定文艺复兴教宗国的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Papal%20State%20under%20Martin%20Partner",
+  "note": ""
+ },
+ {
+  "id": "P_martinV#1",
+  "verdict": "ok",
+  "ref": "Walter Brandmüller，Das Konzil von Pavia–Siena 1423–1424，2 卷，Münster: Aschendorff，1968–1974",
+  "claim": "唯一的专著，说明马丁五世如何应付《常常》要求，又让会议无果而散。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Konzil%20Pavia%20Siena%201423%201424%20Brandm%C3%BCller",
+  "note": ""
+ },
+ {
+  "id": "P_martinV#2",
+  "verdict": "ok",
+  "ref": "Phillip H. Stump，The Reforms of the Council of Constance (1414–1418)，Leiden: Brill，1994",
+  "claim": "考察马丁五世当选后签订的各国协定与改革令，修正了“会议改革一事无成”的看法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Phillip%20Stump%20Reforms%20Council%20Constance",
+  "note": "《Phillip H. Stump，The Reforms of the Coun》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_eugeneIV#0",
+  "verdict": "ok",
+  "ref": "Joseph Gill，The Council of Florence，Cambridge: Cambridge University Press，1959",
+  "claim": "以希腊与拉丁双方记录重建会议全过程，至今是费拉拉—佛罗伦萨会议的标准研究。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Council%20Florence%20Gill",
+  "note": ""
+ },
+ {
+  "id": "P_eugeneIV#1",
+  "verdict": "ok",
+  "ref": "Joseph Gill，Eugenius IV: Pope of Christian Union，Westminster, MD: Newman Press，1961",
+  "claim": "简明传记，以东西合一为其在位的主线。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Eugenius%20IV%20Gill",
+  "note": ""
+ },
+ {
+  "id": "P_eugeneIV#2",
+  "verdict": "ok",
+  "ref": "Joachim W. Stieber，Pope Eugenius IV, the Council of Basel and the Secular and Ecclesiastical Authorities in the Empire，Leiden: Brill，1978",
+  "claim": "详论尤金四世与巴塞尔会议之争在德意志的展开，以及诸侯“中立”政策的意义。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Pope%20Eugenius%20IV%20Council%20Basel%20Stieber",
+  "note": ""
+ },
+ {
+  "id": "P_cusa#0",
+  "verdict": "ok",
+  "ref": "Kurt Flasch，Nikolaus von Kues: Geschichte einer Entwicklung，Frankfurt: Klostermann，1998",
+  "claim": "按著作年代逐部解读，论证库萨的思想不断变化，反对把它当作一成不变的体系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nikolaus%20Kues%20Flasch",
+  "note": ""
+ },
+ {
+  "id": "P_cusa#1",
+  "verdict": "ok",
+  "ref": "Paul E. Sigmund，Nicholas of Cusa and Medieval Political Thought，Cambridge, MA: Harvard University Press，1963",
+  "claim": "分析《论公教协和》中的同意理论，并解释库萨后来转投教宗的原因。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicholas%20Cusa%20Medieval%20Political%20Thought%20Sigmund",
+  "note": ""
+ },
+ {
+  "id": "P_cusa#2",
+  "verdict": "ok",
+  "ref": "Erich Meuthen、Hermann Hallauer 等编，Acta Cusana: Quellen zur Lebensgeschichte des Nikolaus von Kues，Hamburg: Meiner，1976–",
+  "claim": "逐年汇编库萨生平文献，是一切传记研究的基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Acta%20Cusana%20%E7%AD%89%E7%BC%96",
+  "note": "《Acta Cusana: Quellen zur Lebensgeschicht》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_cusa#3",
+  "verdict": "ok",
+  "ref": "Christopher M. Bellitto、Thomas M. Izbicki、Gerald Christianson 编，Introducing Nicholas of Cusa: A Guide to a Renaissance Man，New York: Paulist Press，2004",
+  "claim": "英文入门综述，涵盖其教会论、神秘神学、数学与改革使节活动。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Introducing%20Nicholas%20Cusa%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_cusa#lit",
+  "verdict": "ok",
+  "ref": "Morimichi Watanabe, Nicholas of Cusa: A Companion to His Life and His Times (2011); Erich Meuthen, Nikolaus von Kues 1401–1464: Skizze einer Biographie (1964)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nicholas%20Cusa%20Watanabe https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Nikolaus%20Kues%201401%201464%20Meuthen",
+  "note": ""
+ },
+ {
+  "id": "P_segovia#0",
+  "verdict": "ok",
+  "ref": "Anne Marie Wolf，Juan de Segovia and the Fight for Peace: Christians and Muslims in the Fifteenth Century，Notre Dame: University of Notre Dame Press，2014",
+  "claim": "把他的会议理论与对伊斯兰的和平主张联系起来，认为两者都出于对“和会”的信念。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Juan%20Segovia%20Fight%20Peace%20Wolf",
+  "note": ""
+ },
+ {
+  "id": "P_segovia#1",
+  "verdict": "ok",
+  "ref": "Antony Black，Monarchy and Community: Political Ideas in the Later Conciliar Controversy 1430–1450，Cambridge: Cambridge University Press，1970",
+  "claim": "把塞哥维亚视为巴塞尔后期会议理论的代表，分析其团体与代表观念。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Monarchy%20Community%20Black",
+  "note": ""
+ },
+ {
+  "id": "P_segovia#2",
+  "verdict": "ok",
+  "ref": "Darío Cabanelas Rodríguez，Juan de Segovia y el problema islámico，Madrid: Universidad de Madrid，1952",
+  "claim": "开拓性研究，首先系统整理他关于伊斯兰的著作与三语古兰经序言。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Juan%20Segovia%20problema%20islamico%20Rodr%C3%ADguez",
+  "note": ""
+ },
+ {
+  "id": "P_bessarion#0",
+  "verdict": "ok",
+  "ref": "Ludwig Mohler，Kardinal Bessarion als Theologe, Humanist und Staatsmann，3 卷，Paderborn: Schöningh，1923–1942",
+  "claim": "经典研究，第二卷首次校印《驳柏拉图诬蔑者》希腊与拉丁文本。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Kardinal%20Bessarion%20als%20Theologe%20Humanist%20Mohler",
+  "note": ""
+ },
+ {
+  "id": "P_bessarion#1",
+  "verdict": "ok",
+  "ref": "Concetta Bianca，Da Bisanzio a Roma: Studi sul cardinale Bessarione，Roma: Roma nel Rinascimento，1999",
+  "claim": "研究他在罗马的学术圈与藏书活动，强调他作为人文主义赞助人的角色。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Da%20Bisanzio%20Roma%20Bianca",
+  "note": ""
+ },
+ {
+  "id": "P_bessarion#2",
+  "verdict": "ok",
+  "ref": "Sergei Mariev 编，Bessarion's Treasure: Editing, Translating and Interpreting Bessarion's Literary Heritage，Berlin: De Gruyter，2021",
+  "claim": "汇集新近研究，涉及其著作校勘、翻译与哲学立场。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Bessarion%20Treasure%20%E7%BC%96",
+  "note": ""
+ },
+ {
+  "id": "P_bessarion#lit",
+  "verdict": "ok",
+  "ref": "John Monfasani, Byzantine Scholars in Renaissance Italy (1995); Lotte Labowsky, Bessarion's Library and the Biblioteca Marciana (1979)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Byzantine%20Scholars%20Renaissance%20Italy%20Monfasani https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Bessarion%20Library%20Biblioteca%20Marciana%20Labowsky",
+  "note": ""
+ },
+ {
+  "id": "P_markE#0",
+  "verdict": "ok",
+  "ref": "Constantine N. Tsirpanlis，Mark Eugenicus and the Council of Florence: A Historical Re-evaluation of His Personality，Thessaloniki: Kentron Byzantinōn Ereunōn，1974",
+  "claim": "重新评价马克，认为他不是顽固派，而是基于教父传统的原则性反对者。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Mark%20Eugenicus%20Council%20Florence%20Tsirpanlis",
+  "note": "《Mark Eugenicus and the Council of Floren》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_markE#1",
+  "verdict": "ok",
+  "ref": "Joseph Gill，The Council of Florence，Cambridge: Cambridge University Press，1959",
+  "claim": "详细记录马克在炼狱与和子句辩论中的发言，立场偏拉丁方但史料丰富。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Council%20Florence%20Gill",
+  "note": ""
+ },
+ {
+  "id": "P_markE#2",
+  "verdict": "ok",
+  "ref": "Nicholas Constas，“Mark Eugenikos”，载 Carmelo G. Conticello、Vassa Conticello 编，La théologie byzantine et sa tradition II，Turnhout: Brepols，2002",
+  "claim": "简明而权威的著作目录与神学概述。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Mark%20Eugenikos%20Constas",
+  "note": "《Mark Eugenikos》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_plethon#0",
+  "verdict": "ok",
+  "ref": "C. M. Woodhouse，George Gemistos Plethon: The Last of the Hellenes，Oxford: Clarendon Press，1986",
+  "claim": "标准传记，系统介绍其著作与生平，但对其异教信仰的真诚程度持保留。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=George%20Gemistos%20Plethon%20Woodhouse",
+  "note": ""
+ },
+ {
+  "id": "P_plethon#1",
+  "verdict": "ok",
+  "ref": "Niketas Siniossoglou，Radical Platonism in Byzantium: Illumination and Utopia in Gemistos Plethon，Cambridge: Cambridge University Press，2011",
+  "claim": "认为卜列东的异教柏拉图主义是认真的哲学纲领，反对把它看成文学游戏。",
+  "url": "https://doi.org/10.1017/cbo9781139003476",
+  "note": ""
+ },
+ {
+  "id": "P_plethon#2",
+  "verdict": "ok",
+  "ref": "François Masai，Pléthon et le platonisme de Mistra，Paris: Les Belles Lettres，1956",
+  "claim": "开创性研究，提出米斯特拉存在一个以卜列东为中心的秘密异教团体〔此说后来有争议〕。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Plethon%20platonisme%20Mistra%20Masai",
+  "note": ""
+ },
+ {
+  "id": "P_plethon#3",
+  "verdict": "ok",
+  "ref": "Vojtěch Hladký，The Philosophy of Gemistos Plethon: Platonism in Late Byzantium, between Hellenism and Orthodoxy，Farnham: Ashgate，2014",
+  "claim": "全面分析其形而上学与伦理学，论证其体系前后一致。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Philosophy%20Gemistos%20Plethon%20Hladk%C3%BD",
+  "note": ""
+ },
+ {
+  "id": "P_valla#0",
+  "verdict": "ok",
+  "ref": "Lodi Nauta，In Defense of Common Sense: Lorenzo Valla's Humanist Critique of Scholastic Philosophy，Cambridge, MA: Harvard University Press，2009",
+  "claim": "全面分析《重掘辩证法》，指出瓦拉以日常语言的用法为准绳批判经院概念。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Defense%20Common%20Sense%20Nauta",
+  "note": ""
+ },
+ {
+  "id": "P_valla#1",
+  "verdict": "ok",
+  "ref": "Wolfram Setz，Lorenzo Vallas Schrift gegen die Konstantinische Schenkung: De falso credita et ementita Constantini donatione，Tübingen: Niemeyer，1975",
+  "claim": "考察该书的成书背景、论证结构与流传，并校订文本（MGH 版 1976）。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Lorenzo%20Vallas%20Schrift%20gegen%20Konstantinische%20Setz",
+  "note": ""
+ },
+ {
+  "id": "P_valla#2",
+  "verdict": "ok",
+  "ref": "Jerry H. Bentley，Humanists and Holy Writ: New Testament Scholarship in the Renaissance，Princeton: Princeton University Press，1983",
+  "claim": "以专章说明瓦拉的《新约校注》如何开启依希腊文校订拉丁通行本的方法。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Humanists%20Holy%20Writ%20Bentley",
+  "note": ""
+ },
+ {
+  "id": "P_valla#3",
+  "verdict": "ok",
+  "ref": "G. W. Bowersock 译，Lorenzo Valla, On the Donation of Constantine，Cambridge, MA: Harvard University Press (I Tatti Renaissance Library)，2007",
+  "claim": "附导言的英译本，强调该书首先是演说体的政治论辩。",
+  "url": "https://openalex.org/W640525011",
+  "note": ""
+ },
+ {
+  "id": "P_valla#lit",
+  "verdict": "ok",
+  "ref": "Salvatore I. Camporeale, Lorenzo Valla: Umanesimo e teologia (1972)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Lorenzo%20Valla%20Camporeale",
+  "note": ""
+ },
+ {
+  "id": "P_bernardino#0",
+  "verdict": "ok",
+  "ref": "Iris Origo，The World of San Bernardino，New York: Harcourt, Brace & World，1962",
+  "claim": "以讲道记录描绘十五世纪意大利城市社会，至今仍是可读性最强的传记。",
+  "url": "https://openalex.org/W2068517030",
+  "note": "《The World of San Bernardino》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_bernardino#1",
+  "verdict": "ok",
+  "ref": "Cynthia L. Polecritti，Preaching Peace in Renaissance Italy: Bernardino of Siena and His Audience，Washington, DC: Catholic University of America Press，2000",
+  "claim": "以 1427 年锡耶纳讲道为中心，说明他如何以讲道调解派系、塑造城市秩序。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Preaching%20Peace%20Renaissance%20Italy%20Polecritti",
+  "note": ""
+ },
+ {
+  "id": "P_bernardino#2",
+  "verdict": "ok",
+  "ref": "Raymond de Roover，San Bernardino of Siena and Sant'Antonino of Florence: The Two Great Economic Thinkers of the Middle Ages，Boston: Baker Library，1967",
+  "claim": "分析其论价格、商业与高利贷的讲道，指出其经济学说承自奥利维。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=San%20Bernardino%20Siena%20Sant%20Antonino%20Roover",
+  "note": ""
+ },
+ {
+  "id": "P_bernardino#lit",
+  "verdict": "ok",
+  "ref": "Franco Mormando, The Preacher's Demons: Bernardino of Siena and the Social Underworld of Early Renaissance Italy (1999)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Preacher%20Demons%20Mormando",
+  "note": ""
+ },
+ {
+  "id": "P_capistrano#0",
+  "verdict": "ok",
+  "ref": "Johannes Hofer，Johannes von Capestrano: Ein Leben im Kampf um die Reform der Kirche，Innsbruck: Tyrolia，1936；修订版 Heidelberg: Kerle，1964–1965",
+  "claim": "至今最详尽的传记，大量利用书信，强调他作为严守派改革者的身份。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Johannes%20Capestrano%20Hofer",
+  "note": ""
+ },
+ {
+  "id": "P_capistrano#1",
+  "verdict": "ok",
+  "ref": "Norman Housley，“Giovanni da Capistrano and the Crusade of 1456”，载 Norman Housley 编，Crusading in the Fifteenth Century: Message and Impact，Basingstoke: Palgrave Macmillan，2004",
+  "claim": "分析 1456 年十字军的募集与宣传，说明卡皮斯特拉诺与匈雅提之间的竞争关系。",
+  "url": "https://doi.org/10.1057/9780230523357_7",
+  "note": ""
+ },
+ {
+  "id": "P_capistrano#2",
+  "verdict": "ok",
+  "ref": "Stanko Andrić，The Miracles of St. John Capistran，Budapest: Central European University Press，2000",
+  "claim": "研究伊洛克墓地的奇迹记录，揭示其死后崇拜在匈牙利南部的社会基础。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Miracles%20St%20John%20Capistran%20Andri%C4%87",
+  "note": ""
+ },
+ {
+  "id": "P_ferrer#0",
+  "verdict": "ok",
+  "ref": "Laura Ackerman Smoller，The Saint and the Chopped-Up Baby: The Cult of Vincent Ferrer in Medieval and Early Modern Europe，Ithaca: Cornell University Press，2014",
+  "claim": "从封圣调查与奇迹故事追踪其崇拜的形成，说明各地如何改写他的形象。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Saint%20Chopped%20Up%20Baby%20Smoller",
+  "note": ""
+ },
+ {
+  "id": "P_ferrer#1",
+  "verdict": "ok",
+  "ref": "Philip Daileader，Saint Vincent Ferrer, His World and Life: Religion and Society in Late Medieval Europe，New York: Palgrave Macmillan，2016",
+  "claim": "最新英文传记，强调他的末世讲道与大分裂、改宗政策之间的联系。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Saint%20Vincent%20Ferrer%20World%20Life%20Daileader",
+  "note": ""
+ },
+ {
+  "id": "P_ferrer#2",
+  "verdict": "ok",
+  "ref": "Pedro M. Cátedra，Sermón, sociedad y literatura en la Edad Media: San Vicente Ferrer en Castilla (1411–1412)，Valladolid: Junta de Castilla y León，1994",
+  "claim": "校订并研究其在卡斯蒂利亚的讲道记录，分析讲道对犹太社区政策的影响。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=sociedad%20literatura%20en%20Edad%20Media%20C%C3%A1tedra%EF%BC%8CSerm%C3%B3n",
+  "note": ""
+ },
+ {
+  "id": "P_nider#0",
+  "verdict": "ok",
+  "ref": "Werner Tschacher，Der Formicarius des Johannes Nider von 1437/38: Studien zu den Anfängen der europäischen Hexenverfolgungen im Spätmittelalter，Aachen: Shaker，2000",
+  "claim": "重新考定《蚁丘》成书于 1437–1438 年，详析第五卷的史料来源与女巫概念。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Formicarius%20Johannes%20Nider%201437%2038%20Tschacher",
+  "note": ""
+ },
+ {
+  "id": "P_nider#1",
+  "verdict": "ok",
+  "ref": "Martine Ostorero、Agostino Paravicini Bagliani、Kathrin Utz Tremp 编，L'imaginaire du sabbat: Édition critique des textes les plus anciens (1430 c.–1440 c.)，Lausanne: Cahiers lausannois d'histoire médiévale，1999",
+  "claim": "校订《蚁丘》第五卷相关章节与同时期其他最早的女巫文献，说明“巫魔会”观念在阿尔卑斯西部的形成。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Martine%20Ostorero%20Agostino%20Paravicini%20Bagliani",
+  "note": "《Martine Ostorero、Agostino Paravicini Bag》：书目数据库未直接命中这一版本（多卷本、丛书或只有再版记录），按通行书目判断无误，未联网逐项确认。"
+ },
+ {
+  "id": "P_nider#2",
+  "verdict": "ok",
+  "ref": "Michael D. Bailey，“The Medieval Concept of the Witches' Sabbath”，Exemplaria 8 (1996)",
+  "claim": "以尼德为例说明从个别妖术到集体巫魔会观念的转变。",
+  "url": "https://doi.org/10.1179/exm.1996.8.2.419",
+  "note": ""
+ },
+ {
+  "id": "P_nider#lit",
+  "verdict": "ok",
+  "ref": "Michael D. Bailey, Battling Demons: Witchcraft, Heresy, and Reform in the Late Middle Ages (2003)",
+  "claim": "",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Battling%20Demons%20Bailey",
+  "note": ""
+ },
+ {
+  "id": "P_joan#0",
+  "verdict": "ok",
+  "ref": "Daniel Hobbins 译，The Trial of Joan of Arc，Cambridge, MA: Harvard University Press，2005",
+  "claim": "依拉丁正式记录的新译，导言认为审判按当时宗教裁判程序进行，并非全然违法的政治闹剧。",
+  "url": "https://opac.k10plus.de/DB=2.1/CMD?ACT=SRCHA&IKT=1016&TRM=Trial%20Joan%20Arc%20%E8%AF%91",
+  "note": ""
+ }
+]

@@ -1,0 +1,403 @@
+﻿id,name,kind,place,years,note
+G_sarum_priests,索尔兹伯里教区堂区神父,群体,,1219,法令要求堂区神父熟记洗礼的俗语用语，以便信众在紧急时自行施洗
+G_worcester_priests,伍斯特教区堂区神父,群体,,1240,法令附讲告解与教理的部分，要求神父备抄并学习
+G_cant_priests,坎特伯雷教省堂区神父,群体,,1281,每位堂区神父每年四次用俗语向信众讲解教理纲目
+G_lewed_folk,英格兰不通拉丁文的平信徒,群体,,1303,曼宁说此书写给不懂拉丁文和法语的平信徒，在节日聚会时听人读
+G_eng_parishes,英格兰各堂区,群体,,1483,卡克斯顿 1483 年刊印，此后到宗教改革前多次重印，供堂区神父照读
+G_york_priests,约克教省堂区神父,群体,,1357,训令命神父每逢主日用英语讲解六项要点
+G_york_laity,约克教省平信徒,群体,,1357,信众听讲并背诵六项要点，学会者得四十天赦罪
+G_ossory_vicars,奥索里座堂代理司铎与神职,群体,,1330,红皮书题记说这些诗歌是给座堂代理司铎、神父和执事在大节日唱的，免得他们唱下流俗歌
+G_barking_nuns,巴金修院修女,群体,,1370,修女在复活节晨祷中演出礼仪剧，修院长让平信徒也能观看
+G_exeter_canons,埃克塞特座堂神职,群体,,1337,格兰迪森以礼规统一座堂礼仪，要求神职人员照行
+G_norwich_lollards,诺里奇教区罗拉德派被告,群体,,1429,多名被告承认持有或在家中听读英语经文与罗拉德派书籍
+G_lincoln_nuns,林肯教区修女院修女,群体,,1440,巡视发现多所修女院的修女不懂拉丁文，阿尼克的整改令因此改用英语
+G_london1457,1457 年伦敦圣保罗十字架焚书现场,群体,,1457,皮科克在圣保罗十字架当众把自己的英语著作投入火中
+G_bourges_priests,布尔日教区神父,群体,,860,布尔日教区神父须向信众讲解并教会信经与主祷文。
+G_tours_priests,图尔教区神父,群体,,858,埃拉尔法令要求神父熟记并教导信经与主祷文。
+G_orleans_priests,奥尔良教区乡村神父,群体,,870,乡村神父每月初一集会，由总铎宣读、讲解主教法令。
+G_paris_priests,巴黎教区堂区神父,群体,,1180,莫里斯的讲道集供堂区神父在主日弥撒中照讲，古法语本流传尤广。
+G_paris_laity,巴黎教区平信徒,群体,,1205,巴黎法令要求神父劝信众念主祷文、信经与圣母经。
+G_paris_arts,巴黎大学文学院,群体,,1215,巴黎大学章程规定文学院须讲授亚里士多德新旧逻辑。
+G_lang_laity,朗格多克平信徒,群体,,1229,图卢兹会议禁止平信徒拥有旧约和新约书卷，尤其禁止俗语译本，只许拥有诗篇、日课经或圣母小日课。
+G_sabarthes_believers,萨巴尔泰斯的清洁派信众,群体,,1305,证人说奥捷等完人夜间在信众家中讲道，读福音书中的段落〔是否用奥克语存疑〕。
+G_op_convents,多明我会会院,群体,,1265,安贝尔《会中职务指示》规定会院图书管理员保管、出借和登记书籍，圣经与注疏为讲道者必备。
+G_op_preachers,多明我会讲道者,群体,,1270,《论讲道者的培养》供多明我会讲道者自修与备讲。
+G_rouen_priests,鲁昂教区堂区神父,群体,,1253,1253 年 5 月 30 日在代维尔，受荐出任阿尔古堂区神父的杰弗里被考拉丁文与格列高利圣咏，均不合格，又有品行恶名，未获准就任。
+G_starmand_nuns,鲁昂圣阿芒修院修女,群体,,1249,1249 年 1 月 4 日巡视鲁昂圣阿芒修院，记修女诵日课与代祷“过急、吞字”。
+G_rouen_monks,鲁昂教区修院修士,群体,,1250,厄德巡视修院时一再要求修士在会堂与食堂按会规朗读本笃会规、守静默。
+G_longchamp_nuns,隆尚修院修女,群体,,1263,会规规定修女须在会中朗读会规，并按小兄弟会的日课诵经。
+G_mende_priests,堂区神父（杜兰《礼仪论》的读者）,群体,,1295,杜兰写《礼仪论》供神父理解礼仪，后成为中世纪后期堂区神父最常用的礼仪参考书之一。
+G_mainz_press,美因茨的富斯特与舍费尔印坊,群体,,1459,1459 年美因茨的富斯特与舍费尔印行《礼仪论》，是最早印行的非圣经书之一。
+G_rome_press,罗马印坊（1485 年《主教礼书》）,群体,,1485,1485 年在罗马印行的《罗马主教礼书》以杜兰的《主教礼书》为基础。
+G_reims_priests,兰斯教区堂区神父,群体,,1390,《智慧要理》为堂区神父而作，供他们对信众逐段照读。
+G_chambery_press,尚贝里的安托万·内雷印坊,群体,,1484,1484 年安托万·内雷在尚贝里印行《智慧要理》，是尚贝里最早的印本。
+G_caxton,威斯敏斯特的卡克斯顿印坊,群体,,1489,卡克斯顿把《智慧要理》译成英语，1489 年在威斯敏斯特印行。
+G_colettine_nuns,科莱特改革的克拉拉会修女,群体,,1434,改革后的克拉拉会修院须遵行高莱特会宪。
+G_vercelli_priests,韦尔切利教区神父,群体,,940,韦尔切利教区神父须懂信经与主祷文，并在村中开学校教儿童读书
+G_cremona_clergy,克雷莫纳教区神职,群体,,1200,主教为本教区教士写礼仪手册，供其学习礼仪寓意
+G_genoa_lawyers,热那亚律师兄弟会,群体,,1243,阿尔贝塔诺在热那亚律师兄弟会聚会上讲道
+G_sardinia_clergy,撒丁岛主教与修院,群体,,1263,巡视中大主教审查撒丁岛主教与修院，书记逐日记入巡视记
+G_lombard_inquisitors,北意大利审讯官,群体,,1250,萨科尼《大全》在北意大利审讯官中流传，后被审讯手册引用
+G_florence_laity,佛罗伦萨听讲的平信徒,群体,,1303,佛罗伦萨听众逐场笔录乔尔达诺的方言讲道
+G_florence_priests,佛罗伦萨教区堂区神父,群体,,1310,法令要求堂区神父向信众讲解信经与主祷文
+G_italian_confessors,意大利托钵修会听告解者,群体,,1400,意大利多明我会与方济会会院藏书中常见《比萨大全》抄本
+G_gesuati,耶稣阿蒂会（Gesuati，非耶稣会）（耶苏阿蒂）,群体,,1400,耶稣阿蒂会（Gesuati，非耶稣会）成员抄写并传播意大利文灵修译本
+G_florence_children,佛罗伦萨儿童,群体,,1403,多米尼奇主张儿童以诗篇为识字读本
+G_corpusdomini_nuns,威尼斯基督圣体修院修女,群体,,1394,多米尼奇在威尼斯基督圣体修院推行守规生活与会规诵读〔推测〕
+G_sgiustina_monks,帕多瓦圣朱斯蒂娜修院修士,群体,,1408,巴尔博改革要求恢复本笃会规的严格诵读与遵守
+G_venice_priests,威尼斯教区堂区神父,群体,,1438,法令要求堂区神父讲道、听告解并登记婚姻
+G_bologna_canons,博洛尼亚咏礼司铎团,群体,,1437,主教巡视咏礼司铎团的出席、住所与品行
+G_ferrara_priests,费拉拉教区堂区神父,群体,,1431,巡视检查堂区教堂的圣器、礼仪书与神父能力
+G_italian_preachers,意大利各地讲道者,群体,,1490,卡拉乔洛的拉丁文四旬期讲道集多次印行，供各地讲道者使用
+G_pavia_laity,帕维亚听讲的平信徒,群体,,1493,同伴布尔加里诺逐场笔录费尔特雷的贝尔纳迪诺在帕维亚的讲道
+G_padua_students,帕多瓦大学师生,群体,,1489,巴罗齐禁止帕多瓦大学师生公开讨论理智单一说，违者绝罚
+G_heisterbach_novices,海斯特巴赫初学修士,群体,海斯特巴赫,约 1220,凯撒里乌斯讲例话的对象
+G_cologne_cathars,科隆卡特里派,群体,科隆,1163,1163 年在科隆受审被焚的异端
+G_liege_laity,列日虔诚平信徒,群体,列日,约 1170,兰贝尔为之译经的城中男女
+G_liege_priests,列日教区堂区神父,群体,列日,1288,列日教区会议法令约束的对象
+G_medingen_nuns,梅丁根多明我会修女,群体,梅丁根,约 1345,玛格丽塔·埃布纳所在修女院
+G_toss_nuns,特斯多明我会修女,群体,特斯,14 世纪,施塔格尔所在修女院
+G_devout_laity,低地现代虔敬的平信徒,群体,代芬特尔,约 1395,泽博尔特为其俗语阅读辩护
+G_diepenveen_nuns,迪彭芬守规修女,群体,迪彭芬,约 1430,斯蒂肯主持的女修院
+G_melk_monks,梅尔克修士,群体,梅尔克,1418,梅尔克改革下的本笃会士
+G_trier_monks,特里尔圣马蒂亚斯与圣马克西明修士,群体,特里尔,1436,罗德规章约束的修士
+G_eichstatt_clergy,艾希施泰特教区神职,群体,艾希施泰特,1447,首次教区会议的与会者
+G_galilea_nuns,根特加利利亚修女,群体,根特,1455,巴克所在女修院
+G_dominican_nuns,南德多明我会守规修女院,群体,伯尔尼,1454,迈尔《职务之书》的使用者
+G_parish_preachers,德意志各地堂区讲道者,群体,科隆,1474,《门徒讲道集》印本的使用者
+G_lowgerman_laity,低地德语区平信徒,群体,明斯特,约 1480,《基督徒之镜》的读者
+G_augsburg_clergy,奥格斯堡教区神职,群体,奥格斯堡,1486,统一印本日课经的使用者
+G_basel_clergy,巴塞尔教区神职,群体,巴塞尔,1503,1503 年教区法令约束的对象
+G_basel_curates,巴塞尔及上莱茵堂区神父,群体,巴塞尔,1503,《堂区神父手册》的读者
+G_castile_confessors,卡斯蒂利亚听告解的堂区神父,群体,,1316,作者自述为不通拉丁文、却要听告解的堂区神父而写
+G_alcobaca_monks,阿尔科巴萨修院修士,群体,,1399,阿尔科巴萨修院把《告解书》译抄成葡萄牙语
+G_segovia_priests,塞哥维亚教区堂区神父,群体,,1325,奎利亚尔教区会议规定堂区神父据《教理问答》教导信众
+G_castile_priests,卡斯蒂利亚堂区神父,群体,,1423,《圣事书》序称许多神父不懂拉丁文，故以俗语写成供其研读
+G_toulouse_printers,图卢兹印坊（特纳与帕里斯）,群体,,1477,图卢兹的特纳与帕里斯印行卡斯蒂利亚语本
+G_chaves_printers,沙维什印坊,群体,,1488,葡萄牙语本在沙维什印行
+G_tarragona_clergy,塔拉戈纳教省神职,群体,,1241,大主教要求教省教士掌握并持有《七圣事大全》
+G_castile_clergy,卡斯蒂利亚神职,群体,,1228,巴利亚多利德使节会议下令执行第四次拉特兰会议法令，并要求教士学拉丁文
+G_aragon_lullists,阿拉贡的柳利派,群体,,1376,阿拉贡的柳利派在学校研读柳利著作，遭艾梅里克攻击
+G_barcelona_printers,巴塞罗那印坊,群体,,1503,《裁判官指南》在巴塞罗那首次印行
+G_barna_parishes,巴塞罗那教区各堂区,群体,,1303,巡视逐堂记录礼仪书的有无与好坏
+G_strasbourg_printers,斯特拉斯堡印坊,群体,,1515,斯特拉斯堡印本
+G_rome_printers,罗马印坊（布拉多）,群体,,1516,罗马安东尼奥·布拉多印本
+G_lowgerman_readers,中低地德语读者,群体,,1480,有中低地德语译本抄本
+G_segovia_clergy,塞哥维亚教区神职,群体,,1472,法令以印本分发给教区教士遵行
+G_toledo_ordinands,托莱多教区领圣秩候选人,群体,,1473,阿兰达法令规定不懂拉丁文者不得领受圣秩
+G_alcala_junta,阿尔卡拉神学家会议,群体,,1479,阿尔卡拉神学家会议判其谬误，下令当众焚毁
+G_madrid_nuns,马德里修院修女,群体,,1460,院中修女按此书行日课与祈祷
+G_cubas_nuns,库巴斯修院修女,群体,,1521,修女玛丽亚·埃万赫利斯塔记录胡安娜讲道，编成《慰藉》
+G_aldeanueva_nuns,阿尔德亚努埃瓦的虔修女,群体,,1518,虔修女出神时的话被编成《祈祷书》印行
+G_silos_monks,西洛斯修院修士,群体,,1293,修院登记被掳者到院还愿的口述
+G_porto_printers,波尔图印坊（罗德里戈·阿尔瓦雷斯）,群体,,1497,罗德里戈·阿尔瓦雷斯在波尔图印行，第一部葡萄牙语印本
+G_braga_priests,布拉加教区神父,群体,,1477,宪章规定神父必须懂得的信理，并列出堂区应备的书
+G_gniezno_priests,格涅兹诺教省堂区神父,群体,格涅兹诺,1285–1420,教省会议法令的施行对象
+G_prague_priests,布拉格教区堂区神父,群体,布拉格,1349–1382,教省法令与副主教巡视的对象
+G_prague_students,布拉格神学生,群体,布拉格,1360s,瓦尔德豪泽《学生讲道集》的读者
+G_polish_preachers,波兰讲道者,群体,克拉科夫,约 1400,抄写借用瓦尔德豪泽讲道集
+G_german_laity,德意志平信徒读者,群体,海德堡,15 世纪,《理性与良心的对话》德语改编本的读者
+G_poz_priests,波兹南教区堂区神父,群体,波兹南,1430s–1440s,《司铎论》的预期读者
+G_hu_priests,匈牙利堂区神父,群体,布达,约 1500,守规派讲道集的使用者
+G_holar_students,霍拉尔主教座堂学校学生,群体,霍拉尔,1320s,劳伦蒂乌斯任主教时的学生
+G_holar_priests,霍拉尔教区神父,群体,霍拉尔,1320s,受主教考问的堂区神父
+G_iceland_priests,冰岛神职,群体,冰岛,1275 后,阿德尼基督教法的施行者
+G_margit_nuns,兔岛多明我会修女,群体,兔岛,1252–1276,玛吉特的同院修女，1276 年证人
+G_alex_melkites,亚历山大与叙利亚的麦勒卡派教士,群体,,1195,亚历山大与叙利亚的麦勒卡派教士被要求停用圣雅各、圣马可礼仪，改用君士坦丁堡礼仪。
+G_serb_scribes,塞尔维亚教会抄写者,群体,,1348,杜尚时代塞尔维亚教会将其译成斯拉夫文删节本，与《杜尚法典》合抄，供法庭使用。
+G_vladimir1274,1274 年弗拉基米尔会议,群体,,1274,弗拉基米尔会议决定，罗斯各教区以《法典书》为处理按立、圣事与婚姻案件的准则。
+G_rus_ordinands,罗斯领圣秩候选人,群体,,1274,会议要求主教按立前考察候选人的品行与读书能力；诵读诗篇是当时识字的通行标准〔推测〕。
+G_novg_priests,诺夫哥罗德神父,群体,,1200,《问答》被抄入罗斯多种教会法汇编，供神父处理补赎与圣事时参考。
+G_rus_parishes,罗斯各地教堂,群体,,1300,图罗夫的基里尔的节日讲道被收入《庆节文集》一类读本，在各地教堂按节日诵读。
+I_panoiktirmon,君士坦丁堡全慈者修院图书馆,机构,,1077,《规章》所附财产清单列出修院藏书，以礼仪书为主〔具体书目待核〕。
+G_thess_monks,帖撒罗尼迦修士,群体,,1185,欧斯塔修斯斥责本地修士把院藏教父著作抄本当作无用之物，甚至出售〔所涉书名存疑〕。
+G_kecharit_nuns,君士坦丁堡蒙恩圣母修院修女,群体,,1116,典章要求定期在全体修女面前宣读，使人人知晓院规〔存疑〕。
+G_bebaia_nuns,君士坦丁堡可靠希望圣母修院修女,群体,,1330,典章要求定期向修女宣读〔存疑〕。
+G_tarnovo1211,1211 年特尔诺沃会议,群体,,1211,特尔诺沃会议以《正统主日宣言》的斯拉夫文译本为底本，加入反鲍格米勒的条文。
+I_kirillov,白湖基里尔修院图书馆,机构,,1490,白湖修院 15 世纪末的藏书目录中有《天梯》等修道读本〔具体条目待核〕。
+G_pskov_clergy,普斯科夫教士与信众,群体,,1427,福季要求把牧函在普斯科夫教士与信众面前宣读，并据以清除斯特里戈尔尼克派〔存疑〕。
+G_lviv_armenians,利沃夫亚美尼亚人社群,利沃夫,1519,,
+G_gandzak_confessors,甘扎克地区听告解的神父,甘扎克,1130,,
+G_georgian_clergy,格鲁吉亚王国主教与司铎,鲁伊西,1103,,
+I_petritzos,佩特里佐斯（巴奇科沃）修院,巴奇科沃,1083,,
+G_petritzos_boys,佩特里佐斯修院学校男童,巴奇科沃,1083,,
+G_qanabira,坎巴尔派信众,达米埃塔,1170,,
+G_coptic_synod1173,1173 年悬空教堂会议主教,开罗,1173,,
+G_coptic_bishops,科普特主教团,开罗,1238,,
+G_coptic_clergy_ar,不通科普特语的科普特教士,开罗,1320,,
+G_coptic_priests,科普特司铎与执事,开罗,1400,,
+G_eth_monks,埃塞俄比亚修院修士,埃塞俄比亚,1425,,
+G_eth_feast,埃塞俄比亚节日会众,埃塞俄比亚,1425,,
+G_eth_clergy,埃塞俄比亚教士,德布雷伯尔汉,1450,,
+G_eth_judges,埃塞俄比亚法官与教士,埃塞俄比亚,1450,,
+G_malabar_christians,马拉巴尔圣多马基督徒,克兰加努尔,1504,,
+G_european_readers,16 世纪欧洲航海文集读者,维琴察,1507,,
+G_rus_monks,罗斯修院修士,基辅,1300,,
+G_arab_melkites,安提阿地区阿拉伯语正教修士,安提阿,1150,,
+G_frank_schools,法兰克王国主教座与修院学校,群体,亚琛,789,查理曼《普遍训诫》要求各修院与主教座开设的读书儿童学校
+G_frank_priests,法兰克王国堂区神父（加洛林时期）,群体,亚琛,约 800–813,查理曼时期各种考问、告诫神父章程的对象
+G_frank_bishops,法兰克王国主教（813 年改革会议）,群体,亚琛,813,美因茨、兰斯、沙隆、图尔、阿尔勒五会议与会主教
+G_frank_laity,法兰克王国平信徒,群体,亚琛,约 800–813,被要求背会主祷文与信经的普通信众，含代父母
+G_liege_priests9,列日教区神父（格尔鲍尔德时期）,群体,列日,约 802–810,列日主教格尔鲍尔德法令与书信的对象；不同于 1288 年列日教区法令的对象
+G_basel_priests9,巴塞尔教区神父（海托时期）,群体,巴塞尔,807–823,巴塞尔主教兼赖兴瑙院长海托所颁法令的对象
+G_stpaul_parishes,伦敦圣保罗座堂所属各堂区,群体,伦敦,1297、1458,座堂主任司铎巡视的埃塞克斯、赫特福德、米德尔塞克斯约二十座堂区教堂与小堂，逐堂清点书籍
+G_latin_bishops,拉丁教会各主教（第四次拉特兰会议）,群体,罗马,1215,大公会议教令的直接对象
+G_latin_laity,拉丁教会平信徒（第四次拉特兰会议）,群体,罗马,1215,每年告解、复活节领圣体的义务人
+G_eng_priests,英格兰各教区堂区神父,群体,伦敦,1237,教宗使节奥托伦敦会议法令的对象
+G_durham_priests,达勒姆教区堂区神父,群体,达勒姆,约 1255,主教沃尔特·柯卡姆法令的对象
+G_exeter_parishes,埃克塞特教区各堂区,群体,埃克塞特,1287,奎维尔法令规定须备书与圣器的堂区与小堂
+G_exeter_priests,埃克塞特教区堂区主管,群体,埃克塞特,1287,须自备奎维尔《小大全》的堂区神父
+G_cant_parishioners,坎特伯雷教省各堂区教民,群体,坎特伯雷,1305,温奇尔西法令规定须出资置办礼仪书的教民
+G_lincoln_canons,林肯教区奥斯定律修会士,群体,林肯,1440–1445,阿尼克主教巡视的多切斯特、莱斯特、柯比贝拉斯等修院
+G_lincoln_monks,林肯教区本笃会修士,群体,林肯,1437–1440,阿尼克主教巡视的巴德尼、斯波尔丁等修院
+I_fotheringhay,福瑟林盖学院,机构,林肯,1438,北安普敦郡的世俗司铎学院；因无地名坐标暂记林肯
+G_ely_priests,伊利教区堂区神父,群体,伊利,1364,西蒙·兰厄姆主持的教区会议法令对象
+G_cambrai_priests,康布雷教区堂区主管,群体,康布雷,14 世纪,14 世纪康布雷教区会议法令的对象
+I_reichenau,赖兴瑙修院图书馆,机构,赖兴瑙,822,822 年（路易虔诚者在位第 8 年）所编藏书简目，约 415 件；与雷金贝特图书馆员的书单同属加洛林时代最完整的修院目录
+I_stgall,圣加仑修院图书馆,机构,圣加仑,约 850–860,9 世纪中叶的“书目简编”（Breviarium librorum），约 430 件，另附“爱尔兰字体所写之书”清单；星号标出今仍存于圣加仑的抄本
+I_lorsch,洛尔施修院图书馆,机构,洛尔施,约 830–860,洛尔施圣纳扎留斯修院的 Breviarium codicum，约 590 件，是加洛林时代最大的修院目录之一；Becker 标为 10 世纪，今多据 Bischoff、Häse 定为 9 世纪中叶
+I_bobbio,博比奥修院图书馆,机构,博比奥,10 世纪,科伦巴建立的意大利北部修院，10 世纪目录约 660 件，以古典作家与文法书之多著称，并按捐书修士分组
+I_striquier,圣里基耶修院图书馆,机构,圣里基耶,831,831 年路易虔诚者下令清点修院财产时所列书目，约 250 册，由哈里乌尔夫编年史保存。圣里基耶是加洛林大修院，由阿尔昆之友安吉尔贝尔特主持
+I_toulstevre,图勒圣埃夫尔修院图书馆,机构,图勒,1084 年前,“维多院长时在圣阿佩尔书柜中找到的书”，约 270 件，分圣经、教父、诗人、文法与辩证法诸类；属洛林改革修院
+I_pomposa,波姆波萨修院图书馆,机构,波姆波萨,1093,院长希罗尼姆斯大举抄书后，教士亨利于 1093 年写信列出全部藏书（约 60 组合订本），说明哪些书合装一册，以便查失；意大利北部本笃会修院
+I_pannonhalma,潘诺恩哈尔姆圣马丁修院图书馆,机构,潘诺恩哈尔姆,1093,匈牙利最早的书目：拉斯洛一世确认修院财产的清册中列书约 80 册，礼仪书占大半，其余是格列高利、伊西多尔、多纳图斯、加图等基本读本
+I_bec,贝克修院图书馆,机构,贝克,12 世纪中叶,兰弗朗克与安瑟伦出身的诺曼底修院，“贝克书柜书名录”约 160 册合订本，按作者编排；另有巴约主教菲利普遗赠书单（Becker no. 86）
+I_pruefening,普吕芬宁修院图书馆,机构,雷根斯堡,1158,雷根斯堡城郊普吕芬宁修院（希尔绍改革派）1158 年所编“我们贫乏书柜的宝藏”，先圣经、教父，后近人与学校书，约 200 件；修院今属雷根斯堡市
+I_cantcc,坎特伯雷基督堂修院图书馆,机构,坎特伯雷,1284–1331,坎特伯雷主教座堂本笃会修院，东里的亨利任院长（1285–1331）时编目，约 1850 册，按捐书人与书柜排列，是英格兰中世纪最大的修院目录
+I_dover,多佛圣马丁修院图书馆,机构,多佛,1389,坎特伯雷基督堂的附属修院；1389 年院长约翰·纽南任内由约翰·怀特菲尔德编成三部分目录（书架清单、各册第二叶首字、篇目索引），约 450 册，体例在中世纪英格兰最为精密
+I_cantsa,坎特伯雷圣奥古斯丁修院图书馆,机构,坎特伯雷,约 1490,坎特伯雷圣奥古斯丁本笃会修院的大目录，约 1840 册，每条注明捐书修士名与第二叶首字；15 世纪末编成，入藏多在 13–14 世纪
+I_durham,达勒姆主教座堂修院图书馆,机构,达勒姆,1391,达勒姆本笃会主教座堂修院 1391 年书目，按书柜字母与架号编排，每条记第二叶首字；另有 12 世纪旧目录（同书 pp. 1–10）
+I_sorbonne,巴黎索邦学院图书馆,机构,巴黎,1338,索邦学院 1338 年总目录：小图书馆（可借出）约 1700 册逐册登记捐赠人、第二叶与倒数第二叶首字和估价，另列大图书馆 26 张书桌上的链锁本；是大学学院图书馆最完整的中世纪目录
+I_avignon,阿维尼翁教宗图书馆,机构,阿维尼翁,1369,乌尔班五世时期阿维尼翁教宗宫藏书清册，约 2060 册，逐册记封皮颜色与第二叶、倒数第二叶首字；收入大量没收的主教、枢机遗物（spolia），是 14 世纪最大的图书馆之一
+I_bonifatian,教宗卜尼法斯图书馆（佩鲁贾清册）,机构,佩鲁贾,1311,卜尼法斯八世的教宗图书馆随财库移存佩鲁贾，1311 年清点约 645 件，逐册估价；含一组约 30 件希腊文抄本（多来自西西里—南意的旧藏），反映教宗迁往阿维尼翁前的藏书面貌
+I_vatican,梵蒂冈教宗图书馆,机构,罗马,1475,西克斯图四世 1475 年设立梵蒂冈图书馆，普拉蒂纳编成清册，约 2527 册（拉丁约 1775、希腊约 770），按学科与书桌编排，记封皮颜色与材质（羊皮纸或纸本）
+I_syon,锡永修院弟兄图书馆,机构,艾尔沃思,约 1504–1526,亨利五世所建锡永比吉塔会双修院中男修士的图书馆，登记约 1420 册（含大量早期印本），按字母书架编排并附篇目索引；修女另有自己的书库
+I_heiligenkreuz,海利根克罗伊茨熙笃会修院图书馆,机构,海利根克罗伊茨,1134–1147,维也纳森林中的熙笃会修院，首批修士来自莫里蒙；首任院长戈特沙尔克时编的“圣十字之书”目录约 100 册，按奥古斯丁、哲罗姆、奥利金、格列高利与“其他书”分组，其中多数抄本今仍存院中
+I_schotten,维也纳苏格兰修院,机构,维也纳,15 世纪,维也纳本笃会苏格兰修院（梅尔克改革派）15 世纪的两张诵读书单：“供餐时朗读的书”与“供晚间集会（collatio）朗读的书”，可见修院集体听读有固定书目
+I_oviedo,奥维耶多主教座堂图书馆,机构,奥维耶多,882,阿斯图里亚斯王国都城主教座堂的清册，42 部书，含伊比利亚特有的阿普林吉乌斯启示录注与埃利潘杜斯著作，是收复失地运动初期北部基督教王国唯一的书目
+I_ripoll,里波尔圣马利亚修院图书馆,机构,里波尔,1046 年前,加泰罗尼亚本笃会修院，奥利巴院长时期的学术中心；现存的是一位父亲萨洛蒙为儿子入院所献书的短单
+I_corbie,科尔比修院图书馆,机构,科尔比,约1200,皮卡第的本笃会大修院，加洛林时代起就是抄写中心；约 1200 年书目 343 号，教父、加洛林作者与 12 世纪新书（伦巴德、格拉提安、圣维克多的于格）并存，古典作品集中在末尾的“文法”部分
+G_paris_anglica,巴黎大学文学院英格兰民族的学士候选人,群体,巴黎,1252,英格兰民族为四旬期“定论”（determinatio）考试规定的必听书目
+G_paris_theolbach,巴黎大学神学学士,群体,巴黎,1252–1366,升任讲座前须讲《四部语录》与圣经注疏
+G_paris_medbach,巴黎大学医学院学士,群体,巴黎,1270–1274,申请执照须听完规定医书
+I_paris_stationers,巴黎大学书商（stationarii）,机构,巴黎,1275–1304,受大学宣誓约束、按大学定价出租分册范本（pecia）的书商
+G_paris_schools1190,12 世纪末巴黎各学校学生（《Sacerdos ad altare》书单）,群体,巴黎,约 1190,一份按七艺与法、医、神学排列的书单，Haskins 归于亚历山大·内卡姆
+G_oxford_arts,牛津大学文学院学生,群体,牛津,14–15 世纪,学士“定论”与硕士入职前须听完的书
+G_oxford_theol,牛津大学神学硕士候选人,群体,牛津,1253,入职神学硕士前须讲过一卷圣经或《四部语录》或《经院史》
+G_oxford_scholars,牛津学者（校长法庭遗物清册与遗嘱）,群体,牛津,1438–1451,校长法庭为去世或负债的学者登记的财物与书籍
+G_bologna_jurists,博洛尼亚法学生大学,群体,博洛尼亚,1317,法学生自治团体，按章程选聘讲教会法与罗马法的博士
+I_bologna_stationers,博洛尼亚法学书商（stationarii peciarum）,机构,博洛尼亚,1317,按法学生大学定价出租分册范本
+G_montp_med,蒙彼利埃大学医学院学士与教师,群体,蒙彼利埃,1309–1340,克雷芒五世 1309 年诏书与 1340 年医学院章程规定的书
+G_prague_arts,布拉格大学文学院学生,群体,布拉格,1366–约 1390,文学院章程规定的听课书目与讲课费
+G_vienna_arts,维也纳大学文学院学生,群体,维也纳,1389,1389 年 4 月 1 日文学院章程
+G_leipzig_arts,莱比锡大学文学院学生,群体,莱比锡,1410–1490,1409 年从布拉格出走的德意志师生所建，1410 年声明课程照布拉格办
+G_conrad_pupils,希尔绍修院学校学童（孔拉德《论作者对话》）,群体,希尔绍修院,约 1130,师生对话体的入门读本指南，按学童由浅入深的次序讲 21 位作者
+G_catonianus,拉丁语学校学童（Liber Catonianus 读本）,群体,巴黎,13 世纪,以《加图对句》开头的六书合抄本，13 世纪通行于法、英、意的语法学校；地点取巴黎作示意
+G_auctoresocto,拉丁语学校学童（《八作者》印本）,群体,里昂,约 1487–1500,15 世纪末在里昂、巴黎反复印行的八书读本
+G_stpauls,伦敦圣保罗学校学童,群体,伦敦,1518,约翰·科利特创办，章程规定读本
+I_emperor,罗马—拜占庭皇帝（帝国立法）,机构,君士坦丁堡,303–543,未单独立条的皇帝敕令归入此条，颁令者有戴克里先、君士坦丁一世、狄奥多西二世、查士丁尼
+I_curia,罗马教廷（教宗及枢机）,机构,罗马,5–15 世纪,未单独立条的教宗谕令归入此条，阿维尼翁时期与大分裂时期对立教宗的谕令也在内
+I_parisuniv,巴黎大学,机构,巴黎,约 1200–,大学整体，包括教廷使节为它颁布的章程
+I_paristheol,巴黎大学神学院,机构,巴黎,约 1200–,神学教师团，常受命审书
+I_parisarts,巴黎大学文学院,机构,巴黎,约 1200–,四个“民族”组成的文学院
+I_senssynod,桑斯教省会议（巴黎）,机构,巴黎,1210,桑斯大主教科尔贝伊的彼得主持，巴黎主教与会，处理阿马尔里克派
+I_soissons1121,苏瓦松会议,机构,苏瓦松,1121,教宗使节普雷内斯特的科农主持，审阿伯拉尔
+I_valence855,瓦朗斯会议,机构,瓦朗斯,855,里昂、维埃纳、阿尔勒三个教省的主教会议
+I_toulouse1229,图卢兹会议,机构,图卢兹,1229,教宗使节圣天使的罗马努斯主持，阿尔比战争后整顿异端
+I_tarragona1234,塔拉戈纳会议,机构,塔拉戈纳,1234,阿拉贡国王海梅一世与塔拉戈纳教省主教
+I_aragon,阿拉贡王廷（海梅一世）,机构,巴塞罗那,1263,巴塞罗那辩论后下令审删希伯来书
+I_ofm,方济会总会议,机构,斯特拉斯堡,1282–1319,方济会的立法机关，在各地轮流开会
+I_cambrai,康布雷主教（科尔缪的居伊二世）,机构,康布雷,约 1306,首次焚毁波雷特之书
+I_florinq,佛罗伦萨宗教裁判所,机构,佛罗伦萨,1327,方济会士裁判官阿库尔西奥·博尼塔
+I_bolognalegate,教宗驻博洛尼亚使节（贝特朗·迪·普热）,机构,博洛尼亚,1327–1334,约翰二十二世派驻意大利的枢机使节
+I_canterbury,坎特伯雷大主教及其教省会议,机构,伦敦,1382–1457,库特内、阿伦德尔、布希耶等大主教以此身份审书
+I_praguearch,布拉格大主教（兹比涅克·扎伊茨）,机构,布拉格,1403–1411,收缴并焚毁威克里夫著作
+I_constance,康斯坦茨大公会议,机构,康斯坦茨,1414–1418,谴责威克里夫与胡斯
+I_mainzarch,美因茨大主教（亨讷贝格的贝托尔德）,机构,美因茨,1484–1504,最早的教区印刷审查令
+I_empire,神圣罗马皇帝（马克西米连一世）宫廷,机构,法兰克福,1509–1512,普费弗科恩没收犹太书的授权方
+I_colognetheol,科隆大学神学院,机构,科隆,1510–1520,霍赫斯特拉滕一派，攻击罗伊希林
+G_montpfriars,蒙彼利埃的托钵修士,群体,蒙彼利埃,1232/33,据犹太方面记载，应反迈蒙尼德派犹太人的告发焚其书
+G_fanciulli,萨伏那洛拉的少年团,群体,佛罗伦萨,1496–1498,挨家挨户收缴“虚荣之物”的少年
+I_nicaea2,第二次尼西亚会议,机构,尼西亚,787,恢复圣像敬礼的大公会议
+G_tr_waerferth,伍斯特主教韦尔弗思（译者）,群体,伍斯特,约 872–915,人物库未单独立条的译者
+G_tr_jeandemeun,让·德默恩（译者）,群体,巴黎,约 1240–1305,《玫瑰传奇》续篇作者；人物库未单独立条
+G_tr_vignay,让·德维奈（译者，瓦卢瓦王后让娜的译者）,群体,巴黎,约 1282–约 1350,人物库未单独立条的译者
+G_tr_love,尼古拉·洛夫（芒特格雷斯加尔都西会院长）,群体,芒特格雷斯,约 1410,人物库未单独立条的译者
+G_tr_eemsteyn,埃姆斯泰因修院译者（佚名修会士）,群体,多德雷赫特,15 世纪中叶,《效法基督》最早荷兰语译者
+G_wycliffites,威克里夫派译经者群体,群体,牛津,约 1380–1400,赫里福德的尼古拉等六七名主要译者
+I_scr_rome600,罗马教宗缮写室（格列高利一世时期）,机构,罗马,约 590–604,Troyes 504 可能出自此处
+I_scr_wearmouth,韦尔茅斯—贾罗修院缮写室,机构,贾罗,约 700–750,比德所在修院，产出《摩尔本比德》等
+I_pr_johannmentelin_strassburg,约翰·门特林印坊,机构,斯特拉斯堡,1463–1473,GW 所记印者：Johann Mentelin
+I_pr_wendelinvonspeyer_venedig,施派尔的文德林印坊,机构,威尼斯,1471–1472,GW 所记印者：Wendelin von Speyer
+I_pr_heinrichquentell_koln,Heinrich Quentell印坊,机构,科隆,1478,GW 所记印者：Heinrich Quentell
+I_pr_anon_valencia,费尔南德斯与帕尔马特印坊（瓦伦西亚）,机构,瓦伦西亚,1478,印者：Alfonso Fernández de Córdoba 与 Lambert Palmart，为菲利普·菲兹兰特印
+I_pr_anon_prag,布拉格佚名印坊,机构,布拉格,1488,GW 未记印者
+I_pr_antoineverard_paris,安托万·韦拉尔印坊,机构,巴黎,1488–1500,GW 所记印者：Antoine Vérard
+I_pr_konradsweynheym_subiaco,斯韦恩海姆与潘纳茨印坊,机构,苏比亚科,1465–1467,GW 所记印者：Konrad Sweynheym und Arnold Pannartz
+I_pr_antoniomiscomini_florenz,威尼斯佚名印坊,机构,威尼斯,约 1476/77,GW 改订为威尼斯印本，印者不详
+I_pr_pierregerard_abbeville,Pierre Gérard印坊,机构,阿布维尔,1486,GW 所记印者：Pierre Gérard und Jean Du Pré
+I_pr_druckerdeshenricus_strassburg,斯特拉斯堡佚名印坊（GW 称 “Drucker des Henricus Ariminensis (Georg Reyser)”）,机构,斯特拉斯堡,1474,GW 所记印者：Drucker des Henricus Ariminensis (Georg Reyser)
+I_pr_druckervonaugustin_niederlandeodernie,低地佚名印坊（GW 称 “Drucker von Augustinus”）,机构,低地,1488,"GW 所记印者：Drucker von Augustinus, Explanatio psalmorum (GW 2908)"
+I_pr_johannamerbach_basel,约翰·阿默巴赫印坊,机构,巴塞尔,1485–1490,GW 所记印者：Johann Amerbach
+I_pr_konradsweynheym_rom,斯韦恩海姆与潘纳茨印坊,机构,罗马,1468–1469,GW 所记印者：Konrad Sweynheym und Arnold Pannartz
+I_pr_laurentiusderubeis_ferrara,Laurentius de Rubeis印坊,机构,费拉拉,1497,GW 所记印者：Laurentius de Rubeis
+I_pr_guntherzainer_augsburg,京特·蔡纳印坊,机构,奥格斯堡,1470–1477,GW 所记印者：Günther Zainer
+I_pr_nicolaasketelaer_utrecht,克特拉尔与莱姆普特印坊,机构,乌得勒支,1473–1474,GW 所记印者：Nicolaas Ketelaer und Gerard Leempt
+I_pr_nicolasjenson_venedig,尼古拉·让松印坊,机构,威尼斯,1470–1478,GW 所记印者：Nicolas Jenson
+I_pr_augustinuscarneriu_ferrara,Augustinus Carnerius印坊,机构,费拉拉,1474,GW 所记印者：Augustinus Carnerius
+I_pr_johannesfabri_caselle,Johannes Fabri印坊,机构,卡塞莱,1475,GW 所记印者：Johannes Fabri für Pantaleon de Conflentia
+I_pr_gerardleeu_gouda,赫拉德·莱乌印坊,机构,豪达,1478–1480,GW 所记印者：Gerard Leeu
+I_pr_antonsorg_augsburg,安东·佐尔格印坊,机构,奥格斯堡,1480–1489,GW 所记印者：Anton Sorg
+I_pr_druckerdesentkrist_strassburg,斯特拉斯堡佚名印坊（GW 称 “Drucker des Entkrist”）,机构,斯特拉斯堡,1482,GW 所记印者：Drucker des Entkrist
+I_pr_nikolausphilippi_lyon,Nikolaus Philippi印坊,机构,里昂,1478–1486,GW 所记印者：Nikolaus Philippi und Jean Du Pré
+I_pr_paulhurus_zaragoza,保罗·胡鲁斯印坊,机构,萨拉戈萨,1486–1495,GW 所记印者：Paul Hurus
+I_pr_fratresvitaecommun_brussel,共同生活弟兄会印坊（布鲁塞尔）,机构,布鲁塞尔,1476–1481,GW 所记印者：Fratres vitae communis
+I_pr_albrechtkunne_memmingen,Albrecht Kunne印坊,机构,梅明根,1485,GW 所记印者：Albrecht Kunne
+I_pr_bernardinusbenaliu_venedig,Bernardinus Benalius印坊,机构,威尼斯,1489,GW 所记印者：Bernardinus Benalius
+I_pr_druckerdesaugurell_verona,维罗纳佚名印坊（GW 称 “Drucker des Augurellus (GW 2861)”）,机构,维罗纳,1491,GW 所记印者：Drucker des Augurellus (GW 2861)
+I_pr_hansglim_savigliano,Hans Glim印坊,机构,萨维利亚诺,1471,GW 所记印者：Hans Glim
+I_pr_antonkoberger_nurnberg,安东·科贝格印坊,机构,纽伦堡,1473–1493,GW 所记印者：Anton Koberger
+I_pr_colardmansion_brugge,科拉尔·芒雄印坊,机构,布鲁日,1477–1480,GW 所记印者：Colard Mansion
+I_pr_heinrichmayer_toulouse,海因里希·迈尔印坊,机构,图卢兹,1488,GW 所记印者：Heinrich Mayer
+I_pr_heinrichbotel_lerida,Heinrich Botel印坊,机构,列伊达,1489,GW 所记印者：Heinrich Botel
+I_pr_anon_nurnberg,约翰·森森施密特印坊（纽伦堡）,机构,纽伦堡,1471,GW 推定印者：Johann Sensenschmidt
+I_pr_nicolauslaurentii_florenz,Nicolaus Laurentii印坊,机构,佛罗伦萨,1486,GW 所记印者：Nicolaus Laurentii
+I_pr_ulrichzell_koln,乌尔里希·策尔印坊,机构,科隆,1465–1471,GW 所记印者：Ulrich Zell
+I_pr_heinricheggestein_strassburg,海因里希·埃格施泰因印坊,机构,斯特拉斯堡,1468–1475,GW 所记印者：Heinrich Eggestein
+I_pr_johannbamlerinsank_augsburg,Johann Bämler in Sankt Ulrich印坊,机构,奥格斯堡,1473,GW 所记印者：Johann Bämler in Sankt Ulrich und Afra
+I_pr_philippuspetri_venedig,Philippus Petri印坊,机构,威尼斯,1475,GW 所记印者：Philippus Petri
+I_pr_johannschussler_augsburg,Johann Schüssler印坊,机构,奥格斯堡,1471,GW 所记印者：Johann Schüssler
+I_pr_pierrelerouge_paris,Pierre Le Rouge印坊,机构,巴黎,1491,GW 所记印者：Pierre Le Rouge für Antoine Vérard
+I_pr_rigodicazeno_vicenza,Rigo di Ca Zeno印坊,机构,维琴察,1499,GW 所记印者：Rigo di Ca Zeno
+I_pr_ulrichhan_rom,乌尔里希·汉印坊,机构,罗马,1469–1470,GW 所记印者：Ulrich Han
+I_pr_typeder42zeiligenb_mainz,Type der 42zeiligen Bibel (GW 4201)印坊,机构,美因茨,1457,GW 所记印者：Type der 42zeiligen Bibel (GW 4201)
+I_pr_fratresvitaecommun_marienthal,共同生活弟兄会印坊（马林塔尔）,机构,马林塔尔,1475,GW 所记印者：Fratres vitae communis
+I_pr_petervanos_zwolle,Peter van Os印坊,机构,兹沃勒,1480–1483,GW 所记印者：Peter van Os
+I_pr_anon_augsburg,约翰·许斯勒印坊（奥格斯堡）,机构,奥格斯堡,1470,GW 所记印者：Johann Schüssler
+I_pr_nikolausspindeler_barcelona,尼古拉·施平德勒印坊,机构,巴塞罗那,1480–1482,GW 所记印者：Nikolaus Spindeler für Nandeu Mir und Juan Zacoma
+I_pr_anon_rom,施魏因海姆与潘纳茨印坊（罗马）,机构,罗马,1471,GW 所记印者：Konrad Sweynheym 与 Arnold Pannartz
+I_pr_johannfust_mainz,福斯特与舍弗尔印坊,机构,美因茨,1460–1465,GW 所记印者：Johann Fust und Peter Schöffer
+I_pr_peterschoffer_mainz,福斯特与舍弗尔印坊,机构,美因茨,1458–1468,GW 所记印者：Peter Schöffer
+I_pr_erhardratdolt_augsburg,埃哈德·拉特多尔特印坊,机构,奥格斯堡,1493,GW 所记印者：Erhard Ratdolt
+I_pr_georghusner_strassburg,Georg Husner印坊,机构,斯特拉斯堡,1474,GW 所记印者：Georg Husner
+I_pr_fratresdomusviridi_rostock,共同生活弟兄会印坊（罗斯托克）,机构,罗斯托克,1481,GW 所记印者：Fratres Domus Viridis Horti
+I_pr_heinrichscinzenzel_mailand,Heinrich Scinzenzeller印坊,机构,米兰,1494,GW 所记印者：Heinrich Scinzenzeller
+I_pr_arnoldterhoernen_koln,阿诺德·特霍尔嫩印坊,机构,科隆,1472,GW 所记印者：Arnold ter Hoernen
+I_pr_peterwagner_nurnberg,Peter Wagner印坊,机构,纽伦堡,1495,GW 所记印者：Peter Wagner
+I_pr_simonvostre_paris,西蒙·沃斯特印坊,机构,巴黎,1500,GW：für Simon Vostre（沃斯特是出资者）
+I_pr_bertholdruppel_basel,贝尔托尔德·鲁佩尔印坊,机构,巴塞尔,1468,GW 所记印者：Berthold Ruppel
+I_pr_guillaumeleroy_lyon,纪尧姆·勒鲁瓦印坊,机构,里昂,1477–1483,GW 所记印者：Guillaume Le Roy für Barthélemy Buyer
+I_pr_druckerdesflossanc_spanien,西班牙佚名印坊（GW 称 “Drucker des Flos sanctorum (GW 14096)”）,机构,西班牙,1472,GW 所记印者：Drucker des Flos sanctorum (GW 14096)
+I_pr_druckerdesflaviusj_sudlicheniederland,低地佚名印坊（GW 称 “Drucker des Flavius Josephus (HC 9449)”）,机构,低地,1475–1476,GW 所记印者：Drucker des Flavius Josephus (HC 9449)
+I_pr_williamcaxton_westminster,威廉·卡克斯顿印坊,机构,威斯敏斯特,1477–1490,GW 所记印者：William Caxton
+I_pr_ludwigvonrenchen_koln,Ludwig von Renchen印坊,机构,科隆,1485,GW 所记印者：Ludwig von Renchen
+I_pr_druckerdertschechi_pilsen,比尔森佚名印坊（GW 称 “Drucker der tschechischen Legenda aurea (GW 14099)”）,机构,比尔森,1487,GW 所记印者：Drucker der tschechischen Legenda aurea (GW 14099)
+I_pr_jeantrechsel_lyon,Jean Trechsel印坊,机构,里昂,1494,GW 所记印者：Jean Trechsel
+I_pr_johannvonpaderborn_alost,帕德博恩的约翰印坊,机构,阿尔斯特,1474,GW 所记印者：Johann von Paderborn und Thierry Martens
+I_pr_hanshurus_zaragoza,Hans Hurus印坊,机构,萨拉戈萨,1489,GW 所记印者：Hans Hurus
+I_pr_druckervonavicenna_italien,意大利佚名印坊（GW 称 “Drucker von Avicenna”）,机构,意大利,1472,"GW 所记印者：Drucker von Avicenna, Canon (GW 3125)"
+I_pr_konradfyner_urach,Konrad Fyner印坊,机构,乌拉赫,1483,GW 所记印者：Konrad Fyner
+I_pr_druckerdesockam_paris,巴黎佚名印坊（GW 称 “Drucker des Ockam”）,机构,巴黎,1476,GW 所记印者：Drucker des Ockam
+I_pr_meinhardungut_sevilla,Meinhard Ungut印坊,机构,塞维利亚,1494,GW 所记印者：Meinhard Ungut und Stanislaus Polonus für Konrad Aleman und Melchior Gorricio
+I_pr_johannnumeister_foligno,Johann Numeister印坊,机构,福利尼奥,1472,GW 所记印者：Johann Numeister mit Evangelista Angelini
+I_pr_jeancroquet_genf,Jean Croquet印坊,机构,日内瓦,1481,GW 所记印者：Jean Croquet
+I_pr_lukasbrandis_lubeck,卢卡斯·布兰迪斯印坊,机构,吕贝克,1476–1478,GW 所记印者：Lukas Brandis
+I_pr_bartholomausghotan_lubeck,Bartholomäus Ghotan印坊,机构,吕贝克,1492,GW 所记印者：Bartholomäus Ghotan
+I_pr_pedroposa_barcelona,Pedro Posa印坊,机构,巴塞罗那,1482,GW 所记印者：Pedro Posa
+I_pr_johannesrubeus_venedig,Johannes Rubeus印坊,机构,威尼斯,1488–1497,GW 所记印者：Johannes Rubeus
+I_pr_mohnkopfdruckerhan_lubeck,罂粟头印坊（汉斯·范格特伦）,机构,吕贝克,1489–1497,GW 所记印者：Mohnkopfdrucker (Hans van Ghetelen)
+I_pr_govertbac_antwerpen,Govert Bac印坊,机构,安特卫普,1496,GW 所记印者：Govert Bac
+I_pr_nikolausbakalar_pilsen,尼古拉·巴卡拉尔印坊,机构,比尔森,1498,GW 所记印者：Nikolaus Bakalar
+I_pr_matthiashuss_lyon,马蒂亚斯·胡斯印坊,机构,里昂,1483–1487,GW 所记印者：Matthias Huss und Jacques Buyer
+I_pr_gerardleeu_antwerpen,赫拉德·莱乌印坊,机构,安特卫普,1487,GW 所记印者：Gerard Leeu
+I_pr_peterhagembach_valencia,彼得·哈根巴赫印坊,机构,瓦伦西亚,1495,GW 所记印者：Peter Hagembach und Leonhard Hutz oder Lope de la Roca
+I_pr_valentinofernandez_lissabon,Valentino Fernandez印坊,机构,里斯本,1495,GW 所记印者：Valentino Fernandez und Nicolaus de Saxonia
+I_pr_johannparix_toulouse,Johann Parix印坊,机构,图卢兹,1488,GW 所记印者：Johann Parix und Stephan Cleblat
+I_pr_wynkyndewordeaufve_westminster,Wynkyn de Worde auf Veranlassung von Margaret Beaufort印坊,机构,威斯敏斯特,1494,GW 所记印者：Wynkyn de Worde auf Veranlassung von Margaret Beaufort
+I_pr_konradkachelofen_leipzig,Konrad Kachelofen印坊,机构,莱比锡,1498,GW 所记印者：Konrad Kachelofen
+I_pr_johannkoelhoffda_koln,Johann Koelhoff d.Ä.印坊,机构,科隆,1483,GW 所记印者：Johann Koelhoff d.Ä.
+I_pr_anon_speyer,施派尔佚名印坊,机构,施派尔,1486,GW 未记印者
+I_pr_johannbergmann_basel,Johann Bergmann印坊,机构,巴塞尔,1494–1497,GW 所记印者：Johann Bergmann
+I_pr_jeanlambert_paris,Jean Lambert印坊,机构,巴黎,1497,GW 所记印者：Jean Lambert für Geoffroi de Marnef und Johann Philippi
+I_pr_guymarchant_paris,居伊·马尔尚印坊,机构,巴黎,1500,GW 所记印者：Guy Marchant
+I_pr_friedrichcreussner_nurnberg,Friedrich Creussner印坊,机构,纽伦堡,1477,GW 所记印者：Friedrich Creussner
+I_pr_johannesbaptistade_venedig,Johannes Baptista de Sessa印坊,机构,威尼斯,1496,GW 所记印者：Johannes Baptista de Sessa
+I_pr_johannvonpaderborn_lowen,帕德博恩的约翰印坊,机构,鲁汶,1485,GW 所记印者：Johann von Paderborn
+I_pr_hermannliechtenste_vicenza,Hermann Liechtenstein印坊,机构,维琴察,1475–1476,GW 所记印者：Hermann Liechtenstein
+I_pr_erhardratdolt_venedig,埃哈德·拉特多尔特印坊,机构,威尼斯,1482,GW 所记印者：Erhard Ratdolt
+I_pr_gerardusdelisa_treviso,Gerardus de Lisa印坊,机构,特雷维索,1474,GW 所记印者：Gerardus de Lisa
+I_pr_johannzainerda_ulm,约翰·蔡纳印坊,机构,乌尔姆,1473,GW 所记印者：Johann Zainer d.Ä.
+I_pr_ulrichgering_paris,格林、弗里布格与克兰茨（索邦印坊）,机构,巴黎,1471–1473,"GW 所记印者：Ulrich Gering, Michael Friburger und Martin Crantz"
+I_pr_johannwiener_augsburg,Johann Wiener印坊,机构,奥格斯堡,1476,GW 所记印者：Johann Wiener
+I_pr_johannschobser_augsburg,Johann Schobser印坊,机构,奥格斯堡,1488,GW 所记印者：Johann Schobser
+I_pr_claudedaynevielmeh_lyon,让·德万格勒印坊（里昂）,机构,里昂,1494,GW 所记印者：Jean de Vingle（订正旧说 Claude Dayne）
+I_pr_federicusdecomitib_venedig,Federicus de Comitibus印坊,机构,威尼斯,1471,GW 所记印者：Federicus de Comitibus
+I_pr_anon_brugge,布鲁日佚名印坊,机构,布鲁日,1484,GW 未记印者
+I_pr_peremiquel_barcelona,佩雷·米克尔印坊,机构,巴塞罗那,1493–1494,GW 所记印者：Pere Miquel
+I_pr_johannvonspeyer_venedig,施派尔的约翰印坊,机构,威尼斯,1469,GW 所记印者：Johann von Speyer
+I_pr_pierrelevet_paris,Pierre Levet印坊,机构,巴黎,1485,GW 所记印者：Pierre Levet
+I_pr_peterhagembach_toledo,彼得·哈根巴赫印坊,机构,托莱多,1498,GW 所记印者：Peter Hagembach für Melchior Gorricio
+I_pr_apudsmarcumvituspu_rom,Apud S. Marcum (Vitus Puecher)印坊,机构,罗马,1476,GW 所记印者：Apud S. Marcum (Vitus Puecher) und Georg Lauer
+I_pr_jeandupre_paris,让·迪普雷印坊,机构,巴黎,1486,GW 所记印者：Jean Du Pré
+I_pr_druckervonantonius_salamanca,萨拉曼卡佚名印坊（GW 称 “Drucker von Antonius Nebrissensis”）,机构,萨拉曼卡,1496,"GW 所记印者：Drucker von Antonius Nebrissensis, Gramática castellana (GW 2224) (Antonius Nebrissensis?)"
+I_pr_druckervonterentiu_neapel,那不勒斯佚名印坊（GW 称 “Drucker von Terentius”）,机构,那不勒斯,1470,"GW 所记印者：Drucker von Terentius, Comoediae (Pr 6748)"
+I_pr_johanngruninger_strassburg,Johann Grüninger印坊,机构,斯特拉斯堡,1499,GW 所记印者：Johann Grüninger
+I_pr_druckerdesbreviari_suddeutschlandkons,康斯坦茨佚名印坊（GW 称 “Drucker des Breviarium Constantiense (GW 5315)”）,机构,康斯坦茨,1473,GW 所记印者：Drucker des Breviarium Constantiense (GW 5315)
+I_pr_anon_kosinjodervenedig,威尼斯佚名印坊,机构,威尼斯,1491,GW 未记印者
+I_pr_theobaldschenkbech_rom,Theobald Schenkbecher印坊,机构,罗马,1473,GW 所记印者：Theobald Schenkbecher
+I_pr_anon_florenz,圣雅各布·迪里波利修女院印坊（佛罗伦萨）,机构,佛罗伦萨,1477,GW 所记印者：Apud S. Jacobum de Ripoli
+I_pr_jakobvandermeer_delft,雅各布·范德梅尔印坊,机构,代尔夫特,1480,GW 所记印者：Jakob van der Meer
+I_pr_antoinecaillaut_paris,Antoine Caillaut印坊,机构,巴黎,1482–1488,GW 所记印者：Antoine Caillaut für Antoine Vérard
+I_pr_aldusmanutius_venedig,阿尔杜斯·马努提乌斯印坊,机构,威尼斯,1497,GW 所记印者：Aldus Manutius
+I_pr_philippepigouchet_paris,菲利普·皮古谢印坊,机构,巴黎,1499–1500,GW 所记印者：Philippe Pigouchet für Simon Vostre
+I_pr_francescobonaccors_florenz,弗朗切斯科·博纳科尔西印坊,机构,佛罗伦萨,1495,GW 所记印者：Francesco Bonaccorsi
+I_pr_gabrieledipietro_venedig,Gabriele di Pietro印坊,机构,威尼斯,1475,GW 所记印者：Gabriele di Pietro
+I_pr_druckerdesspeculum_utrecht,尼德兰“原型印刷”印坊,机构,乌得勒支,1463–1465,GW 订正为 Prototypographie（旧称 Drucker des Speculum）
+I_pr_prototypographie_niederlande,低地早期佚名印坊（Prototypographie）,机构,低地,1466–1471,GW 所记印者：Prototypographie
+I_pr_martinhuss_lyon,马丁·胡斯印坊,机构,里昂,1478–1480,GW 所记印者：Martin Huss
+I_pr_druckerdesmandevil_niederlande,低地佚名印坊（GW 称 “Drucker des Mandeville (C 3840)”）,机构,低地,1477,GW 所记印者：Drucker des Mandeville (C 3840)
+I_pr_petrusdecorneno_mailand,Petrus de Corneno印坊,机构,米兰,1480,GW 所记印者：Petrus de Corneno
+I_pr_richardpynson_london,理查德·平森印坊,机构,伦敦,1496,GW 所记印者：Richard Pynson
+I_pr_baldassareazzoguid_bologna,Baldassare Azzoguidi印坊,机构,博洛尼亚,1471,GW 所记印者：Baldassare Azzoguidi
+I_pr_druckerderalbanusl_koln,科隆佚名印坊（GW 称 “Drucker der Albanuslegende (GW 515)”）,机构,科隆,1474,GW 所记印者：Drucker der Albanuslegende (GW 515)
+I_pr_druckerdesturrecre_zaragoza,萨拉戈萨佚名印坊（GW 称 “Drucker des Turrecremata (Paul Hurus)”）,机构,萨拉戈萨,1483,GW 所记印者：Drucker des Turrecremata (Paul Hurus)
+I_pr_christiansnellaert_delft,Christian Snellaert印坊,机构,代尔夫特,1488,GW 所记印者：Christian Snellaert
+I_pr_albrechtpfister_bamberg,阿尔布雷希特·普菲斯特印坊,机构,班贝格,1462,GW 所记印者：Albrecht Pfister
+I_pr_martinflach_basel,马丁·弗拉赫印坊,机构,巴塞尔,1474,GW 所记印者：Martin Flach
+I_pr_johannschurener_rom,Johann Schurener印坊,机构,罗马,1475,GW 所记印者：Johann Schurener
+I_pr_jeanbrito_brugge,Jean Brito印坊,机构,布鲁日,1477,GW 所记印者：Jean Brito
+I_pr_andreasbelfortis_ferrara,Andreas Belfortis印坊,机构,费拉拉,1472,GW 所记印者：Andreas Belfortis
+I_pr_philippusmantegati_mailand,Philippus Mantegatius印坊,机构,米兰,1493,GW 所记印者：Philippus Mantegatius für Bernardinus Scarliono
+I_pr_johannbamler_augsburg,约翰·贝姆勒印坊,机构,奥格斯堡,1479,GW 所记印者：Johann Bämler
+I_pr_tommasodecini_bologna,Tommaso de Cini印坊,机构,博洛尼亚,1482,GW 所记印者：Tommaso de Cini
+I_pr_matthausbrandis_lubeck,Matthäus Brandis印坊,机构,吕贝克,1485,GW 所记印者：Matthäus Brandis
+I_pr_druckervonpseudobo_parisoderwestfrank,巴黎佚名印坊（GW 称 “Drucker von Pseudo–Bonaventura”）,机构,巴黎,1485,"GW 所记印者：Drucker von Pseudo-Bonaventura, Meditationes vitae Christi (GW 0476650N)"
+I_pr_konraddinckmut_ulm,康拉德·丁克穆特印坊,机构,乌尔姆,1488,GW 所记印者：Konrad Dinckmut
+I_pr_johannsensenschmid_nurnberg,Johann Sensenschmidt印坊,机构,纽伦堡,1469,GW 所记印者：Johann Sensenschmidt
+I_pr_nikolausgotz_koln,Nikolaus Götz印坊,机构,科隆,1473,GW 所记印者：Nikolaus Götz
+I_pr_janveldener_utrecht,扬·费尔德纳印坊,机构,乌得勒支,1480,GW 所记印者：Jan Veldener
+I_pr_jacobinussuigus_chivasso,Jacobinus Suigus印坊,机构,基瓦索,1486,GW 所记印者：Jacobinus Suigus
+I_pr_michaelwenssler_basel,Michael Wenssler印坊,机构,巴塞尔,1475,GW 所记印者：Michael Wenssler
+G_york_testators,约克教省平信徒立遗嘱人（骑士、乡绅、市民及其妻寡）,群体,约克,1390–1508,约克大主教法庭登记的遗嘱里写明把哪本书留给谁，多为祈祷书和诗篇
+G_london_testators,伦敦平信徒立遗嘱人,群体,伦敦,1387–1439,伦敦遗嘱法庭最早一批英语遗嘱的立遗嘱人，从贵妇到蜡烛匠的伙计
+G_eng_nobles,英格兰贵族与乡绅立遗嘱人,群体,伦敦,1355–1480,王族、伯爵与乡绅家庭的遗嘱，书多为法语，传给子女、修女和宫廷友人
+G_eleanorbohun,埃莉诺·德博亨（格洛斯特公爵夫人）,个人,伦敦,1399,格洛斯特公爵伍德斯托克的托马斯之妻，1399 年遗嘱逐本分赠法语宗教书给儿女
+G_elizabethburgh,伊丽莎白·德伯格（克莱尔夫人）,个人,剑桥,1355,剑桥克莱尔学堂的创立人，1355 年遗嘱把礼仪书和神学书留给学堂
+G_annebuck,白金汉公爵夫人安妮·内维尔,个人,伦敦,1480,塞西莉·内维尔之姊，1480 年遗嘱把英、法语宗教书留给儿媳玛格丽特·博福特
+G_philipbold,勃艮第公爵勇敢者腓力,个人,第戎,1404,查理五世之弟，1404 年身后清册列出礼拜堂、祈祷室和书房的书
+G_margmale,佛兰德的玛格丽特（勃艮第公爵夫人）,个人,阿拉斯,1405,勇敢者腓力之妻，1405 年阿拉斯清册单列“时辰书与祈祷书箱”，有佛拉芒语祈祷书
+G_margbav,巴伐利亚的玛格丽特（勃艮第公爵夫人）,个人,第戎,1423,无畏的约翰之妻，1423 年欧索讷清册
+G_jeanberry,贝里公爵让,个人,布尔日,1416,查理五世之弟，大藏书家，1416 年身后估价清册
+I_louvre,卢浮宫王家图书馆（查理五世）,机构,巴黎,1373,1373 年王室侍从吉勒·马莱编目；查理五世命人把大批拉丁著作译成法语
+I_burgundylib,勃艮第公爵图书馆（好人腓力）,机构,布鲁日,约 1467,好人腓力身后清册，约九百册，多为法语；1485 年根特、1487 年布鲁塞尔又有清册
+G_menagier,《巴黎家政书》作者（巴黎富裕市民）,个人,巴黎,约 1393,年长丈夫为十五岁新妇写的家政与德行手册，作者名不详
+G_jeanneevreux,埃夫勒的让娜（法兰西王后）,个人,巴黎,约 1324–1371,查理四世之妻，普塞勒为她彩绘的小时辰书现藏大都会博物馆修道院分馆
+G_datini,弗朗切斯科·达蒂尼（普拉托商人）,个人,普拉托,1394–1410,普拉托大商人，晚年在公证人拉波·马泽伊劝导下请人抄写并研读俗语宗教书
+G_mazzei,拉波·马泽伊（佛罗伦萨公证人）,个人,佛罗伦萨,1390–1412,达蒂尼的挚友和精神劝导者，替他买书、雇抄工
+G_cathars_lang,朗格多克卡特里派（“新摩尼教徒”）信众,群体,图卢兹,约 1300–1320,贝尔纳·居伊手册第 5 部第 1 节所述的卡特里派
+G_waldensians_lang,朗格多克瓦勒度派（里昂穷人）,群体,图卢兹,约 1300–1320,居伊手册第 5 部第 2 节所述的瓦勒度派讲道者与信众
+G_beguins_lang,朗格多克贝居安（属灵方济各第三会信众）,群体,纳博讷,约 1317–1323,奉奥利维为圣师的平信徒群体，在“贫穷之家”聚会读俗语书
+G_london_lollards,伦敦罗拉德派,群体,伦敦,1511–1514,伦敦主教菲茨詹姆斯审讯的罗拉德派，包括商人理查德·亨
+G_chiltern_lollards,林肯教区奇尔特恩罗拉德派（阿默舍姆一带）,群体,阿默舍姆,1506–1521,林肯主教史密斯与朗兰两次大规模审讯，福克斯据主教登记簿摘录
+G_paston,约翰·帕斯顿（诺福克乡绅，帕斯顿家）,个人,诺里奇,约 1475–1483,帕斯顿家书中的“约翰的英语书清单”，Gairdner 认为多半属小约翰·帕斯顿（或其兄约翰爵士），不早于 1475 年；原件残损
+G_kempe_priest,为玛格丽·肯普笔录其书的司铎,个人,林恩,1436,《玛格丽·肯普之书》的第二位笔录者，书中第 62 章记他读瓦尼的玛丽传
