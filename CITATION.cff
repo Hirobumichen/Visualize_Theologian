@@ -4,7 +4,7 @@ title: "Church History Network, c. 200–1530 (教会史网络，约 200–1530)
 type: dataset
 authors:
   - alias: Hirobumichen
-version: "0.9.0"
+version: "1.0.0"
 date-released: "2026-12-09"
 license: CC-BY-4.0
 repository-code: "https://github.com/Hirobumichen/Visualize_Theologian"
@@ -19,6 +19,6 @@ keywords:
   - Chinese
 abstract: >-
   A network of people, events, intellectual relations and reading history in the
-  Latin and Eastern churches, c. 200–1530 (core period 303–1517), with sources and certainty levels
+  Latin and Eastern churches, c. 200–1530 (core period 303–1517), with sources and reliability ratings
   for each record. Content in Chinese; structure, field descriptions and
   controlled vocabularies in Chinese and English.

@@ -80,6 +80,64 @@ Content is in Chinese. These glosses cover the main controlled values; free-text
 | 因果 | causation | 事件 |
 | 接受 | reception | 阅读 |
 
+## 思想传播 idea_strand.relation_type
+
+| 中文 | English | 网页颜色 colour |
+|---|---|---|
+| 继承 | inherits | 绿 green |
+| 发展 | develops | 绿 green |
+| 修正 | revises | 黄 amber |
+| 批判 | criticizes | 红色虚线 dashed red |
+| 援引 | cites | 灰 gray |
+| 接受未明 | reception unclear | 灰 gray |
+
+方向：source → target，target 在该主题上接受、修正或批判 source。Direction: source → target; the target received, revised or criticized the source on that topic.
+
+## 传播方式 idea_strand.transmission_type
+
+| 值 value | 中文 | English |
+|---|---|---|
+| direct | 直接（读过原作或亲受） | direct (read the work or was taught in person) |
+| indirect | 间接（经中介） | indirect (through an intermediary) |
+| inferred | 推测 | inferred |
+| unknown | 不明 | unknown |
+
+## 核验状态 evidence.verification_status
+
+| 中文 | English |
+|---|---|
+| 人工核对原典 | checked by a person against the primary source |
+| 人工核对研究文献 | checked by a person against scholarship |
+| AI辅助核对 | AI-assisted check (not a human check) |
+| 仅完成出处定位 | reference located only |
+| 尚未独立核验 | not independently verified |
+| 核验发现问题 | problem found on checking |
+
+## 证据性质与解释状态 evidence_link
+
+| 字段 | 中文 | English |
+|---|---|---|
+| evidence_nature | 直接历史证据 · 间接历史证据 · 现代学术研究 · 编者推断 | direct historical evidence · indirect historical evidence · modern scholarship · editor’s inference |
+| interpretation_status | 学界基本公认 · 存在学术争议 · 暂定解释 · 无法确定 | broadly accepted · disputed · provisional · cannot be determined |
+| purpose | 接触发生 · 接受方式 · 立场 · 背景 · 现代解释 · 反证 | contact · mode of reception · position · background · modern interpretation · counter-evidence |
+
+## 旧关系去向 legacy_idea_link.status
+
+| 中文 | English |
+|---|---|
+| 已迁移 | migrated |
+| 拆分迁移 | split and migrated |
+| 合并迁移 | merged and migrated |
+| 转入其他数据系统 | moved to another table (mostly reading history) |
+| 待补充证据 | awaiting evidence |
+| 存在争议 | disputed |
+| 经核验排除 | excluded after checking |
+
+## 人物交往类型 idea_link.relation（1.0 起）
+
+1.0 起 idea_link 只收人物交往：师承、祝圣、庇护、委托、提拔、派遣、通信、赞助、合作、直接论争、亲属、同僚、审判、会面、上诉、辅政、继任、背弃、施洗。下表是旧版（含思想关系）的常见值，仍适用于 `legacy_idea_link.relation`。
+From 1.0, idea_link holds personal connections only. The table below lists common values from earlier versions, still used in `legacy_idea_link.relation`.
+
 ## 人际关系类型 idea_link.relation（常见）
 
 | 中文 | English | 方向 src → dst |

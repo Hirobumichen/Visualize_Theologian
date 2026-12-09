@@ -3,7 +3,7 @@
 以下是编者已经知道、尚未处理的问题。提意见前可以先看一眼，避免重复；也欢迎针对这些问题提供依据。
 Issues the editor already knows about. Please check before reporting; sources that help resolve them are welcome.
 
-（统计截至 2026-12-09 / as of 2026-12-09）
+（统计截至 2026-12-09，1.0 / as of 2026-12-09, version 1.0）
 
 ## 出处 / Sources
 
@@ -18,6 +18,13 @@ Issues the editor already knows about. Please check before reporting; sources th
 - **覆盖不均**：以拉丁西方为主，东方诸教会（叙利亚、亚美尼亚、格鲁吉亚、科普特、埃塞俄比亚、罗斯等）和北非、中亚偏少。 / Coverage is weighted to the Latin West; Eastern churches, North Africa and Central Asia are thin.
 - **人物选取**以思想史为主干，再补地方教会；收谁不收谁有主观性，欢迎到讨论区提。 / Selection is subjective; please discuss in Discussions.
 - **译名**：常见名加括注天主教译名、非英语人物名从主人，是本库的规则；个别自拟音译可能不通行。 / Some transliterations are the editor's own.
+
+## 思想主题与立场 / Topics and positions
+
+- **尚无人工核对**：思想传播与立场的 1018 条证据中，AI辅助核对 816、仅完成出处定位 200、尚未独立核验 2，人工核对 0。 / None of the 1,018 evidence records has been checked by a person.
+- **旧关系未落实 237 条**：待补充证据 76、存在争议 21、转入其他数据系统 140（多数应补进阅读史，少数应进事件表或任职记录）。清单见 `workspace/主题重构/待补充与排除清单.csv`。 / 237 earlier links still await evidence, are disputed, or are to be moved to other tables.
+- **立场覆盖**：目前 278 人有立场记录，计划约 300 人；119 个主题中有 6 个尚无立场。 / Positions cover 278 people so far; 6 of 119 topics have none.
+- **英文界面**：主题名有英文，主题面板和人物面板中的立场、传播说明仍为中文。 / In the English interface, topic names are in English but panel texts are still Chinese.
 
 ## 数据格式 / Data format
 

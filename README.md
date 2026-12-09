@@ -14,7 +14,11 @@
 |---|---|
 | 人物 | 858（843 位带维基数据编号） |
 | 事件 | 834 |
-| 人际与思想关系 | 1,135 |
+| 人物交往 | 500 |
+| 思想主题 | 119（10 个领域） |
+| 按主题的思想传播 | 399 |
+| 立场 | 667（278 人，113 个主题） |
+| 思想传播与立场的证据 | 1,018（人工核对 0） |
 | 事件关系 | 872 |
 | 人物参与事件 | 988 |
 | 生平与思想阶段 | 3,588 |
@@ -31,7 +35,7 @@
 
 ## 在线浏览
 
-打开 [GitHub Pages 网页](https://hirobumichen.github.io/Visualize_Theologian/)，或本地的 `site/index.html`。顶部切换事件网、思想网、阅读史；看法有全景时间轴、谱系（思维导图，可沉浸阅读）、传统之间、地图、数据表。右上角“设置”可让页眉自动隐藏、详情改为弹出浮窗。
+打开 [GitHub Pages 网页](https://hirobumichen.github.io/Visualize_Theologian/)，或本地的 `site/index.html`。顶部切换事件网、思想网、阅读史；看法有全景时间轴、谱系（思维导图，可沉浸阅读）、传统之间、地图、数据表。思想网可按主题筛选，点主题能看到定义、各人立场的比较和思想传播。右上角“设置”可让页眉自动隐藏、详情改为弹出浮窗。
 
 **英文界面（试行）**：顶部可切换“中文 / English / 中 / EN”，也可直接打开[英文页](https://hirobumichen.github.io/Visualize_Theologian/site/?lang=en)。人名、书名、地名、类别、关系和事件标题已有英文，生平、经过、出处等正文仍是中文（灰色显示）。英文大多是 AI 初译、尚未审读，标 **MT**。写法标准与文件见 [docs/translation.md](docs/translation.md)。
 
@@ -72,6 +76,8 @@ ORDER BY r.year;
 - 每条记录尽量给出原典出处（书名与卷章）和研究文献。
 - 可靠性（字段 `certainty`）分四级：确、史料、有争议、推测。正文中的〔出处待核〕〔章次存疑〕表示出处尚未对照原文。
 - 关系有方向：`src → dst` 表示 dst 如何对待 src（师 → 徒，被批判者 → 批判者）。
+- 思想网分三类记录：人物交往、按主题的思想传播（继承、发展、修正、批判、援引）和各人的立场。立场相近不等于有影响，没有接受证据的只并列立场。
+- 思想传播和立场的每条证据都标出核验状态。**目前没有人工核对过的记录**：“AI辅助核对”（816 条）表示 AI 读到了原文或可靠译文的相应段落并对上了内容，不等于人工核验；“仅完成出处定位”（200 条）只确认出处存在。详见 [docs/method.md](docs/method.md)。
 - 经过盲审和三轮全量审查（约 2,500 条裁定），补核后仍无证据的条目已删除。
 
 ## AI 参与
@@ -97,7 +103,7 @@ ORDER BY r.year;
 
 见 [CITATION.cff](CITATION.cff)。例：
 
-> Hirobumichen.《教会史网络（约 200–1530）》. Version 0.9, 2026. https://github.com/Hirobumichen/Visualize_Theologian
+> Hirobumichen.《教会史网络（约 200–1530）》. Version 1.0, 2026. https://github.com/Hirobumichen/Visualize_Theologian
 
 ## 纠错与建议
 

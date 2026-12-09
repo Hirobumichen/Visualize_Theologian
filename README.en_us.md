@@ -14,7 +14,11 @@ A searchable database of church history: it connects the **people, events, intel
 |---|---|
 | people | 858 (843 with a Wikidata QID) |
 | events | 834 |
-| person-to-person links | 1,135 |
+| personal connections | 500 |
+| topics | 119 (10 domains) |
+| topic-based lines of intellectual transmission | 399 |
+| positions | 667 (278 people, 113 topics) |
+| evidence for transmission and positions | 1,018 (0 checked by a person) |
 | event-to-event links | 872 |
 | people in events | 988 |
 | life and thought stages | 3,588 |
@@ -31,7 +35,7 @@ Five eras: Patristic (303–590) · Monastic (590–1050) · Reform and papal po
 
 ## Browse
 
-Open the [GitHub Pages site](https://hirobumichen.github.io/Visualize_Theologian/), or `site/index.html` locally. Switch between the event network, the intellectual network and reading history; views include a timeline, genealogy (a mind map with an immersive reading mode), a between-traditions matrix, a map and a table. Under Settings (top right) the header can auto-hide and details can open in a popover.
+Open the [GitHub Pages site](https://hirobumichen.github.io/Visualize_Theologian/), or `site/index.html` locally. Switch between the event network, the intellectual network and reading history; views include a timeline, genealogy (a mind map with an immersive reading mode), a between-traditions matrix, a map and a table. The intellectual network can be filtered by topic; a topic’s panel shows its definition, a comparison of positions and the lines of transmission. Under Settings (top right) the header can auto-hide and details can open in a popover.
 
 **English interface (beta):** use the 中文 / English / 中 / EN switch at the top, or open [the English page](https://hirobumichen.github.io/Visualize_Theologian/site/?lang=en) directly. Names, titles, places, categories, relations and event titles are in English; biographies, accounts and source notes are still in Chinese (shown in gray). Most English forms are unreviewed AI drafts and are marked **MT**. Conventions and files: [docs/translation.md](docs/translation.md).
 
@@ -80,6 +84,8 @@ ORDER BY r.year;
   | `推测` | conjectural |
 
 - Two inline markers in the text flag references not yet checked against the original: `〔出处待核〕` (source to be verified) and `〔章次存疑〕` (chapter number uncertain).
+- The intellectual network has three kinds of record: personal connections, topic-based lines of transmission (inherits, develops, revises, criticizes, cites) and each person’s positions. Similar positions do not imply influence; without evidence of reception, positions are only set side by side.
+- Each piece of evidence for transmission and positions carries a verification status. **No record has yet been checked by a person.** “AI辅助核对” (AI-assisted check, 816 records) means an AI read the relevant passage of the original or a reliable translation and matched the content; it is not human verification. “仅完成出处定位” (reference located, 200 records) means only that the reference was found. See [docs/method.md](docs/method.md).
 - Links are directed: `src → dst` means how dst treated src (teacher → pupil, criticised → critic).
 - The data went through blind review and a three-round full review (about 2,500 rulings). Entries still lacking evidence after re-checking were deleted.
 
@@ -106,7 +112,7 @@ This is a survey and index layer, not an exhaustive prosopography. Wikidata QIDs
 
 See [CITATION.cff](CITATION.cff). For example:
 
-> Hirobumichen. *Church History Network, c. 200–1530* (《教会史网络（约 200–1530）》). Version 0.9, 2026. https://github.com/Hirobumichen/Visualize_Theologian
+> Hirobumichen. *Church History Network, c. 200–1530* (《教会史网络（约 200–1530）》). Version 1.0, 2026. https://github.com/Hirobumichen/Visualize_Theologian
 
 ## Corrections and suggestions
 

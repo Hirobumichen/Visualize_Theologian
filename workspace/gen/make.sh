@@ -27,6 +27,7 @@ python3 fix.py trk
 python3 rename.py
 python3 lang.py
 python3 r3apply.py
+python3 topics.py
 python3 build_db.py | tail -3
 python3 pack.py
 python3 -c "p='/mnt/project-files/史实网络/page/data/img.json';s=open(p).read();open(p,'w').write(s.replace('嘉勒','克拉拉'))"

@@ -29,7 +29,25 @@ The data was drafted by an AI system (Anthropic's Claude) under the direction of
 
 Review details are in `workspace/三轮审查/总报告.md`. The reviews were themselves largely carried out by separate AI sessions blind to each other's answers, with final rulings confirmed by the author.
 
-## 4. 已知局限 / Known limitations
+## 4. 思想主题重构（1.0）/ Topic restructuring (1.0)
+
+旧版把人物之间的思想关系写成一条条笼统的“影响”“继承”“批判”，不分主题，也不分证据强弱。1.0 把它拆成三类记录：
+
+- **人物交往**（`idea_link`）：师承、祝圣、通信、直接论争等可以直接证明的交往。
+- **思想传播**（`idea_strand`）：某人在某个主题上如何接受、发展、修正或批判另一人的思想，并标出直接、间接还是推测。
+- **立场**（`position`）：某人在某个主题上持什么看法。立场相近不等于有影响，没有接受证据的只并列立场，不画传播线。
+
+主题共 119 个，分 10 个领域。每条思想传播和立场都附证据（`evidence`），并分开标明三件事：证据性质（直接历史证据、间接历史证据、现代学术研究、编者推断）、学界解释状态（公认、有争议、暂定、无法确定）和核验状态。旧版 1135 条思想关系逐条处理，去向记在 `legacy_idea_link`：已迁移 604、拆分迁移 129、合并迁移 6、转入其他数据系统 140、待补充证据 76、存在争议 21、经核验排除 159。
+
+**核验状态要分清**：证据条目中“AI辅助核对”816 条，表示 AI 读到了原文或可靠译文中的相应段落并对上了内容；“仅完成出处定位”200 条，只确认出处存在；“尚未独立核验”2 条。**目前没有任何一条经过人工核对**，“AI辅助核对”不是人工核验。人工核对状态只能由有审阅人署名的登记（`workspace/主题重构/人工核验/*.tsv`）写入，整理线程自己填写的“人工核对”在合并时一律降为“尚未独立核验”。
+
+标注规则见 `workspace/主题重构/标注指南.md`，迁移统计与字段说明见 `workspace/主题重构/文档/`。
+
+Earlier versions recorded intellectual relations between people as undifferentiated “influence”, “inheritance” or “criticism”, without topic or strength of evidence. Version 1.0 splits them into three kinds of record: personal connections (`idea_link`), topic-based lines of transmission (`idea_strand`, marked direct, indirect or inferred) and positions (`position`). Similar positions do not imply influence; without evidence of reception they are only set side by side. There are 119 topics in 10 domains. Every line and position carries evidence, with separate marks for the nature of the evidence, the state of scholarly interpretation and the verification status. Each of the 1,135 earlier links was processed, and its outcome is recorded in `legacy_idea_link`.
+
+**Verification status**: 816 evidence records are “AI-assisted check” (an AI read the relevant passage of the original or a reliable translation and matched the content), 200 are “reference located only” and 2 are “not independently verified”. **No record has yet been checked by a person**; an AI-assisted check is not human verification. A human-checked status can only be written from a signed entry in `workspace/主题重构/人工核验/*.tsv`.
+
+## 5. 已知局限 / Known limitations
 
 - 综述层而非史料穷尽：深度不及 PASE、PBW、Germania Sacra 等专门人物志。This is a survey layer, not an exhaustive source-by-source prosopography.
 - 研究文献多据既有知识著录，书目存在与主题已核，内容未逐本核对。Scholarship entries were checked for existence and topic, not read in full.
@@ -37,7 +55,7 @@ Review details are in `workspace/三轮审查/总报告.md`. The reviews were th
 - 人物选取有主观性；东方诸教会和非拉丁地区仍偏少。Selection is subjective; Eastern and non-Latin churches are under-represented.
 - 正文只有中文。Content is in Chinese only.
 
-## 5. 纠错 / Corrections
+## 6. 纠错 / Corrections
 
 欢迎在 Issues 中指出错误，请附出处（原典卷章或研究文献页码）。
 Please report errors in Issues, with a source (primary text reference or page in a scholarly work).

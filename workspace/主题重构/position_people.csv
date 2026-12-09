@@ -1,0 +1,301 @@
+﻿person_id,name,era,dates,works,thought_link_degree,topic_candidates_from_links
+P_augustine,奥古斯丁（奥斯定）,A,354–430,《忏悔录》《上帝之城》《论三位一体》,34,TP_grace｜TP_senses｜TP_history｜TP_mission｜TP_sacvalidity｜TP_originalsin
+P_basil,凯撒利亚的巴西尔（巴西略）,A,约330–379,《论圣灵》《修道规章》《致青年》,10,TP_monasticrule｜TP_essenergies｜TP_trinity｜TP_sonorigin｜TP_asceticism｜TP_saints
+P_athanasius,亚他那修（亚大纳削）,A,约296–373,《论道成肉身》《驳阿里乌派讲辞》《安东尼传》,10,TP_sonorigin｜TP_mission｜TP_incarnmotive
+P_dionysius,伪狄奥尼修斯,A,约500,《天阶体系》《神秘神学》,11,TP_platonism｜TP_divnames｜TP_mysticism｜TP_contemplation
+P_origen,奥利金（奥利振）,A,约185–254,《论首要原理》《驳克尔苏斯》,9,TP_sonorigin｜TP_senses｜TP_contemplation｜TP_apokatastasis｜TP_soul｜TP_resurrection
+P_cyril,亚历山大城的西里尔（亚历山大的济利禄）,A,约376–444,致聂斯托利书信、《十二绝罚》,9,TP_christnatures｜TP_incarnmotive｜TP_classical｜TP_christsoul｜TP_theotokos｜TP_episcopate
+P_jerome,哲罗姆（热罗尼莫）,A,约347–420,拉丁通俗译本、书信、《名人传》,7,TP_bibletext｜TP_history｜TP_senses｜TP_monasticrule
+P_cassian,约翰·卡西安（若望·加西央）,A,约360–435,《会规》《会谈录》,8,TP_monasticrule｜TP_willintellect｜TP_contemplation｜TP_virtue
+P_boethius,波伊提乌（波爱修）,A,约480–524,《哲学的慰藉》、亚里士多德逻辑译本,6,TP_logic｜TP_universals｜TP_trinity
+P_eusebiusC,凯撒利亚的优西比乌（欧瑟伯）,A,约260–339,《教会史》《君士坦丁传》《福音的准备》,6,TP_history｜TP_sonorigin｜TP_senses｜TP_trinity｜TP_classical｜TP_twopowers
+P_narsai,纳尔塞,A,约399–502,韵文讲道,6,TP_pastoral｜TP_christnatures｜TP_education｜TP_easternchurch
+P_gregTours,图尔的格列高利（都尔的额我略）,A,538–594,《法兰克人史》《圣徒奇迹》,6,TP_saints｜TP_history
+P_clovis,克洛维一世,A,约 466–511,《萨利克法》（在他治下编成）；511 年致奥尔良会议书,6,TP_mission｜TP_saints｜TP_history
+P_gregNy,尼撒的格列高利（额我略）,A,约335–395,《驳欧诺米乌斯》《摩西生平》,5,TP_contemplation｜TP_apokatastasis｜TP_mysticism｜TP_soul｜TP_saints
+P_martin,图尔的马丁（都尔的玛尔定）,A,约316–397,无,6,TP_saints｜TP_tolerance｜TP_asceticism
+P_porphyry,波菲利,A,约234–305,《驳基督徒》《导论》,4,TP_magic｜TP_classical｜TP_universals
+P_ambrose,安布罗斯（安博）,A,约340–397,《论神职人员的职责》、赞美诗、书信,4,TP_senses｜TP_twopowers｜TP_episcopate｜TP_empire｜TP_saints｜TP_sonorigin
+P_arius,阿里乌（亚略）,A,约256–336,《塔利亚》（残篇）,3,TP_sonorigin
+P_theodoreM,摩普绥提亚的狄奥多尔,A,约350–428,释经与教理讲授,4,TP_christnatures
+P_pelagius,佩拉纠（白拉奇）,A,约354–418后,《致德墨特里亚书》、保罗书信注,4,TP_grace｜TP_freewill
+P_severus,安提阿的塞维鲁,A,约465–538,《驳不虔的语法学家》、讲道集,4,TP_christnatures｜TP_platonism
+P_leo,利奥一世（良一世）,A,?–461,《大卷》、讲道,4,TP_papal｜TP_christnatures
+P_benedict,努西亚的本笃,A,约480–547,《本笃会规》,4,TP_monasticrule
+P_cassiodorus,卡西奥多鲁斯,A,约485–585,《教育要义》,3,TP_monasticrule
+P_cyprian,西普里安（西彼廉）,A,约200–258,《论教会合一》、书信,3,TP_heresy｜TP_schism
+P_eunomius,欧诺米乌斯,A,?–约394,《申辩》,3,TP_sonorigin｜TP_essenergies
+P_gregN,纳齐安的格列高利（纳齐盎的额我略）,A,约329–390,《神学讲辞》,3,TP_trinity｜TP_christsoul｜TP_classical｜TP_usury
+P_rufinus,阿奎莱亚的鲁菲努斯,A,约345–411,奥利金拉丁译本、《教会史》续,3,TP_apokatastasis｜TP_history｜TP_mission
+P_prosper,阿基坦的普罗斯珀,A,约390–455,《驳会谈者》、编年史,3,TP_grace｜TP_mission
+P_caesarius,阿尔勒的凯撒里乌斯,A,约470–542,讲道集、修女会规,3,TP_semipel｜TP_grace｜TP_monasticrule
+P_leander,塞维利亚的利安德,A,约534–600,《修女会规》,3,TP_mission｜TP_senses
+P_victorinus,马里乌斯·维克托里努斯,A,约290–363后,《驳阿里乌》,3,TP_platonism｜TP_mission
+P_evagrius,本都的埃瓦格里乌斯,A,345–399,《实践篇》《灵知百章》,2,TP_contemplation
+P_donatus,多纳图,A,?–约355,,4,TP_heresy｜TP_churchdef｜TP_sacvalidity
+P_antony,安东尼（安当）,A,约251–356,（书信 7 封，真伪有争议）,3,TP_monasticrule
+P_palladius,帕拉迪乌斯,A,?–约 460 前,无存世著作,3,TP_mission｜TP_grace
+P_columba,科尔姆·基勒（高隆巴）,A,约 521–597,归于其名下的拉丁赞美诗《至高的创造者》〔存疑〕,3,TP_saints｜TP_monasticrule
+P_recared,雷卡尔德一世,A,?–601,《国王手书》（第三次托莱多会议文书中的信仰声明）,3,TP_mission
+P_honoratus,阿尔勒的霍诺拉图斯,A,约 350/365–429/430,书信（佚）,3,TP_monasticrule
+P_acholius,帖撒罗尼迦的阿科利乌斯,A,?–383,无存世著作；与巴西尔、安布罗斯有书信往来,3,TP_saints｜TP_sonorigin
+P_shemonBS,西蒙·巴尔·萨巴厄,A,?–341 或 344,无存世著作,3,TP_episcopate｜TP_saints
+P_plotinus,普罗提诺,A,204–270,《九章集》,2,TP_creation｜TP_contemplation
+P_tyconius,提科尼乌斯,A,活跃约 370–390,《规则书》,2,TP_rulesexeg｜TP_history｜TP_senses｜TP_churchdef
+P_venantius,韦南修斯·福尔图纳图斯,A,约530–609,《王旗前进》《舌啊，歌颂》,2,
+P_patrick,帕特里克（巴特利爵）,A,5 世纪,《忏悔录》《致科罗提库斯书》,2,TP_mission
+P_julian,尤利安皇帝,A,331–363,《驳加利利人》,2,TP_classical｜TP_usury
+P_vincent,勒兰的文森特,A,?–约445,《备忘录》,2,TP_heresy｜TP_monasticrule
+P_nestorius,聂斯托利（聂斯多略）,A,约386–451,《赫拉克利德之书》,2,TP_christnatures｜TP_theotokos
+P_theodoret,居鲁士的狄奥多勒,A,约393–458,《教会史》《驳斥》,2,TP_christnatures
+P_ephrem,叙利亚的以法莲（厄弗冷）,A,约306–373,赞美诗、《尼西比斯颂》、驳异端诗,2,TP_pastoral｜TP_easternchurch
+P_hydatius,许达提乌斯,A,约 400–约 469,《编年史》（续哲罗姆，止于 468 年）,2,TP_history
+P_martinBraga,布拉加的马丁（玛尔定）,A,约 520–580,《论纠正乡民》《诚实生活准则》《马丁法规集》《埃及教父格言》（译）,2,TP_saints
+P_gregthaum,行奇迹者格列高利（行奇迹者额我略）,A,约 213–约 270,《致奥利金谢辞》《教规书信》《信经》（据尼撒的格列高利所录）,2,TP_saints
+P_gregillum,启蒙者格里戈尔（启蒙者额我略）,A,约 257–约 331,《格列高利的教导》托名其下（实为五世纪作品）,2,TP_mission
+P_sahak,萨哈克·帕尔捷夫,A,约 350–439,主持亚美尼亚文圣经翻译；礼仪与教规若干（托名）,2,TP_bibletext
+P_fulgentius,鲁斯佩的富尔根提乌斯,A,约 467–533,《致莫尼姆斯》《论信仰》《驳特拉萨蒙德》等,2,TP_saints｜TP_grace
+P_abrahamK,卡什卡尔的亚伯拉罕（大亚伯拉罕）,A,约 491/492–588,《伊兹拉山大修院规章》（570）,2,TP_monasticrule
+P_gregory,格列高利一世（额我略一世）,B,约540–604,《牧职规章》《约伯记道德论》《对话录》,16,TP_mission｜TP_pastoral｜TP_senses｜TP_usury｜TP_grace｜TP_virtue
+P_bede,尊者比德（可敬者伯达）,B,约673–735,《英吉利教会史》《论时间计算》、释经,12,TP_liturgy｜TP_history｜TP_senses｜TP_usury｜TP_mission｜TP_saints
+P_alcuin,约克的阿尔昆,B,约735–804,书信、《驳费利克斯》、经文校订,6,TP_education｜TP_adoptionism｜TP_logic
+P_maximus,认信者马克西姆,B,约580–662,《含混之书》《致塔拉修斯问答》,6,TP_christwill｜TP_platonism｜TP_christnatures｜TP_deification
+P_columbanus,科伦巴努斯（高隆邦）,B,约543–615,会规、补赎书、书信,6,TP_monasticrule｜TP_liturgy｜TP_penance
+P_boniface,卜尼法斯（博义）,B,约675–754,书信、文法,5,TP_mission｜TP_monasticrule｜TP_liturgy
+P_johnD,大马士革的约翰（若望·达玛森）,B,约675–749,《驳毁像三篇》《知识之源》,6,TP_icons｜TP_christnatures｜TP_islam｜TP_heresy
+P_eriugena,约翰·司各特·爱留根纳,B,约815–877,《自然区分论》、伪狄奥尼修斯译本,5,TP_predest｜TP_divnames
+P_isidore,塞维利亚的伊西多尔（依西多禄）,B,约560–636,《词源》《教会职务》《格言集》,4,TP_classical｜TP_liturgy｜TP_monasticrule
+P_photius,佛提乌,B,约810–893,《群书摘要》《论圣灵奥秘》,4,TP_filioque｜TP_mission
+P_burchard,沃尔姆斯的布尔夏德,B,约965–1025,《教令集》,5,TP_penance
+P_symeonNT,新神学家西门,B,949–1022,《神圣之爱赞美诗》、要理讲道,5,TP_mysticism｜TP_deification｜TP_essenergies
+P_methodius,美多德,B,约815–885,译经,5,TP_liturgy｜TP_mission
+P_wilfrid,约克的威尔弗里德,B,约634–709,无，见《威尔弗里德传》,4,TP_liturgy｜TP_episcopate｜TP_monasticrule｜TP_tolerance
+P_theodulf,奥尔良的狄奥多尔夫,B,约750–821,《加洛林书》、诗、主教条令,4,TP_episcopate｜TP_icons｜TP_pastoral
+P_gottschalk,奥尔拜的戈特沙尔克,B,约808–约868,《信仰告白》,4,TP_predest
+P_hincmar,兰斯的兴克马尔,B,约806–882,《论预定》《论宫廷秩序》,4,TP_predest｜TP_episcopate｜TP_canonlaw
+P_ansgar,安斯加尔（安斯加）,B,801–865,无,5,TP_mission｜TP_saints
+P_damian,皮耶尔·达米亚尼（伯多禄·达弥盎）,B,1007–1072,《戈摩拉书》《论神圣全能》,4,TP_ordination｜TP_reform
+P_lanfranc,兰弗朗克,B,约1005–1089,《论主的体血》,4,TP_eucharist｜TP_monasticrule
+P_clementO,奥赫里德的克利门特,B,约840–916,节日讲道与颂词多篇；赞美诗；传统认为参与创制西里尔字母〔有争议〕,4,TP_liturgy｜TP_mission｜TP_saints
+P_timothyI,提摩太一世,B,约727–823,书信、与马赫迪对话,4,TP_mission｜TP_easternchurch｜TP_mysticism
+P_regino,普吕姆的雷吉诺,B,?–915,《教会会议审案二书》《编年史》,3,TP_history｜TP_churchproperty
+P_nicholasI,尼古拉一世（尼各老一世）,B,约 800–867,书信、《答保加利亚人问》,3,TP_episcopate｜TP_canonlaw｜TP_mission
+P_odo,克吕尼的奥多,B,约878–942,《杰拉尔德传》《对话录》,3,TP_monasticrule｜TP_monreform｜TP_senses
+P_aethelberht,肯特的埃塞尔伯特,B,?–616,《埃塞尔伯特法典》,3,TP_mission
+P_aethelwold,温切斯特的埃塞尔沃尔德,B,约 904/909–984,《修道规约》（主编）、古英语《本笃会规》译本,3,TP_monasticrule｜TP_education｜TP_liturgy
+P_rimbert,林贝特,B,约 830–888,《安斯加尔传》,3,TP_mission｜TP_saints
+P_ilarion,基辅的伊拉里昂,B,?–约 1055,《论律法与恩典》；《信仰告白》,3,TP_monasticrule｜TP_pastoral
+P_euthymiusath,阿陀斯的尤西米乌斯,B,约 955–1028,希腊教父著作的格鲁吉亚文译本（逾五十种）；《巴尔拉姆与约阿萨夫》希腊文本（传统归于他）,3,TP_monasticrule｜TP_saints｜TP_bibletext
+P_babaiG,大巴拜,B,约 551–628,《论合一》；修道著作与圣徒传多种,3,TP_monasticrule｜TP_christnatures
+P_paschasius,帕斯卡西乌斯·拉德贝图斯,B,约790–865,《论主的体血》,3,TP_eucharist
+P_ratramnus,科尔比的拉特兰努斯,B,?–约870,《论主的体血》《论预定》,3,TP_eucharist｜TP_predest
+P_gerbert,热尔贝尔（西尔维斯特二世）,B,约946–1003,书信、算盘与天文,3,TP_education｜TP_episcopate｜TP_logic
+P_adomnan,爱奥那的阿多姆南,B,约 624–704,《科伦巴传》《论圣地》、《阿多姆南法》（《无辜者之法》）,2,TP_saints｜TP_senses
+P_sergius,君士坦丁堡的塞尔吉乌斯,B,?–638,《信仰宣示》起草,2,TP_christwill｜TP_willintellect
+P_aidan,林迪斯法恩的艾丹,B,?–651,无,3,TP_monasticrule｜TP_mission
+P_theodoreT,塔尔苏斯的西奥多,B,602–690,托名补赎书、释经讲义,2,TP_education｜TP_penance｜TP_canonlaw
+P_rabanus,拉巴努斯·毛鲁斯,B,约780–856,《论万物》《论神职人员的培养》,2,TP_predest
+P_berengar,图尔的贝伦加尔,B,约999–1088,《论圣餐》,2,TP_eucharist
+P_jingjing,景净,B,活跃 781,景教碑文,2,TP_easternchurch｜TP_mission
+P_aelfric,恩舍姆的埃尔弗里克,B,约 955–约 1010,《天主教讲道集》两辑、《圣徒传》、《拉丁文法》《对话》、《创世记》译文,2,TP_pastoral｜TP_education
+P_brunoQ,奎尔富特的布鲁诺,B,约 974–1009,《阿达尔贝特传》《五兄弟传》《致亨利二世书》,2,TP_saints｜TP_eremitic｜TP_mission
+P_istvan,伊什特万一世（匈牙利的斯德望一世）,B,约 975–1038,《训诫书》（致埃梅里克，传为其作）、两部法令,2,TP_mission｜TP_saints
+P_borisI,鲍里斯一世（米哈伊尔）,B,?–907,致教宗尼古拉一世的问题（佚）,2,TP_mission
+P_johnExarch,约翰·埃克萨赫,B,活跃约 890–927,《六日》；《神学》（大马士革的约翰《正统信仰阐详》节译）,2,TP_creation
+P_benedictA,阿尼亚纳的本笃,B,约747–821,《会规协和》,2,TP_monasticrule｜TP_monreform
+P_odilo,克吕尼的奥迪罗,B,约962–1049,立追思已亡节,2,
+P_mohammed,穆罕默德,B,约570–632,《古兰经》（经启示）,2,TP_islam｜TP_heresy｜TP_mysticism
+P_adalbertP,布拉格的沃伊捷赫（亚德伯）,B,约 956–997,"传为《上主怜悯》（Hospodine, pomiluj ny）作者〔存疑〕",2,TP_mission｜TP_saints
+P_naum,奥赫里德的瑙姆,B,约830–910,无确定的存世作品,2,TP_liturgy｜TP_mission
+P_walterO,奥尔良的戈蒂埃,B,?–891,《戈蒂埃主教法令》（约 869–871）,2,TP_episcopate
+P_attoV,韦尔切利的阿托,B,约 885–961,《教区法令》（Capitulare）《论教会的困厄》《箴言镜》（Perpendiculum）、书信与讲道,2,TP_pastoral｜TP_episcopate
+P_aquinas,托马斯·阿奎那（多玛斯·阿奎那）,C,1225–1274,《神学大全》《驳异教大全》,21,TP_aristotle｜TP_soul｜TP_intellect｜TP_education｜TP_mendicant｜TP_godexist
+P_bernard,明谷的贝尔纳（伯尔纳铎）,C,1090–1153,《雅歌讲道》《论恩典与自由意志》,16,TP_monreform｜TP_mysticism｜TP_trinity｜TP_heresy｜TP_saints｜TP_monasticrule
+P_innocentIII,英诺森三世（依诺增爵三世）,C,1161–1216,《论人生之悲惨》、书信,11,TP_reform｜TP_twopowers｜TP_justwar｜TP_mission｜TP_papal
+P_bonaventure,波纳文图拉（文德）,C,1221–1274,《心向上帝的旅程》《方济各大传》,8,TP_monasticrule
+P_raymondP,佩尼亚福特的拉蒙（雷孟）,C,约1175–1275,《额外教令集》编纂、《补赎大全》,8,TP_penance｜TP_jewish｜TP_heresy
+P_hildebrand,格列高利七世（额我略七世；伊尔德布兰多）,C,约1015–1085,《教宗训令》、登记簿书信,8,TP_reform｜TP_investiture｜TP_pastoral｜TP_liturgy｜TP_saints
+P_francis,阿西西的方济各,C,约1181–1226,《太阳颂》、会规、遗嘱,7,TP_pastoral｜TP_poverty｜TP_saints
+P_joachim,菲奥雷的焦阿基诺,C,约1135–1202,《和谐之书》《启示录释》,7,TP_eschatology｜TP_trinity｜TP_history｜TP_apocalypse
+P_bonifaceVIII,卜尼法斯八世（波尼法爵八世）,C,约1230–1303,《教士与平信徒》《一圣》,7,TP_papal｜TP_twopowers
+P_abelard,皮埃尔·阿伯拉尔,C,1079–1142,《是与否》《我的苦难史》《伦理学》,5,TP_universals｜TP_logic｜TP_divnames｜TP_christnatures
+P_eskil,隆德的埃斯基尔,C,约 1100–1181,书信若干,6,TP_monasticrule｜TP_empire｜TP_papal｜TP_schism｜TP_episcopate
+P_lombard,彼得·伦巴德（伯多禄·隆巴）,C,约1100–1160,《四部语录》,5,TP_logic｜TP_trinity｜TP_education
+P_innocentIV,英诺森四世（依诺增爵四世）,C,约1195–1254,教令注释、《论根除》,5,TP_canonlaw｜TP_mission｜TP_saints
+P_pecham,约翰·佩卡姆,C,约 1230–1292,《神父的无知》（1281）、书信登记簿、《光学通论》、神学问题集,5,TP_pastoral｜TP_soul｜TP_episcopate
+P_grosseteste,罗伯特·格罗斯泰斯特,C,约1168–1253,《论光》、亚里士多德译注,5,TP_episcopate｜TP_aristotle｜TP_reform｜TP_pastoral
+P_olivi,皮埃尔·让·奥利维,C,1248–1298,《启示录注》,4,TP_history｜TP_poverty
+P_averroes,伊本·路世德,C,1126–1198,亚里士多德大注,5,TP_intellect｜TP_aristotle
+P_mechthild,马格德堡的梅希蒂尔德,C,约1207–1282,《神性流光》,5,TP_mysticism｜TP_women
+P_jacquesV,维特里的雅克,C,约1160–1240,《玛丽·德瓦尼传》《西方史》、示范讲道,5,TP_pastoral｜TP_devotio｜TP_women
+P_yahballahaIII,雅巴拉哈三世（马可）,C,1245–1317,1304 年致教宗本笃十一世信仰书〔存疑〕,5,TP_monasticrule｜TP_episcopate
+P_anselm,坎特伯雷的安瑟伦（安瑟莫）,C,1033–1109,《独白》《宣讲》《神何以成人》,4,TP_faithreason｜TP_trinity｜TP_godexist｜TP_reform
+P_marieO,玛丽·德瓦尼,C,1177–1213,无,6,TP_devotio｜TP_women｜TP_lay
+P_albert,大阿尔伯特（大雅博）,C,约1200–1280,自然哲学注疏,4,TP_aristotle｜TP_education｜TP_justwar｜TP_pastoral
+P_sava,塞尔维亚的萨瓦,C,born=1174；died=1236,《西美昂传》；《希兰达尔规章》；《卡里埃斯小修院规章》；《斯图德尼察规章》；《法典书》（编译）,4,TP_saints｜TP_monasticrule｜TP_episcopate｜TP_canonlaw
+P_peterV,可敬者彼得（可敬者伯多禄）,C,约1092–1156,《驳撒拉森派》《驳布吕派》,4,TP_monreform｜TP_islam｜TP_jewish
+P_gratian,格拉提安,C,活跃 1130–1150,《教令集》,4,TP_canonlaw
+P_valdes,瓦勒度,C,约1140–约1205,信仰告白,4,TP_heresy｜TP_lay｜TP_pastoral｜TP_poverty
+P_clare,阿西西的克拉拉（亚西西的加辣）,C,1194–1253,会规,5,TP_monasticrule
+P_louisIX,路易九世,C,1214–1270,《致儿子训诫》,4,
+P_peterCh,皮埃尔·勒尚特尔,C,?–1197,《圣事与灵魂劝告大全》《简言》（Verbum abbreviatum）,4,TP_penance｜TP_pastoral
+P_hughSV,圣维克托的于格,C,约1096–1141,《学问指南》《论圣事》,3,
+P_alexIII,亚历山大三世,C,约1100–1181,教令,4,TP_canonlaw｜TP_papal｜TP_schism
+P_gregoryIX,格列高利九世（额我略九世）,C,约1145–1241,《额外教令集》颁布,2,TP_heresy｜TP_saints
+P_hostiensis,霍斯提恩西斯,C,约1200–1271,《黄金大全》,4,TP_canonlaw｜TP_papal｜TP_salvoutside｜TP_penance
+P_hadewijch,哈德维希,C,活跃约 1220–1260,诗、书信、异象,4,TP_women｜TP_mysticism
+P_elisabethT,图林根的伊丽莎白,C,1207–1231,无著作；其言行见《四侍女证词》,4,TP_saints｜TP_penance｜TP_asceticism
+P_theodosiusP,佩切尔斯克的狄奥多西,C,约1008–1074,讲道与书信若干（归于他）,4,TP_monasticrule｜TP_saints
+P_urbanII,乌尔班二世,C,约1035–1099,克莱蒙演说,3,TP_marriage｜TP_papal｜TP_pastoral
+P_avicenna,伊本·西那,C,980–1037,《治疗论》,3,TP_islam
+P_maimonides,摩西·本·迈蒙,C,1138–1204,《迷途指津》,3,
+P_albalatP,佩雷·达尔巴拉特,C,?–1251,《七圣事大全》（Summa septem sacramentorum）、塔拉戈纳教省会议法令,3,TP_heresy
+P_balsamon,特奥多罗斯·巴尔萨蒙,C,约1130/1140–1195后,《教规注释》（注《十四题教会法汇编》及历次会议、教父教规）《答亚历山大牧首马可问》及若干短论,3,TP_canonlaw
+P_chomatenos,德米特里奥斯·霍马特诺斯,C,约1160s–约1236,《杂著》（Ponemata diaphora：判决、答问与书信 152 件）,3,TP_episcopate｜TP_canonlaw
+P_humbert,席尔瓦坎迪达的洪贝尔,C,约1000–1061,《驳买卖圣职者三书》,3,TP_ordination｜TP_schism｜TP_investiture
+P_ivo,沙特尔的伊沃,C,约1040–1115,《教令集》《全部法》序,3,TP_marriage
+P_gilbert,普瓦捷的吉尔贝,C,约 1085–1154,《波伊提乌注》,3,TP_trinity
+P_dominic,多明我（道明）,C,1170–1221,无,4,
+P_langton,斯蒂芬·兰顿,C,约1150–1228,经文分章,3,TP_episcopate｜TP_reform｜TP_penance
+P_williamSA,圣阿穆尔的纪尧姆,C,约1200–1272,《论末世之危》,3,TP_mendicant
+P_gerardB,博尔戈圣多尼诺的杰拉尔多,C,?–1276,《永恒福音导论》,3,TP_joachimism
+P_williamC,孔什的纪尧姆,C,约1090–1155,《世界哲学》《蒂迈欧注》,3,TP_heresy｜TP_natphil
+P_giorgiath,阿陀斯的格奥尔吉,C,1009–1065,《约翰与尤西米乌斯传》、修订格鲁吉亚文福音书与诗篇、《大圣人传》（会历）译订,3,TP_saints｜TP_bibletext
+P_eudesS,厄德·德·叙利,C,?–1208,《巴黎教区会议法令》（约 1200–1208）,3,TP_pastoral｜TP_episcopate
+P_stephenB,艾蒂安·德·波旁,C,约 1190/1195–约 1261,《可讲材料论》（Tractatus de diversis materiis praedicabilibus）,3,TP_pastoral｜TP_heresy
+P_salimbene,萨林贝内·德·亚当,C,1221–约 1288,《编年史》（Cronica，1168–1287）,3,TP_eschatology｜TP_joachimism
+P_mkhitargosh,姆希塔尔·戈什,C,约 1130–1213,《法典》（Datastanagirkʻ）、《寓言集》,3,TP_canonlaw
+P_cyrilII,西里尔二世,C,?–1092,《教规》（34 条）,3,TP_easternchurch｜TP_canonlaw
+P_frederickII,腓特烈二世,C,1194–1250,《论鹰猎》,3,TP_justwar
+P_siger,布拉班的西格尔,C,约1240–1284,《论理智灵魂》,3,TP_intellect
+P_nachmanides,摩西·本·纳赫曼,C,1194–1270,《辩论记》,3,TP_jewish
+P_angela,福利尼奥的安杰拉（安琪拉）,C,约1248–1309,《安杰拉之书》,3,TP_mysticism｜TP_women
+P_malachy,阿马的马伊尔·马多克,C,1094–1148,,4,TP_papal｜TP_saints｜TP_monreform｜TP_reform
+P_eysteinn,埃斯泰因·埃伦德松,C,?–1188,《奥拉夫受难与奇迹》（编订）,2,TP_saints｜TP_episcopate
+P_ladislausH,拉斯洛一世,C,约 1040–1095,萨博尔奇会议法令（1092）,3,TP_saints
+P_agnesP,波希米亚的阿妮日卡,C,1211–1282,（与克拉拉往来书信，仅克拉拉四封存世）,3,TP_monasticrule
+P_poore,理查德·普尔,C,?–1237,《索尔兹伯里教区会议法令》（约 1217–1219）,2,TP_reform｜TP_penance｜TP_pastoral
+P_isabelleF,法兰西的伊莎贝尔,C,1225–1270,《隆尚修女会规》（1259，1263 修订）,2,TP_monasticrule
+P_cantimpre,康坦普雷的托马斯,C,约 1201–约 1270/72,《论蜜蜂》《自然之书》、玛丽·德瓦尼传续编、柳特加德传、奇迹克里斯蒂娜传,3,TP_women｜TP_devotio｜TP_education
+P_psellos,米海尔·普塞洛斯,C,1018–约1078,《编年史》、哲学论文,3,TP_mysticism｜TP_history
+P_konradM,马尔堡的康拉德,C,约 1180/90–1233,《生平概要》（致格列高利九世，1232/33）,2,TP_saints｜TP_penance｜TP_asceticism｜TP_heresy
+P_arseniqalto,阿尔森·伊卡尔托埃利,C,约 1050–1127,《大教规集》（Didi Sjuliskanoni）格鲁吉亚文译本、《教义集》（Dogmatikoni）,2,TP_reform｜TP_canonlaw
+P_henryIV,亨利四世,C,1050–1106,书信,3,TP_investiture
+P_hildegard,宾根的希尔德加德,C,1098–1179,《认识主道》、乐曲、医书,2,TP_women
+P_ottoF,弗赖辛的奥托,C,约1112–1158,《双城编年史》《腓特烈行传》,2,TP_history
+P_becket,托马斯·贝克特（多玛斯·贝克特）,C,约1120–1170,书信,3,TP_twopowers
+P_donin,尼古拉·多宁,C,活跃 1236–1240,35 条控告,2,TP_jewish
+P_bekkos,约翰·贝科斯,C,约1225–1297,论和子句,2,TP_filioque｜TP_schism
+P_gilbertL,利默里克的吉勒,C,约 1070–1145,《论教会的状态》《论教会礼仪》（致爱尔兰主教书）,2,TP_reform｜TP_papal
+P_theophylactO,奥赫里德的狄奥菲拉克特,C,约1050–1107后,《克莱门特长传》；《提比利欧波利斯十五殉道者受难记》；福音书与保罗书信注释；书信集；《论拉丁人的错误》,2,TP_saints｜TP_episcopate
+P_sauma,列班·扫马,C,约 1225–1294,出使日记（波斯文，已佚，叙利亚文传记据以改写）,2,TP_monasticrule｜TP_easternchurch
+P_barhebraeus,巴尔·赫卜烈思（格列高利·阿布法拉吉）,C,1226–1286,《教会编年史》《编年史》《指导之书》（教会法典）《圣所之灯》等,2,
+P_hughW,韦尔斯的休,C,?–1235,《韦尔斯的休卷册》（主教登记卷）,2,TP_episcopate｜TP_reform
+P_humbertR,安贝尔·德·罗芒,C,约 1200–1277,《论讲道者的培养》《会中职务指示》《三部论》,2,TP_pastoral
+P_bernold,康斯坦茨的贝尔诺尔德,C,约 1054–1100,《编年史》《礼仪简论》（Micrologus）、论战短篇多种,2,TP_reform｜TP_investiture
+P_gerhoch,赖谢斯贝格的格尔霍赫,C,1092/93–1169,《论上帝的建筑》《在俗与守规神职对话》《论探查敌基督》、书信,2,TP_schism｜TP_christnatures
+P_caesariusH,海斯特巴赫的凯撒里乌斯,C,约 1180–约 1240,《奇迹对话》《奇迹八书》《主日讲道集》《恩格尔贝特传》《伊丽莎白传》,2,TP_saints
+P_abbeville,让·达布维尔,C,约 1180–1237,巴利亚多利德（1228）、列伊达（1229）使节会议法令、《主日讲道集》,2,TP_reform
+P_arni,阿德尼·索尔拉克松,C,1237–1298,《阿德尼基督教法》（Kristinréttr Árna，1275）,2,TP_churchproperty｜TP_twopowers
+P_zonaras,约安尼斯·佐纳拉斯,C,活跃约1100–1160后,《历史摘要》《教规注释》（注使徒、会议及教父教规）,2,TP_canonlaw
+P_wyclif,约翰·威克里夫,D,约1328–1384,《论世俗统治》《论教会》《论圣餐》,13,TP_heresy｜TP_grace｜TP_pastoral｜TP_property
+P_ockham,奥卡姆的威廉,D,约1287–1347,《逻辑大全》《九十日之作》《对话》,12,TP_universals｜TP_logic｜TP_grace｜TP_conciliar
+P_palamas,格列高利·帕拉马斯,D,1296–1359,《为神圣静修者辩护》《一百五十章》,12,TP_essenergies｜TP_hesychasm｜TP_contemplation
+P_bridget,瑞典的比吉塔（毕哲）,D,1303–1373,《启示录》,10,TP_mysticism｜TP_monasticrule｜TP_women｜TP_penance
+P_cusa,库萨的尼古拉（尼各老）,D,1401–1464,《论公教协和》《论有学识的无知》《论信仰的和平》,9,TP_papal｜TP_twopowers｜TP_monreform｜TP_platonism｜TP_reform
+P_gerson,让·格尔森,D,1363–1429,《论辨别诸灵》《论教会权力》,9,TP_discernment｜TP_conciliar｜TP_women｜TP_pastoral｜TP_devotio
+P_hus,扬·胡斯,D,约1372–1415,《论教会》、伯利恒堂讲道,9,TP_reform｜TP_heresy｜TP_pastoral
+P_eckhart,埃克哈特,D,约1260–1328,德语讲道、《三部集》,7,TP_soul
+P_johnXXII,约翰二十二世（若望二十二世）,D,1244–1334,教令、讲道,5,TP_saints｜TP_beatific｜TP_penance
+P_kempis,托马斯·肯皮斯（耿稗思）,D,约1380–1471,《效法基督》,6,TP_devotio｜TP_contemplation
+P_groote,格尔特·格罗特,D,1340–1384,讲道、书信,6,TP_devotio
+P_bernardino,锡耶纳的贝尔纳迪诺（伯尔纳定）,D,1380–1444,讲道集,6,TP_pastoral｜TP_poverty
+P_cyprianK,基辅的西普里安,D,约1330–1406,《彼得传》修订本；致谢尔盖与费奥多尔书信；礼仪书译订,6,TP_episcopate｜TP_saints
+P_bessarion,贝萨里昂,D,1403–1472,《驳柏拉图诬蔑者》,5,TP_schism
+P_scotus,邓斯·司各脱（若望·董思高）,D,约1266–1308,《牛津论著》,5,TP_immaculate｜TP_universals
+P_fournier,雅克·富尼耶（本笃十二世）,D,约1285–1342,审讯记录、《Benedictus Deus》,5,TP_beatific
+P_petrarch,彼特拉克,D,1304–1374,《秘密》《论孤独生活》,4,
+P_catherine,锡耶纳的卡特琳娜（加大利纳）,D,1347–1380,《对话》、书信,5,TP_discernment｜TP_contemplation｜TP_monreform｜TP_mysticism
+P_sergiusR,拉多涅日的谢尔盖,D,born=1314；died=1392,无存世著作,5,TP_monasticrule｜TP_episcopate｜TP_eremitic
+P_dante,但丁,D,1265–1321,《神曲》《帝制论》,4,
+P_clementVI,克雷芒六世（克莱孟六世）,D,1291–1352,《独生子》诏书,4,TP_saints
+P_martinV,马丁五世（玛尔定五世）,D,1369–1431,无,5,TP_reform｜TP_papal｜TP_schism｜TP_penance
+P_philotheos,菲洛特奥斯·科基诺斯,D,约1300–1379,《帕拉马斯颂》、驳格里高拉斯诸论、圣徒传多种；牧首文书（收入牧首登记簿）,4,TP_episcopate｜TP_essenergies｜TP_hesychasm｜TP_eremitic
+P_giles,罗马的埃吉迪奥,D,约1243–1316,《论教会权力》《论君主统治》,3,TP_eremitic
+P_clementV,克雷芒五世（克莱孟五世）,D,约1264–1314,《克雷芒教令集》,4,TP_heresy
+P_valla,洛伦佐·瓦拉,D,1407–1457,《论君士坦丁献土之伪》《新约校注》,3,TP_twopowers
+P_nider,约翰内斯·尼德,D,约1380–1438,《蚁丘》,4,TP_monreform｜TP_heresy
+P_euthymiusT,特尔诺沃的叶夫蒂米,D,约1325–约1402,《里拉的约翰传》《帕拉斯凯娃传》《莫格列纳的伊拉里昂传》《菲洛西娅传》；颂词与书信,4,TP_saints｜TP_hesychasm
+P_theoleptos,费拉德尔菲亚的特奥利普托斯,D,约1250–约1322/1324,《修道讲话集》、书信（多致欧洛吉娅）,4,TP_schism｜TP_contemplation
+P_blastares,马太奥斯·布拉斯塔雷斯,D,约1290–约1360,《字母汇编》（Syntagma kata stoicheion，1335）、驳拉丁人论著、礼仪诗,4,TP_canonlaw
+P_philipIV,腓力四世,D,1268–1314,无,5,TP_heresy
+P_eugeneIV,尤金四世,D,1383–1447,《Laetentur caeli》,2,TP_episcopate｜TP_reform
+P_capistrano,卡佩斯特拉诺的乔瓦尼,D,1386–1456,无,4,TP_poverty｜TP_immaculate｜TP_monasticrule
+P_mikulasP,佩尔赫日莫夫的米库拉什,D,约 1385–约 1459〔卒年 1457/1459 两说〕,《塔博尔派神父事件编年》（Chronicon continens causam sacerdotum Taboriensium）、《塔博尔派信纲》,4,TP_heresy｜TP_liturgy｜TP_eucharist
+P_suso,海因里希·苏索,D,约1295–1366,《永恒智慧小书》,3,TP_contemplation｜TP_devotio｜TP_mysticism
+P_marsilius,帕多瓦的马西利奥,D,约1275–1342,《和平保卫者》,3,TP_aristotle｜TP_conciliar
+P_zarayaqob,扎拉·雅各布,D,1399–1468,《光之书》《降生之书》（归于他名下）,3,TP_liturgy｜TP_twopowers
+P_montecorvino,孟高维诺的乔瓦尼（若望·孟高维诺）,D,1247–约 1328,1292/1293 年印度书信；1305 年、1306 年汗八里书信,3,TP_episcopate｜TP_mission
+P_gdominici,乔瓦尼·多米尼奇,D,1355/1356–1419,《家政规则》《夜之小灯》、书信,3,TP_monreform｜TP_poverty
+P_zerbolt,赫拉德·泽博尔特·范聚特芬,D,1367–1398,《论灵修的上升》《论灵魂诸力的改造》《论虔信者共同生活的方式》《论德语书籍》,3,TP_devotio
+P_fotii,都主教福季,D,?–1431,牧函与训诫多篇、《遗训》,3,TP_episcopate｜TP_heresy
+P_tauler,约翰内斯·陶勒,D,约1300–1361,讲道集,3,TP_mysticism｜TP_pastoral｜TP_contemplation
+P_ruusbroec,吕斯布鲁克,D,1293–1381,《属灵婚礼之饰》,3,
+P_bradwardine,托马斯·布拉德沃丁,D,约1300–1349,《为神的理由》,3,TP_grace
+P_ailly,皮埃尔·德·阿伊,D,1351–1420,《世界图景》、语录注,3,TP_universals
+P_segovia,塞哥维亚的约翰,D,约1393–1458,《巴塞尔会议史》、古兰经三语译本,3,
+P_joan,贞德,D,约1412–1431,供词,4,TP_twopowers
+P_hemming,图尔库的海明,D,1290–1366,教区法令若干,3,TP_saints
+P_arnost,帕尔杜比采的阿尔诺什特,D,1297–1364,《阿尔诺什特教省法令》（1349）,3,TP_reform｜TP_pastoral
+P_durandJ,小纪尧姆·杜兰,D,约 1266–1330,《论召开公会议的方式》（约 1308–1311）,3,TP_episcopate
+P_stagel,埃尔斯贝特·施塔格尔,D,约 1300–约 1360,《特斯修女传》（归于她）、苏索书信的汇编,3,TP_mysticism｜TP_contemplation
+P_martinPerez,马丁·佩雷斯,D,活跃 1316,《告解书》（Libro de las confesiones，1316）,3,TP_penance｜TP_pastoral｜TP_vernacular
+P_ubertino,卡萨莱的乌贝蒂诺,D,1259–约1329,《被钉十字架的耶稣生命之树》,2,TP_contemplation
+P_bernardG,贝尔纳·居伊,D,1261–1331,《宗教裁判实务》,3,TP_heresy
+P_gregoryR,里米尼的格列高利,D,约1300–1358,《语录注》,3,TP_eremitic
+P_arundel,托马斯·阿伦德尔,D,1353–1414,《宪章》,3,
+P_kempe,玛格丽·肯普,D,约1373–1439后,《玛格丽·肯普之书》,3,TP_sexuality
+P_rokycana,扬·罗基察纳,D,约1396–1471,讲道集,3,TP_liturgy｜TP_eucharist
+P_wlodkowic,帕维乌·弗拉基米里,D,约1370–1435,《论异教徒》,2,TP_salvoutside｜TP_justwar
+P_paulB,布尔戈斯的巴勃罗,D,约1351–1435,《经文之检视》,3,TP_mission｜TP_jewish｜TP_episcopate
+P_gregoras,尼基弗罗斯·格里高拉斯,D,约1295–1360,《罗马史》,3,TP_hesychasm
+P_kydones,德米特里·基多尼斯,D,约1324–1397/1398,阿奎那希腊文译本、书信,3,
+P_christine,克里斯蒂娜·德·皮桑,D,1364–约1430,《妇女城》《贞德颂》,2,TP_women
+P_milic,克罗梅日什的扬·米利奇,D,约 1320s–1374,"《论敌基督小书》《讲道集》（Abortivus, Gratiae Dei）",3,TP_reform｜TP_pastoral
+P_alexisM,莫斯科的阿列克西,D,约1293–1378,书信与训言若干,3,TP_episcopate
+P_autier,皮埃尔·奥捷,D,约 1245–1310,（无著作存世；言行见审讯登记）,3,TP_heresy
+P_clergue,皮埃尔·克莱格,D,?–1321,（言行见富尼耶登记）,3,TP_heresy
+P_chelcicky,彼得·赫尔契茨基,D,约1390–约1460,《信仰之网》,3,TP_heresy
+P_colette,科尔比的高莱特,D,1381–1447,会规,3,TP_reform
+P_fitzralph,理查德·菲茨拉尔夫,D,约 1300–1360,《论救主的贫穷》《为堂区神父辩》《亚美尼亚人问题汇编》、讲道日记,2,TP_property
+P_busch,约翰内斯·布施,D,1399–约 1480,《温德斯海姆编年史》《修院改革记》,2,TP_devotio｜TP_monreform
+P_abdishoN,阿卜迪绍·巴尔·布里卡,D,?–1318,《会议教规集》《教会判决与法规》《珍珠》《叙利亚著作目录》《伊甸园》,2,TP_canonlaw
+P_lbarbo,卢多维科·巴尔博,D,1381–1443,《祈祷与默想法》《圣朱斯蒂娜修会起源记》,2,TP_reform
+P_sanchezV,克莱门特·桑切斯·德·韦尔西亚尔,D,约 1370–约 1426（另说约 1438）,《圣事书》（Sacramental，1421–1423）、《按字母排列的例话集》（Libro de los exenplos por a.b.c.）,2,TP_pastoral｜TP_vernacular
+P_marienwerder,马林韦德的约翰内斯,D,1343–1417,《蒙陶的多罗特娅拉丁生平》、《七百合》（Septililium）、德语《多罗特娅生平》（1404）,2,TP_lay｜TP_devotio｜TP_mysticism｜TP_women
+P_eulogia,伊琳妮·欧洛吉娅·霍姆奈娜,D,约1291–1355,与费拉德尔菲亚的特奥利普托斯及其他人的往来书信,2,TP_hesychasm｜TP_contemplation
+P_tsamblak,格里戈里·灿布拉克,D,约1365–1419/1420,讲道约三十篇、《特尔诺沃的叶夫蒂米颂》《斯特凡·德查尼传》、在康斯坦茨会议的讲话,2,TP_episcopate
+P_luther,马丁·路德,E,1483–1546,《九十五条》《驳经院神学》,13,TP_faithreason｜TP_pastoral｜TP_bibletext｜TP_senses｜TP_eremitic｜TP_indulgence
+P_erasmus,伊拉斯谟,E,约1466–1536,《基督精兵手册》《愚人颂》《新约》,9,TP_bibletext｜TP_classical｜TP_devotio
+P_savonarola,吉罗拉莫·萨伏那洛拉,E,1452–1498,讲道、《十字架的凯旋》,6,TP_apocalypse｜TP_mysticism
+P_reuchlin,约翰内斯·罗伊希林,E,1455–1522,《眼镜》《论卡巴拉技艺》,5,TP_jewish｜TP_classical
+P_pius,庇护二世（埃内亚·西尔维奥·皮科洛米尼）,E,1405–1464,《闻见录》《欧洲志》,5,TP_papal｜TP_nationalchurch｜TP_monreform｜TP_classical
+P_pico,皮科·德拉·米兰多拉,E,1463–1494,《九百论题》《论人的尊严》,5,TP_jewish｜TP_platonism
+P_ficino,马尔西利奥·费奇诺,E,1433–1499,《柏拉图神学》、柏拉图与赫尔墨斯译本,4,TP_platonism
+P_sixtus,西克斯图四世（西斯笃四世）,E,1414–1484,论圣血与无染原罪,4,TP_immaculate｜TP_monasticrule｜TP_education｜TP_justwar
+P_kramer,海因里希·克雷默,E,约1430–1505,《女巫之锤》,3,
+P_antonino,佛罗伦萨的安东尼诺,E,1389–1459,《道德大全》《告解手册》（Defecerunt）《一切凡人之关切》、书信,3,TP_poverty｜TP_episcopate｜TP_penance
+P_carrillo,阿方索·卡里略·德·阿库尼亚,E,1410–1482,阿兰达教省会议法令（1473）、阿尔卡拉教区会议法令（1480）,3,TP_episcopate｜TP_penance｜TP_indulgence
+P_cisneros,希门内斯·德·西斯内罗斯,E,1436–1517,多语圣经主持,3,TP_tolerance
+P_nilS,尼尔·索尔斯基,E,约1433–1508,《传统》；《规章》（十一章）；书信；圣徒传汇编校订,3,TP_heresy｜TP_hesychasm
+P_alexVI,亚历山大六世,E,1431–1503,诏书,4,TP_mission｜TP_monasticrule｜TP_marriage
+P_pomponazzi,彼得罗·蓬波纳齐,E,1462–1525,《论灵魂不朽》,3,TP_soul｜TP_intellect
+P_francisPaola,保拉的方济各,E,1416–1507,最小兄弟会会规,3,TP_monasticrule
+P_ferdIsa,天主教双王,E,伊莎贝拉 1451–1504，斐迪南 1452–1516,法令,2,TP_mission｜TP_heresy
+P_innocentVIII,英诺森八世（依诺增爵八世）,E,1432–1492,《最热切期望》,2,TP_pastoral
+P_giles2,维泰博的埃吉迪奥,E,1469–1532,开幕演说,2,TP_eremitic
+P_eck,约翰·埃克,E,1486–1543,《方尖标》《驳路德》,2,
+P_jacobAbuna,马尔·雅各,E,?–约 1552,1504 年四主教致宗主教书（联署）,2,TP_easternchurch
+P_pecock,雷金纳德·皮科克,E,约 1392–约 1461,《抑制对神职人员的过分指责》《基督宗教规则》《入门》《入门续篇》《信仰之书》,2,TP_heresy
+P_acarletti,安杰洛·卡莱蒂,E,约 1411–1495,《安杰洛大全》（Summa angelica，1486）,2,TP_penance｜TP_justwar
+P_meyerJ,约翰内斯·迈尔,E,1422–1485,《布道兄弟会改革之书》（1468）、《职务之书》《替补之书》、修女书整理,2,TP_monreform
