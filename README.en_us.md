@@ -1,0 +1,100 @@
+# Church History Network, c. 200–1530
+
+[简体中文](README.md) | **English**
+
+> Because AI was heavily involved in producing this content, much of the wording reads like AI writing. The author is correcting it by hand, entry by entry, and checking sources widely.
+
+A searchable database of church history: it connects the **people, events, intellectual relations and reading history** of the Latin and Eastern churches between about 200 and 1530 into one network, and gives primary sources, scholarship and a reliability rating for every record.
+
+> The content is in Chinese. The structure, field descriptions and controlled vocabularies are bilingual (Chinese / English).
+
+## At a glance
+
+| | count |
+|---|---|
+| people | 858 (843 with a Wikidata QID) |
+| events | 834 |
+| person-to-person links | 1,135 |
+| event-to-event links | 872 |
+| people in events | 988 |
+| life and thought stages | 3,588 |
+| itinerary points | 5,402 |
+| works | 1,000 |
+| group and institutional readers | 402 |
+| reading records | 3,309 |
+| records left by persons | 247 |
+| scholarship entries | 3,018 |
+| places | 1,484 |
+| portraits | 897 (471 people) |
+
+Five eras: Patristic (303–590) · Monastic (590–1050) · Reform and papal power (1050–1300) · Crisis (1300–1450) · Eve of the Reformation (1450–1517).
+
+## Browse
+
+Open the [GitHub Pages site](https://hirobumichen.github.io/Visualize_Theologian/), or `site/index.html` locally. Switch between the event network, the intellectual network and reading history; views include a timeline, genealogy (a mind map with an immersive reading mode), a between-traditions matrix, a map and a table. Under Settings (top right) the header can auto-hide and details can open in a popover.
+
+Local preview: run `python3 -m http.server` in the repository root, then open <http://localhost:8000/site/>.
+
+## Data
+
+| path | contents |
+|---|---|
+| `data/csv/` | 15 tables, UTF-8 CSV, English headers |
+| `data/church_history.sqlite` | the same tables plus three views |
+| `data/portraits.csv` | portrait list with author, license and Commons link |
+| `site/` | web page, page JSON and portrait images |
+| `workspace/` | build sources, rulings and scripts |
+| `docs/` | schema, vocabulary, method, portrait credits |
+
+- Schema: [docs/schema.md](docs/schema.md)
+- Vocabulary: [docs/vocabulary.md](docs/vocabulary.md)
+- Method, use of AI and review: [docs/method.md](docs/method.md)
+- Portrait credits: [docs/portraits.md](docs/portraits.md)
+
+Example query (SQLite): who read Boethius' *Consolation of Philosophy*
+
+```sql
+SELECT r.year, r.mode, COALESCE(p.name, rd.name) AS reader, r.source
+FROM reading r
+JOIN work w ON w.id = r.work
+LEFT JOIN person p ON p.id = r.reader
+LEFT JOIN reader rd ON rd.id = r.reader
+WHERE w.title LIKE '%哲学的慰藉%'
+ORDER BY r.year;
+```
+
+## Reliability
+
+- Each record gives primary-source references (work and chapter) and scholarship where possible.
+- Reliability (field `certainty`) has four levels: 确 established · 史料 attested · 有争议 disputed · 推测 conjectural. The inline markers 〔出处待核〕 and 〔章次存疑〕 flag references not yet checked against the original text.
+- Links are directed: `src → dst` means how dst treated src (teacher → pupil, criticised → critic).
+- The data went through blind review and a three-round full review (about 2,500 rulings). Entries still lacking evidence after re-checking were deleted.
+
+## Use of AI
+
+The data was drafted by an AI system (Anthropic's Claude) under the editor's direction, and largely reviewed by independent AI sessions. Inclusion rules, naming conventions and decisions on doubtful entries were made by the editor. Errors remain possible; for any specific fact, rely on the sources cited. See [docs/method.md](docs/method.md).
+
+## Related projects
+
+This is a survey and index layer, not an exhaustive prosopography. Wikidata QIDs allow linking to specialist resources such as
+[PASE](https://pase.ac.uk), [PBW](https://db.pbw.kcl.ac.uk), Germania Sacra, [RAG](https://rag.badw.de), [Cult of Saints in Late Antiquity](https://www.sds.ox.ac.uk/cult-saints-late-antiquity), [Syriaca.org](https://syriaca.org), [Mapping Manuscript Migrations](https://repository.upenn.edu/mss_sims/vol6/iss1/5), Schoenberg Database of Manuscripts, and [Clavis Clavium](https://about.brepolis.net/2025/03/12/clavis-clavium-has-been-updated/).
+
+## Licenses
+
+| item | license |
+|---|---|
+| data and docs | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE-DATA.md](LICENSE-DATA.md) |
+| code (`workspace/gen/`, `site/index.html`) | MIT, see [LICENSE](LICENSE) |
+| portraits | each keeps its Wikimedia Commons license, see [docs/portraits.md](docs/portraits.md) |
+| base map | Natural Earth, public domain |
+| Wikidata IDs | CC0 |
+
+## How to cite
+
+See [CITATION.cff](CITATION.cff). For example:
+
+> Hirobumichen. *Church History Network, c. 200–1530* (《教会史网络（约 200–1530）》). Version 0.9, 2026. https://github.com/Hirobumichen/Visualize_Theologian
+
+## Corrections and suggestions
+
+Corrections and suggestions are welcome. Use the report link at the bottom of each record on the page, or open an [Issue](https://github.com/Hirobumichen/Visualize_Theologian/issues) with a template. Please include a source (chapter of the primary source, or page of the study). See [CONTRIBUTING.md](CONTRIBUTING.md), [known issues](docs/known-issues.md) and the [changelog](CHANGELOG.md).

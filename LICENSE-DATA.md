@@ -8,7 +8,7 @@
 - `data/csv/*.csv`、`data/church_history.sqlite`
 - `site/data/*.json`（`img.json` 中的画像文件本身除外，见第 2 节）
 - `workspace/` 下的数据、裁定文件与说明文档（`workspace/gen/` 下的代码除外，代码用 MIT，见 `LICENSE`）
-- `README.md`、`docs/` 下的全部文档
+- `README.md`、`README.en_us.md`、`docs/` 下的全部文档
 
 The following are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**:
 <https://creativecommons.org/licenses/by/4.0/>
