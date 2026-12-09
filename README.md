@@ -1,5 +1,7 @@
 # 教会史网络（约 200–1530）<br>Church History Network, c. 200–1530
 
+> 因为高强度的ai参与内容，本项目中有大量ai言ai语，笔者正以人力筛选并广泛定位的方式对内容进行修正。
+
 一个可检索的教会史资料库：把约 200 年到 1530 年间拉丁教会与东方诸教会的**人物、事件、思想关系和阅读史**连成一张网，每条记录标出原典出处、研究文献和可靠性。
 
 A searchable network of **people, events, intellectual relations and reading history** in the Latin and Eastern churches, c. 200–1530, with primary sources, scholarship and a reliability rating for every record.
