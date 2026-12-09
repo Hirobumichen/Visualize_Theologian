@@ -234,6 +234,17 @@ body.immersive main{height:100vh;height:100dvh;margin-top:0}
 body.immersive .stage{border-right:0}
 body.immersive .board{background:var(--bg)}
 body.immersive .card.mm{font-size:14px}
+.zhfb{color:var(--mut)}
+.tag.mt{font-size:10px;padding:0 5px;color:var(--mut);vertical-align:middle;letter-spacing:.04em}
+.zhname{font-family:"Noto Serif SC",serif}
+#langsw button{font-size:13px}
+html.en .lanes{width:150px}
+html.en body,html.en svg text,html.en input,html.en button,html.en select{font-family:"Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,"Noto Sans SC",sans-serif}
+html.en h1,html.en .card.center b,html.en aside h2,html.en #about h2,html.en aside .jump .jn,html.en .mmc h3{font-family:"Noto Serif",Georgia,"Noto Serif SC",serif}
+html.en .zhfb,html.en .zhname{font-family:"Noto Sans SC",system-ui,sans-serif}
+#about .ab-en{display:none}
+html.en #about .ab-zh{display:none}
+html.en #about .ab-en{display:block}
 </style>
 </head>
 <body>
@@ -255,6 +266,7 @@ body.immersive .card.mm{font-size:14px}
   <span class="stat" id="stat">载入中…</span>
   <button id="sbtn" type="button" title="设置（页眉、详情显示方式）">设置</button>
   <button id="abtn" type="button">关于与引用</button>
+  <div class="seg" id="langsw" role="group" aria-label="语言 / Language"><button type="button" data-lang="zh" lang="zh-Hans">中文</button><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="bi" title="English with Chinese names">中 / EN</button></div>
   <div class="row2"><span class="flab">时代</span><div class="chips" id="eras" aria-label="时代"></div><span class="flab">地区</span>
   <select id="regsel" aria-label="地区"><option value="">全部地区</option><option>不列颠与爱尔兰</option><option>高卢与法兰西</option><option>伊比利亚</option><option>意大利</option><option>德意志与低地</option><option>斯堪的纳维亚</option><option>中东欧与波罗的海</option><option>罗斯</option><option>巴尔干</option><option>君士坦丁堡与小亚细亚</option><option>高加索</option><option>叙利亚与巴勒斯坦</option><option>埃及</option><option>努比亚与埃塞俄比亚</option><option>北非</option><option>美索不达米亚与波斯</option><option>中亚印度与中国</option><option value="@local">只看地方教会新增</option></select><span class="rdonly"><span class="flab">读者</span><select id="scsel" aria-label="读者规模"><option value="">全部读者</option><option>个人</option><option>群体</option><option>机构</option></select><select id="evsel" aria-label="证据类型"><option value="">全部证据</option><option value="引">引用与自述</option><option value="藏">书目与遗嘱</option><option value="规">法令课程巡视</option><option value="禁">谴责令</option><option value="印">印本与手稿</option></select></span><span class="keys">快捷键：1 2 3 切换网络 · Q W E R T 切换看法 · / 搜索 · Esc 清空</span></div>
 </header>
@@ -282,7 +294,7 @@ body.immersive .card.mm{font-size:14px}
 <label class="opt"><input type="radio" name="det" value="pop"> 浮窗：在点击的位置旁边弹出，可拖动，按 Esc 或 × 关闭</label>
 <p class="note">设置保存在本浏览器里。快捷键 <kbd>H</kbd> 可以随时切换页眉常驻与自动隐藏。</p>
 </div></dialog>
-<dialog id="about" aria-labelledby="abh"><div class="ab"><button class="x" type="button" data-close>关闭</button>
+<dialog id="about" aria-labelledby="abh"><div class="ab ab-zh"><button class="x" type="button" data-close>关闭</button>
 <h2 id="abh">教会史网络（约 200–1530）</h2>
 <p class="ver">GitHub 版 0.9 · 2026 年 12 月 9 日</p>
 <p>这是一部可以检索的教会史资料库。它把约 200 年到 1530 年间的人物、事件、著作和阅读连成网络，每条记录都标出原典出处和学术研究。范围以拉丁西方为主，也收入拜占庭、叙利亚、亚美尼亚、格鲁吉亚、科普特、埃塞俄比亚和罗斯的教会，以及与教会史关系密切的哲学家、君主和犹太、伊斯兰学者。</p>
@@ -293,7 +305,7 @@ body.immersive .card.mm{font-size:14px}
 <li>3588 个生平与思想阶段，5402 个行迹点，涉及 1484 个地点。</li>
 <li>471 位人物的 897 幅画像。</li></ul>
 <h3>怎么用</h3>
-<p>顶部三个按钮切换事件网、思想网、阅读史。看法有五种：全景是时间轴，谱系看一个人物或事件的前后关联，传统之间看各传统的往来，地图看地理分布，数据表可以排序检索。时代和地区可以筛选。点任意一个点，右侧会显示详情。地图可以用拖动、方向键或触控板左右滑动来平移，用滚轮或双指来缩放。</p>
+<p>顶部三个按钮切换事件网、思想网、阅读史。看法有五种：全景是时间轴，谱系看一个人物或事件的前后关联，传统之间看各传统的往来，地图看地理分布，数据表可以排序检索。时代和地区可以筛选。点任意一个点，右侧会显示详情。地图可以用拖动、方向键或触控板左右滑动来平移，用滚轮或双指来缩放。顶部的“中文 / English / 中 / EN”可切换英文界面（试行）：专名、类别和事件标题有英文，正文仍是中文。</p>
 <h3>怎么读出处和可信度</h3>
 <ul><li>每个事件分三级：“确”表示原典有直接记载，学界没有大的争议；“有争议”表示史料或学界说法不一；“推测”表示是根据间接证据推定的。</li>
 <li>人名先写中文学界常见译名，天主教译名不同时写在括号里，比如“奥古斯丁（奥斯定）”。台湾天主教的写法列在详情页，三种写法都能搜到。</li>
@@ -312,10 +324,120 @@ body.immersive .card.mm{font-size:14px}
 <p>数据和文字采用 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY 4.0</a>，转载或改编请注明出处；网页与生成脚本采用 MIT 许可。画像不在此列，每幅沿用 Commons 上的原许可，逐幅清单见仓库 docs/portraits.md。</p>
 <h3>引用</h3>
 <p class="cite" id="citetx">《教会史网络（约 200–1530）》，GitHub 版 0.9，2026 年 12 月 9 日。<span id="citeurl"></span></p>
-</div></dialog>
+</div><div class="ab ab-en" lang="en"><button class="x" type="button" data-close>Close</button>
+<h2>Church History Network, c. 200–1530</h2>
+<p class="ver">GitHub edition 0.9 · English interface (beta) · December 9, 2026</p>
+<p>A searchable database of church history. It links people, events, works and readings from about 200 to 1530 into networks, and each record cites primary sources and scholarship. The focus is the Latin West, but it also covers the Byzantine, Syriac, Armenian, Georgian, Coptic, Ethiopian and Rus’ churches, together with philosophers, rulers, and Jewish and Muslim scholars closely tied to church history.</p>
+<h3>About the English version</h3>
+<ul><li>The database is written in Chinese. In the English interface, names, titles, places, categories, relations and event titles are in English. Biographies, accounts, notes and source citations are not yet translated; they appear in Chinese in gray.</li>
+<li>Most English forms were drafted with AI assistance (Claude) and are being reviewed. Entries whose English has not yet been reviewed carry the mark <span class="tag mt">MT</span>. Personal and place names drawn from English Wikipedia or Wikidata labels are not marked.</li>
+<li>Personal names follow the forms usual in English-language scholarship (e.g. the <i>Oxford Dictionary of the Christian Church</i>), not the vernacular form; vernacular and Latin forms are listed under “Also known as.” Works are given an English title, with the original title where scholars normally cite it. Spelling is American; style follows the <i>Chicago Manual of Style</i>.</li>
+<li>Chinese names remain searchable, and “中 / EN” shows the Chinese name beside the English one.</li></ul>
+<h3>What it contains</h3>
+<ul><li>858 people, many of them bishops, missionaries and abbots who founded local churches, or who left everyday records such as visitations and statutes; 1,135 intellectual links between them (teaching, controversy, citation).</li>
+<li>834 events, 872 links between events and 988 records of people taking part in events.</li>
+<li>1,000 works, 402 group and institutional readers and 3,309 reading records: who read, copied, owned, taught or banned which book, and when.</li>
+<li>3,588 biographical and intellectual stages and 5,402 itinerary points across 1,484 places.</li>
+<li>897 portraits of 471 people.</li></ul>
+<h3>How to use it</h3>
+<p>The three buttons at the top switch between events, thinkers and reading. There are five views: “Timeline” arranges everything by date, “Lineage” shows what came before and after one person or event, “Between traditions” counts links between traditions, “Map” shows places, and “Table” can be sorted and searched. Eras and regions can be filtered. Click any node to see details on the right. On the map, pan by dragging, with the arrow keys or by swiping, and zoom with the wheel or a pinch.</p>
+<h3>Sources and reliability</h3>
+<ul><li>Each event has one of three grades: <i>established</i> (directly attested in primary sources and not seriously disputed), <i>disputed</i> (sources or scholars disagree) and <i>conjectural</i> (inferred from indirect evidence).</li>
+<li>[uncertain] after a statement means that the date, place or detail varies in the sources or rests on a single witness.</li>
+<li>Where a person’s or event’s place is known only to a region, the map draws a hollow dot inside a dashed circle, marked “region only.”</li>
+<li>Links have a direction: teaching runs from teacher to pupil, criticism from the person criticized to the critic, and biography from the subject to the author.</li>
+<li>All portraits come from Wikimedia Commons, with file name, license and, where required, author. Most portraits of ancient and early medieval figures are later imaginings, as the captions note.</li></ul>
+<h3>Limitations</h3>
+<p>The texts were compiled by the editor with AI assistance (Claude) and have been checked against the literature and reviewed several times, but errors and gaps remain. When citing a specific fact, please go back to the primary sources and scholarship listed.</p>
+<h3>Data</h3>
+<p>All data can be downloaded as CSV (UTF-8), linked by ID: see the table of downloads in the Chinese “关于与引用” or the repository’s <a href="https://github.com/Hirobumichen/Visualize_Theologian/tree/main/data" target="_blank" rel="noopener">data folder</a>. English names and labels are in <code>data/en/</code>.</p>
+<h3>Corrections</h3>
+<p>To report an error, including a wrong or awkward English name, use “Report an error or add to this entry” at the bottom of any detail panel, or open a <a href="https://github.com/Hirobumichen/Visualize_Theologian/issues" target="_blank" rel="noopener">GitHub issue</a>. Please give your evidence: the primary source with book and chapter, or the page of a scholarly work. Suggestions are reviewed by the editor before they are adopted.</p>
+<h3>License</h3>
+<p>Data and texts: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Web page and scripts: MIT. Portraits keep their Commons licenses; see docs/portraits.md in the repository.</p>
+<h3>Cite</h3>
+<p class="cite">Hirobumichen. <i>Church History Network, c. 200–1530</i> (教会史网络). GitHub edition 0.9, December 9, 2026. https://hirobumichen.github.io/Visualize_Theologian/</p>
+</div>
+</dialog>
 <div id="tip" role="tooltip"></div>
 <button id="godetail" hidden>看详情 ↓</button>
 <script>const REPO="https://github.com/Hirobumichen/Visualize_Theologian";</script>
+<script>
+/* ---------- 语言 / Language：中文 zh、English en、对照 bi。界面文字在这里对照；人名书名等在 data/en.json。 ---------- */
+const LANG=(()=>{let l=null;try{l=new URLSearchParams(location.search).get('lang');if(l)localStorage.setItem('chn-lang',l);else l=localStorage.getItem('chn-lang')}catch(_){}return l=='en'||l=='bi'?l:'zh'})();
+const EN=LANG!='zh',BI=LANG=='bi';let I=null;
+if(EN){document.documentElement.lang='en';document.documentElement.classList.add('en');document.title='Church History Network, c. 200–1530';const fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Serif:wght@600;800&display=swap';document.head.appendChild(fl)}
+/* 界面文字：整段对照。键是网页上显示的中文原文（去掉首尾空格）。 */
+const UIX={
+'教会史网络':'Church History Network','事件网':'Events','思想网':'Thinkers','阅读史':'Reading','全景':'Timeline','谱系':'Lineage','传统之间':'Between traditions','地图':'Map','数据表':'Table',
+'载入中…':'Loading…','设置':'Settings','关于与引用':'About & cite','时代':'Era','地区':'Region','全部地区':'All regions','只看地方教会新增':'Local-church additions only','读者':'Readers','全部读者':'All readers','个人':'individual','群体':'group','机构':'institution',
+'全部证据':'All evidence','引用与自述':'citation & self-report','书目与遗嘱':'catalogues & wills','法令课程巡视':'statutes, curricula, visitations','谴责令':'condemnations','印本与手稿':'printed copies & manuscripts',
+'快捷键：1 2 3 切换网络 · Q W E R T 切换看法 · / 搜索 · Esc 清空':'Keys: 1 2 3 switch network · Q W E R T switch view · / search · Esc clear',
+'＋':'＋','－':'－','中心':'Center','沉浸':'Immerse','复位':'Reset','关闭':'Close','看详情 ↓':'Details ↓',
+'页眉':'Header','常驻：始终显示在顶部':'Fixed: always shown at the top','自动隐藏：收起成一条细边，鼠标移到页面顶部时展开':'Auto-hide: collapses to a thin strip and opens when the pointer reaches the top',
+'点击节点时详情显示在':'When a node is clicked, show details in','侧边栏：固定在右侧':'Side panel: fixed on the right','浮窗：在点击的位置旁边弹出，可拖动，按 Esc 或 × 关闭':'Pop-up: opens next to the click; drag to move; Esc or × to close',
+'设置保存在本浏览器里。快捷键':'Settings are saved in this browser. Press','可以随时切换页眉常驻与自动隐藏。':'to toggle the fixed and auto-hiding header.',
+'语言':'Language','佚名':'anonymous',
+/* 时代与传统家族 */
+'era:A':'Patristic','era:B':'Monastic','era:C':'Reform & papacy','era:D':'Crisis','era:E':'Eve of Reformation','修道':'Monasticism',
+'东方教父与拜占庭':'Eastern Fathers & Byzantium','拉丁教父与早期学术':'Latin Fathers & early learning','神秘与新虔敬':'Mysticism & Devotio moderna','人文主义':'Humanism','经院':'Scholasticism','教宗权与教会法':'Papacy & canon law','异见与改革运动':'Dissent & reform movements','世俗权力与教外':'Secular power & non-Christians','群体与机构':'Groups & institutions',
+/* 子工具栏 */
+'传承·因果':'lineage · cause','对立':'opposition','误读':'misreading','其他关联':'other links','疏密':'Density','全部年代':'All years','前后 25 年':'±25 years','前后 50 年':'±50 years','前后 100 年':'±100 years','播放':'Play','停':'Stop','—':'—',
+'行是关系的起点，列是终点。格子越深，两者之间的关系越多。点格子看是哪几条。':'Rows are where a link starts, columns where it ends. Darker cells mean more links. Click a cell to list them.',
+'每行一本书。方块是成书，圆点是一次阅读，颜色是读者的传统。':'One book per row. The square marks composition; each dot is one reading, colored by the reader’s tradition.',
+'阅读与吸收':'reading & reception','驳斥':'refutation','传承与因果':'lineage & cause','10 类事件之间':'Between 10 event categories','作者的传统 → 读者的传统':'Author’s tradition → reader’s tradition','17 个大传统之间':'Between 17 traditions','无':'none','无记录':'no record','无存':'none extant',
+'没有可显示的节点':'Nothing to show','没有书':'No books','地图数据没有载入。':'Map data did not load.',
+/* 谱系 */
+'前因':'Causes','后果':'Effects','来源':'Sources','影响':'Influence','论敌与对立':'Opponents','读详情':'Read details','沉浸阅读':'Immersive reading','退出沉浸':'Exit immersive',
+'在全景里点一个节点，这里会以它为中心画出思维导图：左边是来源，右边是影响和对立。':'Click a node in the timeline to center a mind map on it: sources on the left, influence and opposition on the right.',
+'在阅读史全景里点一本书的名字，这里会按世纪排出它被谁读、译、注、驳；点一个人则排出他一生读过的书。':'Click a book title in the reading timeline to see, century by century, who read, translated, glossed or refuted it; click a person to see the books they read.',
+/* 详情 */
+'怎么看':'How to read this','经过':'Account','原典':'Primary sources','学术研究':'Scholarship','看前因后果链':'See causes and effects','在全景中定位':'Locate in timeline','在地图上看':'See on map',
+'按世纪看流传':'Reception by century','看作者':'See author','流通':'Circulation','现存手稿':'Extant manuscripts','1500 年前印本':'Printed before 1500','早期俗语译本':'Early vernacular translations','流通高峰':'Peak circulation',
+'生平':'Life','行迹':'Itinerary','思想路径':'Intellectual path','关系':'Links','事件':'Events','研究':'Scholarship','主要著作':'Main works','在地图上看行迹':'See itinerary on map','看谱系图':'See lineage','看他的书架':'See bookshelf',
+'对这一条报错或补充':'Report an error or add to this entry','详情':'Details','移到侧栏':'To side panel','拖动这里可以移动浮窗':'Drag here to move the pop-up','书目核对':'catalogue check','推测':'conjectural',
+/* 数据表 */
+'人物':'Person','生卒':'Dates','大传统':'Tradition','学派':'School','身份':'Role','地点':'Place','著作':'Works','关系数':'Links','年份':'Year','类型':'Category','概要':'Summary','可信度':'Reliability','成书':'Composed','书名':'Title','作者':'Author','体裁':'Genre','语言':'Language','佚名':'anonymous','阅读记录':'Readings',
+'事件':'Events','书目':'Works','事件关系':'Event links','思想关系':'Thinker links','人物研究文献':'Scholarship on persons','地名坐标':'Place coordinates','地方教会档案':'Local church records','群体与机构读者':'Group & institutional readers','书籍流通量':'Book circulation',
+/* 属性 */
+'网络':'Network','看法':'View','搜人名、事件、书名、地点':'Search names, events, titles, places','按 / 键快速搜索':'Press / to search','搜索':'Search','设置（页眉、详情显示方式）':'Settings (header, detail display)','读者规模':'Reader type','证据类型':'Evidence type','放大':'Zoom in','缩小':'Zoom out','复位并回到中心':'Reset and center','沉浸阅读':'Immersive reading','时间范围':'Time window','年份':'Year','每年宽度':'Width per year'
+};
+/* 带数字的界面文字 */
+const UIR=[
+[/^(\d+) 个事件 · (\d+) 条关系$/,'$1 events · $2 links'],[/^(\d+) 位人物 · (\d+) 条思想关系$/,'$1 thinkers · $2 links'],[/^(\d+) 本书 · (\d+) 次阅读$/,'$1 books · $2 readings'],[/^(\d+) 行$/,'$1 rows'],
+[/^(\d+) 年$/,'$1'],[/^前因（(\d+)）$/,'Causes ($1)'],[/^后果（(\d+)）$/,'Effects ($1)'],[/^相关人物（(\d+)）$/,'People involved ($1)'],[/^读过、持有或规定的书（(\d+)）$/,'Books read, held or prescribed ($1)'],
+[/^谁读到了它（(\d+)）$/,'Who read it ($1)'],[/^档案（(\d+)）$/,'Records ($1)'],[/^一生行迹（(\d+) 处）$/,'Itinerary ($1 places)'],[/^思想路径（(\d+) 段）$/,'Intellectual path ($1 stages)'],
+[/^关系：谁影响了他（(\d+)）$/,'Links: who shaped this person ($1)'],[/^关系：他影响或反对了谁（(\d+)）$/,'Links: whom this person shaped or opposed ($1)'],[/^参与的事件（(\d+)）$/,'Events ($1)'],[/^阅读史：读过的书（(\d+)）$/,'Reading: books read ($1)'],
+[/^他的书被谁读（(\d+) 部）$/,'Who read this person’s books ($1 works)'],[/^阅读记录 (\d+)$/,'$1 readings'],[/^(\d+) 条$/,'$1 links'],[/^(\d+) 世纪（(\d+)）$/,(m,a,b)=>ORD(+a)+' century ('+b+')'],
+[/^还有 (\d+) 个，全部展开$/,'$1 more: expand all'],[/^(收起|展开)这一支（(\d+)）$/,(m,a,b)=>(a=='收起'?'Collapse':'Expand')+' this branch ('+b+')'],
+[/^(来源|前因) (\d+)$/,(m,a,b)=>(a=='来源'?'Sources ':'Causes ')+b],[/^(影响|后果) (\d+)$/,(m,a,b)=>(a=='影响'?'Influence ':'Effects ')+b],[/^(论敌与对立|对立) (\d+)$/,'Opponents $2'],
+[/^共 (\d+) 行，点表头排序，点一行看详情。$/,'$1 rows. Click a header to sort, a row for details.'],[/^下载表格（CSV）：$/,'Download tables (CSV):'],[/^编号 (.+) · 需要 GitHub 账号$/,'ID $1 · GitHub account required'],
+[/^历史画像 (\d+) 幅已选定，图片待下载。$/,'$1 historical portraits selected; images not yet downloaded.']
+];
+const T=s=>EN&&UIX[s]||s;
+const ORD=n=>n+((n%100>=11&&n%100<=13)?'th':(['th','st','nd','rd'][n%10]||'th'));
+/* 日期：约 → c.，活跃 → fl.，N 世纪 → Nth c. */
+const DT=s=>{if(!EN||s==null)return s;return String(s).replace(/(\d+)\s*世纪(中叶|中)?/g,(m,n,mid)=>(mid?'mid-':'')+ORD(+n)+' c.').replace(/公元前\s*(\d+)/g,'$1 BC').replace(/活跃\s*/g,'fl. ').replace(/约\s*/g,'c. ').replace(/\s*(年后|之后|后)/g,' or later').replace(/\s*(年前|之前|前)/g,' or earlier').replace(/\s*年/g,'').replace(/〔存疑〕/g,' [uncertain]').replace(/、/g,', ').replace(/；/g,'; ').replace(/born=/,'b. ').replace(/died=/,'d. ')};
+const V=(f,s)=>{if(!EN||!s||!I)return s;const m=I.v[f];if(m&&m[s])return m[s];for(const k in I.v)if(I.v[k][s])return I.v[k][s];return s};
+const PLX={'全帝国':'whole empire','全西欧':'all western Europe','宫廷':'court','西欧':'western Europe','全欧':'all Europe','伊斯帕尼奥拉':'Hispaniola','各地':'various places','凯利亚':'Kellia','多地':'several places'};
+const PL=s=>{if(!EN||!s||!I)return s;if(I.pl[s])return I.pl[s];return String(s).replace(/[^/／→、，,（）()；;？?\-—–\s]+/g,w=>I.pl[w]||(I.v.region||{})[w]||PLX[w]||w).replace(/（/g,' (').replace(/）/g,')').replace(/[、，]/g,', ').replace(/／/g,'/')};
+const ZH=s=>EN&&/[一-鿿]/.test(s||'')?`<span class="zhfb" lang="zh-Hans">${String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</span>`:String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MT=o=>EN&&o&&o.mt?' <span class="tag mt" title="AI translation, not yet reviewed">MT</span>':'';
+/* 把网页上的界面中文换成英文：整段对照，或带数字的模式。人名、书名在载入时已换；长段正文不换。 */
+const uiT=t=>{const k=t.trim();if(!k||!/[　-鿿＀-￯]/.test(k))return null;let r=UIX[k];
+  if(r==null&&I){for(const f of ['tradition','event.category','region','certainty'])if(I.v[f]&&I.v[f][k]){r=I.v[f][k];break}}
+  if(r==null)for(const [re,to] of UIR)if(re.test(k)){r=k.replace(re,to);break}
+  return r==null?null:t.replace(k,r)};
+const ATTRS=['title','aria-label','placeholder'];
+function uiWalk(root){if(!EN||!root)return;
+  if(root.nodeType==3){const p=root.parentElement;if(p&&(p.closest('.zhfb,.lab,#about,.ab-zh,script,style')))return;const r=uiT(root.nodeValue);if(r!=null&&r!==root.nodeValue)root.nodeValue=r;return}
+  if(root.nodeType!=1||root.matches('script,style,.zhfb,#about'))return;
+  if(root.tagName=='OPTION'&&!root.hasAttribute('value'))root.setAttribute('value',root.textContent);
+  for(const a of ATTRS)if(root.hasAttribute(a)){const r=uiT(root.getAttribute(a));if(r!=null)root.setAttribute(a,r)}
+  for(const c of [...root.childNodes])uiWalk(c)}
+if(EN){new MutationObserver(ms=>{for(const m of ms){if(m.type=='characterData')uiWalk(m.target);else m.addedNodes.forEach(uiWalk)}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+  document.addEventListener('DOMContentLoaded',()=>uiWalk(document.body))}
+</script>
 <script>
 {
 const ERAS=[{k:'A',n:'教父',f:'data/A.json',r:[200,590]},{k:'B',n:'修道',f:'data/B.json',r:[590,1050]},{k:'C',n:'改革与教权',f:'data/C.json',r:[1050,1300]},{k:'D',n:'危机',f:'data/D.json',r:[1300,1450]},{k:'E',n:'改革前夜',f:'data/E.json',r:[1450,1530]}];
@@ -332,6 +454,8 @@ const FOE=/论敌|批判|决裂|反对|背弃|攻击|审视|归罪|放弃|被评
 const famR=r=>FOE.test(r)?'foe':MIS.test(r)?'mis':LINE.test(r)?'line':'other';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
+const BK=s=>EN?s:'《'+s+'》';const YB=y=>EN?(y<0?(-y)+' BC':'c. '+y):(y<0?'公元前 '+(-y):'约 '+y)+' 年';const YR=y=>EN?String(y??''):(y??'')+' 年';const LBM=EN?24:11;
+const RLF=()=>net=='ev'?'event_link.relation':net=='bk'?'reading.mode':'idea_link.relation';const TRD=t=>V('tradition',t);
 let D={events:[],eventLinks:[],thinkers:[],ideaLinks:[],thinkerEvents:[],works:[],readings:[]},loaded=[],on=new Set();
 let REG='';let net='th',mode='pano',sel=null,q='',px=5,pxB=1,hidF=new Set(),relOn={line:true,foe:true,mis:true,other:true};
 const svg=$('svg'),sc=$('sc'),lanesEl=$('lanes'),panel=$('panel'),tip=$('tip');
@@ -339,18 +463,19 @@ const yearOf=t=>{const n=(t.d.match(/\d{3,4}/g)||[]).map(Number);if(!n.length){c
 const byId=new Map();let STAGES={},TRK={},IMG={},PORT={};
 async function getJSON(f){try{const r=await fetch(f);return r.ok?await r.json():null}catch(e){return null}}
 async function load(){
+  if(EN){I=(await getJSON('data/en.json'))||{v:{},pl:{},p:{},w:{},e:{},r:{},d:{},role:{},sch:{},au:{},per:{}};uiWalk(document.body)}
   for(const e of ERAS){const j=await getJSON(e.f);if(!j)continue;loaded.push(e.k);on.add(e.k);
     j.events.forEach(x=>{x.era=e.k;x.kind='ev'});j.thinkers.forEach(x=>{x.era=x.era||e.k;x.fy=yearOf(x);x.kind='th';x.trad=x.trad||'王权与帝国派'});
     for(const k of ['events','eventLinks','thinkers','ideaLinks','thinkerEvents'])D[k].push(...(j[k]||[]))}
   const R=await getJSON('data/R.json');if(R){D.works=R.works||[];D.readings=R.readings||[];D.readers=Object.entries(R.readers||{}).map(([id,v])=>({id,n:v.n||id,rk:v.kind,place:v.place,yr:v.y,s:v.s,kind:'rd',trad:'群体与机构',era:eraOfYear(parseInt(v.y)||1200)}))}
   STAGES=(await getJSON('data/S.json'))||{};MAP=await getJSON('data/map.json');GEO=await getJSON('data/G.json');TRK=(await getJSON('data/T.json'))||{};IMG=(await getJSON('data/img.json'))||{};PORT=(await getJSON('data/portraits.json'))||{};initMap();
   D.events.forEach(e=>byId.set(e.id,e));D.thinkers.forEach(t=>{byId.set(t.id,t);t.stages=STAGES[t.id]||t.stages});
-  D.works.forEach(w=>{w.kind='bk';w.era=eraOfYear(w.y);byId.set(w.id,w)});(D.readers||[]).forEach(r=>byId.set(r.id,r));
+  D.works.forEach(w=>{w.kind='bk';w.era=eraOfYear(w.y);byId.set(w.id,w)});(D.readers||[]).forEach(r=>byId.set(r.id,r));if(EN)enData();
   const deg=new Map();const inc=id=>deg.set(id,(deg.get(id)||0)+1);
   for(const l of [...D.eventLinks,...D.ideaLinks]){inc(l.a);inc(l.b)}
   D.readings.forEach(r=>inc(r.w));
   byId.forEach((o,id)=>o.deg=deg.get(id)||0);
-  $('eras').innerHTML=ERAS.map(e=>`<button class="chip" data-k="${e.k}" aria-pressed="${loaded.includes(e.k)}">${e.n}</button>`).join('');
+  $('eras').innerHTML=ERAS.map(e=>`<button class="chip" data-k="${e.k}" aria-pressed="${loaded.includes(e.k)}">${EN?T('era:'+e.k):e.n}</button>`).join('');
   $('eras').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));render()};
   if(!D.works.length)document.querySelector('[data-n=bk]').disabled=true;
   const h=decodeURIComponent(location.hash.slice(1));
@@ -358,26 +483,41 @@ async function load(){
   syncButtons();render();showPanel(sel);
   if(mode=='pano'){render();const p=pos.get(sel);if(p)sc.scrollTo({left:Math.max(0,p.x-sc.clientWidth/2),top:Math.max(0,p.y-sc.clientHeight/2)})}
 }
+/* 英文模式：载入后把人名、书名、事件标题、身份、日期等显示用字段换成英文；用于逻辑比较的字段（传统、类别、关系、地点）不动，显示时再换。 */
+function enData(){const WT={};
+  D.thinkers.forEach(t=>{const e=I.p[t.id];t.nz=t.n;if(e){t.n=t.n0=e[0];t.mt=e[2];t.alias=[...(e[1]||[]),t.nz,...(t.alias||[])].filter((x,i,a)=>x&&a.indexOf(x)==i)}
+    t.d=DT(t.d);if(t.role)t.role=t.role.split('/').map(x=>I.role[x]||x).join(' / ');if(t.school)t.school=I.sch[t.school]||V('tradition',t.school);
+    if(t.docs)t.docs=t.docs.map(x=>[I.d[t.id+'|'+x[0]]||x[0],V('document.type',x[1]),DT(x[2]),x[3],x[4]]);
+    if(t.stages)t.stages=t.stages.map(x=>[DT(x[0]),x[1],x[2],x[3],PL(x[4])])});
+  D.events.forEach(e=>{const x=I.e[e.id];e.tz=e.t;if(x){e.t=x[0];e.mt=x[1]}});
+  D.works.forEach(w=>{const x=I.w[w.id];w.tz=w.t;if(x){WT[w.t]=x[0];w.t=x[0];w.orig=x[1];w.mt=x[2]}if(w.au){w.auz=w.au;w.au=I.au[w.au]||w.au}w.gz=w.g;w.g=V('work.genre',w.g);w.lang=V('work.language',w.lang)});
+  (D.readers||[]).forEach(r=>{const x=I.r[r.id];r.nz=r.n;if(x){r.n=x[0];r.mt=x[1]}r.rk=V('reader.kind',r.rk);r.yr=DT(r.yr)});
+  D.readings.forEach(r=>{if(r.c)r.c=V('certainty',r.c);if(r.q)r.q=String(r.q).replace(/^(\d+)\s*部$/,(m,n)=>n+(n=='1'?' copy':' copies')).replace(/^(\d+)\s*卷$/,(m,n)=>n+(n=='1'?' vol.':' vols.')).replace(/^(\d+)\s*册$/,(m,n)=>n+(n=='1'?' vol.':' vols.'))});
+  D.thinkerEvents.forEach(x=>{x.r=I.per[x.r]||x.r});
+  for(const k in TRK)TRK[k]=TRK[k].map(p=>p&&[p[0],p[1],PL(p[2]),p[3],p[4],DT(p[5]),p[6]]);
+  if(GEO){for(const k in GEO.g){const g=GEO.g[k];g[3]=PL(g[3]);if(g[4])g[4]=PL(g[4])}}
+  D.thinkers.forEach(t=>{if(t.works){t.worksZ=t.works;t.works=t.works.replace(/《([^》]+)》/g,(m,x)=>(WT[x]||x)+'; ').replace(/;\s*$/,'').trim()}})}
 const links=()=>net=='ev'?D.eventLinks:net=='th'?D.ideaLinks:[];
 const nodesAll=()=>net=='ev'?D.events:net=='th'?D.thinkers:D.works;
 const EVG={'引':['','引用','自述'],'藏':['书目','遗嘱'],'规':['法令','课程','巡视录'],'禁':['谴责令'],'印':['印本','手稿']};const rdOk=r=>{const sc=$('scsel')?.value,ev=$('evsel')?.value;return(!sc||(r.sc||'个人')==sc)&&(!ev||EVG[ev].includes(r.ev||''))};
 const regOk=o=>!REG||(REG=='@local'?!!o.local:o.reg==REG);const visible=o=>!!o&&on.has(o.era)&&(o.kind=='bk'||regOk(o))&&!(o.kind=='th'&&hidF.has((famOf[o.trad]||FAMS[8])[0]))&&!(o.kind=='ev'&&hidF.has(o.cat));
 const linkOn=l=>relOn[famR(l.r)];
-const hay=o=>[o.t,o.n,(o.alias||[]).join(' '),o.place,o.works,o.s,o.school,o.role,o.trad,o.g,o.kind=='bk'&&auOf(o)].join(' ');
-const matches=o=>!q||hay(o).includes(q);
+const hay=o=>[o.t,o.n,(o.alias||[]).join(' '),o.place,o.works,o.s,o.school,o.role,o.trad,o.g,o.kind=='bk'&&auOf(o),...(EN?[o.tz,o.nz,o.orig,PL(o.place),TRD(o.trad),V('event.category',o.cat),o.worksZ,o.gz,o.auz]:[])].join(' ');
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const matches=o=>!q||(EN?fold(hay(o)).includes(fold(q)):hay(o).includes(q));
 function subbar(){
   const S=$('subbar');
   if(mode=='mtx'){S.innerHTML='<span>行是关系的起点，列是终点。格子越深，两者之间的关系越多。点格子看是哪几条。</span>';return}
   if(mode=='tbl'){S.innerHTML='<span id="tblhint"></span>';return}
-  if(mode=='map'){const leg=net=='ev'?CATS.map(c=>`<button data-f="${c}" aria-pressed="${!hidF.has(c)}"><i style="background:var(--accent)"></i>${c}</button>`).join(''):FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${f[0]}</button>`).join('');
+  if(mode=='map'){const leg=net=='ev'?CATS.map(c=>`<button data-f="${c}" aria-pressed="${!hidF.has(c)}"><i style="background:var(--accent)"></i>${esc(V('event.category',c))}</button>`).join(''):FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${esc(T(f[0]))}</button>`).join('');
     S.innerHTML=`<div class="legend">${leg}</div><span style="flex:1"></span><span class="tctl"><select id="gwin" aria-label="时间范围">${[[0,'全部年代'],[25,'前后 25 年'],[50,'前后 50 年'],[100,'前后 100 年']].map(([v,t])=>`<option value="${v}" ${v==win?'selected':''}>${t}</option>`).join('')}</select><input id="gyr" type="range" min="300" max="1530" step="5" value="${yr}" aria-label="年份" ${win?'':'style="opacity:.45"'}><output id="gyo">${win?yr+' 年':'—'}</output><button class="chip" id="gplay">${playT?'停':'播放'}</button></span>`;
     bindSub();$('gwin').onchange=e=>{win=+e.target.value;subbar();drawMap()};
     $('gyr').oninput=e=>{yr=+e.target.value;if(!win){win=50;subbar();}$('gyo').textContent=yr+' 年';drawMap()};
     $('gplay').onclick=()=>{if(playT){clearInterval(playT);playT=null;subbar();return}if(!win)win=50;if(yr>=1520)yr=300;playT=setInterval(()=>{yr+=5;if(yr>=1530){clearInterval(playT);playT=null;subbar()}const r=$('gyr');if(r){r.value=yr;$('gyo').textContent=yr+' 年'}drawMap()},120);subbar()};
     return}
-  if(net=='bk'){S.innerHTML=`<div class="legend">${FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${f[0]}</button>`).join('')}</div><span style="flex:1"></span><span>每行一本书。方块是成书，圆点是一次阅读，颜色是读者的传统。</span>${mode=='pano'?zoomCtl():''}`;bindSub();return}
+  if(net=='bk'){S.innerHTML=`<div class="legend">${FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${esc(T(f[0]))}</button>`).join('')}</div><span style="flex:1"></span><span>每行一本书。方块是成书，圆点是一次阅读，颜色是读者的传统。</span>${mode=='pano'?zoomCtl():''}`;bindSub();return}
   const keys=[['line','传承·因果',''],['foe','对立','5 3'],['mis','误读','1.5 3']].map(([k,t,da])=>`<span class="key"><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="1.6" ${da?`stroke-dasharray="${da}"`:''}/></svg><button class="chip" data-r="${k}" aria-pressed="${relOn[k]}">${t}</button></span>`).join('')+`<button class="chip" data-r="other" aria-pressed="${relOn.other}">其他关联</button>`;
-  const leg=net=='th'?FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${f[0]}</button>`).join(''):CATS.map(c=>`<button data-f="${c}" aria-pressed="${!hidF.has(c)}"><i style="background:var(--accent)"></i>${c}</button>`).join('');
+  const leg=net=='th'?FAMS.map(f=>`<button data-f="${f[0]}" aria-pressed="${!hidF.has(f[0])}"><i style="background:var(${f[1]})"></i>${esc(T(f[0]))}</button>`).join(''):CATS.map(c=>`<button data-f="${c}" aria-pressed="${!hidF.has(c)}"><i style="background:var(--accent)"></i>${esc(V('event.category',c))}</button>`).join('');
   S.innerHTML=`<div class="legend">${leg}</div><span style="flex:1"></span>${keys}${mode=='pano'?zoomCtl():''}`;bindSub();
 }
 const zoomCtl=()=>net=='bk'?`<label>疏密 <input id="zoom" type="range" min="0.5" max="6" step="0.25" value="${pxB}" aria-label="每年宽度"></label>`:`<label>疏密 <input id="zoom" type="range" min="2" max="14" value="${px}" aria-label="每年宽度"></label>`;
@@ -401,7 +541,7 @@ function drawPano(){
   const x0=Math.min(...N.map(X))-8,x1=Math.max(...N.map(X))+40,W=(x1-x0)*px+180;
   let y=PAD;const laneY=[];pos=new Map();
   for(const ln of laneList){const ns=N.filter(n=>laneKey(n)==ln).sort((a,b)=>X(a)-X(b)||b.deg-a.deg);if(!ns.length)continue;const rows=[];
-    for(const n of ns){const nx=(X(n)-x0)*px+24,lb=label(n),w=lb.length*11.5+22;let r=rows.findIndex(e=>e<nx);if(r<0){r=rows.length;rows.push(0)}rows[r]=nx+w;pos.set(n.id,{x:nx,y:y+r*ROW+ROW/2})}
+    for(const n of ns){const nx=(X(n)-x0)*px+24,lb=label(n),w=lb.length*(EN?6.6:11.5)+22;let r=rows.findIndex(e=>e<nx);if(r<0){r=rows.length;rows.push(0)}rows[r]=nx+w;pos.set(n.id,{x:nx,y:y+r*ROW+ROW/2})}
     const h=rows.length*ROW+10;laneY.push({ln,y,h});y+=h}
   const H=y+12;svg.setAttribute('width',W);svg.setAttribute('height',H);
   let g=axis(x0,x1,H,PAD);
@@ -412,7 +552,7 @@ function drawPano(){
   g+='<g>'+N.map(n=>{const p=pos.get(n.id);const r=3.2+Math.sqrt(n.deg)*1.15;const c=net=='ev'?'var(--accent)':colOf(n.trad);const w=n.c&&n.c!='确';
     return`<g class="node" data-id="${esc(n.id)}" tabindex="0" aria-label="${esc(label(n,true))}"><circle class="hit" cx="${p.x}" cy="${p.y}" r="12"/><circle class="dot" cx="${p.x}" cy="${p.y}" r="${r.toFixed(1)}" fill="${c}" stroke="${w?'var(--f4)':'var(--paper)'}" stroke-width="${w?2.5:1.5}"/><text class="lab" x="${p.x+r+3}" y="${p.y+4}">${esc(label(n))}</text></g>`}).join('')+'</g>';
   svg.innerHTML=g;
-  lanesEl.innerHTML=laneY.map(l=>`<div style="top:${l.y}px;height:${l.h}px">${net=='th'?`<i style="background:${colOf(l.ln)}"></i>`:''}${esc(l.ln)}</div>`).join('');lanesEl.style.height=H+'px';
+  lanesEl.innerHTML=laneY.map(l=>`<div style="top:${l.y}px;height:${l.h}px">${net=='th'?`<i style="background:${colOf(l.ln)}"></i>`:''}${esc(net=='ev'?V('event.category',l.ln):TRD(l.ln))}</div>`).join('');lanesEl.style.height=H+'px';
   const nl=L.filter(l=>pos.has(l.a)&&pos.has(l.b)&&linkOn(l)).length;
   $('stat').textContent=net=='ev'?`${N.length} 个事件 · ${nl} 条关系`:`${N.length} 位人物 · ${nl} 条思想关系`;
   apply();
@@ -434,11 +574,11 @@ function drawBooks(){
     pos.set(w.id,{x:wx,y});
     rs.forEach(r=>{const p=byId.get(r.p);const fr=famR(r.how||'');g+=`<g class="node rd" data-id="${esc(r.p)}" data-rd="${esc(r.w)}|${esc(r.p)}|${r.y}" tabindex="0"><circle class="hit" cx="${X(r.y)}" cy="${y}" r="10"/><circle cx="${X(r.y)}" cy="${y}" r="5" fill="${colOf(p.trad)}" stroke="${fr=='foe'?'var(--hot)':'var(--paper)'}" stroke-width="${fr=='foe'?2.2:1.4}" ${r.c?'opacity=".55"':''}/></g>`})});
   svg.innerHTML=g;
-  const tc={};D.works.forEach(w=>tc[w.t]=(tc[w.t]||0)+1);const lab=w=>tc[w.t]>1?`${w.t}（${auOf(w)}）`:w.t;lanesEl.innerHTML=W0.map((w,i)=>`<div data-go="${esc(w.id)}" style="top:${PAD+i*ROW}px;height:${ROW}px" title="${esc(lab(w))}">${esc(lab(w))}</div>`).join('');lanesEl.style.height=H+'px';
+  const tc={};D.works.forEach(w=>tc[w.t]=(tc[w.t]||0)+1);const lab=w=>tc[w.t]>1?(EN?`${w.t} (${auOf(w)})`:`${w.t}（${auOf(w)}）`):w.t;lanesEl.innerHTML=W0.map((w,i)=>`<div data-go="${esc(w.id)}" style="top:${PAD+i*ROW}px;height:${ROW}px" title="${esc(lab(w))}">${esc(lab(w))}</div>`).join('');lanesEl.style.height=H+'px';
   $('stat').textContent=`${W0.length} 本书 · ${nr} 次阅读`;
 }
 lanesEl.addEventListener('click',e=>{const d=e.target.closest('[data-go]');if(d)select(d.dataset.go)});
-const label=(n,full)=>{const s=n.t||(full?n.n:(n.n0||n.n));return full||s.length<=11?s:s.slice(0,11)+'…'};
+const label=(n,full)=>{const s=n.t||(full?n.n:(n.n0||n.n));return full||s.length<=LBM?s:s.slice(0,LBM)+'…'};
 sc.addEventListener('scroll',()=>{lanesEl.style.transform=`translateY(${-sc.scrollTop}px)`});
 function neigh(id){const s=new Set([id]);links().forEach(l=>{if(!linkOn(l))return;if(l.a==id)s.add(l.b);if(l.b==id)s.add(l.a)});return s}
 function apply(){
@@ -450,8 +590,9 @@ function apply(){
 svg.addEventListener('click',e=>{const n=e.target.closest('.node');if(n)select(n.dataset.rd?n.dataset.rd.split('|')[0]:n.dataset.id);else{sel=null;apply()}});
 svg.addEventListener('keydown',e=>{if(e.key=='Enter'){const n=e.target.closest('.node');if(n)select(n.dataset.id)}});
 svg.addEventListener('pointermove',e=>{const n=e.target.closest('.node');if(!n){tip.style.display='none';return}
-  if(n.dataset.rd){const [w,p,y]=n.dataset.rd.split('|');const r=D.readings.find(x=>x.w==w&&x.p==p&&String(x.y)==y);showTip(`<b>${esc(nm(p))}</b><span>${esc(y)} 年 · ${esc(r.how)}《${esc(nm(w))}》</span>${r.n?`<span>${esc(r.n)}</span>`:''}`,e)}
-  else{const o=byId.get(n.dataset.id);showTip(o.kind=='ev'?`<b>${esc(o.t)}</b><span>${esc(o.y)} 年 · ${esc(o.place)} · 关系 ${o.deg} 条</span>`:o.kind=='bk'?`<b>《${esc(o.t)}》</b><span>${esc(auOf(o))} · ${o.y<0?'公元前 '+(-o.y):'约 '+o.y} 年 · ${esc(o.g||'')}</span>`:`<b>${esc(o.n)}</b><span>${esc(o.d)} · ${esc(o.trad)}${o.school&&o.school!=o.trad?' · '+esc(o.school):''}</span><span>关系 ${o.deg} 条${o.stages?` · 思想路径 ${o.stages.length} 段`:''}</span>`,e)}});
+  if(n.dataset.rd){const [w,p,y]=n.dataset.rd.split('|');const r=D.readings.find(x=>x.w==w&&x.p==p&&String(x.y)==y);showTip(`<b>${esc(nm(p))}</b><span>${esc(YR(y))} · ${esc(V('reading.mode',r.how))}${EN?' <i>'+esc(nm(w))+'</i>':'《'+esc(nm(w))+'》'}</span>${r.n?`<span>${ZH(r.n)}</span>`:''}`,e)}
+  else{const o=byId.get(n.dataset.id);showTip(EN?(o.kind=='ev'?`<b>${esc(o.t)}</b><span>${esc(o.y)} · ${esc(PL(o.place))} · ${o.deg} links</span>`:o.kind=='bk'?`<b><i>${esc(o.t)}</i></b><span>${esc(auOf(o))} · ${YB(o.y)} · ${esc(o.g||'')}</span>`:`<b>${esc(o.n)}</b>${BI&&o.nz?`<span class="zhname">${esc(o.nz)}</span>`:''}<span>${esc(o.d)} · ${esc(TRD(o.trad))}${o.school&&o.school!=TRD(o.trad)?' · '+esc(o.school):''}</span><span>${o.deg} links${o.stages?` · ${o.stages.length} stages`:''}</span>`):
+  o.kind=='ev'?`<b>${esc(o.t)}</b><span>${esc(o.y)} 年 · ${esc(o.place)} · 关系 ${o.deg} 条</span>`:o.kind=='bk'?`<b>《${esc(o.t)}》</b><span>${esc(auOf(o))} · ${o.y<0?'公元前 '+(-o.y):'约 '+o.y} 年 · ${esc(o.g||'')}</span>`:`<b>${esc(o.n)}</b><span>${esc(o.d)} · ${esc(o.trad)}${o.school&&o.school!=o.trad?' · '+esc(o.school):''}</span><span>关系 ${o.deg} 条${o.stages?` · 思想路径 ${o.stages.length} 段`:''}</span>`,e)}});
 svg.addEventListener('pointerleave',()=>tip.style.display='none');
 function showTip(h,e){tip.innerHTML=h;tip.style.display='block';const r=tip.getBoundingClientRect();let x=e.clientX+14,y=e.clientY+14;if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;if(y+r.height>innerHeight-8)y=e.clientY-r.height-14;tip.style.left=x+'px';tip.style.top=y+'px'}
 /* ---------- 谱系 ---------- */
@@ -478,12 +619,12 @@ function drawLine(){
   const place=(t,dir,x,y0,px,py,col)=>{let y=y0;
     t.list.forEach(n=>{const o=byId.get(n.id);const h=Math.max(RH,hgt(n.kids));const cy=y+h/2;const cx=dir>0?x:x-CW;
       const fr=famR(n.l.r),cc=o.kind=='th'?colOf(o.trad):'var(--accent)';
-      const sub=o.kind=='th'?`${esc(o.d)} · ${esc(o.trad)}`:`${esc(o.y)} · ${esc(o.place)}`;
+      const sub=o.kind=='th'?`${esc(o.d)} · ${esc(TRD(o.trad))}`:`${esc(o.y)} · ${esc(PL(o.place))}`;
       const tog=n.can?`<button class="mmt" data-mmx="${esc(n.dir+':'+n.path)}" title="${n.kids?'收起':'展开'}这一支（${n.can}）">${n.kids?'−':'+'+n.can}</button>`:'';
-      html+=`<div class="card mm${dir<0?' l':''}" data-go="${esc(o.id)}" tabindex="0" style="left:${cx}px;top:${cy-22}px"><i style="background:${cc}"></i><b>${o.kind=='bk'?'《'+esc(o.t)+'》':esc(o.t||o.n)}</b><small>${sub}</small>${tog}</div>`;
+      html+=`<div class="card mm${dir<0?' l':''}" data-go="${esc(o.id)}" tabindex="0" style="left:${cx}px;top:${cy-22}px"><i style="background:${cc}"></i><b>${o.kind=='bk'?BK(esc(o.t)):esc(o.t||o.n)}</b><small>${sub}</small>${tog}</div>`;
       const ex=dir>0?cx:cx+CW,mx=(px+ex)/2;
       paths+=`<path d="M${px},${py} C${mx},${py} ${mx},${cy} ${ex},${cy}" fill="none" stroke="${fr=='foe'?'var(--hot)':col}" stroke-width="${fr=='foe'?1.5:2}" ${fr=='foe'?'stroke-dasharray="5 3"':fr=='mis'?'stroke-dasharray="1.5 3"':''} opacity="${n.l.c?.45:.8}"/>`;
-      paths+=`<text class="rlab" x="${ex+(dir>0?-6:6)}" y="${cy-6}" text-anchor="${dir>0?'end':'start'}">${esc(n.l.r)}</text>`;
+      paths+=`<text class="rlab" x="${ex+(dir>0?-6:6)}" y="${cy-6}" text-anchor="${dir>0?'end':'start'}">${esc(V(RLF(),n.l.r))}</text>`;
       minX=Math.min(minX,cx);maxX=Math.max(maxX,cx+CW);minY=Math.min(minY,cy-24);maxY=Math.max(maxY,cy+24);
       if(n.kids)place(n.kids,dir,dir>0?cx+CW+G2+40:cx-G2-40,y,dir>0?cx+CW:cx,cy,cc);
       y+=h});
@@ -495,13 +636,13 @@ function drawLine(){
       place(h.t,dir,dir>0?hx+HUBW+G2:hx-G2,y,dir>0?hx+HUBW:hx,cy,h.k=='foe'?'var(--hot)':'var(--mut)');
       minX=Math.min(minX,hx);maxX=Math.max(maxX,hx+HUBW);minY=Math.min(minY,y);maxY=Math.max(maxY,y+hh2);y+=hh2+24})});
   const summ=(c.kind=='ev'?(c.s||''):(c.bio||c.s||'')).replace(/\s+/g,' ');const sm=summ.length>150?summ.slice(0,150)+'…':summ;
-  const cc=c.kind=='th'?colOf(c.trad):'var(--accent)';const meta=c.kind=='th'?`${esc(c.d)} · ${esc(c.role||'')} · ${esc(c.trad)}`:`${esc(c.y)} 年 · ${esc(c.place)} · ${esc(c.cat||'')}`;
+  const cc=c.kind=='th'?colOf(c.trad):'var(--accent)';const meta=c.kind=='th'?`${esc(c.d)} · ${esc(c.role||'')} · ${esc(TRD(c.trad))}`:`${esc(YR(c.y))} · ${esc(PL(c.place))} · ${esc(V('event.category',c.cat||''))}`;
   const imm=document.body.classList.contains('immersive');
-  html+=`<div class="mmc" style="left:${-CWc/2}px;top:0;width:${CWc}px"><i style="background:${cc}"></i><h3>${esc(c.t||c.n)}</h3><div class="meta">${meta}</div>${sm?`<p>${esc(sm)}</p>`:''}<div class="mmbtn"><button type="button" data-mmread>读详情</button><button type="button" data-mmimm>${imm?'退出沉浸':'沉浸阅读'}</button></div></div>`;
+  html+=`<div class="mmc" style="left:${-CWc/2}px;top:0;width:${CWc}px"><i style="background:${cc}"></i><h3>${esc(c.t||c.n)}</h3><div class="meta">${meta}</div>${sm?`<p>${ZH(sm)}</p>`:''}<div class="mmbtn"><button type="button" data-mmread>读详情</button><button type="button" data-mmimm>${imm?'退出沉浸':'沉浸阅读'}</button></div></div>`;
   minY=Math.min(minY,-140);maxY=Math.max(maxY,140);minX=Math.min(minX,-CWc/2);maxX=Math.max(maxX,CWc/2);
   const PAD=60,ox=-minX+PAD,oy=-minY+PAD,W=maxX-minX+PAD*2,H=maxY-minY+PAD*2,z=MM.z;
   B.innerHTML=`<div class="mmsz" style="width:${W*z}px;height:${H*z}px"><div class="mmw" style="width:${W}px;height:${H}px;transform:scale(${z})"><svg width="${W}" height="${H}" style="position:absolute;left:0;top:0;pointer-events:none" aria-hidden="true"><g transform="translate(${ox},${oy})">${paths}</g></svg><div style="position:absolute;left:${ox}px;top:${oy}px">${html}</div></div></div>`;$("mmtools").hidden=false;
-  $('stat').textContent=`${label(c,true)}：来源 ${left.list.length+left.more} · 影响 ${right.list.length+right.more} · 对立 ${foes.length}`;
+  $('stat').textContent=EN?`${label(c,true)}: ${left.list.length+left.more} ${net=='ev'?'causes':'sources'} · ${right.list.length+right.more} ${net=='ev'?'effects':'influenced'} · ${foes.length} opposed`:`${label(c,true)}：来源 ${left.list.length+left.more} · 影响 ${right.list.length+right.more} · 对立 ${foes.length}`;
   const cx=ox*z,cy=oy*z;const smooth=MM.smooth;MM.smooth=false;B.scrollTo({left:Math.max(0,cx-B.clientWidth/2),top:Math.max(0,cy-B.clientHeight/2),behavior:smooth?'smooth':'auto'});
 }
 $('board').addEventListener('click',e=>{if(mode!='line'||net=='bk')return;
@@ -520,21 +661,21 @@ function drawReception(){
   if(!w||w.kind!='bk'){B.innerHTML='<div class="empty">在阅读史全景里点一本书的名字，这里会按世纪排出它被谁读、译、注、驳；点一个人则排出他一生读过的书。</div>';return}
   const rs=D.readings.filter(r=>r.w==w.id&&rdOk(r)).sort((a,b)=>a.y-b.y);const cent=y=>Math.floor((y-1)/100)+1;
   const groups=[];rs.forEach(r=>{const c=cent(r.y);let g=groups.find(x=>x.c==c);if(!g)groups.push(g={c,rs:[]});g.rs.push(r)});
-  const CW=180,GAP=40;let html=card(w,20,44,true);const au=byId.get(w.a);html+=`<div class="colh" style="left:20px;top:14px">成书 ${w.y<0?'公元前 '+(-w.y):'约 '+w.y} 年</div>`;
+  const CW=180,GAP=40;let html=card(w,20,44,true);const au=byId.get(w.a);html+=`<div class="colh" style="left:20px;top:14px">${EN?'Composed '+YB(w.y):'成书 '+YB(w.y)}</div>`;
   let paths='';
   groups.forEach((g,i)=>{const x=280+i*(CW+GAP);html+=`<div class="colh" style="left:${x}px;top:14px">${g.c} 世纪（${g.rs.length}）</div>`;
-    g.rs.forEach((r,j)=>{const p=byId.get(r.p),y=44+j*62;html+=`<div class="card" data-go="${esc(r.p)}" tabindex="0" style="left:${x}px;top:${y}px"><i style="background:${colOf(p.trad)}"></i><b>${esc(p.n)}</b><small>${esc(r.y)} · ${esc(r.how)}${r.n?' · '+esc(r.n):''}</small></div>`})});
-  B.innerHTML=html;$('stat').textContent=`《${w.t}》：${rs.length} 次阅读，跨 ${groups.length} 个世纪`;
+    g.rs.forEach((r,j)=>{const p=byId.get(r.p),y=44+j*62;html+=`<div class="card" data-go="${esc(r.p)}" tabindex="0" style="left:${x}px;top:${y}px"><i style="background:${colOf(p.trad)}"></i><b>${esc(p.n)}</b><small>${esc(r.y)} · ${esc(V('reading.mode',r.how))}${r.n?' · '+ZH(r.n):''}</small></div>`})});
+  B.innerHTML=html;$('stat').textContent=EN?`${w.t}: ${rs.length} readings across ${groups.length} centuries`:`《${w.t}》：${rs.length} 次阅读，跨 ${groups.length} 个世纪`;
 }
 function readerBoard(p){
   const rs=D.readings.filter(r=>r.p==p.id).sort((a,b)=>a.y-b.y);
-  if(!rs.length)return`<div class="empty">还没有记录 ${esc(p.n)} 读过什么。</div>`;
-  let html=`<div class="colh" style="left:20px;top:14px">${esc(p.n)} 的书架（按读到的年份）</div>`;
-  rs.forEach((r,j)=>{const w=byId.get(r.w),au=byId.get(w.a);html+=`<div class="card" data-go="${esc(w.id)}" tabindex="0" style="left:${20+(j%4)*200}px;top:${44+Math.floor(j/4)*62}px;width:190px"><i style="background:${au?colOf(au.trad):'var(--f9)'}"></i><b>《${esc(w.t)}》</b><small>${esc(r.y)} · ${esc(r.how)} · ${esc(auOf(w))}</small></div>`});
-  $('stat').textContent=`${p.n}：读过 ${rs.length} 本`;return html}
+  if(!rs.length)return EN?`<div class="empty">No readings recorded for ${esc(p.n)} yet.</div>`:`<div class="empty">还没有记录 ${esc(p.n)} 读过什么。</div>`;
+  let html=EN?`<div class="colh" style="left:20px;top:14px">${esc(p.n)}’s bookshelf (by year read)</div>`:`<div class="colh" style="left:20px;top:14px">${esc(p.n)} 的书架（按读到的年份）</div>`;
+  rs.forEach((r,j)=>{const w=byId.get(r.w),au=byId.get(w.a);html+=`<div class="card" data-go="${esc(w.id)}" tabindex="0" style="left:${20+(j%4)*200}px;top:${44+Math.floor(j/4)*62}px;width:190px"><i style="background:${au?colOf(au.trad):'var(--f9)'}"></i><b>${BK(esc(w.t))}</b><small>${esc(r.y)} · ${esc(V('reading.mode',r.how))} · ${esc(auOf(w))}</small></div>`});
+  $('stat').textContent=EN?`${p.n}: ${rs.length} books`:`${p.n}：读过 ${rs.length} 本`;return html}
 function card(o,x,y,isC){const c=o.kind=='th'?colOf(o.trad):o.kind=='bk'?(byId.get(o.a)?colOf(byId.get(o.a).trad):'var(--f9)'):'var(--accent)';
-  const sub=o.kind=='th'?`${esc(o.d)} · ${esc(o.trad)}`:o.kind=='bk'?`${esc(auOf(o))} · ${esc(o.g||'')}`:`${esc(o.y)} · ${esc(o.place)}`;
-  return`<div class="card${isC?' center':''}" data-go="${esc(o.id)}" tabindex="0" style="left:${x}px;top:${y}px"><i style="background:${c}"></i><b>${o.kind=='bk'?'《'+esc(o.t)+'》':esc(o.t||o.n)}</b><small>${sub}</small></div>`}
+  const sub=o.kind=='th'?`${esc(o.d)} · ${esc(TRD(o.trad))}`:o.kind=='bk'?`${esc(auOf(o))} · ${esc(o.g||'')}`:`${esc(o.y)} · ${esc(PL(o.place))}`;
+  return`<div class="card${isC?' center':''}" data-go="${esc(o.id)}" tabindex="0" style="left:${x}px;top:${y}px"><i style="background:${c}"></i><b>${o.kind=='bk'?BK(esc(o.t)):esc(o.t||o.n)}</b><small>${sub}</small></div>`}
 $('board').addEventListener('click',e=>{const c=e.target.closest('[data-go]');if(c)select(c.dataset.go)});
 $('board').addEventListener('keydown',e=>{if(e.key=='Enter'){const c=e.target.closest('[data-go]');if(c)select(c.dataset.go)}});
 /* ---------- 传统之间 ---------- */
@@ -542,17 +683,17 @@ let mtxKind='line';
 function drawMtx(){
   const box=$('mtx');const isEv=net=='ev';const keys=isEv?CATS:TRADS;const kOf=o=>isEv?o.cat:o.trad;
   const M={};keys.forEach(a=>{M[a]={};keys.forEach(b=>M[a][b]=[])});
-  if(net=='bk'){D.readings.forEach(r=>{const w=byId.get(r.w),p=byId.get(r.p),au=w&&byId.get(w.a);if(!au||!p||!on.has(p.era))return;const fr=famR(r.how||'');if(mtxKind=='line'?fr=='foe':fr!='foe')return;M[au.trad]?.[p.trad]?.push({a:au.id,b:p.id,r:r.how,topic:'《'+w.t+'》'})})}
+  if(net=='bk'){D.readings.forEach(r=>{const w=byId.get(r.w),p=byId.get(r.p),au=w&&byId.get(w.a);if(!au||!p||!on.has(p.era))return;const fr=famR(r.how||'');if(mtxKind=='line'?fr=='foe':fr!='foe')return;M[au.trad]?.[p.trad]?.push({a:au.id,b:p.id,r:r.how,topic:BK(w.t)})})}
   else links().forEach(l=>{const a=byId.get(l.a),b=byId.get(l.b);if(!visible(a)||!visible(b))return;const fr=famR(l.r);if(mtxKind=='line'?fr=='foe':fr!='foe')return;M[kOf(a)]?.[kOf(b)]?.push(l)});
   const mx=Math.max(1,...keys.flatMap(a=>keys.map(b=>M[a][b].length)));
   const shade=n=>{if(!n)return'transparent';const t=Math.sqrt(n/mx);return`color-mix(in oklab, var(${mtxKind=='line'?'--f1':'--f8'}) ${Math.round(12+t*88)}%, var(--paper))`};
-  const txt=n=>n&&Math.sqrt(n/mx)>.62?'#fff':'var(--ink)';const dot=k=>isEv?'':`<span style="color:${colOf(k)}">●</span> `;
+  const txt=n=>n&&Math.sqrt(n/mx)>.62?'#fff':'var(--ink)';const MK=k=>isEv?V('event.category',k):TRD(k);const dot=k=>isEv?'':`<span style="color:${colOf(k)}">●</span> `;
   box.innerHTML=`<div class="seg" style="margin-bottom:12px"><button data-k="line" aria-pressed="${mtxKind=='line'}">${net=='bk'?'阅读与吸收':'传承与因果'}</button><button data-k="foe" aria-pressed="${mtxKind=='foe'}">${net=='bk'?'驳斥':'对立'}</button></div>
-  <table><thead><tr><th></th>${keys.map(k=>`<th scope="col">${dot(k)}${esc(k)}</th>`).join('')}</tr></thead><tbody>
-  ${keys.map(a=>`<tr><th scope="row">${dot(a)}${esc(a)}</th>${keys.map(b=>{const n=M[a][b].length;return`<td data-a="${esc(a)}" data-b="${esc(b)}" style="background:${shade(n)};color:${txt(n)}" title="${esc(a)} → ${esc(b)}：${n} 条">${n||''}</td>`}).join('')}</tr>`).join('')}</tbody></table>`;
+  <table><thead><tr><th></th>${keys.map(k=>`<th scope="col">${dot(k)}${esc(MK(k))}</th>`).join('')}</tr></thead><tbody>
+  ${keys.map(a=>`<tr><th scope="row">${dot(a)}${esc(MK(a))}</th>${keys.map(b=>{const n=M[a][b].length;return`<td data-a="${esc(a)}" data-b="${esc(b)}" style="background:${shade(n)};color:${txt(n)}" title="${EN?esc(MK(a))+' → '+esc(MK(b))+': '+n:esc(a)+' → '+esc(b)+'：'+n+' 条'}">${n||''}</td>`}).join('')}</tr>`).join('')}</tbody></table>`;
   box.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{mtxKind=b.dataset.k;drawMtx()});
   box.querySelectorAll('td').forEach(td=>td.onclick=()=>{const ls=M[td.dataset.a][td.dataset.b];
-    panel.innerHTML=`<h2>${esc(td.dataset.a)} → ${esc(td.dataset.b)}</h2><div class="meta">${ls.length} 条</div><ul>${ls.map(l=>`<li><button data-go="${esc(l.a)}">${esc(nm(l.a))}</button> <span class="rel ${famR(l.r)=='foe'?'foe':''}">${esc(l.r)}</span> <button data-go="${esc(l.b)}">${esc(nm(l.b))}</button>${l.topic||l.n?`<div class="note">${esc(l.topic||l.n)}</div>`:''}</li>`).join('')||'<li class="note">无</li>'}</ul>`});
+    panel.innerHTML=`<h2>${esc(MK(td.dataset.a))} → ${esc(MK(td.dataset.b))}</h2><div class="meta">${ls.length} 条</div><ul>${ls.map(l=>`<li><button data-go="${esc(l.a)}">${esc(nm(l.a))}</button> <span class="rel ${famR(l.r)=='foe'?'foe':''}">${esc(V(RLF(),l.r))}</span> <button data-go="${esc(l.b)}">${esc(nm(l.b))}</button>${l.topic||l.n?`<div class="note">${ZH(l.topic||l.n)}</div>`:''}</li>`).join('')||'<li class="note">无</li>'}</ul>`});
   $('stat').textContent=net=='ev'?'10 类事件之间':net=='bk'?'作者的传统 → 读者的传统':'17 个大传统之间';
 }
 /* ---------- 地图 ---------- */
@@ -592,11 +733,12 @@ function drawMap(){
   if(T){const pts=[];T.forEach((p,i)=>{if(!p)return;const l=pts[pts.length-1];if(l&&l.x==p[0]&&l.y==p[1])l.ix.push(i+1);else pts.push({x:p[0],y:p[1],nm:p[2],lv:p[3],ix:[i+1]})});
     if(pts.length>1)tr+=`<path class="trk" d="M${pts.map(p=>p.x+','+p.y).join(' L')}" stroke-width="${3*u}" stroke-dasharray="${7*u} ${4*u}"/>`;
     const mk=new Map();pts.forEach(p=>{const k=p.x+','+p.y;if(mk.has(k))mk.get(k).ix.push(...p.ix);else mk.set(k,{...p,ix:[...p.ix]})});
-    [...mk.values()].forEach(p=>{tr+=`<g class="trkp"><circle cx="${p.x}" cy="${p.y}" r="${7*u}" stroke-width="${1.6*u}"${p.lv?` stroke-dasharray="${2*u} ${2*u}"`:''}/><text x="${p.x}" y="${p.y+3.6*u}" font-size="${9.5*u}">${p.ix[0]}</text><text class="plab" x="${p.x+10*u}" y="${p.y-8*u}" font-size="${12*u}" stroke-width="${3*u}" text-anchor="start">${p.ix.join('、')} ${esc(p.nm)}</text></g>`})}
+    [...mk.values()].forEach(p=>{tr+=`<g class="trkp"><circle cx="${p.x}" cy="${p.y}" r="${7*u}" stroke-width="${1.6*u}"${p.lv?` stroke-dasharray="${2*u} ${2*u}"`:''}/><text x="${p.x}" y="${p.y+3.6*u}" font-size="${9.5*u}">${p.ix[0]}</text><text class="plab" x="${p.x+10*u}" y="${p.y-8*u}" font-size="${12*u}" stroke-width="${3*u}" text-anchor="start">${p.ix.join(EN?', ':'、')} ${esc(p.nm)}</text></g>`})}
   $('glinks').innerHTML=ls;$('gnodes').innerHTML=rings+dots+labs+tr;
-  const n=it.length-off,what=net=='ev'?'个事件':net=='th'?'位人物':'次阅读';
-  $('stat').textContent=`${n} ${what}上图${win?` · ${yr-win}–${yr+win} 年`:''}`;
-  const miss=GEO.miss?Object.keys(GEO.miss).join('、'):'';
+  const n=it.length-off,what=EN?(net=='ev'?'events':net=='th'?'thinkers':'readings'):net=='ev'?'个事件':net=='th'?'位人物':'次阅读';
+  $('stat').textContent=EN?`${n} ${what} on the map${win?` · ${yr-win}–${yr+win}`:''}`:`${n} ${what}上图${win?` · ${yr-win}–${yr+win} 年`:''}`;
+  const miss=GEO.miss?Object.keys(GEO.miss).map(PL).join(EN?', ':'、'):'';
+  if(EN){$('ghint').innerHTML=`Dots at the same place spiral outward by date. ${net=='th'?'Thinkers are placed at their main place of activity. ':net=='bk'?'Readings are placed at the reader’s main place of activity. ':''}Hollow dots inside dashed circles are located only to a region, not an exact place. ${off?`${off} more with only a general location (${esc(miss)}) are not shown. `:''}Zoom with the wheel, a pinch or a double-click (Shift + double-click to zoom out); pan by dragging or with the arrow keys.`;return}
   $('ghint').innerHTML=`同一地点的点按年代由内向外排。${net=='th'?'人物放在主要活动地。':net=='bk'?'阅读放在读者的主要活动地。':''}虚线圈里的空心点只标到地区，不是确切地点。${off?`另有 ${off} 条地点泛指（${esc(miss)}）未上图。`:''}滚轮、双指或双击缩放（Shift＋双击缩小），拖动或方向键平移。`}
 function centerOn(id){const T=TRK[id]&&TRK[id].filter(Boolean);
   if(T&&T.length>1&&MAP){const xs=T.map(p=>p[0]),ys=T.map(p=>p[1]);const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
@@ -623,9 +765,9 @@ const panMove=e=>{if(!drag||e.pointerId!==drag.id)return false;const dx=e.client
   if(mapMoved){const f=fit();mv.x=drag.mx+dx/f;mv.y=drag.my+dy/f;$('gw').setAttribute('transform',`translate(${mv.x},${mv.y}) scale(${mv.s})`);tip.style.display='none';return true}return false};
 gsv.addEventListener('pointermove',e=>{if(panMove(e))return;if(drag)return;
   const n=e.target.closest('.gdot');if(!n){tip.style.display='none';return}
-  if(n.dataset.rd){const [w,p,y]=n.dataset.rd.split('|');const r=D.readings.find(x=>x.w==w&&x.p==p&&String(x.y)==y);showTip(`<b>${esc(nm(p))}</b><span>${esc(y)} 年 · ${esc(r.how)}《${esc(nm(w))}》</span><span>${esc(byId.get(p).place)}</span>`,e);return}
+  if(n.dataset.rd){const [w,p,y]=n.dataset.rd.split('|');const r=D.readings.find(x=>x.w==w&&x.p==p&&String(x.y)==y);showTip(`<b>${esc(nm(p))}</b><span>${esc(YR(y))} · ${esc(V('reading.mode',r.how))}${EN?' <i>'+esc(nm(w))+'</i>':'《'+esc(nm(w))+'》'}</span><span>${esc(PL(byId.get(p).place))}</span>`,e);return}
   const o=byId.get(n.dataset.id);const g=geoOf(o);
-  showTip(o.kind=='ev'?`<b>${esc(o.t)}</b><span>${esc(o.y)} 年 · ${esc(o.place)}${g&&g.lv?'（地区示意）':''}</span><span>${esc(o.s).slice(0,80)}${o.s.length>80?'…':''}</span>`:`<b>${esc(o.n)}</b><span>${esc(o.d)} · ${esc(o.trad)}</span><span>主要活动地：${esc(o.place)}${g&&g.lv?'（地区示意）':''}</span>`,e)});
+  showTip(EN?(o.kind=='ev'?`<b>${esc(o.t)}</b><span>${esc(o.y)} · ${esc(PL(o.place))}${g&&g.lv?' (region only)':''}</span>`:`<b>${esc(o.n)}</b><span>${esc(o.d)} · ${esc(TRD(o.trad))}</span><span>Main place of activity: ${esc(PL(o.place))}${g&&g.lv?' (region only)':''}</span>`):o.kind=='ev'?`<b>${esc(o.t)}</b><span>${esc(o.y)} 年 · ${esc(o.place)}${g&&g.lv?'（地区示意）':''}</span><span>${esc(o.s).slice(0,80)}${o.s.length>80?'…':''}</span>`:`<b>${esc(o.n)}</b><span>${esc(o.d)} · ${esc(o.trad)}</span><span>主要活动地：${esc(o.place)}${g&&g.lv?'（地区示意）':''}</span>`,e)});
 const panEnd=e=>{if(!drag||e.pointerId!==drag.id)return;const t=drag.t;gsv.classList.remove('drag');drag=null;try{gsv.releasePointerCapture(e.pointerId)}catch(_){}if(mapMoved){mapMoved=false;return}if(e.type=='pointercancel')return;
   const n=(t&&t.closest&&t.closest('.gdot'))||null;if(n)select(n.dataset.rd?n.dataset.rd.split('|')[1]:n.dataset.id,true),drawMap();else if(sel){sel=null;drawMap()}};
 gsv.addEventListener('pointerup',panEnd);gsv.addEventListener('pointercancel',panEnd);addEventListener('pointerup',panEnd);
@@ -650,14 +792,15 @@ const dragPan=el=>{let st=null,mv0=false,vx=0,vy=0,lt=0,raf2=0;
 gsv.addEventListener('dblclick',e=>{if(!MAP)return;e.preventDefault();const p=vbPt(e);zoomAt(p.x,p.y,e.shiftKey?1/1.8:1.8)});
 /* ---------- 数据表 ---------- */
 let sortK=null,sortD=1;
+const CELL=(o,k)=>{const v=o[k]??'';if(!EN)return esc(v);return k=='trad'?esc(TRD(v)):k=='reg'?esc(V('region',v)):k=='cat'?esc(V('event.category',v)):k=='c'?esc(V('certainty',v)):k=='place'?esc(PL(v)):ZH(v)};
 function drawTbl(){
   const box=$('tbl');
   const cols=net=='th'?[['n','人物'],['d','生卒'],['trad','大传统'],['school','学派'],['role','身份'],['place','地点'],['reg','地区'],['works','著作'],['deg','关系数']]
     :net=='ev'?[['y','年份'],['t','事件'],['cat','类型'],['place','地点'],['reg','地区'],['s','概要'],['src','原典'],['c','可信度'],['deg','关系数']]
     :[['y','成书'],['t','书名'],['an','作者'],['g','体裁'],['lang','语言'],['deg','阅读记录']];
   let rows=nodesAll().filter(o=>(net=='bk'?on.has(o.era):visible(o))&&matches(o));rows.forEach(o=>{if(o.kind=='bk')o.an=auOf(o)});
-  const k=sortK||(net=='th'?'fy':'y');const kk=k=='d'?'fy':k;rows.sort((a,b)=>{const x=a[kk],y=b[kk];return(typeof x=='number'?x-y:String(x||'').localeCompare(String(y||''),'zh'))*sortD});
-  box.innerHTML=`<table><thead><tr>${cols.map(([k,h])=>`<th data-k="${k}">${h}${sortK==k?(sortD>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead><tbody>${rows.map(o=>`<tr data-go="${esc(o.id)}">${cols.map(([k])=>`<td class="${/^(y|deg|d)$/.test(k)?'num':''}">${esc(o[k]??'')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  const k=sortK||(net=='th'?'fy':'y');const kk=k=='d'?'fy':k;rows.sort((a,b)=>{const x=a[kk],y=b[kk];return(typeof x=='number'?x-y:String(x||'').localeCompare(String(y||''),EN?'en':'zh'))*sortD});
+  box.innerHTML=`<table><thead><tr>${cols.map(([k,h])=>`<th data-k="${k}">${T(h)}${sortK==k?(sortD>0?' ↑':' ↓'):''}</th>`).join('')}</tr></thead><tbody>${rows.map(o=>`<tr data-go="${esc(o.id)}">${cols.map(([k])=>`<td class="${/^(y|deg|d)$/.test(k)?'num':''}">${CELL(o,k)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   box.querySelectorAll('th').forEach(th=>th.onclick=()=>{if(sortK==th.dataset.k)sortD=-sortD;else{sortK=th.dataset.k;sortD=1}drawTbl()});
   box.querySelectorAll('tr[data-go]').forEach(tr=>tr.onclick=()=>select(tr.dataset.go,true));
   const hint=$('tblhint');if(hint)hint.innerHTML=`共 ${rows.length} 行，点表头排序，点一行看详情。<span class="dlwrap">下载表格（CSV）：<button class="dlb" data-csv="../data/csv/event.csv">事件</button> · <button class="dlb" data-csv="../data/csv/person.csv">人物</button> · <button class="dlb" data-csv="../data/csv/stage.csv">思想路径</button> · <button class="dlb" data-csv="../data/csv/work.csv">书目</button> · <button class="dlb" data-csv="../data/csv/reading.csv">阅读记录</button> · <button class="dlb" data-csv="../data/csv/event_link.csv">事件关系</button> · <button class="dlb" data-csv="../data/csv/idea_link.csv">思想关系</button> · <button class="dlb" data-csv="../data/csv/person_lit.csv">人物研究文献</button> · <button class="dlb" data-csv="../data/csv/place.csv">地名坐标</button> · <button class="dlb" data-csv="../data/csv/document.csv">地方教会档案</button> · <button class="dlb" data-csv="../data/csv/reader.csv">群体与机构读者</button> · <button class="dlb" data-csv="../data/csv/circulation.csv">书籍流通量</button></span>`;
@@ -665,46 +808,48 @@ function drawTbl(){
 }
 /* ---------- 详情 ---------- */
 const nm=id=>{const o=byId.get(id);return o?(o.t||o.n):id};
-const auOf=w=>w.a?nm(w.a):(w.au||'佚名');
-function item(id,r,n,foe){return`<li><span class="rel ${foe?'foe':''}">${esc(r)}</span><button data-go="${esc(id)}">${esc(byId.get(id)?.kind=='bk'?'《'+nm(id)+'》':nm(id))}</button>${n?`<div class="note">${esc(n)}</div>`:''}</li>`}
+const auOf=w=>w.a?nm(w.a):(w.au||T('佚名'));
+function item(id,r,n,foe){return`<li><span class="rel ${foe?'foe':''}">${esc(r)}</span><button data-go="${esc(id)}">${esc(byId.get(id)?.kind=='bk'?BK(nm(id)):nm(id))}</button>${n?`<div class="note">${ZH(n)}</div>`:''}</li>`}
 function showPanel(id){
   const o=byId.get(id);
   if(!o){const H={th:'思想网按 17 个大传统分行，颜色是传统所属的大家族。点一个人看他的生平、行迹、思想路径、来源、影响和论敌。',ev:'事件网按年代排列教会史事件，颜色是事件类型。点一个事件看经过、原典、前因后果和相关人物。',bk:'阅读史里每本书一行，方块是成书，圆点是一次阅读，颜色是读者的传统。点书名看它被谁、在什么时候读到。'};
+    if(EN){const HE={th:'The thinker network has one row for each of 17 traditions; color shows the tradition’s family. Click a person to see their life, itinerary, intellectual path, sources, influence and opponents.',ev:'The event network arranges church-history events by date; color shows the category. Click an event to see its account, sources, causes, effects and the people involved.',bk:'In the reading view each book has a row: the square marks composition and each dot is one reading, colored by the reader’s tradition. Click a title to see who read it and when.'};
+    panel.innerHTML=`<div class="help"><h2>How to read this</h2><p>${HE[net]||HE.th}</p><p>“Timeline” arranges everything by date, “Lineage” shows what came before and after one person or event, “Between traditions” counts links between traditions, “Map” shows places, and “Table” can be sorted. Drag with the mouse to pan.</p><p>Keys: <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> events, thinkers, reading; <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd> the five views; <kbd>/</kbd> search; <kbd>Esc</kbd> clear search.</p><p class="note">Names, titles and labels are in English. Longer descriptions are not yet translated and appear in Chinese (gray). <span class="tag mt">MT</span> marks an AI translation not yet reviewed.</p></div>`;return}
     panel.innerHTML=`<div class="help"><h2>怎么看</h2><p>${H[net]||H.th}</p><p>“全景”是时间轴，“谱系”看一个人或事件的前后关联，“传统之间”看各传统的往来，“地图”看地理分布，“数据表”可以排序。按住鼠标拖动可以平移画面。</p><p>快捷键：<kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 切换事件网、思想网、阅读史；<kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd> 切换五种看法；<kbd>/</kbd> 搜索；<kbd>Esc</kbd> 清空搜索。</p></div>`;return}
   let h='';
   if(o.kind=='ev'){const inn=D.eventLinks.filter(l=>l.b==id),out=D.eventLinks.filter(l=>l.a==id);const cross=D.thinkerEvents.filter(x=>x.e==id).map(x=>item(x.p,x.r));
-    h=`<h2>${esc(o.t)}</h2><div class="meta">${esc(o.y)} 年 · ${esc(o.place)} · ${esc(o.cat)}</div>${o.c&&o.c!='确'?`<span class="tag w">${esc(o.c)}</span>`:''}<p>${esc(o.s)}</p>${o.d?`<h3>经过</h3><p>${esc(o.d)}</p>`:''}
-    ${o.note?`<p class="note">存疑：${esc(o.note)}</p>`:''}<h3>原典</h3><p class="note">${esc(o.src)}</p>${o.lit?`<h3>学术研究</h3><p class="note">${esc(o.lit)}</p>`:''}
+    h=`<h2>${esc(o.t)}${MT(o)}</h2>${BI&&o.tz?`<div class="meta zhname" lang="zh-Hans">${esc(o.tz)}</div>`:''}<div class="meta">${esc(YR(o.y))} · ${esc(PL(o.place))} · ${esc(V('event.category',o.cat))}</div>${o.c&&o.c!='确'?`<span class="tag w">${esc(V('certainty',o.c))}</span>`:''}<p>${ZH(o.s)}</p>${o.d?`<h3>经过</h3><p>${ZH(o.d)}</p>`:''}
+    ${o.note?`<p class="note">${EN?'Uncertain: ':'存疑：'}${ZH(o.note)}</p>`:''}<h3>原典</h3><p class="note">${ZH(o.src)}</p>${o.lit?`<h3>学术研究</h3><p class="note">${ZH(o.lit)}</p>`:''}
     <div class="act"><button data-mode="line">看前因后果链</button><button data-mode="pano">在全景中定位</button><button data-mode="map">在地图上看</button></div>
-    <h3>前因（${inn.length}）</h3><ul>${inn.map(l=>item(l.a,l.r,l.n)).join('')||'<li class="note">无</li>'}</ul><h3>后果（${out.length}）</h3><ul>${out.map(l=>item(l.b,l.r,l.n)).join('')||'<li class="note">无</li>'}</ul><h3>相关人物（${cross.length}）</h3><ul>${cross.join('')||'<li class="note">无</li>'}</ul>`}
+    <h3>前因（${inn.length}）</h3><ul>${inn.map(l=>item(l.a,V('event_link.relation',l.r),l.n)).join('')||'<li class="note">无</li>'}</ul><h3>后果（${out.length}）</h3><ul>${out.map(l=>item(l.b,V('event_link.relation',l.r),l.n)).join('')||'<li class="note">无</li>'}</ul><h3>相关人物（${cross.length}）</h3><ul>${cross.join('')||'<li class="note">无</li>'}</ul>`}
   else if(o.kind=='rd'){const rs=D.readings.filter(r=>r.p==id).sort((a,b)=>a.y-b.y);
-    h=`<h2>${esc(o.n)}</h2><div class="meta">${esc(o.rk||'')}读者${o.place?' · '+esc(o.place):''}${o.yr?' · '+esc(o.yr):''}</div>${o.s?`<p>${esc(o.s)}</p>`:''}
-    <h3>读过、持有或规定的书（${rs.length}）</h3><ul>${rs.map(r=>`<li><span class="rel ${famR(r.how)=='foe'?'foe':''}">${esc(r.y)} · ${esc(r.how)}</span><button data-go="${esc(r.w)}">《${esc(nm(r.w))}》</button>${r.q?` <span class="tag">${esc(r.q)}</span>`:''}${r.c?`<span class="tag w">${esc(r.c)}</span>`:''}${r.n||r.src?`<div class="note">${esc(r.n||'')}${r.src?`（${esc(r.src)}）`:''}</div>`:''}</li>`).join('')||'<li class="note">无</li>'}</ul>`}
+    h=`<h2>${esc(o.n)}${MT(o)}</h2>${BI&&o.nz?`<div class="meta zhname" lang="zh-Hans">${esc(o.nz)}</div>`:''}<div class="meta">${EN?esc(o.rk||'')+' reader':esc(o.rk||'')+'读者'}${o.place?' · '+esc(PL(o.place)):''}${o.yr?' · '+esc(o.yr):''}</div>${o.s?`<p>${ZH(o.s)}</p>`:''}
+    <h3>读过、持有或规定的书（${rs.length}）</h3><ul>${rs.map(r=>`<li><span class="rel ${famR(r.how)=='foe'?'foe':''}">${esc(r.y)} · ${esc(V('reading.mode',r.how))}</span><button data-go="${esc(r.w)}">${esc(BK(nm(r.w)))}</button>${r.q?` <span class="tag">${esc(r.q)}</span>`:''}${r.c?`<span class="tag w">${esc(r.c)}</span>`:''}${r.n||r.src?`<div class="note">${ZH(r.n||'')}${r.src?`（${ZH(r.src)}）`:''}</div>`:''}</li>`).join('')||'<li class="note">无</li>'}</ul>`}
   else if(o.kind=='bk'){const rs=D.readings.filter(r=>r.w==id).sort((a,b)=>a.y-b.y);
-    h=`<h2>《${esc(o.t)}》</h2><div class="meta">${esc(auOf(o))} · ${o.y<0?'公元前 '+(-o.y):'约 '+o.y} 年 · ${esc(o.g||'')}${o.lang?' · '+esc(o.lang):''}</div>${o.s?`<p>${esc(o.s)}</p>`:''}${o.lit?`<h3>学术研究</h3><p class="note">${esc(o.lit)}</p>`:''}
+    h=`<h2>${EN?'<i>'+esc(o.t)+'</i>':'《'+esc(o.t)+'》'}${MT(o)}</h2>${EN&&o.orig?`<div class="meta"><i>${esc(o.orig)}</i></div>`:''}${BI&&o.tz?`<div class="meta zhname" lang="zh-Hans">《${esc(o.tz)}》</div>`:''}<div class="meta">${esc(auOf(o))} · ${YB(o.y)} · ${esc(o.g||'')}${o.lang?' · '+esc(o.lang):''}</div>${o.s?`<p>${ZH(o.s)}</p>`:''}${o.lit?`<h3>学术研究</h3><p class="note">${ZH(o.lit)}</p>`:''}
     <div class="act"><button data-mode="line">按世纪看流传</button>${o.a?`<button data-go="${esc(o.a)}">看作者</button>`:''}</div>
-    ${o.circ?`<h3>流通</h3><ul>${[['mss','现存手稿'],['inc','1500 年前印本'],['vern','早期俗语译本']].map(([k,t])=>o.circ[k]&&o.circ[k][0]?`<li><b>${t}</b>：${esc(o.circ[k][0])}${o.circ[k][1]?`<div class="note">${esc(o.circ[k][1])}</div>`:''}</li>`:'').join('')}${o.circ.peak?`<li><b>流通高峰</b>：${esc(o.circ.peak)}</li>`:''}</ul>${o.circ.note?`<p class="note">${esc(o.circ.note)}</p>`:''}`:''}<h3>谁读到了它（${rs.length}）</h3><ul>${rs.map(r=>`<li><span class="rel ${famR(r.how)=='foe'?'foe':''}">${esc(r.y)} · ${esc(r.how)}</span><button data-go="${esc(r.p)}">${esc(nm(r.p))}</button>${r.q?` <span class="tag">${esc(r.q)}</span>`:''}${r.ev?` <span class="note">据${esc(r.ev)}</span>`:''}${r.n?`<div class="note">${esc(r.n)}${r.src?'（'+esc(r.src)+'）':''}</div>`:r.src?`<div class="note">${esc(r.src)}</div>`:''}</li>`).join('')||'<li class="note">无</li>'}</ul>`}
+    ${o.circ?`<h3>流通</h3><ul>${[['mss','现存手稿'],['inc','1500 年前印本'],['vern','早期俗语译本']].map(([k,t])=>o.circ[k]&&o.circ[k][0]?`<li><b>${t}</b>${EN?': ':'：'}${ZH(o.circ[k][0])}${o.circ[k][1]?`<div class="note">${ZH(o.circ[k][1])}</div>`:''}</li>`:'').join('')}${o.circ.peak?`<li><b>流通高峰</b>${EN?': ':'：'}${ZH(o.circ.peak)}</li>`:''}</ul>${o.circ.note?`<p class="note">${ZH(o.circ.note)}</p>`:''}`:''}<h3>谁读到了它（${rs.length}）</h3><ul>${rs.map(r=>`<li><span class="rel ${famR(r.how)=='foe'?'foe':''}">${esc(r.y)} · ${esc(V('reading.mode',r.how))}</span><button data-go="${esc(r.p)}">${esc(nm(r.p))}</button>${r.q?` <span class="tag">${esc(r.q)}</span>`:''}${r.ev?` <span class="note">${EN?'evidence: '+esc(V('reading.evidence',r.ev)):'据'+esc(r.ev)}</span>`:''}${r.n?`<div class="note">${ZH(r.n)}${r.src?'（'+ZH(r.src)+'）':''}</div>`:r.src?`<div class="note">${ZH(r.src)}</div>`:''}</li>`).join('')||'<li class="note">无</li>'}</ul>`}
   else{const inn=D.ideaLinks.filter(l=>l.b==id),out=D.ideaLinks.filter(l=>l.a==id);
     const cross=D.thinkerEvents.filter(x=>x.p==id).sort((a,b)=>(byId.get(a.e)?.y||0)-(byId.get(b.e)?.y||0)).map(x=>item(x.e,x.r));
     const rd=D.readings.filter(r=>r.p==id).sort((a,b)=>a.y-b.y);const mine=D.works.filter(w=>w.a==id);
     const im=IMG[id]||[],T=TRK[id]||[],st=o.stages||[];
-    const rdItem=r=>`<li><span class="rel ${famR(r.how)=='foe'?'foe':''}">${esc(r.y)} · ${esc(r.how)}</span><button data-go="${esc(r.w)}">《${esc(nm(r.w))}》</button><span class="note"> ${esc(auOf(byId.get(r.w)||{}))}</span>${r.c?`<span class="tag w">${esc(r.c)}</span>`:''}${r.n||r.src?`<div class="note">${esc(r.n||'')}${r.src?`（${esc(r.src)}）`:''}</div>`:''}</li>`;
+    const rdItem=r=>`<li><span class="rel ${famR(r.how)=='foe'?'foe':''}">${esc(r.y)} · ${esc(V('reading.mode',r.how))}</span><button data-go="${esc(r.w)}">${esc(BK(nm(r.w)))}</button><span class="note"> ${esc(auOf(byId.get(r.w)||{}))}</span>${r.c?`<span class="tag w">${esc(r.c)}</span>`:''}${r.n||r.src?`<div class="note">${ZH(r.n||'')}${r.src?`（${ZH(r.src)}）`:''}</div>`:''}</li>`;
     const sec=[['bio','生平'],['path','行迹'],['stage','思想路径'],['rel','关系'],['ev','事件'],['rd','阅读史'],['lit','研究']];
-    h=`<h2>${esc(o.n)}</h2>${o.alias?`<div class="meta">又名：${esc(o.alias.join("、"))}</div>`:''}<div class="meta">${esc(o.d)} · ${esc(o.role)} · ${esc(o.place)}${o.reg?` · ${esc(o.reg)}`:''}</div>
-    <div><span class="tag"><i style="background:${colOf(o.trad)}"></i>${esc(o.trad)}</span>${o.school&&o.school!=o.trad?`<span class="tag">${esc(o.school)}</span>`:''}${o.qid?`<span class="tag">Wikidata ${esc(o.qid)}</span>`:''}</div>
-    ${im.length?`<div class="gal">${im.map(x=>`<figure><img ${x.p?`data-p="${esc(x.p)}" data-f="${esc(x.f)}"`:`src="${esc(x.f)}"`} alt="${esc(o.n)}画像"><figcaption>${esc(x.cap||'')}${x.src?`<span>${esc(x.src)}</span>`:''}</figcaption></figure>`).join('')}</div>`:PORT[id]?`<p class="note">历史画像 ${PORT[id].length} 幅已选定，图片待下载。</p>`:''}
+    h=`<h2>${esc(o.n)}${MT(o)}</h2>${BI&&o.nz?`<div class="meta zhname" lang="zh-Hans">${esc(o.nz)}</div>`:''}${o.alias?`<div class="meta">${EN?'Also known as: '+esc(o.alias.join(', ')):'又名：'+esc(o.alias.join("、"))}</div>`:''}<div class="meta">${esc(o.d)} · ${esc(o.role)} · ${esc(PL(o.place))}${o.reg?` · ${esc(V('region',o.reg))}`:''}</div>
+    <div><span class="tag"><i style="background:${colOf(o.trad)}"></i>${esc(TRD(o.trad))}</span>${o.school&&o.school!=o.trad&&o.school!=TRD(o.trad)?`<span class="tag">${esc(o.school)}</span>`:''}${o.qid?`<span class="tag">Wikidata ${esc(o.qid)}</span>`:''}</div>
+    ${im.length?`<div class="gal">${im.map(x=>`<figure><img ${x.p?`data-p="${esc(x.p)}" data-f="${esc(x.f)}"`:`src="${esc(x.f)}"`} alt="${EN?'Portrait of '+esc(o.n):esc(o.n)+'画像'}"><figcaption>${ZH(x.cap||'')}${x.src?`<span>${esc(x.src)}</span>`:''}</figcaption></figure>`).join('')}</div>`:PORT[id]?`<p class="note">历史画像 ${PORT[id].length} 幅已选定，图片待下载。</p>`:''}
     <nav class="jump"><b class="jn">${esc(o.n)}</b>${sec.map(([k,t])=>`<button data-jump="${k}">${t}</button>`).join('')}</nav>
     <div class="act"><button data-mode="map">在地图上看行迹</button><button data-mode="line">看谱系图</button><button data-mode="pano">在全景中定位</button>${rd.length?'<button data-shelf="1">看他的书架</button>':''}</div>
-    <h3 id="s-bio">生平</h3>${o.bio?`<p>${esc(o.bio)}</p>`:''}<h3>主要著作</h3><p>${esc(o.works||'无存')}</p>${o.docs&&o.docs.length?`<h3>档案（${o.docs.length}）</h3><ul>${o.docs.map(x=>`<li><b>${esc(x[0])}</b> <span class="tag">${esc(x[1])}</span> <span class="note">${esc(x[2]||'')}</span><div>${esc(x[4]||'')}</div><div class="note">${esc(x[3]||'')}</div></li>`).join('')}</ul>`:''}${o.note?`<p class="note">${esc(o.note)}</p>`:''}
-    <h3 id="s-path">一生行迹（${T.length} 处）</h3>${T.length?`<ol class="trl">${T.map((p,i)=>`<li><b>${i+1}</b><div><span class="y">${esc(p[5]||'')}</span> <span class="tag pl">${esc(p[2])}${p[3]?'（地区）':''}</span>${p[4]?'<span class="tag w">推测</span>':''}</div><div>${esc(p[6]||'')}</div></li>`).join('')}</ol>`:'<p class="note">无</p>'}
-    <h3 id="s-stage">思想路径（${st.length} 段）</h3>${st.length?`<ol class="path">${st.map((s,i)=>{return`<li><span class="y">${esc(s[0])}</span>${s[4]?` <span class="tag pl">${esc(s[4])}</span>`:''} <b>${esc(s[1])}</b><p>${esc(s[2])}</p>${s[3]?`<p class="note">${esc(s[3])}</p>`:''}</li>`}).join('')}</ol>`:'<p class="note">无</p>'}
-    <h3 id="s-rel">关系：谁影响了他（${inn.length}）</h3><ul>${inn.map(l=>item(l.a,l.r+(l.topic?'：'+l.topic:''),l.n,famR(l.r)=='foe')).join('')||'<li class="note">无</li>'}</ul>
-    <h3>关系：他影响或反对了谁（${out.length}）</h3><ul>${out.map(l=>item(l.b,l.r+(l.topic?'：'+l.topic:''),l.n,famR(l.r)=='foe')).join('')||'<li class="note">无</li>'}</ul>
+    <h3 id="s-bio">生平</h3>${o.bio?`<p>${ZH(o.bio)}</p>`:''}<h3>主要著作</h3><p>${ZH(o.works||T('无存'))}</p>${o.docs&&o.docs.length?`<h3>档案（${o.docs.length}）</h3><ul>${o.docs.map(x=>`<li><b>${esc(x[0])}</b> <span class="tag">${esc(x[1])}</span> <span class="note">${esc(x[2]||'')}</span><div>${ZH(x[4]||'')}</div><div class="note">${ZH(x[3]||'')}</div></li>`).join('')}</ul>`:''}${o.note?`<p class="note">${ZH(o.note)}</p>`:''}
+    <h3 id="s-path">一生行迹（${T.length} 处）</h3>${T.length?`<ol class="trl">${T.map((p,i)=>`<li><b>${i+1}</b><div><span class="y">${esc(p[5]||'')}</span> <span class="tag pl">${esc(p[2])}${p[3]?(EN?' (region)':'（地区）'):''}</span>${p[4]?'<span class="tag w">推测</span>':''}</div><div>${ZH(p[6]||'')}</div></li>`).join('')}</ol>`:'<p class="note">无</p>'}
+    <h3 id="s-stage">思想路径（${st.length} 段）</h3>${st.length?`<ol class="path">${st.map((s,i)=>{return`<li><span class="y">${esc(s[0])}</span>${s[4]?` <span class="tag pl">${esc(s[4])}</span>`:''} <b>${ZH(s[1])}</b><p>${ZH(s[2])}</p>${s[3]?`<p class="note">${ZH(s[3])}</p>`:''}</li>`}).join('')}</ol>`:'<p class="note">无</p>'}
+    <h3 id="s-rel">关系：谁影响了他（${inn.length}）</h3><ul>${inn.map(l=>item(l.a,V('idea_link.relation',l.r)+(l.topic?(EN?': ':'：')+l.topic:''),l.n,famR(l.r)=='foe')).join('')||'<li class="note">无</li>'}</ul>
+    <h3>关系：他影响或反对了谁（${out.length}）</h3><ul>${out.map(l=>item(l.b,V('idea_link.relation',l.r)+(l.topic?(EN?': ':'：')+l.topic:''),l.n,famR(l.r)=='foe')).join('')||'<li class="note">无</li>'}</ul>
     <h3 id="s-ev">参与的事件（${cross.length}）</h3><ul>${cross.join('')||'<li class="note">无</li>'}</ul>
     <h3 id="s-rd">阅读史：读过的书（${rd.length}）</h3><ul>${rd.map(rdItem).join('')||'<li class="note">无记录</li>'}</ul>
     ${mine.length?`<h3>他的书被谁读（${mine.length} 部）</h3><ul>${mine.map(w=>item(w.id,'阅读记录 '+w.deg,'')).join('')}</ul>`:''}
-    <h3 id="s-lit">学术研究</h3>${o.lit2&&o.lit2.length?`<ul>${o.lit2.map(x=>`<li><div>${esc(x[0])}${x[2]&&/^https:/.test(x[2])?` <a class="chk" href="${esc(x[2])}" target="_blank" rel="noopener">书目核对</a>`:''}</div><div class="note">${esc(x[1])}</div></li>`).join('')}</ul>`:''}${o.lit?`<p class="note">另见：${esc(o.lit)}</p>`:''}`}
-  if(o&&h){const nmx=o.kind=='bk'?'《'+(o.t||'')+'》':(o.n||o.t||'');const q=encodeURIComponent;const u=REPO+'/issues/new?template=correction.yml&title='+q('[纠错] '+nmx+'（'+id+'）')+'&entry='+q(id+' '+nmx);h+=`<div class="report"><a href="${u}" target="_blank" rel="noopener">对这一条报错或补充</a><span class="note">编号 ${esc(id)} · 需要 GitHub 账号</span></div>`}
+    <h3 id="s-lit">学术研究</h3>${o.lit2&&o.lit2.length?`<ul>${o.lit2.map(x=>`<li><div>${ZH(x[0])}${x[2]&&/^https:/.test(x[2])?` <a class="chk" href="${esc(x[2])}" target="_blank" rel="noopener">书目核对</a>`:''}</div><div class="note">${ZH(x[1])}</div></li>`).join('')}</ul>`:''}${o.lit?`<p class="note">${EN?'See also: ':'另见：'}${ZH(o.lit)}</p>`:''}`}
+  if(o&&h){const nmx=o.kind=='bk'?BK(o.t||''):(o.n||o.t||'');const q=encodeURIComponent;const u=REPO+'/issues/new?template=correction.yml&title='+q((EN?'[Correction] '+nmx+' ('+id+')':'[纠错] '+nmx+'（'+id+'）'))+'&entry='+q(id+' '+nmx);h+=`<div class="report"><a href="${u}" target="_blank" rel="noopener">对这一条报错或补充</a><span class="note">编号 ${esc(id)} · 需要 GitHub 账号</span>${EN?'<p class="note">Gray text is Chinese not yet translated. <span class="tag mt">MT</span> = AI translation, not yet reviewed.</p>':''}</div>`}
   panel.innerHTML=h;panel.scrollTop=0;{const gd=$('godetail');if(gd)gd.hidden=panelSeen!==false||!o}
 }
 panel.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){$('s-'+j.dataset.jump)?.scrollIntoView({behavior:'smooth',block:'start'});return}
@@ -773,6 +918,7 @@ function applySet(){const B=document.body,wasPop=B.classList.contains('pop');B.c
 {const d=$('settings');$('sbtn').onclick=()=>d.showModal();d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()});
   d.addEventListener('change',e=>{const i=e.target;if(i.name in SET){SET[i.name]=i.value;saveSet();applySet()}})}
 applySet();
+document.querySelectorAll('#langsw [data-lang]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.lang==LANG);b.onclick=()=>{try{localStorage.setItem('chn-lang',b.dataset.lang)}catch(_){}const u=new URL(location.href);u.searchParams.set('lang',b.dataset.lang);location.href=u.toString()}});
 load();
 }
 document.addEventListener('change',e=>{if(e.target.id=='scsel'||e.target.id=='evsel')render()});</script>
@@ -781,6 +927,6 @@ document.addEventListener('change',e=>{if(e.target.id=='scsel'||e.target.id=='ev
 <script>{let DL=null;(window.claude&&claude.use?claude.use('downloads'):Promise.resolve(null)).then(d=>DL=d).catch(()=>{});
 document.addEventListener('click',async e=>{const a=e.target.closest('#about a[download]');if(!a||!DL)return;e.preventDefault();try{const t=await (await fetch(a.getAttribute('href'))).text();await DL.save({filename:a.textContent,data:(t.charCodeAt(0)==0xFEFF?'':'\ufeff')+t})}catch(_){}})}
 window.PUBURL='https://claude.ai/artifact/X53aiQpfewBmYPDTJbUrTk';</script>
-<script>{const d=document.getElementById('about');document.getElementById('abtn').onclick=()=>d.showModal();d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()});const u=window.PUBURL||'';document.getElementById('citeurl').textContent=u?' '+u:'';let seen=1;try{seen=localStorage.getItem('ab1');localStorage.setItem('ab1','1')}catch(_){}if(!seen)d.showModal()}</script>
+<script>{const d=document.getElementById('about');document.getElementById('abtn').onclick=()=>d.showModal();d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()});const u=window.PUBURL||'';document.getElementById('citeurl').textContent=u?' '+u:'';{const ce=document.getElementById('citeurl-en');if(ce)ce.textContent=' '+location.origin+location.pathname}let seen=1;try{seen=localStorage.getItem('ab1');localStorage.setItem('ab1','1')}catch(_){}if(!seen)d.showModal()}</script>
 </body>
 </html>

@@ -33,6 +33,8 @@
 
 打开 [GitHub Pages 网页](https://hirobumichen.github.io/Visualize_Theologian/)，或本地的 `site/index.html`。顶部切换事件网、思想网、阅读史；看法有全景时间轴、谱系（思维导图，可沉浸阅读）、传统之间、地图、数据表。右上角“设置”可让页眉自动隐藏、详情改为弹出浮窗。
 
+**英文界面（试行）**：顶部可切换“中文 / English / 中 / EN”，也可直接打开[英文页](https://hirobumichen.github.io/Visualize_Theologian/site/?lang=en)。人名、书名、地名、类别、关系和事件标题已有英文，生平、经过、出处等正文仍是中文（灰色显示）。英文大多是 AI 初译、尚未审读，标 **MT**。写法标准与文件见 [docs/translation.md](docs/translation.md)。
+
 本地预览：在仓库根目录运行 `python3 -m http.server`，再打开 <http://localhost:8000/site/>。
 
 ## 数据
@@ -41,6 +43,7 @@
 |---|---|
 | `data/csv/` | 15 张表，UTF-8 CSV，表头英文 |
 | `data/church_history.sqlite` | 同样的表加三个视图 |
+| `data/en/` | 英文名称层（人名、书名、地名、词表、事件标题）及审读状态 |
 | `data/portraits.csv` | 画像清单：作者、许可、Commons 链接 |
 | `site/` | 网页与网页用 JSON、画像图片 |
 | `workspace/` | 生成数据的原料、裁定文件与脚本 |
@@ -50,6 +53,7 @@
 - 词表：[docs/vocabulary.md](docs/vocabulary.md)
 - 方法、AI 参与与审查：[docs/method.md](docs/method.md)
 - 画像来源与许可：[docs/portraits.md](docs/portraits.md)
+- 英文层：[docs/translation.md](docs/translation.md)
 
 示例查询（SQLite）：谁读过波爱修斯《哲学的慰藉》
 

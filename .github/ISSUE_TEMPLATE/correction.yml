@@ -28,6 +28,7 @@ body:
         - 阅读记录 / Reading record
         - 出处或研究文献 / Source or scholarship
         - 译名 / Name form
+        - 英文译文 / English translation
         - 画像 / Portrait
         - 其他 / Other
     validations:

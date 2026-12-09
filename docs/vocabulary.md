@@ -3,6 +3,8 @@
 库中正文为中文。下表给出主要受控取值的英文对照，供英文读者理解字段。自由文本字段（如 `role`、`mode`、`relation` 的少见值）未列全，以最常见的取值为准。
 Content is in Chinese. These glosses cover the main controlled values; free-text fields (rarer values of `role`, `mode`, `relation`) are not exhaustive.
 
+全部取值的英文对照（含少见值）见 `data/en/vocab_en.csv`，写法标准见 [translation.md](translation.md)。 / The full list, including rare values, is in `data/en/vocab_en.csv`; conventions in [translation.md](translation.md).
+
 ## 时代 era
 
 | 代码 | 中文 | English | 年代 |

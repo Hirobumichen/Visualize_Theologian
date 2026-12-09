@@ -33,6 +33,8 @@ Five eras: Patristic (303–590) · Monastic (590–1050) · Reform and papal po
 
 Open the [GitHub Pages site](https://hirobumichen.github.io/Visualize_Theologian/), or `site/index.html` locally. Switch between the event network, the intellectual network and reading history; views include a timeline, genealogy (a mind map with an immersive reading mode), a between-traditions matrix, a map and a table. Under Settings (top right) the header can auto-hide and details can open in a popover.
 
+**English interface (beta):** use the 中文 / English / 中 / EN switch at the top, or open [the English page](https://hirobumichen.github.io/Visualize_Theologian/site/?lang=en) directly. Names, titles, places, categories, relations and event titles are in English; biographies, accounts and source notes are still in Chinese (shown in gray). Most English forms are unreviewed AI drafts and are marked **MT**. Conventions and files: [docs/translation.md](docs/translation.md).
+
 Local preview: run `python3 -m http.server` in the repository root, then open <http://localhost:8000/site/>.
 
 ## Data
@@ -41,6 +43,7 @@ Local preview: run `python3 -m http.server` in the repository root, then open <h
 |---|---|
 | `data/csv/` | 15 tables, UTF-8 CSV, English headers |
 | `data/church_history.sqlite` | the same tables plus three views |
+| `data/en/` | English names and labels (people, works, places, vocabulary, event titles) with review status |
 | `data/portraits.csv` | portrait list with author, license and Commons link |
 | `site/` | web page, page JSON and portrait images |
 | `workspace/` | build sources, rulings and scripts |
@@ -50,6 +53,7 @@ Local preview: run `python3 -m http.server` in the repository root, then open <h
 - Vocabulary: [docs/vocabulary.md](docs/vocabulary.md)
 - Method, use of AI and review: [docs/method.md](docs/method.md)
 - Portrait credits: [docs/portraits.md](docs/portraits.md)
+- English layer: [docs/translation.md](docs/translation.md)
 
 Example query (SQLite): who read Boethius' *Consolation of Philosophy*
 

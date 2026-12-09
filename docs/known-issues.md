@@ -24,7 +24,13 @@ Issues the editor already knows about. Please check before reporting; sources th
 - `reader.kind`：18 条把地名写进了“类型”栏，应为“机构/群体/个人”。 / 18 rows have a place name in `kind`.
 - `work.language`：同一语言有多种写法（拉丁 / 拉丁语 / 拉丁文），待统一。 / Inconsistent language labels.
 - 13 位人物没有维基数据编号；事件和书目尚未挂外部编号（如 CPL、BHL、Pleiades）。 / 13 people lack a Wikidata QID; events and works have no external IDs yet.
-- 正文只有中文，英文名称层尚未做。 / No English names yet.
+
+## 英文层 / English layer
+
+- 英文界面是试行版：专名、词表、事件标题都有英文，但大多是 AI 初译，尚未审读（网页上标 MT）。正文（生平、经过、出处、关系主题）还没有英文。 / The English interface is a beta: names, vocabulary and event titles are mostly unreviewed AI drafts (marked MT); running text is not yet translated.
+- 214 个人名是人工指定的英文形式（维基百科条目名不合适时），待编者逐条确认。 / 214 English personal names were set by hand and await review.
+- 约 40 个地名是音译或比定未核，`place_en.csv` 的备注栏写着“存疑”。 / About 40 place names are transliterations or unverified identifications.
+- 21 处行迹、事件或人物的地点栏写的是说明文字（如“不详（可能在阿维尼翁）”“圣灵修院（坐标应为约 48.50, 3.55）”），英文页只能部分翻译，待清理成规范地名。 / 21 place fields contain notes instead of place names.
 
 ## 画像 / Portraits
 

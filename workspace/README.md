@@ -25,6 +25,11 @@ This folder holds everything used to build `data/` and `site/data/`: era drafts,
 
 The scripts use the absolute path `/mnt/project-files/史实网络/`. To rebuild, link this folder to that path (or replace the path), then run `sh gen/make.sh`. Ruling scripts are not idempotent; always run the full pipeline. `pack.py` (image packs) is only needed for the Claude-hosted page and can be skipped.
 
+### 英文层 / English layer
+
+英文写在 `data/en/*.csv`，由 `gen/i18n.py` 合成网页用的 `site/data/en.json`（路径相对仓库，不依赖原工作区）。改了中文正文后跑 `python3 workspace/gen/i18n.py --check`，看有没有译文过期。见 `docs/translation.md`。
+English forms live in `data/en/*.csv`; `gen/i18n.py` builds `site/data/en.json` (repository-relative paths). See `docs/translation.md`.
+
 ## 许可 / License
 
 `gen/` 下的代码为 MIT；其余数据与文档为 CC BY 4.0。`gen/land50.json`、`lakes.json`、`rivers.json` 来自 Natural Earth（公有领域）。
