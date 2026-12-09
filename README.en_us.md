@@ -66,7 +66,16 @@ ORDER BY r.year;
 ## Reliability
 
 - Each record gives primary-source references (work and chapter) and scholarship where possible.
-- Reliability (field `certainty`) has four levels: 确 established · 史料 attested · 有争议 disputed · 推测 conjectural. The inline markers 〔出处待核〕 and 〔章次存疑〕 flag references not yet checked against the original text.
+- Every record has a reliability rating in the field `certainty`. The stored values are in Chinese:
+
+  | value in data | meaning |
+  |---|---|
+  | `确` | established |
+  | `史料` | attested in sources |
+  | `有争议` | disputed |
+  | `推测` | conjectural |
+
+- Two inline markers in the text flag references not yet checked against the original: `〔出处待核〕` (source to be verified) and `〔章次存疑〕` (chapter number uncertain).
 - Links are directed: `src → dst` means how dst treated src (teacher → pupil, criticised → critic).
 - The data went through blind review and a three-round full review (about 2,500 rulings). Entries still lacking evidence after re-checking were deleted.
 
